@@ -81,6 +81,21 @@ swiftc -O Shared/SourceTracks.swift Shared/StereoBearing.swift Shared/PairMath.s
 
 Anthropic의 AI 모델 Claude가 소프트웨어의 일부, 모의실험 프로그램, 논문의 초안을 작성했습니다. 내용에 대한 책임은 저자에게 있습니다.
 
+## 인용
+
+이 코드나 논문을 사용하면 프리프린트를 인용해 주십시오. 같은 항목이 [`CITATION.bib`](CITATION.bib)에도 있습니다. 저자 목록은 아직 확정되지 않았습니다.
+
+```bibtex
+@misc{lee2026detectsound,
+  author       = {Lee, Jiho and Jeon, Gwangil},
+  title        = {A Self-Calibrating Phone and Watch Microphone Array From Ambient Sound for Sound Direction Awareness},
+  year         = {2026},
+  month        = dec,
+  note         = {Preprint, not peer reviewed},
+  howpublished = {\url{https://github.com/DPS0340/DetectSound}}
+}
+```
+
 ## 라이선스
 
 코드는 MIT 라이선스를 따릅니다. [`LICENSE`](LICENSE)를 보십시오. `paper` 폴더의 논문은 MIT 라이선스의 대상이 아닙니다. 논문에 대한 모든 권리는 저자에게 있습니다.

@@ -81,6 +81,21 @@ Jiho Lee and Gwangil Jeon, Department of Computer Engineering, Tech University o
 
 Claude, an AI model of Anthropic, wrote parts of the software, the simulation programs, and drafts of the paper. The authors are responsible for the content.
 
+## Citation
+
+If you use this code or the paper, cite the preprint. The entry is also in [`CITATION.bib`](CITATION.bib). The list of authors is not final.
+
+```bibtex
+@misc{lee2026detectsound,
+  author       = {Lee, Jiho and Jeon, Gwangil},
+  title        = {A Self-Calibrating Phone and Watch Microphone Array From Ambient Sound for Sound Direction Awareness},
+  year         = {2026},
+  month        = dec,
+  note         = {Preprint, not peer reviewed},
+  howpublished = {\url{https://github.com/DPS0340/DetectSound}}
+}
+```
+
 ## License
 
 The code is under the MIT License. See [`LICENSE`](LICENSE). The paper in the `paper` folder is not under the MIT License. All rights to the paper stay with its authors.
