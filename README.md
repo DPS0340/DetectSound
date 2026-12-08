@@ -10,7 +10,7 @@ This is research software. The method works in simulation. On the devices it is 
 
 ## Paper
 
-The preprint is in [`paper/detectsound-preprint-v3.pdf`](paper/detectsound-preprint-v3.pdf). The LaTeX source is next to it. The paper is not peer reviewed. Blue notes and cells with "TBD" mark the work that is not done.
+The preprint is in [`paper/detectsound-preprint-v3.pdf`](paper/detectsound-preprint-v3.pdf). The LaTeX source is next to it. The references of the paper are in [`paper/references.bib`](paper/references.bib), a BibTeX file with 40 entries. Tectonic reads this file when it builds the PDF. The paper is not peer reviewed. Blue notes and cells with "TBD" mark the work that is not done.
 
 To build the PDF, install [Tectonic](https://tectonic-typesetting.github.io) and run this command in the `paper` folder:
 
@@ -83,7 +83,7 @@ Claude, an AI model of Anthropic, wrote parts of the software, the simulation pr
 
 ## Citation
 
-If you use this code or the paper, cite the preprint. The entry is also in [`CITATION.bib`](CITATION.bib). The list of authors is not final.
+If you use this code or the paper, cite the preprint. The entry is also in [`CITATION.bib`](CITATION.bib). This file is for a citation of this work. It is not the same as `paper/references.bib`, which holds the works that the paper cites. The list of authors is not final.
 
 ```bibtex
 @misc{lee2026detectsound,

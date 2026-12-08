@@ -10,7 +10,7 @@ iPhone의 마이크 두 개는 소리와 폰의 긴 축 사이의 각도를 알�
 
 ## 논문
 
-프리프린트는 [`paper/detectsound-preprint-v3.pdf`](paper/detectsound-preprint-v3.pdf)에 있습니다. LaTeX 소스는 같은 폴더에 있습니다. 이 논문은 동료 심사를 받지 않았습니다. 파란 메모와 "TBD" 칸은 아직 하지 않은 작업을 표시합니다.
+프리프린트는 [`paper/detectsound-preprint-v3.pdf`](paper/detectsound-preprint-v3.pdf)에 있습니다. LaTeX 소스는 같은 폴더에 있습니다. 논문의 참고문헌은 [`paper/references.bib`](paper/references.bib)에 있습니다. 40개 항목이 들어 있는 BibTeX 파일입니다. Tectonic은 PDF를 만들 때 이 파일을 읽습니다. 이 논문은 동료 심사를 받지 않았습니다. 파란 메모와 "TBD" 칸은 아직 하지 않은 작업을 표시합니다.
 
 PDF를 만들려면 [Tectonic](https://tectonic-typesetting.github.io)을 설치하고, `paper` 폴더에서 다음 명령을 실행합니다.
 
@@ -83,7 +83,7 @@ Anthropic의 AI 모델 Claude가 소프트웨어의 일부, 모의실험 프로�
 
 ## 인용
 
-이 코드나 논문을 사용하면 프리프린트를 인용해 주십시오. 같은 항목이 [`CITATION.bib`](CITATION.bib)에도 있습니다. 저자 목록은 아직 확정되지 않았습니다.
+이 코드나 논문을 사용하면 프리프린트를 인용해 주십시오. 같은 항목이 [`CITATION.bib`](CITATION.bib)에도 있습니다. 이 파일은 이 연구를 인용할 때 쓰는 것입니다. 논문이 인용한 문헌을 담은 `paper/references.bib`와는 다른 파일입니다. 저자 목록은 아직 확정되지 않았습니다.
 
 ```bibtex
 @misc{lee2026detectsound,
