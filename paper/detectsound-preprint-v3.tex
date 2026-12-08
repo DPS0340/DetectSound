@@ -30,6 +30,7 @@
 \usepackage{tikz}
 \usetikzlibrary{arrows.meta,positioning}
 \usepackage{cite}
+\usepackage[hidelinks]{hyperref}
 
 \newcolumntype{Y}{>{\centering\arraybackslash}X}
 % A value that needs a measurement.
@@ -737,7 +738,9 @@ The system is one app for iOS and watchOS, written in Swift. It uses only
 public interfaces and the built-in microphones and inertial sensors. It
 plays no sound. Table~\ref{tab:impl} lists the parameters. The app also
 detects abnormal sounds and alerts the user on the watch. That part uses
-known methods and is outside the scope of this paper.
+known methods and is outside the scope of this paper. The source code,
+the simulation programs, and the logs of the recordings are at
+\url{https://github.com/DPS0340/DetectSound}.
 
 \begin{table}[t]
 \caption{Implementation Parameters}
@@ -1559,7 +1562,7 @@ already own.
 
 The source code of the app, the simulation programs with their saved
 outputs, and the logs of the recordings on the devices are public at
-\texttt{https://github.com/DPS0340/DetectSound}. The repository does not
+\url{https://github.com/DPS0340/DetectSound}. The repository does not
 hold the raw audio of the recordings.
 
 \section*{Acknowledgment}

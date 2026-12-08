@@ -1,5 +1,7 @@
 # DetectSound
 
+English | [한국어](README.ko.md)
+
 DetectSound is an app for iPhone and Apple Watch. It shows people who are deaf or hard of hearing the direction of a sound.
 
 The two microphones of the iPhone give the angle between a sound and the long axis of the phone. They do not give the side of that axis. The Apple Watch on the wrist is a third microphone that is not on the axis, so it can give the side. The app finds the place of the watch and the difference between the two clocks from the sounds of the room. No device plays a signal, and the user does no setup.
