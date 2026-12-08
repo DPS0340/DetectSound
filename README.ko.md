@@ -77,7 +77,7 @@ swiftc -O Shared/SourceTracks.swift Shared/StereoBearing.swift Shared/PairMath.s
 
 ## 저자
 
-Jiho Lee, Gwangil Jeon. 한국공학대학교(Tech University of Korea), Department of Computer Engineering. 이 연구는 학교의 Computer Application Design 수업의 프로젝트로 시작했습니다.
+이지호(Jiho Lee), 전광일(Gwangil Jeon). 한국공학대학교(Tech University of Korea) 컴퓨터공학부. 이 연구는 학교의 Computer Application Design 수업의 프로젝트로 시작했습니다.
 
 Anthropic의 AI 모델 Claude가 소프트웨어의 일부, 모의실험 프로그램, 논문의 초안을 작성했습니다. 내용에 대한 책임은 저자에게 있습니다.
 
