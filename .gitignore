@@ -19,6 +19,8 @@ build/
 recordings/**/*.bin
 
 # Compiled simulation programs
+/selfcal
+/turn
 probe/selfcal/selfcal
 probe/turn/sim
 *.o
