@@ -1,0 +1,593 @@
+Launched application with com.StudiedPeople.DetectSound.watchkitapp bundle identifier.
+Waiting for the application to terminate…
+[compass] correction 59 degrees from the calibration
+[dump] test on: the recording around each beacon goes to beacons.bin, open
+[pair] barometer: started, permission state 0
+[compass] correction 59 degrees from the calibration
+[move] test on: hold the watch still, move it, hold it still
+[move] record: move.csv open
+[pair] activation 2 : reachable=false companionInstalled=true
+[pair] uwb: this device can measure distance=true direction=false camera assistance=false
+[pair] ping skipped: activated=true reachable=false
+[compass] system 354, motion 343 wrist left crown left, before the guard 343, field 66 uT (earth 50.3), magnet near, no good heading yet, correction +0, note of north none
+[compass] system 340, motion 340 wrist left crown left, before the guard 340, field 60 uT (earth 50.3), magnet near, no good heading yet, correction +0, note of north none
+[pair] reachability changed: reachable=true companionInstalled=true
+[pair] ping reply: delay 252 ms, beacon 1, app state 0, keep alive off
+[pair] keep alive: session started
+[pair] keep alive: state 1 -> 2
+[pair] beacon 1: watch up: ratio 1.8 at 68.3 ms (other 2.5 at 76.3); down: ratio 1.9 at 84.4 ms (other 2.6 at 223.7), in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.50 
+[pair] uwb: measurement started
+[pair] ping reply: delay 199 ms, beacon 2, app state 0, keep alive on
+[pair] reachability changed: reachable=false companionInstalled=true
+[pair] reachability changed: reachable=true companionInstalled=true
+[pair] ping reply: delay 55 ms, beacon 3, app state 1, keep alive on
+[pair] move 1: 0.09 m toward 296 in the own frame, up +0.11 m, in 2.37 s, north from the compass: not trusted
+[move] 0.09 m, -53 from the top at the start, -32 from the top at the end, up +0.11 m, 2.37 s, north turned -9.5
+[compass] system 317, motion 320 wrist left crown left, before the guard 320, field 57 uT (earth 50.3), magnet near, no good heading yet, correction +0, note of north none
+[pair] beacon 2: watch up: ratio 2.3 at 157.2 ms (other 3.2 at 165.0); down: ratio 2.6 at 169.5 ms (other 2.9 at 177.4), in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.50 
+[pair] ping reply: delay 117 ms, beacon 4, app state 1, keep alive on
+[pair] beacon 3: watch up: ratio 2.9 at 138.0 ms (other 2.5 at 225.0); down: ratio 2.0 at 130.1 ms (other 2.8 at 98.1), in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.50 
+[pair] uwb: distance 0.25 m, direction none
+[pair] ping reply: delay 151 ms, beacon 5, app state 1, keep alive on
+[pair] beacon 4: watch up: ratio 2.8 at 76.4 ms (other 2.6 at 59.6); down: ratio 2.3 at 37.3 ms (other 3.5 at 45.0), in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.50 
+[pair] ping reply: delay 114 ms, beacon 6, app state 1, keep alive on
+[pair] beacon 5: watch up: ratio 2.5 at 243.7 ms (other 2.5 at 268.5); down: ratio 1.9 at 225.4 ms (other 2.7 at 281.8), in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.50 
+[compass] system 318, motion 320 wrist left crown left, before the guard 320, field 60 uT (earth 50.3), magnet near, no good heading yet, correction +0, note of north none
+[pair] ping reply: delay 114 ms, beacon 7, app state 1, keep alive on
+[pair] beacon 6: watch up: ratio 8.8 at 170.6 ms (other 6.6 at 180.1); down: ratio 11.2 at 279.9 ms (other 2.8 at 288.8), in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.50 
+[pair] beacon 6: watch hears itself up: ratio 12.7 at 23.1 ms (other 2.4 at 29.4); down: ratio 13.5 at 133.1 ms (other 2.6 at 139.3)
+[pair] ping reply: delay 119 ms, beacon 8, app state 1, keep alive on
+[pair] beacon 7: watch up: ratio 12.4 at 114.7 ms (other 2.4 at 230.1); down: ratio 13.5 at 224.7 ms (other 2.0 at 113.6), in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.50 
+[pair] beacon 7: watch hears itself up: ratio 12.0 at 23.2 ms (other 2.3 at 143.4); down: ratio 12.4 at 133.1 ms (other 2.3 at 24.9)
+[pair] ping reply: delay 136 ms, beacon 9, app state 1, keep alive on
+[pair] beacon 8: watch up: ratio 10.1 at 107.8 ms (other 3.8 at 115.3); down: ratio 6.0 at 216.3 ms (other 5.1 at 224.6), in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.50 
+[compass] system 293, motion 292 wrist left crown left, before the guard 292, field 65 uT (earth 50.3), magnet near, no good heading yet, correction +0, note of north none
+[pair] beacon 8: watch hears itself up: ratio 12.0 at 23.2 ms (other 2.1 at 125.4); down: ratio 13.1 at 133.3 ms (other 1.9 at 8.5)
+[pair] uwb: distance 0.31 m, direction none
+[pair] move 2: 0.14 m toward 271 in the own frame, up +0.10 m, in 2.07 s, north from the compass: not trusted
+[move] 0.14 m, -57 from the top at the start, -30 from the top at the end, up +0.10 m, 2.07 s, north turned -10.1
+[pair] ping reply: delay 183 ms, beacon 10, app state 0, keep alive on
+[pair] beacon 9: watch up: ratio 14.2 at 95.5 ms (other 4.1 at 104.0); down: ratio 4.1 at 206.9 ms (other 4.4 at 214.9), in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.50 
+[pair] beacon 9: watch hears itself up: ratio 11.8 at 23.4 ms (other 2.1 at 129.8); down: ratio 13.8 at 133.4 ms (other 1.7 at 35.3)
+[pair] move 3: 0.11 m toward 108 in the own frame, up -0.00 m, in 0.96 s, north from the compass: not trusted
+[move] 0.11 m, +166 from the top at the start, +110 from the top at the end, up -0.00 m, 0.96 s, north turned -10.2
+[pair] ping reply: delay 156 ms, beacon 11, app state 0, keep alive on
+[pair] beacon 10: watch up: ratio 6.7 at 103.7 ms (other 3.0 at 207.5); down: ratio 9.6 at 213.9 ms (other 3.0 at 222.2), in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.50 
+[pair] beacon 10: watch hears itself up: ratio 12.5 at 23.2 ms (other 2.0 at 135.7); down: ratio 14.0 at 133.3 ms (other 1.7 at 9.3)
+[pair] uwb: measurement started
+[pair] ping reply: delay 106 ms, beacon 1, app state 0, keep alive on
+[pair] beacon 11: watch up: ratio 14.0 at 90.8 ms (other 2.1 at 213.1); down: ratio 13.9 at 200.7 ms (other 2.1 at 94.1), in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.50 
+[compass] system 9, motion 10 wrist left crown left, before the guard 10, field 50 uT (earth 50.3), field normal, correction +0, note of north none
+[pair] beacon 11: watch hears itself up: ratio 12.3 at 23.3 ms (other 2.0 at 136.9); down: ratio 13.8 at 133.3 ms (other 1.8 at 22.2)
+[pair] ping reply: delay 111 ms, beacon 2, app state 0, keep alive on
+[pair] beacon 1: watch up: ratio 13.5 at 171.5 ms (other 2.1 at 276.1); down: ratio 14.1 at 281.6 ms (other 1.9 at 172.5), in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.50 
+[pair] beacon 1: watch hears itself up: ratio 12.6 at 23.3 ms (other 1.7 at 142.1); down: ratio 13.3 at 133.3 ms (other 1.9 at 23.1)
+[pair] beacon 2: watch up: ratio 13.7 at 92.5 ms (other 2.2 at 190.5); down: ratio 13.3 at 202.5 ms (other 2.3 at 105.4), in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.50 
+[pair] ping reply: delay 270 ms, beacon 3, app state 0, keep alive on
+[pair] beacon 2: watch hears itself up: ratio 12.4 at 23.3 ms (other 1.9 at 137.8); down: ratio 12.9 at 133.3 ms (other 1.9 at 28.9)
+[pair] uwb: distance 0.55 m, direction none
+[pair] ping reply: delay 70 ms, beacon 4, app state 0, keep alive on
+[pair] beacon 3: watch up: ratio 13.7 at 95.5 ms (other 1.9 at 203.0); down: ratio 14.0 at 205.5 ms (other 1.9 at 103.0), in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.50 
+[compass] system 16, motion 16 wrist left crown left, before the guard 16, field 50 uT (earth 50.3), field normal, correction +0, note of north none
+[pair] beacon 3: watch hears itself up: ratio 13.8 at 23.3 ms (other 1.5 at 138.1); down: ratio 10.9 at 133.3 ms (other 2.3 at 11.2)
+[pair] beacon 4: watch up: ratio 14.1 at 106.8 ms (other 1.9 at 217.8); down: ratio 13.8 at 216.8 ms (other 1.9 at 113.6), in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.50 
+[pair] ping reply: delay 233 ms, beacon 5, app state 1, keep alive on
+[pair] beacon 4: watch hears itself up: ratio 12.6 at 23.3 ms (other 1.8 at 130.2); down: ratio 13.4 at 133.3 ms (other 1.7 at 28.5)
+[pair] ping reply: delay 91 ms, beacon 6, app state 1, keep alive on
+[pair] beacon 5: watch up: ratio 13.6 at 107.7 ms (other 2.2 at 212.8); down: ratio 14.0 at 217.7 ms (other 2.3 at 120.5), in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.50 
+[pair] beacon 5: watch hears itself up: ratio 13.5 at 23.3 ms (other 1.8 at 131.6); down: ratio 12.2 at 133.3 ms (other 2.0 at 17.8)
+[pair] ping reply: delay 197 ms, beacon 7, app state 1, keep alive on
+[pair] beacon 6: watch up: ratio 13.5 at 102.0 ms (other 2.0 at 213.8); down: ratio 14.1 at 212.0 ms (other 1.8 at 107.6), in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.50 
+[pair] beacon 6: watch hears itself up: ratio 12.7 at 23.3 ms (other 1.7 at 149.5); down: ratio 13.3 at 133.3 ms (other 1.8 at 14.9)
+[compass] system 17, motion 17 wrist left crown left, before the guard 17, field 54 uT (earth 50.3), field normal, correction +0, note of north none
+[pair] ping reply: delay 190 ms, beacon 8, app state 1, keep alive on
+[pair] beacon 7: watch up: ratio 13.9 at 101.4 ms (other 1.8 at 209.9); down: ratio 13.9 at 211.4 ms (other 1.9 at 97.6), in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.50 
+[pair] beacon 7: watch hears itself up: ratio 15.1 at 23.2 ms (other 1.9 at 26.3); down: ratio 10.5 at 133.3 ms (other 2.4 at 31.7)
+[pair] uwb: distance 0.49 m, direction none
+[pair] ping reply: delay 111 ms, beacon 9, app state 1, keep alive on
+[pair] beacon 8: watch up: ratio 13.3 at 96.6 ms (other 2.5 at 204.1); down: ratio 13.3 at 206.8 ms (other 2.6 at 106.4), in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.50 
+[pair] beacon 8: watch hears itself up: ratio 15.1 at 23.2 ms (other 1.6 at 30.0); down: ratio 10.8 at 133.2 ms (other 2.8 at 11.1)
+[pair] ping reply: delay 345 ms, beacon 10, app state 0, keep alive on
+[pair] beacon 9: watch up: ratio 14.1 at 91.9 ms (other 1.9 at 204.7); down: ratio 13.8 at 201.8 ms (other 1.9 at 93.6), in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.50 
+[pair] beacon 9: watch hears itself up: ratio 7.1 at 23.7 ms (other 2.0 at 132.7); down: ratio 17.3 at 133.9 ms (other 1.3 at 0.0)
+[compass] system 13, motion 4 wrist left crown left, before the guard 13, field 56 uT (earth 50.3), field normal, correction -8, note of north 0 s old
+[pair] ping reply: delay 80 ms, beacon 11, app state 0, keep alive on
+[pair] beacon 10: watch up: ratio 14.4 at 109.4 ms (other 1.9 at 220.4); down: ratio 13.3 at 219.3 ms (other 2.0 at 109.9), in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.50 
+[pair] beacon 10: watch hears itself up: ratio 5.7 at 23.3 ms (other 2.1 at 133.9); down: ratio 14.9 at 133.6 ms (other 2.0 at 3.1)
+[pair] ping reply: delay 98 ms, beacon 12, app state 0, keep alive on
+[pair] beacon 11: watch up: ratio 13.5 at 91.4 ms (other 2.0 at 207.1); down: ratio 13.0 at 201.5 ms (other 2.6 at 109.5), in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.50 
+[pair] beacon 11: watch hears itself up: ratio 10.8 at 23.1 ms (other 2.4 at 155.0); down: ratio 14.3 at 133.2 ms (other 2.0 at 27.3)
+[pair] ping reply: delay 106 ms, beacon 13, app state 0, keep alive on
+[pair] beacon 12: watch up: ratio 13.8 at 82.9 ms (other 1.9 at 194.3); down: ratio 13.8 at 192.9 ms (other 1.9 at 89.1), in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.50 
+[pair] beacon 12: watch hears itself up: ratio 14.1 at 23.3 ms (other 1.6 at 148.4); down: ratio 10.2 at 133.3 ms (other 2.5 at 15.7)
+[compass] system 17, motion 9 wrist left crown left, before the guard 18, field 55 uT (earth 50.4), field normal, correction -9, note of north 1 s old
+[pair] uwb: distance 0.48 m, direction none
+[pair] ping reply: delay 100 ms, beacon 14, app state 0, keep alive on
+[pair] beacon 13: watch up: ratio 13.9 at 92.5 ms (other 1.9 at 195.9); down: ratio 14.0 at 202.5 ms (other 1.9 at 93.9), in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.50 
+[pair] beacon 13: watch hears itself up: ratio 14.3 at 23.3 ms (other 1.6 at 148.4); down: ratio 10.3 at 133.3 ms (other 2.4 at 17.1)
+[pair] ping reply: delay 127 ms, beacon 15, app state 0, keep alive on
+[pair] beacon 14: watch up: ratio 13.5 at 83.2 ms (other 2.2 at 177.4); down: ratio 14.2 at 193.2 ms (other 2.1 at 107.4), in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.50 
+[pair] beacon 14: watch hears itself up: ratio 12.3 at 23.3 ms (other 1.8 at 149.4); down: ratio 13.1 at 133.3 ms (other 2.0 at 15.5)
+[pair] ping reply: delay 80 ms, beacon 16, app state 0, keep alive on
+[pair] beacon 15: watch up: ratio 14.0 at 92.0 ms (other 1.9 at 195.8); down: ratio 13.5 at 202.0 ms (other 2.0 at 93.1), in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.50 
+[pair] beacon 15: watch hears itself up: ratio 14.3 at 23.3 ms (other 1.5 at 144.8); down: ratio 10.3 at 133.3 ms (other 2.4 at 15.5)
+[compass] system 17, motion 9 wrist left crown left, before the guard 18, field 55 uT (earth 50.4), field normal, correction -9, note of north 4 s old
+[pair] ping reply: delay 111 ms, beacon 17, app state 0, keep alive on
+[pair] beacon 16: watch up: ratio 14.0 at 93.8 ms (other 1.9 at 204.5); down: ratio 13.8 at 203.8 ms (other 2.0 at 95.2), in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.50 
+[pair] beacon 16: watch hears itself up: ratio 9.4 at 23.3 ms (other 2.3 at 134.3); down: ratio 14.2 at 133.3 ms (other 1.8 at 15.4)
+[pair] ping reply: delay 85 ms, beacon 18, app state 0, keep alive on
+[pair] beacon 17: watch up: ratio 14.3 at 88.8 ms (other 2.0 at 202.1); down: ratio 13.5 at 198.8 ms (other 2.4 at 93.3), in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.50 
+[pair] beacon 17: watch hears itself up: ratio 9.1 at 23.3 ms (other 2.5 at 144.5); down: ratio 13.8 at 133.3 ms (other 1.7 at 15.2)
+[pair] ping reply: delay 129 ms, beacon 19, app state 0, keep alive on
+[pair] uwb: distance 0.48 m, direction none
+[pair] beacon 18: watch up: ratio 13.7 at 87.8 ms (other 1.9 at 201.3); down: ratio 14.0 at 197.8 ms (other 1.8 at 93.7), in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.50 
+[pair] beacon 18: watch hears itself up: ratio 11.3 at 23.3 ms (other 2.2 at 144.6); down: ratio 11.9 at 133.3 ms (other 2.0 at 15.4)
+[compass] system 18, motion 9 wrist left crown left, before the guard 18, field 55 uT (earth 50.4), field normal, correction -9, note of north 7 s old
+[pair] ping reply: delay 92 ms, beacon 20, app state 0, keep alive on
+[pair] beacon 19: watch up: ratio 14.1 at 93.8 ms (other 1.9 at 207.5); down: ratio 13.8 at 203.8 ms (other 1.9 at 86.8), in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.50 
+[pair] beacon 19: watch hears itself up: ratio 11.8 at 23.3 ms (other 1.8 at 134.6); down: ratio 12.2 at 133.3 ms (other 2.3 at 15.2)
+[pair] ping reply: delay 157 ms, beacon 21, app state 0, keep alive on
+[pair] beacon 20: watch up: ratio 12.8 at 90.5 ms (other 2.5 at 203.1); down: ratio 13.3 at 200.5 ms (other 2.5 at 94.5), in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.50 
+[pair] beacon 20: watch hears itself up: ratio 13.7 at 23.2 ms (other 1.7 at 160.6); down: ratio 10.8 at 133.3 ms (other 2.7 at 3.5)
+[pair] ping reply: delay 93 ms, beacon 22, app state 0, keep alive on
+[pair] beacon 21: watch up: ratio 13.8 at 83.2 ms (other 2.0 at 201.8); down: ratio 13.8 at 193.2 ms (other 1.9 at 78.2), in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.50 
+[pair] beacon 21: watch hears itself up: ratio 11.4 at 23.3 ms (other 2.1 at 136.8); down: ratio 11.9 at 133.3 ms (other 2.1 at 26.2)
+[pair] ping reply: delay 72 ms, beacon 23, app state 0, keep alive on
+[compass] system 17, motion 9 wrist left crown left, before the guard 17, field 52 uT (earth 50.4), field normal, correction -9, note of north 10 s old
+[pair] beacon 22: watch up: ratio 13.8 at 94.6 ms (other 2.0 at 210.1); down: ratio 14.0 at 204.5 ms (other 1.8 at 96.1), in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.50 
+[pair] beacon 22: watch hears itself up: ratio 12.4 at 23.3 ms (other 1.9 at 128.3); down: ratio 13.5 at 133.3 ms (other 1.8 at 0.0)
+[pair] ping reply: delay 158 ms, beacon 24, app state 0, keep alive on
+[pair] uwb: distance 0.64 m, direction none
+[pair] beacon 23: watch up: ratio 13.2 at 97.4 ms (other 2.3 at 187.1); down: ratio 13.0 at 207.2 ms (other 2.4 at 120.9), in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.50 
+[pair] beacon 23: watch hears itself up: ratio 10.5 at 23.3 ms (other 2.1 at 133.5); down: ratio 14.6 at 133.3 ms (other 1.8 at 46.5)
+[pair] ping reply: delay 92 ms, beacon 25, app state 0, keep alive on
+[pair] beacon 24: watch up: ratio 14.1 at 100.9 ms (other 2.0 at 213.2); down: ratio 13.7 at 210.7 ms (other 2.0 at 103.6), in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.50 
+[pair] beacon 24: watch hears itself up: ratio 12.0 at 23.3 ms (other 2.0 at 142.6); down: ratio 12.2 at 133.3 ms (other 2.2 at 14.2)
+[pair] ping reply: delay 92 ms, beacon 26, app state 0, keep alive on
+[pair] beacon 25: watch up: ratio 16.5 at 105.5 ms (other 1.6 at 212.6); down: ratio 10.6 at 216.2 ms (other 2.5 at 111.2), in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.50 
+[compass] system 351, motion 341 wrist left crown left, before the guard 349, field 71 uT (earth 50.4), magnet near, gyroscope holds the heading, correction -8, note of north 13 s old
+[pair] beacon 25: watch hears itself up: ratio 12.1 at 23.2 ms (other 2.0 at 151.3); down: ratio 13.1 at 133.2 ms (other 2.2 at 18.1)
+[pair] move 4: 0.08 m toward 88 in the own frame, up -0.09 m, in 1.34 s, north from the compass: frame turned 8
+[move] 0.08 m, +91 from the top at the start, +112 from the top at the end, up -0.09 m, 1.34 s, north turned +16.0
+[pair] ping reply: delay 136 ms, beacon 27, app state 1, keep alive on
+[pair] beacon 26: watch up: ratio 12.2 at 89.3 ms (other 2.4 at 197.5); down: ratio 14.9 at 199.5 ms (other 1.9 at 98.6), in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.50 
+[pair] beacon 26: watch hears itself up: ratio 11.7 at 23.2 ms (other 2.2 at 136.9); down: ratio 12.6 at 133.2 ms (other 1.8 at 10.2)
+[pair] ping reply: delay 93 ms, beacon 28, app state 1, keep alive on
+[pair] beacon 27: watch up: ratio 13.9 at 86.1 ms (other 2.3 at 198.5); down: ratio 14.4 at 196.0 ms (other 2.3 at 202.1), in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.50 
+[pair] beacon 27: watch hears itself up: ratio 11.4 at 23.2 ms (other 2.9 at 26.2); down: ratio 12.4 at 133.3 ms (other 2.6 at 30.6)
+[pair] ping reply: delay 100 ms, beacon 29, app state 0, keep alive on
+[pair] move 5: 0.09 m toward 2 in the own frame, up -0.02 m, in 1.83 s, north from the compass: frame turned 8
+[move] 0.09 m, +23 from the top at the start, +5 from the top at the end, up -0.02 m, 1.83 s, north turned +15.7
+[pair] beacon 28: watch up: ratio 5.2 at 102.7 ms (other 5.7 at 111.0); down: ratio 9.3 at 217.2 ms (other 7.3 at 223.1), in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.50 
+[pair] uwb: distance 0.39 m, direction none
+[compass] system 10, motion 4 wrist left crown left, before the guard 12, field 46 uT (earth 50.4), magnet near, gyroscope holds the heading, correction -8, note of north 16 s old
+[pair] beacon 28: watch hears itself up: ratio 12.7 at 23.3 ms (other 2.0 at 160.9); down: ratio 11.9 at 133.2 ms (other 2.3 at 7.9)
+[pair] ping reply: delay 130 ms, beacon 30, app state 0, keep alive on
+[pair] beacon 29: watch up: ratio 10.5 at 87.1 ms (other 3.0 at 95.6); down: ratio 10.3 at 197.0 ms (other 3.0 at 205.5), in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.50 
+[pair] beacon 29: watch hears itself up: ratio 12.1 at 23.2 ms (other 2.3 at 124.0); down: ratio 13.0 at 133.2 ms (other 2.2 at 17.5)
+[pair] ping reply: delay 83 ms, beacon 31, app state 0, keep alive on
+[pair] beacon 30: watch up: ratio 6.2 at 96.8 ms (other 3.3 at 207.5); down: ratio 11.1 at 207.0 ms (other 2.6 at 215.7), in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.50 
+[pair] beacon 30: watch hears itself up: ratio 11.6 at 23.2 ms (other 2.0 at 125.1); down: ratio 12.3 at 133.2 ms (other 2.3 at 21.0)
+[pair] beacon 31: watch up: ratio 10.3 at 117.3 ms (other 2.5 at 234.6); down: ratio 16.4 at 227.3 ms (other 1.7 at 115.0), in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.50 
+[pair] ping reply: delay 289 ms, beacon 32, app state 0, keep alive on
+[compass] system 353, motion 4 wrist left crown left, before the guard 353, field 46 uT (earth 50.4), magnet near, gyroscope holds the heading, correction +11, note of north 19 s old
+[pair] beacon 31: watch hears itself up: ratio 10.3 at 23.3 ms (other 2.1 at 146.1); down: ratio 12.1 at 133.3 ms (other 2.2 at 9.4)
+[pair] ping reply: delay 166 ms, beacon 33, app state 0, keep alive on
+[pair] beacon 32: watch up: ratio 13.4 at 109.5 ms (other 2.3 at 216.8); down: ratio 13.5 at 219.5 ms (other 2.0 at 118.5), in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.50 
+[pair] beacon 32: watch hears itself up: ratio 14.2 at 23.3 ms (other 1.5 at 122.7); down: ratio 9.3 at 133.2 ms (other 2.4 at 16.1)
+[pair] ping reply: delay 126 ms, beacon 34, app state 0, keep alive on
+[pair] beacon 33: watch up: ratio 14.1 at 98.1 ms (other 1.8 at 207.2); down: ratio 13.8 at 208.1 ms (other 1.9 at 96.0), in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.50 
+[pair] uwb: distance 0.31 m, direction none
+[pair] beacon 33: watch hears itself up: ratio 11.4 at 23.2 ms (other 1.7 at 133.1); down: ratio 11.5 at 133.1 ms (other 2.1 at 32.2)
+[pair] ping reply: delay 204 ms, beacon 35, app state 1, keep alive on
+[pair] beacon 34: watch up: ratio 13.9 at 114.8 ms (other 1.8 at 227.1); down: ratio 14.5 at 224.8 ms (other 1.7 at 117.0), in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.50 
+[pair] beacon 34: watch hears itself up: ratio 11.8 at 23.3 ms (other 2.0 at 147.6); down: ratio 13.3 at 133.3 ms (other 2.0 at 11.6)
+[compass] system 351, motion 2 wrist left crown left, before the guard 351, field 77 uT (earth 50.4), magnet near, gyroscope holds the heading, correction +11, note of north 23 s old
+[pair] ping reply: delay 76 ms, beacon 36, app state 1, keep alive on
+[pair] beacon 35: watch up: ratio 13.8 at 119.4 ms (other 2.0 at 216.6); down: ratio 13.8 at 228.8 ms (other 2.0 at 134.5), in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.50 
+[pair] beacon 35: watch hears itself up: ratio 12.8 at 23.2 ms (other 1.9 at 138.0); down: ratio 14.0 at 133.2 ms (other 1.8 at 5.7)
+[pair] ping reply: delay 112 ms, beacon 37, app state 1, keep alive on
+[pair] beacon 36: watch up: ratio 14.2 at 113.9 ms (other 2.0 at 229.6); down: ratio 13.2 at 223.5 ms (other 2.2 at 107.0), in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.50 
+[pair] beacon 36: watch hears itself up: ratio 12.7 at 23.3 ms (other 1.9 at 154.2); down: ratio 13.4 at 133.3 ms (other 1.9 at 11.6)
+[pair] ping reply: delay 93 ms, beacon 38, app state 1, keep alive on
+[move] 0.12 m, +13 from the top at the start, +31 from the top at the end, up -0.12 m, 1.28 s, north turned -3.0
+[compass] system 335, motion 344 wrist left crown left, before the guard 333, field 93 uT (earth 50.4), magnet near, gyroscope holds the heading, correction +11, note of north 26 s old
+[pair] beacon 37: watch up: ratio 11.1 at 117.9 ms (other 2.3 at 223.2); down: ratio 16.3 at 229.2 ms (other 1.5 at 114.0), in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.50 
+[pair] move 6: 0.12 m toward 8 in the own frame, up -0.12 m, in 1.28 s, north from the compass: frame turned 8
+[pair] beacon 37: watch hears itself up: ratio 13.7 at 23.2 ms (other 1.7 at 144.9); down: ratio 9.8 at 133.2 ms (other 2.8 at 32.3)
+[pair] ping reply: delay 107 ms, beacon 39, app state 1, keep alive on
+[pair] beacon 38: watch up: ratio 10.6 at 103.0 ms (other 2.8 at 204.2); down: ratio 13.8 at 213.0 ms (other 2.8 at 119.2), in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.50 
+[pair] beacon 38: watch hears itself up: ratio 11.2 at 23.3 ms (other 2.1 at 121.4); down: ratio 11.1 at 133.3 ms (other 2.1 at 35.0)
+[pair] uwb: distance 0.29 m, direction none
+[pair] ping reply: delay 79 ms, beacon 40, app state 1, keep alive on
+[pair] beacon 39: watch up: ratio 13.9 at 119.8 ms (other 2.0 at 231.4); down: ratio 13.8 at 229.7 ms (other 2.0 at 122.8), in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.50 
+[pair] beacon 39: watch hears itself up: ratio 12.0 at 23.3 ms (other 1.8 at 115.8); down: ratio 12.6 at 133.3 ms (other 2.0 at 45.7)
+[pair] ping reply: delay 105 ms, beacon 41, app state 1, keep alive on
+[pair] beacon 40: watch up: ratio 13.7 at 99.6 ms (other 2.0 at 211.7); down: ratio 13.9 at 209.6 ms (other 2.0 at 96.4), in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.50 
+[pair] beacon 40: watch hears itself up: ratio 11.1 at 23.3 ms (other 2.2 at 123.1); down: ratio 11.9 at 133.3 ms (other 2.0 at 34.4)
+[compass] system 335, motion 345 wrist left crown left, before the guard 334, field 92 uT (earth 50.4), magnet near, gyroscope holds the heading, correction +11, note of north 29 s old
+[pair] ping reply: delay 64 ms, beacon 42, app state 1, keep alive on
+[pair] beacon 41: watch up: ratio 12.2 at 98.3 ms (other 2.3 at 201.5); down: ratio 12.1 at 208.3 ms (other 2.6 at 108.7), in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.50 
+[pair] beacon 41: watch hears itself up: ratio 11.7 at 23.3 ms (other 1.9 at 117.5); down: ratio 11.9 at 133.3 ms (other 2.0 at 27.6)
+[pair] beacon 42: watch up: ratio 13.6 at 104.7 ms (other 2.1 at 218.7); down: ratio 13.7 at 214.7 ms (other 2.1 at 101.0), in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.50 
+[pair] ping reply: delay 150 ms, beacon 43, app state 1, keep alive on
+[pair] beacon 42: watch hears itself up: ratio 9.3 at 23.3 ms (other 2.1 at 130.8); down: ratio 14.0 at 133.3 ms (other 1.6 at 27.5)
+[pair] ping reply: delay 78 ms, beacon 44, app state 1, keep alive on
+[pair] beacon 43: watch up: ratio 13.7 at 106.0 ms (other 2.1 at 223.0); down: ratio 13.5 at 216.0 ms (other 2.2 at 102.8), in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.50 
+[pair] beacon 43: watch hears itself up: ratio 11.8 at 23.3 ms (other 1.8 at 129.5); down: ratio 12.2 at 133.3 ms (other 2.0 at 34.6)
+[pair] uwb: distance 0.29 m, direction none
+[compass] system 335, motion 345 wrist left crown left, before the guard 334, field 92 uT (earth 50.4), magnet near, gyroscope holds the heading, correction +11, note of north 32 s old
+[pair] ping reply: delay 125 ms, beacon 45, app state 1, keep alive on
+[pair] beacon 44: watch up: ratio 11.1 at 97.7 ms (other 2.6 at 195.3); down: ratio 10.6 at 207.7 ms (other 2.8 at 114.1), in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.50 
+[pair] beacon 44: watch hears itself up: ratio 11.8 at 23.3 ms (other 1.9 at 122.2); down: ratio 13.1 at 133.3 ms (other 2.0 at 27.5)
+[pair] ping reply: delay 112 ms, beacon 46, app state 1, keep alive on
+[pair] beacon 45: watch up: ratio 14.0 at 110.0 ms (other 2.0 at 230.8); down: ratio 13.6 at 220.0 ms (other 2.0 at 106.4), in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.50 
+[pair] beacon 45: watch hears itself up: ratio 10.4 at 23.3 ms (other 2.2 at 128.9); down: ratio 13.8 at 133.3 ms (other 1.8 at 18.4)
+[pair] beacon 46: watch up: ratio 14.0 at 103.9 ms (other 1.9 at 224.4); down: ratio 13.9 at 213.9 ms (other 1.9 at 91.7), in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.50 
+[pair] ping reply: delay 198 ms, beacon 47, app state 1, keep alive on
+[pair] beacon 46: watch hears itself up: ratio 13.1 at 23.3 ms (other 1.7 at 134.6); down: ratio 8.7 at 133.3 ms (other 2.6 at 27.6)
+[compass] system 335, motion 345 wrist left crown left, before the guard 334, field 92 uT (earth 50.4), magnet near, gyroscope holds the heading, correction +11, note of north 35 s old
+[pair] ping reply: delay 112 ms, beacon 48, app state 1, keep alive on
+[pair] beacon 47: watch up: ratio 12.1 at 114.1 ms (other 2.5 at 217.1); down: ratio 11.2 at 224.2 ms (other 2.7 at 123.2), in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.50 
+[pair] beacon 47: watch hears itself up: ratio 9.0 at 23.3 ms (other 2.4 at 125.9); down: ratio 13.9 at 133.3 ms (other 1.7 at 27.2)
+[pair] ping reply: delay 203 ms, beacon 49, app state 0, keep alive on
+[pair] move 7: 0.10 m toward 170 in the own frame, up +0.14 m, in 1.14 s, north from the compass: frame turned 8
+[move] 0.10 m, -167 from the top at the start, +176 from the top at the end, up +0.14 m, 1.14 s, north turned -2.9
+[pair] beacon 48: watch up: ratio 15.9 at 110.8 ms (other 1.6 at 224.6); down: ratio 11.5 at 219.7 ms (other 2.2 at 109.1), in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.50 
+[pair] beacon 48: watch hears itself up: ratio 9.5 at 23.3 ms (other 2.0 at 117.7); down: ratio 15.8 at 133.2 ms (other 1.7 at 136.2)
+[pair] uwb: distance 0.67 m, direction none
+[pair] beacon 49: watch up: ratio 13.4 at 100.1 ms (other 2.5 at 218.1); down: ratio 13.0 at 209.2 ms (other 2.1 at 109.0), in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.50 
+[pair] ping reply: delay 123 ms, beacon 50, app state 0, keep alive on
+[pair] beacon 49: watch hears itself up: ratio 12.3 at 23.3 ms (other 2.3 at 151.1); down: ratio 10.3 at 133.3 ms (other 1.7 at 33.4)
+[compass] system 332, motion 341 wrist left crown left, before the guard 330, field 77 uT (earth 50.4), magnet near, gyroscope holds the heading, correction +11, note of north 38 s old
+[pair] ping reply: delay 224 ms, beacon 51, app state 0, keep alive on
+[pair] beacon 50: watch up: ratio 12.3 at 97.1 ms (other 2.7 at 205.9); down: ratio 14.1 at 207.7 ms (other 2.1 at 117.4), in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.50 
+[pair] move 8: 0.08 m toward 356 in the own frame, up -0.12 m, in 1.18 s, north from the compass: frame turned 8
+[move] 0.08 m, +3 from the top at the start, +16 from the top at the end, up -0.12 m, 1.18 s, north turned -3.0
+[pair] beacon 50: watch hears itself up: ratio 11.3 at 23.2 ms (other 3.6 at 26.2); down: ratio 7.0 at 132.4 ms (other 3.3 at 7.8)
+[pair] ping reply: delay 167 ms, beacon 52, app state 1, keep alive on
+[pair] beacon 51: watch up: ratio 16.2 at 94.9 ms (other 1.3 at 200.8); down: ratio 6.8 at 204.6 ms (other 2.5 at 94.5), in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.50 
+[pair] beacon 51: watch hears itself up: ratio 11.5 at 23.3 ms (other 1.8 at 153.8); down: ratio 12.0 at 133.3 ms (other 2.2 at 15.7)
+[pair] ping reply: delay 134 ms, beacon 53, app state 1, keep alive on
+[pair] beacon 52: watch up: ratio 16.3 at 128.6 ms (other 1.5 at 244.4); down: ratio 8.5 at 238.6 ms (other 2.0 at 132.9), in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.50 
+[pair] beacon 52: watch hears itself up: ratio 12.9 at 23.3 ms (other 1.8 at 153.7); down: ratio 8.8 at 133.3 ms (other 2.9 at 14.9)
+[compass] system 339, motion 348 wrist left crown left, before the guard 337, field 93 uT (earth 50.4), magnet near, gyroscope holds the heading, correction +11, note of north 41 s old
+[pair] ping reply: delay 88 ms, beacon 54, app state 1, keep alive on
+[pair] beacon 53: watch up: ratio 15.1 at 120.0 ms (other 2.0 at 255.0); down: ratio 10.6 at 229.9 ms (other 2.5 at 113.1), in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.50 
+[pair] beacon 53: watch hears itself up: ratio 12.2 at 23.3 ms (other 2.1 at 129.7); down: ratio 13.1 at 133.3 ms (other 1.9 at 28.5)
+[pair] uwb: distance 0.33 m, direction none
+[pair] beacon 54: watch up: ratio 12.7 at 97.8 ms (other 2.3 at 215.1); down: ratio 11.2 at 207.8 ms (other 2.5 at 96.7), in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.50 
+[pair] ping reply: delay 207 ms, beacon 55, app state 1, keep alive on
+[pair] beacon 54: watch hears itself up: ratio 11.2 at 23.3 ms (other 2.2 at 154.4); down: ratio 11.9 at 133.3 ms (other 2.4 at 10.1)
+[pair] ping reply: delay 108 ms, beacon 56, app state 1, keep alive on
+[pair] beacon 55: watch up: ratio 12.0 at 99.7 ms (other 2.5 at 202.7); down: ratio 11.4 at 209.7 ms (other 2.5 at 106.8), in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.50 
+[pair] beacon 55: watch hears itself up: ratio 12.4 at 23.2 ms (other 2.1 at 165.8); down: ratio 13.6 at 133.2 ms (other 2.3 at 20.9)
+[compass] system 339, motion 348 wrist left crown left, before the guard 337, field 94 uT (earth 50.4), magnet near, gyroscope holds the heading, correction +11, note of north 44 s old
+[pair] beacon 56: watch up: ratio 7.3 at 105.1 ms (other 2.5 at 198.4); down: ratio 8.6 at 215.1 ms (other 2.7 at 127.4), in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.50 
+[pair] ping reply: delay 248 ms, beacon 57, app state 1, keep alive on
+[pair] beacon 56: watch hears itself up: ratio 12.3 at 23.2 ms (other 2.1 at 136.9); down: ratio 12.8 at 133.2 ms (other 2.3 at 20.9)
+[pair] ping reply: delay 170 ms, beacon 58, app state 1, keep alive on
+[pair] beacon 57: watch up: ratio 7.9 at 110.5 ms (other 2.5 at 229.6); down: ratio 9.1 at 220.4 ms (other 2.3 at 102.7), in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.50 
+[pair] beacon 57: watch hears itself up: ratio 11.9 at 23.2 ms (other 2.2 at 136.8); down: ratio 12.2 at 133.2 ms (other 2.4 at 20.9)
+[pair] ping reply: delay 150 ms, beacon 59, app state 1, keep alive on
+[pair] beacon 58: watch up: ratio 8.6 at 99.7 ms (other 2.3 at 221.1); down: ratio 8.5 at 209.7 ms (other 2.2 at 93.3), in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.50 
+[pair] beacon 58: watch hears itself up: ratio 11.9 at 23.2 ms (other 2.2 at 146.6); down: ratio 12.5 at 133.2 ms (other 2.2 at 10.0)
+[pair] uwb: distance 0.34 m, direction none
+[pair] ping reply: delay 49 ms, beacon 60, app state 1, keep alive on
+[compass] system 339, motion 348 wrist left crown left, before the guard 337, field 94 uT (earth 50.4), magnet near, gyroscope holds the heading, correction +11, note of north 47 s old
+[pair] beacon 59: watch up: ratio 8.1 at 95.6 ms (other 2.3 at 172.6); down: ratio 8.8 at 205.6 ms (other 2.7 at 121.6), in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.50 
+[pair] beacon 59: watch hears itself up: ratio 11.4 at 23.2 ms (other 2.1 at 148.3); down: ratio 11.8 at 133.2 ms (other 2.5 at 10.2)
+[pair] ping reply: delay 85 ms, beacon 61, app state 1, keep alive on
+[pair] beacon 60: watch up: ratio 11.8 at 90.0 ms (other 2.4 at 171.9); down: ratio 11.7 at 200.0 ms (other 2.3 at 113.2), in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.50 
+[pair] beacon 60: watch hears itself up: ratio 12.1 at 23.2 ms (other 1.9 at 153.5); down: ratio 12.9 at 133.2 ms (other 2.4 at 10.3)
+[pair] ping reply: delay 190 ms, beacon 62, app state 1, keep alive on
+[pair] beacon 61: watch up: ratio 10.2 at 101.8 ms (other 2.1 at 213.8); down: ratio 13.2 at 211.8 ms (other 2.7 at 111.8), in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.50 
+[pair] beacon 61: watch hears itself up: ratio 13.2 at 23.3 ms (other 1.7 at 143.7); down: ratio 13.1 at 133.3 ms (other 2.2 at 10.6)
+[pair] ping reply: delay 68 ms, beacon 63, app state 1, keep alive on
+[pair] beacon 62: watch up: ratio 13.3 at 96.9 ms (other 2.2 at 197.4); down: ratio 14.6 at 206.6 ms (other 1.8 at 115.4), in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.50 
+[compass] system 316, motion 327 wrist left crown left, before the guard 316, field 96 uT (earth 50.4), magnet near, gyroscope holds the heading, correction +11, note of north 50 s old
+[pair] beacon 62: watch hears itself up: ratio 12.2 at 23.3 ms (other 2.1 at 140.1); down: ratio 13.3 at 133.3 ms (other 2.2 at 18.1)
+[pair] ping reply: delay 62 ms, beacon 64, app state 1, keep alive on
+[pair] beacon 63: watch up: ratio 11.2 at 92.6 ms (other 2.9 at 99.8); down: ratio 10.6 at 202.3 ms (other 3.0 at 100.1), in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.50 
+[pair] beacon 63: watch hears itself up: ratio 12.3 at 23.3 ms (other 2.0 at 138.4); down: ratio 13.4 at 133.2 ms (other 2.1 at 18.8)
+[pair] uwb: distance 0.65 m, direction none
+[pair] ping reply: delay 70 ms, beacon 65, app state 1, keep alive on
+[pair] beacon 64: watch up: ratio 12.7 at 83.2 ms (other 4.3 at 90.2); down: ratio 11.0 at 192.9 ms (other 2.9 at 83.0), in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.50 
+[pair] beacon 64: watch hears itself up: ratio 12.8 at 23.3 ms (other 1.8 at 142.1); down: ratio 12.1 at 133.2 ms (other 2.3 at 12.6)
+[pair] ping reply: delay 91 ms, beacon 66, app state 1, keep alive on
+[pair] beacon 65: watch up: ratio 9.0 at 101.9 ms (other 4.8 at 108.8); down: ratio 6.0 at 211.3 ms (other 5.6 at 218.9), in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.50 
+[compass] system 339, motion 351 wrist left crown left, before the guard 340, field 83 uT (earth 50.4), magnet near, gyroscope holds the heading, correction +11, note of north 53 s old
+[pair] beacon 65: watch hears itself up: ratio 12.5 at 23.2 ms (other 2.1 at 142.8); down: ratio 13.0 at 133.3 ms (other 2.1 at 14.4)
+[pair] ping reply: delay 81 ms, beacon 67, app state 1, keep alive on
+[pair] beacon 66: watch up: ratio 9.9 at 104.9 ms (other 4.8 at 112.3); down: ratio 12.6 at 214.9 ms (other 4.0 at 222.6), in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.50 
+[pair] beacon 66: watch hears itself up: ratio 14.0 at 23.4 ms (other 1.5 at 128.7); down: ratio 11.9 at 133.3 ms (other 2.2 at 14.4)
+[pair] ping reply: delay 155 ms, beacon 68, app state 1, keep alive on
+[pair] beacon 67: watch up: ratio 13.6 at 95.9 ms (other 2.8 at 211.3); down: ratio 13.8 at 205.9 ms (other 2.4 at 213.4), in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.50 
+[pair] beacon 67: watch hears itself up: ratio 11.8 at 23.4 ms (other 2.0 at 138.5); down: ratio 12.9 at 133.4 ms (other 2.0 at 15.8)
+[pair] ping reply: delay 91 ms, beacon 69, app state 1, keep alive on
+[pair] beacon 68: watch up: ratio 13.0 at 104.4 ms (other 2.7 at 115.8); down: ratio 13.6 at 214.8 ms (other 2.7 at 116.0), in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.50 
+[compass] system 351, motion 360 wrist left crown left, before the guard 349, field 47 uT (earth 50.4), magnet near, gyroscope holds the heading, correction +11, note of north 56 s old
+[pair] beacon 68: watch hears itself up: ratio 10.8 at 23.2 ms (other 2.0 at 150.8); down: ratio 15.1 at 133.3 ms (other 1.7 at 17.1)
+[pair] move 9: 0.04 m toward 206 in the own frame, up +0.13 m, in 1.57 s, north from the compass: frame turned 8
+[move] 0.04 m, -147 from the top at the start, -147 from the top at the end, up +0.13 m, 1.57 s, north turned -3.0
+[pair] ping reply: delay 54 ms, beacon 70, app state 1, keep alive on
+[pair] uwb: distance 0.51 m, direction none
+[pair] beacon 69: watch up: ratio 13.9 at 111.4 ms (other 2.1 at 218.1); down: ratio 13.0 at 221.8 ms (other 2.1 at 114.7), in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.50 
+[pair] beacon 69: watch hears itself up: ratio 11.2 at 23.1 ms (other 2.1 at 131.7); down: ratio 14.7 at 133.2 ms (other 2.0 at 35.7)
+[pair] ping reply: delay 151 ms, beacon 71, app state 1, keep alive on
+[pair] beacon 70: watch up: ratio 14.4 at 96.8 ms (other 1.7 at 187.1); down: ratio 10.6 at 206.7 ms (other 2.5 at 108.2), in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.50 
+[pair] beacon 70: watch hears itself up: ratio 9.9 at 23.1 ms (other 1.7 at 173.4); down: ratio 8.7 at 133.0 ms (other 2.5 at 15.8)
+[pair] ping reply: delay 54 ms, beacon 72, app state 1, keep alive on
+[pair] beacon 71: watch up: ratio 13.0 at 95.4 ms (other 2.6 at 105.3); down: ratio 11.2 at 205.4 ms (other 2.8 at 113.1), in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.50 
+[pair] beacon 71: watch hears itself up: ratio 11.3 at 23.4 ms (other 2.0 at 135.5); down: ratio 11.3 at 133.4 ms (other 2.2 at 24.4)
+[compass] system 355, motion 3 wrist left crown left, before the guard 352, field 60 uT (earth 50.4), magnet near, gyroscope holds the heading, correction +11, note of north 60 s old
+[pair] ping reply: delay 113 ms, beacon 73, app state 1, keep alive on
+[pair] beacon 72: watch up: ratio 13.5 at 80.7 ms (other 2.1 at 191.6); down: ratio 13.3 at 190.7 ms (other 2.4 at 88.9), in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.50 
+[pair] beacon 72: watch hears itself up: ratio 11.4 at 23.3 ms (other 2.1 at 143.3); down: ratio 11.6 at 133.3 ms (other 2.3 at 17.7)
+[pair] ping reply: delay 128 ms, beacon 74, app state 1, keep alive on
+[pair] beacon 73: watch up: ratio 12.9 at 80.7 ms (other 2.2 at 199.1); down: ratio 13.6 at 190.7 ms (other 2.1 at 89.3), in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.50 
+[pair] beacon 73: watch hears itself up: ratio 9.2 at 23.2 ms (other 2.4 at 150.0); down: ratio 10.2 at 133.2 ms (other 2.2 at 11.2)
+[pair] ping reply: delay 110 ms, beacon 75, app state 1, keep alive on
+[pair] uwb: distance 0.47 m, direction none
+[pair] beacon 74: watch up: ratio 11.7 at 95.0 ms (other 2.7 at 202.1); down: ratio 12.1 at 205.0 ms (other 2.9 at 93.1), in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.50 
+[pair] beacon 74: watch hears itself up: ratio 10.2 at 23.3 ms (other 2.2 at 150.2); down: ratio 10.2 at 133.2 ms (other 2.4 at 17.2)
+[compass] system 355, motion 3 wrist left crown left, before the guard 352, field 60 uT (earth 50.4), magnet near, gyroscope holds the heading, correction +11, note of north 63 s old
+[pair] ping reply: delay 71 ms, beacon 76, app state 1, keep alive on
+[pair] beacon 75: watch up: ratio 13.1 at 94.7 ms (other 2.2 at 206.4); down: ratio 13.2 at 204.7 ms (other 2.1 at 102.8), in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.50 
+[pair] beacon 75: watch hears itself up: ratio 8.3 at 23.0 ms (other 2.0 at 149.2); down: ratio 8.2 at 133.0 ms (other 2.1 at 11.0)
+[pair] ping reply: delay 99 ms, beacon 77, app state 1, keep alive on
+[pair] beacon 76: watch up: ratio 13.1 at 94.5 ms (other 2.1 at 206.2); down: ratio 13.3 at 204.4 ms (other 2.2 at 93.9), in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.50 
+[pair] beacon 76: watch hears itself up: ratio 8.5 at 22.9 ms (other 1.9 at 109.9); down: ratio 9.3 at 133.0 ms (other 2.0 at 51.0)
+[pair] ping reply: delay 70 ms, beacon 78, app state 1, keep alive on
+[pair] beacon 77: watch up: ratio 12.4 at 86.5 ms (other 2.3 at 175.7); down: ratio 12.0 at 196.5 ms (other 2.3 at 108.7), in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.50 
+[pair] beacon 77: watch hears itself up: ratio 9.5 at 23.0 ms (other 2.2 at 148.8); down: ratio 10.4 at 133.0 ms (other 2.1 at 11.5)
+[compass] system 355, motion 3 wrist left crown left, before the guard 352, field 60 uT (earth 50.4), magnet near, gyroscope holds the heading, correction +11, note of north 66 s old
+[pair] ping reply: delay 54 ms, beacon 79, app state 1, keep alive on
+[pair] beacon 78: watch up: ratio 12.7 at 95.7 ms (other 2.0 at 194.3); down: ratio 12.9 at 205.7 ms (other 2.0 at 112.0), in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.50 
+[pair] beacon 78: watch hears itself up: ratio 7.4 at 22.9 ms (other 2.1 at 148.8); down: ratio 8.7 at 132.9 ms (other 1.6 at 135.9)
+[pair] ping reply: delay 88 ms, beacon 80, app state 1, keep alive on
+[pair] beacon 79: watch up: ratio 13.2 at 89.2 ms (other 1.9 at 188.1); down: ratio 13.6 at 199.2 ms (other 1.9 at 105.6), in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.50 
+[pair] uwb: distance 0.48 m, direction none
+[pair] beacon 79: watch hears itself up: ratio 14.5 at 23.9 ms (other 1.4 at 109.7); down: ratio 9.6 at 133.9 ms (other 2.5 at 40.6)
+[pair] ping reply: delay 78 ms, beacon 81, app state 1, keep alive on
+[pair] beacon 80: watch up: ratio 13.3 at 102.8 ms (other 2.3 at 192.1); down: ratio 12.3 at 212.8 ms (other 2.5 at 120.9), in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.50 
+[pair] beacon 80: watch hears itself up: ratio 12.3 at 23.9 ms (other 1.9 at 111.9); down: ratio 12.3 at 133.9 ms (other 2.2 at 40.6)
+[compass] system 355, motion 3 wrist left crown left, before the guard 352, field 61 uT (earth 50.4), magnet near, gyroscope holds the heading, correction +11, note of north 69 s old
+[pair] ping reply: delay 103 ms, beacon 82, app state 1, keep alive on
+[pair] beacon 81: watch up: ratio 12.8 at 109.8 ms (other 2.0 at 208.3); down: ratio 12.9 at 219.8 ms (other 2.0 at 126.0), in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.50 
+[pair] beacon 81: watch hears itself up: ratio 12.2 at 23.9 ms (other 2.0 at 109.6); down: ratio 12.5 at 133.9 ms (other 2.1 at 40.8)
+[pair] ping reply: delay 83 ms, beacon 83, app state 1, keep alive on
+[pair] beacon 82: watch up: ratio 13.3 at 103.9 ms (other 1.9 at 222.2); down: ratio 13.5 at 213.9 ms (other 2.0 at 120.2), in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.50 
+[pair] beacon 82: watch hears itself up: ratio 12.2 at 23.8 ms (other 1.9 at 118.5); down: ratio 13.1 at 133.8 ms (other 2.1 at 41.0)
+[pair] ping reply: delay 57 ms, beacon 84, app state 1, keep alive on
+[pair] beacon 83: watch up: ratio 12.4 at 108.6 ms (other 2.2 at 197.8); down: ratio 12.7 at 218.6 ms (other 2.5 at 126.5), in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.50 
+[pair] beacon 83: watch hears itself up: ratio 12.1 at 23.8 ms (other 1.9 at 115.5); down: ratio 12.5 at 133.8 ms (other 2.1 at 40.9)
+[compass] system 355, motion 2 wrist left crown left, before the guard 352, field 61 uT (earth 50.4), magnet near, gyroscope holds the heading, correction +11, note of north 72 s old
+[pair] beacon 84: watch up: ratio 13.2 at 96.2 ms (other 2.0 at 194.7); down: ratio 12.7 at 206.2 ms (other 2.2 at 112.3), in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.50 
+[pair] ping reply: delay 176 ms, beacon 85, app state 1, keep alive on
+[pair] beacon 84: watch hears itself up: ratio 9.0 at 23.9 ms (other 2.3 at 115.3); down: ratio 15.1 at 133.9 ms (other 1.5 at 41.7)
+[pair] uwb: distance 0.48 m, direction none
+[pair] ping reply: delay 80 ms, beacon 86, app state 1, keep alive on
+[pair] beacon 85: watch up: ratio 13.2 at 89.3 ms (other 2.0 at 201.6); down: ratio 13.2 at 199.3 ms (other 2.0 at 105.7), in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.50 
+[pair] beacon 85: watch hears itself up: ratio 8.9 at 23.8 ms (other 2.4 at 115.6); down: ratio 14.7 at 133.7 ms (other 1.5 at 41.7)
+[pair] ping reply: delay 110 ms, beacon 87, app state 1, keep alive on
+[pair] beacon 86: watch up: ratio 12.7 at 105.9 ms (other 2.4 at 207.2); down: ratio 12.2 at 215.9 ms (other 2.5 at 120.5), in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.50 
+[pair] beacon 86: watch hears itself up: ratio 11.5 at 23.7 ms (other 1.9 at 126.9); down: ratio 11.7 at 133.7 ms (other 2.0 at 41.6)
+[compass] system 355, motion 2 wrist left crown left, before the guard 351, field 62 uT (earth 50.4), magnet near, gyroscope holds the heading, correction +11, note of north 75 s old
+[pair] ping reply: delay 101 ms, beacon 88, app state 1, keep alive on
+[pair] beacon 87: watch up: ratio 13.1 at 94.1 ms (other 2.1 at 206.7); down: ratio 13.1 at 204.1 ms (other 2.1 at 110.1), in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.50 
+[pair] beacon 87: watch hears itself up: ratio 12.3 at 23.9 ms (other 1.7 at 126.4); down: ratio 10.8 at 133.9 ms (other 2.5 at 28.6)
+[pair] ping reply: delay 104 ms, beacon 89, app state 1, keep alive on
+[pair] beacon 88: watch up: ratio 12.9 at 111.2 ms (other 2.2 at 223.6); down: ratio 12.7 at 221.2 ms (other 2.3 at 110.3), in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.50 
+[pair] beacon 88: watch hears itself up: ratio 12.6 at 23.9 ms (other 1.8 at 127.5); down: ratio 11.4 at 133.9 ms (other 2.1 at 21.2)
+[pair] ping reply: delay 70 ms, beacon 90, app state 1, keep alive on
+[pair] beacon 89: watch up: ratio 17.6 at 109.1 ms (other 1.5 at 221.4); down: ratio 8.5 at 221.2 ms (other 2.4 at 105.6), in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.50 
+[pair] uwb: distance 0.24 m, direction none
+[pair] beacon 89: watch hears itself up: ratio 12.6 at 23.2 ms (other 2.0 at 138.1); down: ratio 14.1 at 133.2 ms (other 1.8 at 12.2)
+[pair] move 10: 0.59 m toward 359 in the own frame, up -0.04 m, in 1.75 s, north from the compass: frame turned 8
+[move] 0.59 m, +5 from the top at the start, +51 from the top at the end, up -0.04 m, 1.75 s, north turned -2.4
+[pair] ping reply: delay 60 ms, beacon 91, app state 0, keep alive on
+[compass] system 305, motion 315 wrist left crown left, before the guard 305, field 77 uT (earth 50.4), magnet near, gyroscope holds the heading, correction +10, note of north 78 s old
+[pair] beacon 90: watch up: ratio 11.8 at 109.0 ms (other 2.7 at 118.0); down: ratio 12.1 at 219.0 ms (other 3.5 at 228.1), in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.50 
+[pair] beacon 90: watch hears itself up: ratio 13.7 at 23.2 ms (other 1.6 at 137.8); down: ratio 12.7 at 133.3 ms (other 2.3 at 9.6)
+[pair] ping reply: delay 102 ms, beacon 92, app state 0, keep alive on
+[pair] beacon 91: watch up: ratio 10.7 at 91.3 ms (other 5.6 at 104.7); down: ratio 9.9 at 201.3 ms (other 5.8 at 214.7), in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.50 
+[pair] beacon 91: watch hears itself up: ratio 12.8 at 23.3 ms (other 1.7 at 125.2); down: ratio 13.4 at 133.3 ms (other 1.7 at 23.3)
+[pair] ping reply: delay 60 ms, beacon 93, app state 0, keep alive on
+[pair] beacon 92: watch up: ratio 10.2 at 86.1 ms (other 4.2 at 95.1); down: ratio 10.5 at 196.1 ms (other 4.3 at 205.1), in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.50 
+[pair] beacon 92: watch hears itself up: ratio 13.1 at 23.2 ms (other 1.7 at 137.1); down: ratio 13.6 at 133.2 ms (other 1.8 at 30.4)
+[pair] ping reply: delay 107 ms, beacon 94, app state 0, keep alive on
+[pair] beacon 93: watch up: ratio 9.0 at 85.3 ms (other 3.2 at 202.1); down: ratio 9.1 at 195.4 ms (other 2.5 at 86.5), in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.50 
+[compass] system 314, motion 325 wrist left crown left, before the guard 315, field 73 uT (earth 50.4), magnet near, gyroscope holds the heading, correction +10, note of north 81 s old
+[pair] beacon 93: watch hears itself up: ratio 13.0 at 23.2 ms (other 1.6 at 139.0); down: ratio 13.5 at 133.2 ms (other 1.7 at 22.4)
+[pair] ping reply: delay 115 ms, beacon 95, app state 0, keep alive on
+[pair] beacon 94: watch up: ratio 7.8 at 79.4 ms (other 3.5 at 88.4); down: ratio 7.8 at 189.4 ms (other 4.4 at 203.1), in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.50 
+[pair] beacon 94: watch hears itself up: ratio 13.3 at 23.3 ms (other 1.6 at 130.5); down: ratio 13.4 at 133.2 ms (other 1.8 at 17.6)
+[pair] uwb: distance 0.22 m, direction none
+[pair] ping reply: delay 108 ms, beacon 96, app state 0, keep alive on
+[pair] beacon 95: watch up: ratio 12.3 at 97.5 ms (other 2.4 at 188.4); down: ratio 11.7 at 207.5 ms (other 2.4 at 127.9), in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.50 
+[pair] beacon 95: watch hears itself up: ratio 12.7 at 23.3 ms (other 1.8 at 140.5); down: ratio 13.1 at 133.3 ms (other 1.8 at 22.1)
+[pair] ping reply: delay 48 ms, beacon 97, app state 1, keep alive on
+[pair] beacon 96: watch up: ratio 9.6 at 100.7 ms (other 2.7 at 208.8); down: ratio 10.1 at 210.8 ms (other 2.7 at 110.4), in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.50 
+[compass] system 319, motion 328 wrist left crown left, before the guard 318, field 73 uT (earth 50.4), magnet near, gyroscope holds the heading, correction +10, note of north 84 s old
+[pair] beacon 96: watch hears itself up: ratio 12.7 at 23.3 ms (other 1.8 at 136.1); down: ratio 13.0 at 133.3 ms (other 1.9 at 18.7)
+[pair] ping reply: delay 94 ms, beacon 98, app state 1, keep alive on
+[pair] beacon 97: watch up: ratio 6.7 at 93.8 ms (other 3.5 at 213.5); down: ratio 7.6 at 203.8 ms (other 3.0 at 213.5), in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.50 
+[pair] beacon 97: watch hears itself up: ratio 12.6 at 23.3 ms (other 1.9 at 130.4); down: ratio 13.0 at 133.3 ms (other 1.8 at 18.0)
+[pair] ping reply: delay 77 ms, beacon 99, app state 1, keep alive on
+[pair] beacon 98: watch up: ratio 10.5 at 95.7 ms (other 2.5 at 193.9); down: ratio 10.3 at 205.7 ms (other 2.7 at 108.9), in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.50 
+[pair] beacon 98: watch hears itself up: ratio 12.8 at 23.3 ms (other 1.8 at 131.8); down: ratio 13.0 at 133.3 ms (other 1.9 at 18.2)
+[pair] ping reply: delay 58 ms, beacon 100, app state 1, keep alive on
+[pair] beacon 99: watch up: ratio 9.2 at 97.3 ms (other 3.2 at 216.0); down: ratio 8.4 at 207.2 ms (other 2.9 at 96.2), in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.50 
+[compass] system 318, motion 327 wrist left crown left, before the guard 317, field 73 uT (earth 50.4), magnet near, gyroscope holds the heading, correction +10, note of north 87 s old
+[pair] beacon 99: watch hears itself up: ratio 12.7 at 23.3 ms (other 1.8 at 131.1); down: ratio 13.3 at 133.3 ms (other 1.8 at 22.4)
+[pair] uwb: distance 0.23 m, direction none
+[pair] ping reply: delay 102 ms, beacon 101, app state 1, keep alive on
+[pair] beacon 100: watch up: ratio 8.9 at 99.1 ms (other 3.2 at 108.0); down: ratio 9.0 at 209.1 ms (other 3.1 at 218.0), in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.50 
+[pair] beacon 100: watch hears itself up: ratio 12.7 at 23.3 ms (other 1.9 at 141.2); down: ratio 13.2 at 133.3 ms (other 1.9 at 16.1)
+[pair] ping reply: delay 58 ms, beacon 102, app state 1, keep alive on
+[pair] beacon 101: watch up: ratio 11.3 at 104.6 ms (other 2.4 at 215.6); down: ratio 11.4 at 214.6 ms (other 2.7 at 117.4), in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.50 
+[pair] beacon 101: watch hears itself up: ratio 12.6 at 23.3 ms (other 2.2 at 140.8); down: ratio 13.1 at 133.3 ms (other 2.0 at 15.4)
+[pair] ping reply: delay 160 ms, beacon 103, app state 1, keep alive on
+[pair] beacon 102: watch up: ratio 8.6 at 106.6 ms (other 3.0 at 226.4); down: ratio 8.2 at 216.7 ms (other 2.8 at 104.2), in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.50 
+[compass] system 303, motion 311 wrist left crown left, before the guard 300, field 77 uT (earth 50.4), magnet near, gyroscope holds the heading, correction +10, note of north 90 s old
+[pair] beacon 102: watch hears itself up: ratio 12.8 at 23.3 ms (other 1.7 at 143.2); down: ratio 13.4 at 133.3 ms (other 1.9 at 14.3)
+[pair] ping reply: delay 87 ms, beacon 104, app state 1, keep alive on
+[pair] beacon 103: watch up: ratio 7.5 at 103.5 ms (other 3.1 at 112.2); down: ratio 9.5 at 214.0 ms (other 4.3 at 223.0), in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.50 
+[pair] beacon 103: watch hears itself up: ratio 12.2 at 23.2 ms (other 2.0 at 139.8); down: ratio 14.4 at 133.2 ms (other 1.6 at 29.5)
+[pair] move 11: 0.30 m toward 199 in the own frame, up +0.01 m, in 1.81 s, north from the compass: frame turned 8
+[move] 0.30 m, -120 from the top at the start, -89 from the top at the end, up +0.01 m, 1.81 s, north turned -2.4
+[pair] ping reply: delay 46 ms, beacon 105, app state 1, keep alive on
+[pair] beacon 104: watch up: ratio 12.2 at 87.6 ms (other 3.4 at 97.0); down: ratio 12.8 at 197.6 ms (other 3.7 at 206.6), in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.50 
+[pair] beacon 104: watch hears itself up: ratio 15.9 at 23.2 ms (other 1.3 at 150.4); down: ratio 11.4 at 133.2 ms (other 2.0 at 9.8)
+[pair] uwb: distance 0.09 m, direction none
+[pair] ping reply: delay 105 ms, beacon 106, app state 1, keep alive on
+[pair] beacon 105: watch up: ratio 10.0 at 100.3 ms (other 2.8 at 230.2); down: ratio 9.6 at 210.3 ms (other 2.9 at 219.4), in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.50 
+[pair] beacon 105: watch hears itself up: ratio 13.2 at 23.2 ms (other 1.6 at 127.0); down: ratio 13.7 at 133.2 ms (other 1.6 at 21.1)
+[compass] system 287, motion 296 wrist left crown left, before the guard 286, field 78 uT (earth 50.4), magnet near, gyroscope holds the heading, correction +10, note of north 93 s old
+[pair] ping reply: delay 87 ms, beacon 107, app state 1, keep alive on
+[pair] beacon 106: watch up: ratio 8.9 at 95.9 ms (other 4.6 at 105.1); down: ratio 8.6 at 205.9 ms (other 4.1 at 215.1), in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.50 
+[pair] beacon 106: watch hears itself up: ratio 13.1 at 23.2 ms (other 1.7 at 136.5); down: ratio 13.7 at 133.2 ms (other 1.6 at 21.1)
+[pair] ping reply: delay 73 ms, beacon 108, app state 1, keep alive on
+[pair] beacon 107: watch up: ratio 10.2 at 96.4 ms (other 4.6 at 105.6); down: ratio 11.4 at 206.4 ms (other 4.7 at 215.6), in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.50 
+[pair] beacon 107: watch hears itself up: ratio 12.6 at 23.2 ms (other 1.7 at 141.3); down: ratio 14.1 at 133.2 ms (other 1.8 at 15.5)
+[pair] ping reply: delay 96 ms, beacon 109, app state 1, keep alive on
+[pair] beacon 108: watch up: ratio 10.6 at 96.3 ms (other 3.0 at 201.8); down: ratio 10.7 at 206.3 ms (other 3.2 at 108.0), in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.50 
+[pair] beacon 108: watch hears itself up: ratio 13.1 at 23.2 ms (other 1.7 at 142.2); down: ratio 13.7 at 133.2 ms (other 1.8 at 21.8)
+[compass] system 287, motion 296 wrist left crown left, before the guard 286, field 78 uT (earth 50.4), magnet near, gyroscope holds the heading, correction +10, note of north 97 s old
+[pair] ping reply: delay 105 ms, beacon 110, app state 1, keep alive on
+[pair] beacon 109: watch up: ratio 9.4 at 106.3 ms (other 5.5 at 115.4); down: ratio 9.5 at 216.3 ms (other 5.4 at 225.4), in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.50 
+[pair] beacon 109: watch hears itself up: ratio 13.1 at 23.2 ms (other 1.6 at 142.4); down: ratio 13.4 at 133.2 ms (other 1.7 at 13.9)
+[pair] uwb: distance 0.08 m, direction none
+[pair] ping reply: delay 137 ms, beacon 111, app state 1, keep alive on
+[pair] beacon 110: watch up: ratio 10.1 at 91.0 ms (other 4.2 at 100.1); down: ratio 10.6 at 201.0 ms (other 4.3 at 210.1), in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.50 
+[pair] beacon 110: watch hears itself up: ratio 13.1 at 23.2 ms (other 1.6 at 136.0); down: ratio 13.4 at 133.2 ms (other 1.7 at 14.7)
+[pair] ping reply: delay 114 ms, beacon 112, app state 1, keep alive on
+[pair] beacon 111: watch up: ratio 11.3 at 88.1 ms (other 3.4 at 193.6); down: ratio 11.6 at 198.1 ms (other 2.9 at 207.3), in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.50 
+[pair] beacon 111: watch hears itself up: ratio 15.5 at 23.2 ms (other 1.3 at 145.1); down: ratio 10.5 at 133.2 ms (other 2.1 at 14.4)
+[compass] system 287, motion 296 wrist left crown left, before the guard 285, field 82 uT (earth 50.4), magnet near, gyroscope holds the heading, correction +10, note of north 100 s old
+[pair] ping reply: delay 90 ms, beacon 113, app state 1, keep alive on
+[pair] beacon 112: watch up: ratio 10.1 at 108.7 ms (other 5.4 at 117.8); down: ratio 10.3 at 218.7 ms (other 5.5 at 227.8), in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.50 
+[pair] beacon 112: watch hears itself up: ratio 14.6 at 23.3 ms (other 1.7 at 139.3); down: ratio 11.2 at 133.3 ms (other 2.3 at 17.8)
+[pair] move 12: 0.08 m toward 99 in the own frame, up +0.49 m, in 1.46 s, north from the compass: frame turned 8
+[move] 0.08 m, +170 from the top at the start, +170 from the top at the end, up +0.49 m, 1.46 s, north turned -2.3
+[pair] ping reply: delay 72 ms, beacon 114, app state 0, keep alive on
+[pair] beacon 113: watch up: ratio 7.8 at 95.4 ms (other 5.1 at 101.2); down: ratio 8.3 at 204.4 ms (other 4.3 at 212.6), in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.50 
+[pair] beacon 113: watch hears itself up: ratio 14.7 at 23.2 ms (other 1.6 at 136.7); down: ratio 10.3 at 133.2 ms (other 2.5 at 24.1)
+[pair] ping reply: delay 63 ms, beacon 115, app state 0, keep alive on
+[pair] beacon 114: watch up: ratio 6.7 at 117.5 ms (other 3.3 at 237.8); down: ratio 6.4 at 227.5 ms (other 3.9 at 234.8), in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.50 
+[pair] beacon 114: watch hears itself up: ratio 9.6 at 23.2 ms (other 2.3 at 141.7); down: ratio 15.6 at 133.2 ms (other 1.6 at 5.9)
+[compass] system 287, motion 297 wrist left crown left, before the guard 287, field 88 uT (earth 50.4), magnet near, gyroscope holds the heading, correction +10, note of north 103 s old
+[pair] uwb: distance 0.46 m, direction none
+[pair] ping reply: delay 107 ms, beacon 116, app state 0, keep alive on
+[pair] beacon 115: watch up: ratio 9.6 at 111.6 ms (other 4.9 at 117.6); down: ratio 10.3 at 221.6 ms (other 4.6 at 227.6), in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.50 
+[pair] beacon 115: watch hears itself up: ratio 12.7 at 23.2 ms (other 1.9 at 137.3); down: ratio 13.1 at 133.2 ms (other 2.1 at 24.5)
+[pair] ping reply: delay 99 ms, beacon 117, app state 0, keep alive on
+[pair] beacon 116: watch up: ratio 8.7 at 112.1 ms (other 4.0 at 117.9); down: ratio 7.0 at 222.0 ms (other 4.0 at 227.8), in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.50 
+[pair] beacon 116: watch hears itself up: ratio 15.0 at 23.2 ms (other 1.5 at 128.6); down: ratio 10.5 at 133.2 ms (other 2.5 at 24.0)
+[pair] ping reply: delay 55 ms, beacon 118, app state 0, keep alive on
+[pair] beacon 117: watch up: ratio 7.3 at 97.0 ms (other 2.6 at 104.8); down: ratio 7.3 at 207.0 ms (other 3.6 at 214.1), in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.50 
+[pair] beacon 117: watch hears itself up: ratio 15.0 at 23.2 ms (other 1.5 at 136.3); down: ratio 10.7 at 133.2 ms (other 2.5 at 29.9)
+[compass] system 288, motion 298 wrist left crown left, before the guard 288, field 88 uT (earth 50.4), magnet near, gyroscope holds the heading, correction +10, note of north 106 s old
+[pair] ping reply: delay 93 ms, beacon 119, app state 0, keep alive on
+[pair] beacon 118: watch up: ratio 9.9 at 96.7 ms (other 5.6 at 102.8); down: ratio 10.0 at 206.7 ms (other 5.4 at 212.8), in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.50 
+[pair] beacon 118: watch hears itself up: ratio 14.9 at 23.2 ms (other 1.7 at 33.6); down: ratio 10.6 at 133.2 ms (other 2.6 at 29.2)
+[pair] ping reply: delay 75 ms, beacon 120, app state 1, keep alive on
+[pair] beacon 119: watch up: ratio 6.9 at 93.5 ms (other 3.4 at 101.0); down: ratio 7.2 at 203.6 ms (other 3.1 at 211.9), in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.50 
+[pair] beacon 119: watch hears itself up: ratio 10.0 at 23.2 ms (other 2.2 at 135.4); down: ratio 15.6 at 133.2 ms (other 1.6 at 16.2)
+[pair] uwb: distance 0.23 m, direction none
+[pair] ping reply: delay 64 ms, beacon 121, app state 1, keep alive on
+[pair] beacon 120: watch up: ratio 6.5 at 113.3 ms (other 3.0 at 214.6); down: ratio 11.3 at 224.5 ms (other 2.6 at 241.4), in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.50 
+[pair] beacon 120: watch hears itself up: ratio 12.2 at 23.3 ms (other 2.0 at 146.6); down: ratio 13.7 at 133.3 ms (other 1.9 at 35.8)
+[pair] move 13: 0.09 m toward 256 in the own frame, up -0.32 m, in 1.34 s, north from the compass: frame turned 8
+[move] 0.09 m, -34 from the top at the start, -30 from the top at the end, up -0.32 m, 1.34 s, north turned -2.4
+[compass] system 286, motion 295 wrist left crown left, before the guard 285, field 91 uT (earth 50.4), magnet near, gyroscope holds the heading, correction +10, note of north 109 s old
+[pair] ping reply: delay 135 ms, beacon 122, app state 1, keep alive on
+[pair] beacon 121: watch up: ratio 9.6 at 99.3 ms (other 3.7 at 102.3); down: ratio 7.6 at 210.1 ms (other 3.3 at 218.3), in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.50 
+[pair] beacon 121: watch hears itself up: ratio 11.7 at 23.1 ms (other 2.1 at 161.2); down: ratio 14.5 at 133.0 ms (other 1.7 at 51.1)
+[pair] ping reply: delay 117 ms, beacon 123, app state 1, keep alive on
+[pair] beacon 122: watch up: ratio 13.2 at 96.3 ms (other 2.2 at 189.0); down: ratio 13.3 at 206.3 ms (other 2.4 at 115.0), in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.50 
+[pair] beacon 122: watch hears itself up: ratio 12.4 at 23.3 ms (other 1.8 at 150.7); down: ratio 13.5 at 133.3 ms (other 1.9 at 9.5)
+[pair] ping reply: delay 114 ms, beacon 124, app state 1, keep alive on
+[pair] beacon 123: watch up: ratio 11.5 at 92.1 ms (other 2.5 at 214.0); down: ratio 11.6 at 202.1 ms (other 2.7 at 89.6), in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.50 
+[pair] beacon 123: watch hears itself up: ratio 12.4 at 23.3 ms (other 1.8 at 152.7); down: ratio 13.2 at 133.3 ms (other 1.9 at 14.3)
+[compass] system 286, motion 295 wrist left crown left, before the guard 284, field 85 uT (earth 50.4), magnet near, gyroscope holds the heading, correction +10, note of north 112 s old
+[pair] ping reply: delay 95 ms, beacon 125, app state 1, keep alive on
+[pair] beacon 124: watch up: ratio 9.5 at 98.2 ms (other 2.9 at 209.7); down: ratio 10.1 at 208.2 ms (other 2.7 at 102.0), in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.50 
+[pair] beacon 124: watch hears itself up: ratio 12.4 at 23.3 ms (other 1.8 at 148.2); down: ratio 13.2 at 133.3 ms (other 1.9 at 5.8)
+[pair] ping reply: delay 89 ms, beacon 126, app state 1, keep alive on
+[pair] uwb: distance 0.19 m, direction none
+[pair] beacon 125: watch up: ratio 13.0 at 97.4 ms (other 2.9 at 106.6); down: ratio 12.6 at 207.4 ms (other 2.8 at 216.6), in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.50 
+[pair] beacon 125: watch hears itself up: ratio 12.5 at 23.3 ms (other 1.7 at 147.5); down: ratio 13.4 at 133.3 ms (other 2.0 at 10.7)
+[pair] ping reply: delay 65 ms, beacon 127, app state 1, keep alive on
+[pair] beacon 126: watch up: ratio 12.0 at 102.2 ms (other 2.7 at 224.3); down: ratio 11.7 at 212.2 ms (other 2.4 at 126.5), in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.50 
+[pair] beacon 126: watch hears itself up: ratio 13.2 at 23.3 ms (other 1.6 at 148.3); down: ratio 13.2 at 133.3 ms (other 2.3 at 0.8)
+[compass] system 286, motion 295 wrist left crown left, before the guard 284, field 85 uT (earth 50.4), magnet near, gyroscope holds the heading, correction +10, note of north 115 s old
+[pair] ping reply: delay 105 ms, beacon 128, app state 1, keep alive on
+[pair] beacon 127: watch up: ratio 10.2 at 91.6 ms (other 2.9 at 214.0); down: ratio 10.5 at 201.6 ms (other 2.4 at 88.5), in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.50 
+[pair] beacon 127: watch hears itself up: ratio 12.4 at 23.3 ms (other 1.7 at 147.8); down: ratio 13.4 at 133.3 ms (other 1.8 at 8.5)
+[pair] ping reply: delay 48 ms, beacon 129, app state 1, keep alive on
+[pair] beacon 128: watch up: ratio 13.0 at 97.8 ms (other 2.6 at 107.0); down: ratio 13.0 at 207.8 ms (other 2.5 at 217.0), in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.50 
+[pair] beacon 128: watch hears itself up: ratio 12.5 at 23.3 ms (other 1.7 at 135.9); down: ratio 13.4 at 133.3 ms (other 1.8 at 13.7)
+[pair] ping reply: delay 83 ms, beacon 130, app state 1, keep alive on
+[pair] beacon 129: watch up: ratio 12.2 at 81.4 ms (other 2.4 at 203.5); down: ratio 12.6 at 191.4 ms (other 2.3 at 104.2), in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.50 
+[pair] beacon 129: watch hears itself up: ratio 12.6 at 23.3 ms (other 1.7 at 143.7); down: ratio 13.3 at 133.3 ms (other 1.9 at 20.1)
+[pair] uwb: distance 0.36 m, direction none
+[compass] system 296, motion 302 wrist left crown left, before the guard 292, field 348 uT (earth 50.4), magnet near, gyroscope holds the heading, correction +10, note of north 118 s old
+[pair] beacon 130: watch up: ratio 11.1 at 99.3 ms (other 3.2 at 109.0); down: ratio 11.2 at 209.3 ms (other 3.4 at 219.0), in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.50 
+[pair] ping reply: delay 114 ms, beacon 131, app state 1, keep alive on
+[pair] beacon 130: watch hears itself up: ratio 13.6 at 23.3 ms (other 1.6 at 156.3); down: ratio 12.8 at 133.2 ms (other 2.0 at 11.5)
+[pair] ping reply: delay 94 ms, beacon 132, app state 0, keep alive on
+[pair] beacon 131: watch up: ratio 5.6 at 85.1 ms (other 8.0 at 91.1); down: ratio 6.0 at 194.7 ms (other 4.3 at 207.3), in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.50 
+[pair] move 14: 0.20 m toward 193 in the own frame, up +0.19 m, in 1.89 s, north from the compass: frame turned 8
+[move] 0.20 m, -93 from the top at the start, -157 from the top at the end, up +0.19 m, 1.89 s, north turned -2.3
+[pair] beacon 131: watch hears itself up: ratio 12.5 at 23.2 ms (other 2.2 at 152.6); down: ratio 13.2 at 133.2 ms (other 2.0 at 6.0)
+[pair] ping reply: delay 128 ms, beacon 133, app state 0, keep alive on
+[pair] beacon 132: watch up: ratio 4.4 at 90.0 ms (other 3.9 at 109.1); down: ratio 11.9 at 201.4 ms (other 2.4 at 207.8), in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.50 
+[pair] beacon 132: watch hears itself up: ratio 11.5 at 23.2 ms (other 3.8 at 31.9); down: ratio 11.1 at 133.2 ms (other 2.4 at 42.3)
+[pair] ping reply: delay 80 ms, beacon 134, app state 0, keep alive on
+[compass] system 341, motion 351 wrist left crown left, before the guard 341, field 93 uT (earth 50.4), magnet near, gyroscope holds the heading, correction +10, note of north 121 s old
+[pair] beacon 133: watch up: ratio 8.9 at 88.4 ms (other 2.8 at 186.5); down: ratio 10.4 at 199.1 ms (other 3.4 at 207.2), in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.50 
+[pair] move 15: 0.04 m toward 22 in the own frame, up -0.13 m, in 1.10 s, north from the compass: frame turned 8
+[move] 0.04 m, +28 from the top at the start, +38 from the top at the end, up -0.13 m, 1.10 s, north turned -2.3
+[pair] beacon 133: watch hears itself up: ratio 11.3 at 23.2 ms (other 2.1 at 125.3); down: ratio 12.2 at 133.2 ms (other 2.5 at 12.5)
+[pair] ping reply: delay 63 ms, beacon 135, app state 0, keep alive on
+[pair] beacon 134: watch up: ratio 12.3 at 90.5 ms (other 2.4 at 202.2); down: ratio 13.0 at 200.8 ms (other 2.1 at 107.3), in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.50 
+[pair] beacon 134: watch hears itself up: ratio 10.4 at 23.9 ms (other 2.0 at 143.7); down: ratio 10.8 at 133.7 ms (other 2.4 at 17.2)
+[pair] ping reply: delay 86 ms, beacon 136, app state 0, keep alive on
+[pair] uwb: distance 0.33 m, direction none
+[pair] beacon 135: watch up: ratio 14.0 at 99.0 ms (other 1.8 at 214.2); down: ratio 14.1 at 209.0 ms (other 1.7 at 110.7), in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.50 
+[pair] beacon 135: watch hears itself up: ratio 11.6 at 23.4 ms (other 2.0 at 133.1); down: ratio 13.1 at 133.4 ms (other 1.9 at 21.0)
+[pair] ping reply: delay 74 ms, beacon 137, app state 0, keep alive on
+[pair] beacon 136: watch up: ratio 14.0 at 87.1 ms (other 1.9 at 195.8); down: ratio 14.4 at 197.1 ms (other 1.8 at 88.8), in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.50 
+[compass] system 343, motion 352 wrist left crown left, before the guard 341, field 104 uT (earth 50.4), magnet near, gyroscope holds the heading, correction +11, note of north 124 s old
+[pair] beacon 136: watch hears itself up: ratio 13.1 at 23.4 ms (other 2.5 at 27.0); down: ratio 6.8 at 133.2 ms (other 2.7 at 28.6)
+[pair] ping reply: delay 87 ms, beacon 138, app state 1, keep alive on
+[pair] beacon 137: watch up: ratio 12.7 at 112.0 ms (other 1.9 at 198.8); down: ratio 11.9 at 221.9 ms (other 2.4 at 128.7), in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.50 
+[pair] beacon 137: watch hears itself up: ratio 10.9 at 23.1 ms (other 2.2 at 159.7); down: ratio 13.0 at 133.1 ms (other 2.1 at 5.1)
+[pair] ping reply: delay 116 ms, beacon 139, app state 0, keep alive on
+[pair] beacon 138: watch up: ratio 12.1 at 103.6 ms (other 2.1 at 213.7); down: ratio 15.3 at 213.3 ms (other 1.6 at 105.5), in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.50 
+[pair] beacon 138: watch hears itself up: ratio 11.9 at 23.2 ms (other 2.2 at 147.4); down: ratio 13.1 at 133.2 ms (other 2.1 at 8.6)
+[pair] move 16: 0.18 m toward 132 in the own frame, up -0.01 m, in 1.57 s, north from the compass: frame turned 8
+[move] 0.18 m, +148 from the top at the start, +128 from the top at the end, up -0.01 m, 1.57 s, north turned -2.6
+[pair] ping reply: delay 106 ms, beacon 140, app state 0, keep alive on
+[pair] beacon 139: watch up: ratio 14.0 at 117.0 ms (other 2.2 at 245.0); down: ratio 14.3 at 227.1 ms (other 2.2 at 120.8), in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.50 
+[compass] system 0, motion 10 wrist left crown left, before the guard 360, field 114 uT (earth 50.4), magnet near, gyroscope holds the heading, correction +11, note of north 127 s old
+[pair] beacon 139: watch hears itself up: ratio 11.8 at 23.2 ms (other 2.0 at 132.8); down: ratio 12.2 at 133.2 ms (other 2.5 at 8.4)
+[pair] ping reply: delay 63 ms, beacon 141, app state 0, keep alive on
+[pair] uwb: distance 0.35 m, direction none
+[pair] beacon 140: watch up: ratio 13.6 at 99.1 ms (other 2.0 at 207.2); down: ratio 13.4 at 209.1 ms (other 2.0 at 110.6), in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.50 
+[pair] beacon 140: watch hears itself up: ratio 12.9 at 23.2 ms (other 1.8 at 142.0); down: ratio 13.9 at 133.2 ms (other 1.8 at 10.3)
+[pair] ping reply: delay 56 ms, beacon 142, app state 0, keep alive on
+[pair] beacon 141: watch up: ratio 13.3 at 110.4 ms (other 2.1 at 205.4); down: ratio 13.1 at 220.4 ms (other 2.2 at 126.6), in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.50 
+[pair] beacon 141: watch hears itself up: ratio 13.3 at 23.2 ms (other 1.7 at 142.9); down: ratio 13.8 at 133.2 ms (other 1.8 at 29.9)
+[pair] ping reply: delay 109 ms, beacon 143, app state 0, keep alive on
+[pair] beacon 142: watch up: ratio 13.9 at 113.6 ms (other 2.0 at 218.3); down: ratio 14.0 at 223.6 ms (other 2.2 at 128.8), in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.50 
+[pair] beacon 142: watch hears itself up: ratio 13.0 at 23.2 ms (other 1.9 at 138.5); down: ratio 13.7 at 133.2 ms (other 2.0 at 28.8)
+[compass] system 336, motion 342 wrist left crown left, before the guard 332, field 78 uT (earth 50.4), magnet near, gyroscope holds the heading, correction +11, note of north 130 s old
+[pair] ping reply: delay 61 ms, beacon 1, app state 0, keep alive on
+[pair] beacon 143: watch up: ratio 14.3 at 109.3 ms (other 1.9 at 207.4); down: ratio 13.8 at 219.6 ms (other 1.9 at 125.2), in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.50 
+[pair] beacon 143: watch hears itself up: ratio 11.9 at 23.2 ms (other 2.2 at 153.0); down: ratio 13.1 at 133.3 ms (other 2.2 at 14.9)
+[pair] beacon 1: watch up: ratio 2.0 at 142.2 ms (other 2.7 at 145.2); down: ratio 1.8 at 225.0 ms (other 2.5 at 128.0), in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.50 
+[pair] uwb: measurement started
+[pair] ping reply: delay 83 ms, beacon 2, app state 1, keep alive on

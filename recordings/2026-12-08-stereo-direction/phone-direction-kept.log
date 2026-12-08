@@ -1,0 +1,359 @@
+Launched application with com.StudiedPeople.DetectSound bundle identifier.
+Waiting for the application to terminate…
+[compass] correction 0 degrees
+[pair] activation 2 : reachable=false paired=true watchAppInstalled=true
+[pair] tracker: the watch moved 0.16 m toward 175 in its own frame, compass not trusted, tracker has no north yet, up +0.17 m, in 1.24 s, started 1.7 s ago
+[pair] tracker: the watch moved 0.14 m toward 340 in its own frame, compass not trusted, tracker has no north yet, up -0.17 m, in 1.20 s, started 1.7 s ago
+[pair] tracker: the watch moved 0.11 m toward 217 in its own frame, compass not trusted, tracker has no north yet, up -0.01 m, in 3.39 s, started 3.9 s ago
+[compass] correction 0 degrees
+[stereo] microphone Bottom: patterns ["Omnidirectional"]
+[stereo] microphone Front: patterns ["Omnidirectional", "Cardioid", "Cardioid", "Stereo"]
+[stereo] microphone Back: patterns ["Omnidirectional", "Subcardioid", "Stereo"]
+[stereo] asked for stereo from Front, input channels now 2
+[direction] without beacons: input 2 channels, 48000 Hz, mode AVAudioSessionModeDefault
+[pair] clock: drift from the last run 13.4 ppm
+[pair] uwb: this device can measure distance=true direction=false camera assistance=true
+[compass] system 72, motion 74, field 1837 uT, accuracy of the system compass 30 degrees
+[direction] block: time +330 us, level 64 dB (room 0), top end at 74, level of the axis 0.96
+[direction] block: time -107 us, level 64 dB (room 0), top end at 74, level of the axis 0.96
+[direction] block: time -106 us, level 67 dB (room 0), top end at 75, level of the axis 0.96
+[direction] block: time -107 us, level 65 dB (room 0), top end at 75, level of the axis 0.96
+[direction] block: time -109 us, level 64 dB (room 0), top end at 75, level of the axis 0.96
+[direction] block: time -107 us, level 66 dB (room 0), top end at 75, level of the axis 0.96
+[direction] block: time +156 us, level 66 dB (room 0), top end at 74, level of the axis 0.96
+[direction] block: time -107 us, level 67 dB (room 0), top end at 74, level of the axis 0.96
+[direction] block: time -107 us, level 67 dB (room 0), top end at 74, level of the axis 0.96
+[direction] block: time -107 us, level 64 dB (room 0), top end at 74, level of the axis 0.96
+[direction] block: time -106 us, level 66 dB (room 0), top end at 74, level of the axis 0.96
+[direction] block: time -107 us, level 62 dB (room 0), top end at 75, level of the axis 0.96
+[compass] system 72, motion 75, field 2194 uT, accuracy of the system compass 30 degrees
+[direction] block: time +158 us, level 67 dB (room 0), top end at 75, level of the axis 0.96
+[direction] block: time -108 us, level 66 dB (room 0), top end at 75, level of the axis 0.96
+[direction] block: time -105 us, level 64 dB (room 0), top end at 74, level of the axis 0.96
+[direction] block: time -107 us, level 65 dB (room 0), top end at 74, level of the axis 0.96
+[direction] block: time -109 us, level 63 dB (room 0), top end at 74, level of the axis 0.96
+[direction] block: time -104 us, level 66 dB (room 0), top end at 71, level of the axis 0.96
+[direction] block: time +181 us, level 66 dB (room 0), top end at 69, level of the axis 0.96
+[compass] system 64, motion 66, field 114 uT, accuracy of the system compass 30 degrees
+[pair] uwb: measurement started
+[pair] tracker: the iPhone moved 0.12 m toward 93, up -0.59 m, in 1.83 s, started 2.0 s ago
+[pair] tracker: the watch moved 0.35 m toward 45 in its own frame, compass not trusted, tracker has no north yet, up -0.55 m, in 2.39 s, started 2.9 s ago
+[pair] tracker: the watch moved 0.17 m toward 311 in its own frame, compass not trusted, tracker has no north yet, up -0.07 m, in 1.18 s, started 1.7 s ago
+[compass] system 42, motion 44, field 187 uT, accuracy of the system compass 26 degrees
+[compass] system 42, motion 44, field 160 uT, accuracy of the system compass 26 degrees
+[compass] system 43, motion 45, field 144 uT, accuracy of the system compass 21 degrees
+[direction] block: time +54 us, level 75 dB (room 55), top end at 71, level of the axis 0.99
+[direction] block: time -117 us, level 70 dB (room 55), top end at 74, level of the axis 1.00
+[pair] tracker: the watch moved for 4.8 s without a rest
+[compass] system 74, motion 74, field 153 uT, accuracy of the system compass 30 degrees
+[pair] tracker: the watch moved for 2.8 s without a rest
+[compass] system 72, motion 72, field 150 uT, accuracy of the system compass 30 degrees
+[compass] system 72, motion 72, field 145 uT, accuracy of the system compass 30 degrees
+[direction] block: time +32 us, level 68 dB (room 56), top end at 72, level of the axis 1.00
+[direction] block: time +35 us, level 69 dB (room 56), top end at 72, level of the axis 1.00
+[direction] sound: time +35 us (2 blocks, range 4 us), 83 degrees from the top end, bearing 155 or 349, 10 us of error is 2.0 degrees
+[direction] block: time +34 us, level 67 dB (room 56), top end at 72, level of the axis 1.00
+[direction] sound: time +34 us (3 blocks, range 4 us), 83 degrees from the top end, bearing 155 or 349, 10 us of error is 2.0 degrees
+[direction] block: time +36 us, level 72 dB (room 56), top end at 72, level of the axis 1.00
+[compass] system 72, motion 72, field 145 uT, accuracy of the system compass 30 degrees
+[direction] block: time +39 us, level 67 dB (room 56), top end at 73, level of the axis 1.00
+[direction] block: time +85 us, level 69 dB (room 56), top end at 73, level of the axis 1.00
+[direction] sound: time +85 us (2 blocks, range 46 us), 73 degrees from the top end, bearing 146 or 0, 10 us of error is 2.1 degrees
+[direction] block: time -119 us, level 67 dB (room 56), top end at 73, level of the axis 1.00
+[pair] tracker: the watch moved 0.17 m toward 216 in its own frame, compass not trusted, tracker has no north yet, up -0.02 m, in 1.77 s, started 2.3 s ago
+[compass] system 88, motion 86, field 70 uT, accuracy of the system compass 30 degrees
+[direction] block: time -109 us, level 79 dB (room 56), top end at 97, level of the axis 1.00
+[direction] block: time -269 us, level 87 dB (room 56), top end at 118, level of the axis 1.00
+[direction] block: time +359 us, level 69 dB (room 56), top end at 168, level of the axis 0.99
+[pair] tracker: the iPhone moved 0.13 m toward 155, up -0.01 m, in 1.57 s, started 1.7 s ago
+[direction] block: time +346 us, level 72 dB (room 56), top end at 168, level of the axis 0.99
+[direction] block: time +345 us, level 72 dB (room 56), top end at 168, level of the axis 0.99
+[direction] block: time +338 us, level 69 dB (room 56), top end at 169, level of the axis 0.99
+[direction] sound: time +346 us (4 blocks, range 21 us), 0 degrees from the top end, bearing 169 or 169, 10 us of error is 44.0 degrees
+[direction] block: time +325 us, level 75 dB (room 56), top end at 170, level of the axis 0.99
+[direction] block: time +324 us, level 74 dB (room 56), top end at 172, level of the axis 0.98
+[direction] block: time -266 us, level 72 dB (room 56), top end at 170, level of the axis 0.96
+[compass] system 170, motion 170, field 45 uT, accuracy of the system compass 12 degrees
+[direction] block: time +160 us, level 76 dB (room 56), top end at 170, level of the axis 0.88
+[direction] block: time +189 us, level 75 dB (room 56), top end at 185, level of the axis 0.97
+[direction] sound: time +189 us (2 blocks, range 29 us), 50 degrees from the top end, bearing 235 or 135, 10 us of error is 2.6 degrees
+[direction] block: time -120 us, level 75 dB (room 57), top end at 190, level of the axis 0.95
+[pair] tracker: the watch moved for 4.8 s without a rest
+[direction] block: time +260 us, level 81 dB (room 57), top end at 207, level of the axis 0.91
+[direction] block: time +198 us, level 81 dB (room 57), top end at 238, level of the axis 0.84
+[direction] block: time -117 us, level 76 dB (room 57), top end at 275, level of the axis 1.00
+[direction] block: time -358 us, level 72 dB (room 57), top end at 272, level of the axis 1.00
+[direction] block: time +75 us, level 75 dB (room 57), top end at 270, level of the axis 1.00
+[compass] system 270, motion 269, field 53 uT, accuracy of the system compass 12 degrees
+[direction] block: time -362 us, level 70 dB (room 57), top end at 269, level of the axis 1.00
+[direction] block: time -333 us, level 73 dB (room 57), top end at 269, level of the axis 1.00
+[pair] tracker: the iPhone moved 0.18 m toward 273, up -0.07 m, in 3.82 s, started 4.0 s ago
+[pair] tracker: the watch moved for 1.4 s without a rest
+[direction] block: time -322 us, level 73 dB (room 57), top end at 269, level of the axis 1.00
+[direction] block: time -326 us, level 72 dB (room 57), top end at 268, level of the axis 1.00
+[direction] block: time -315 us, level 71 dB (room 57), top end at 268, level of the axis 1.00
+[direction] block: time -316 us, level 71 dB (room 57), top end at 267, level of the axis 1.00
+[direction] block: time -305 us, level 71 dB (room 57), top end at 266, level of the axis 1.00
+[direction] sound: time -316 us (6 blocks, range 29 us), 180 degrees from the top end, bearing 86 or 86, 10 us of error is 44.0 degrees
+[direction] block: time -299 us, level 72 dB (room 57), top end at 265, level of the axis 1.00
+[direction] block: time -297 us, level 72 dB (room 57), top end at 264, level of the axis 1.00
+[direction] block: time -301 us, level 73 dB (room 57), top end at 263, level of the axis 1.00
+[direction] sound: time -305 us (7 blocks, range 28 us), 180 degrees from the top end, bearing 83 or 83, 10 us of error is 44.0 degrees
+[compass] system 293, motion 294, field 44 uT, accuracy of the system compass 11 degrees
+[direction] block: time -431 us, level 74 dB (room 57), top end at 310, level of the axis 0.99
+[direction] block: time -434 us, level 73 dB (room 57), top end at 338, level of the axis 0.99
+[direction] block: time -431 us, level 73 dB (room 57), top end at 348, level of the axis 0.98
+[direction] block: time -394 us, level 75 dB (room 57), top end at 350, level of the axis 1.00
+[direction] block: time -385 us, level 80 dB (room 57), top end at 350, level of the axis 1.00
+[direction] block: time -401 us, level 67 dB (room 57), top end at 350, level of the axis 1.00
+[direction] block: time -277 us, level 82 dB (room 57), top end at 350, level of the axis 1.00
+[direction] block: time -423 us, level 75 dB (room 57), top end at 350, level of the axis 1.00
+[direction] block: time -417 us, level 73 dB (room 57), top end at 350, level of the axis 1.00
+[direction] block: time -275 us, level 74 dB (room 57), top end at 350, level of the axis 1.00
+[direction] block: time -275 us, level 77 dB (room 57), top end at 350, level of the axis 1.00
+[direction] block: time -278 us, level 76 dB (room 57), top end at 351, level of the axis 1.00
+[compass] system 356, motion 356, field 78 uT, accuracy of the system compass 30 degrees
+[direction] block: time -278 us, level 81 dB (room 57), top end at 2, level of the axis 1.00
+[direction] block: time -280 us, level 72 dB (room 57), top end at 13, level of the axis 1.00
+[direction] block: time -276 us, level 73 dB (room 57), top end at 17, level of the axis 1.00
+[direction] block: time -249 us, level 71 dB (room 57), top end at 24, level of the axis 0.99
+[direction] sound: time -276 us (7 blocks, range 30 us), 161 degrees from the top end, bearing 185 or 223, 10 us of error is 6.1 degrees
+[direction] block: time +625 us, level 68 dB (room 57), top end at 28, level of the axis 0.99
+[pair] tracker: the watch moved for 4.8 s without a rest
+[direction] block: time -107 us, level 72 dB (room 57), top end at 69, level of the axis 1.00
+[direction] block: time -295 us, level 71 dB (room 57), top end at 99, level of the axis 0.99
+[direction] block: time -120 us, level 77 dB (room 57), top end at 86, level of the axis 1.00
+[direction] block: time -120 us, level 75 dB (room 57), top end at 85, level of the axis 1.00
+[direction] block: time +339 us, level 73 dB (room 57), top end at 83, level of the axis 1.00
+[pair] tracker: the watch moved for 0.8 s without a rest
+[pair] tracker: the iPhone moved 0.07 m toward 69, up +0.07 m, in 2.65 s, started 2.8 s ago
+[direction] block: time +333 us, level 75 dB (room 57), top end at 82, level of the axis 1.00
+[direction] block: time -112 us, level 79 dB (room 57), top end at 82, level of the axis 1.00
+[compass] system 83, motion 82, field 98 uT, accuracy of the system compass 11 degrees
+[direction] block: time -118 us, level 78 dB (room 57), top end at 82, level of the axis 1.00
+[direction] block: time +332 us, level 69 dB (room 57), top end at 81, level of the axis 1.00
+[direction] block: time +319 us, level 71 dB (room 57), top end at 82, level of the axis 1.00
+[direction] sound: time +332 us (2 blocks, range 12 us), 0 degrees from the top end, bearing 82 or 82, 10 us of error is 44.0 degrees
+[direction] block: time +337 us, level 69 dB (room 57), top end at 83, level of the axis 1.00
+[pair] tracker: the watch moved 0.25 m toward 50 in its own frame, compass not trusted, tracker has no north yet, up -0.10 m, in 1.51 s, started 2.0 s ago
+[direction] block: time +346 us, level 68 dB (room 57), top end at 84, level of the axis 1.00
+[compass] system 84, motion 84, field 95 uT, accuracy of the system compass 18 degrees
+[direction] block: time +351 us, level 69 dB (room 57), top end at 85, level of the axis 1.00
+[direction] sound: time +337 us (5 blocks, range 31 us), 0 degrees from the top end, bearing 85 or 85, 10 us of error is 44.0 degrees
+[direction] block: time +347 us, level 69 dB (room 57), top end at 85, level of the axis 1.00
+[direction] block: time +345 us, level 68 dB (room 57), top end at 85, level of the axis 1.00
+[direction] sound: time +345 us (7 blocks, range 31 us), 0 degrees from the top end, bearing 85 or 85, 10 us of error is 44.0 degrees
+[direction] block: time +347 us, level 68 dB (room 57), top end at 85, level of the axis 1.00
+[direction] block: time +346 us, level 67 dB (room 57), top end at 85, level of the axis 1.00
+[direction] sound: time +347 us (5 blocks, range 5 us), 0 degrees from the top end, bearing 85 or 85, 10 us of error is 44.0 degrees
+[direction] block: time +346 us, level 71 dB (room 57), top end at 85, level of the axis 1.00
+[direction] sound: time +346 us (2 blocks, range 0 us), 0 degrees from the top end, bearing 85 or 85, 10 us of error is 44.0 degrees
+[compass] system 84, motion 85, field 94 uT, accuracy of the system compass 18 degrees
+[direction] block: time +47 us, level 70 dB (room 57), top end at 85, level of the axis 1.00
+[direction] block: time +44 us, level 73 dB (room 57), top end at 85, level of the axis 1.00
+[direction] block: time +351 us, level 73 dB (room 57), top end at 85, level of the axis 1.00
+[direction] block: time +351 us, level 74 dB (room 57), top end at 85, level of the axis 1.00
+[direction] block: time +351 us, level 74 dB (room 57), top end at 85, level of the axis 1.00
+[direction] block: time +343 us, level 74 dB (room 57), top end at 85, level of the axis 1.00
+[direction] block: time +343 us, level 75 dB (room 57), top end at 85, level of the axis 1.00
+[direction] block: time +358 us, level 74 dB (room 57), top end at 85, level of the axis 1.00
+[direction] block: time +359 us, level 74 dB (room 57), top end at 84, level of the axis 1.00
+[direction] sound: time +351 us (6 blocks, range 16 us), 0 degrees from the top end, bearing 84 or 84, 10 us of error is 44.0 degrees
+[direction] block: time -249 us, level 72 dB (room 57), top end at 78, level of the axis 1.00
+[compass] system 73, motion 74, field 57 uT, accuracy of the system compass 15 degrees
+[pair] tracker: the watch moved 0.32 m toward 330 in its own frame, compass not trusted, tracker has no north yet, up -0.26 m, in 4.21 s, started 4.7 s ago
+[compass] system 72, motion 72, field 55 uT, accuracy of the system compass 13 degrees
+[pair] tracker: the iPhone moved 0.17 m toward 40, up +0.01 m, in 3.65 s, started 3.8 s ago
+[compass] system 76, motion 76, field 48 uT, accuracy of the system compass 13 degrees
+[pair] tracker: the watch moved 0.06 m toward 137 in its own frame, compass not trusted, tracker has no north yet, up +0.07 m, in 1.16 s, started 1.7 s ago
+[pair] tracker: the iPhone moved 0.31 m toward 236, up +0.07 m, in 2.15 s, started 2.3 s ago
+[compass] system 98, motion 211, field 273 uT, accuracy of the system compass 22 degrees
+[compass] system 238, motion 236, field 61 uT, accuracy of the system compass 23 degrees
+[direction] block: time +323 us, level 66 dB (room 54), top end at 126, level of the axis 0.73
+[compass] system 154, motion 154, field 79 uT, accuracy of the system compass 12 degrees
+[pair] tracker: the iPhone moved 0.54 m toward 50, up -0.35 m, in 3.63 s, started 3.8 s ago
+[pair] tracker: the watch moved 0.14 m toward 142 in its own frame, compass not trusted, tracker has no north yet, up +0.01 m, in 1.99 s, started 2.5 s ago
+[compass] system 245, motion 245, field 56 uT, accuracy of the system compass 10 degrees
+[compass] system 262, motion 261, field 56 uT, accuracy of the system compass 15 degrees
+[direction] block: time +329 us, level 74 dB (room 50), top end at 260, level of the axis 1.00
+[direction] block: time +328 us, level 82 dB (room 50), top end at 260, level of the axis 1.00
+[direction] sound: time +329 us (2 blocks, range 1 us), 0 degrees from the top end, bearing 260 or 260, 10 us of error is 44.0 degrees
+[direction] block: time +321 us, level 71 dB (room 50), top end at 260, level of the axis 1.00
+[direction] block: time +325 us, level 80 dB (room 50), top end at 260, level of the axis 1.00
+[direction] block: time +326 us, level 73 dB (room 50), top end at 260, level of the axis 1.00
+[direction] sound: time +326 us (5 blocks, range 8 us), 0 degrees from the top end, bearing 260 or 260, 10 us of error is 44.0 degrees
+[direction] block: time +326 us, level 78 dB (room 50), top end at 260, level of the axis 1.00
+[direction] block: time +324 us, level 74 dB (room 50), top end at 260, level of the axis 1.00
+[direction] sound: time +326 us (6 blocks, range 6 us), 0 degrees from the top end, bearing 260 or 260, 10 us of error is 44.0 degrees
+[direction] block: time +327 us, level 80 dB (room 50), top end at 259, level of the axis 1.00
+[compass] system 260, motion 259, field 55 uT, accuracy of the system compass 15 degrees
+[direction] block: time +326 us, level 75 dB (room 50), top end at 259, level of the axis 1.00
+[direction] sound: time +326 us (4 blocks, range 3 us), 0 degrees from the top end, bearing 259 or 259, 10 us of error is 44.0 degrees
+[direction] block: time -272 us, level 62 dB (room 50), top end at 259, level of the axis 1.00
+[direction] block: time +323 us, level 74 dB (room 50), top end at 259, level of the axis 1.00
+[direction] block: time +323 us, level 75 dB (room 50), top end at 259, level of the axis 1.00
+[direction] block: time +325 us, level 73 dB (room 50), top end at 259, level of the axis 1.00
+[direction] block: time +320 us, level 79 dB (room 50), top end at 259, level of the axis 1.00
+[direction] block: time +324 us, level 72 dB (room 50), top end at 259, level of the axis 1.00
+[direction] sound: time +323 us (5 blocks, range 5 us), 0 degrees from the top end, bearing 259 or 259, 10 us of error is 44.0 degrees
+[direction] block: time +325 us, level 77 dB (room 50), top end at 259, level of the axis 1.00
+[direction] block: time +327 us, level 70 dB (room 50), top end at 259, level of the axis 1.00
+[direction] block: time +323 us, level 75 dB (room 50), top end at 259, level of the axis 1.00
+[direction] sound: time +324 us (7 blocks, range 7 us), 0 degrees from the top end, bearing 259 or 259, 10 us of error is 44.0 degrees
+[compass] system 260, motion 259, field 55 uT, accuracy of the system compass 15 degrees
+[direction] block: time +325 us, level 71 dB (room 50), top end at 259, level of the axis 1.00
+[direction] block: time +326 us, level 77 dB (room 50), top end at 259, level of the axis 1.00
+[direction] sound: time +325 us (6 blocks, range 4 us), 0 degrees from the top end, bearing 259 or 259, 10 us of error is 44.0 degrees
+[direction] block: time -514 us, level 60 dB (room 50), top end at 185, level of the axis 0.96
+[direction] block: time -254 us, level 64 dB (room 50), top end at 169, level of the axis 0.93
+[compass] system 177, motion 177, field 56 uT, accuracy of the system compass 10 degrees
+[pair] tracker: the iPhone moved 0.15 m toward 235, up +0.06 m, in 3.07 s, started 3.2 s ago
+[direction] block: time +39 us, level 71 dB (room 50), top end at 173, level of the axis 1.00
+[direction] block: time +46 us, level 82 dB (room 50), top end at 172, level of the axis 0.99
+[direction] sound: time +46 us (2 blocks, range 7 us), 81 degrees from the top end, bearing 253 or 91, 10 us of error is 2.0 degrees
+[direction] block: time +55 us, level 72 dB (room 50), top end at 172, level of the axis 0.99
+[direction] block: time +56 us, level 73 dB (room 50), top end at 172, level of the axis 0.99
+[direction] sound: time +55 us (4 blocks, range 17 us), 79 degrees from the top end, bearing 251 or 93, 10 us of error is 2.0 degrees
+[compass] system 172, motion 172, field 55 uT, accuracy of the system compass 10 degrees
+[direction] block: time +47 us, level 74 dB (room 50), top end at 172, level of the axis 0.99
+[direction] block: time +45 us, level 75 dB (room 50), top end at 172, level of the axis 0.99
+[direction] sound: time +47 us (6 blocks, range 17 us), 81 degrees from the top end, bearing 253 or 91, 10 us of error is 2.0 degrees
+[direction] block: time +52 us, level 66 dB (room 50), top end at 172, level of the axis 0.99
+[direction] block: time +49 us, level 71 dB (room 50), top end at 172, level of the axis 0.99
+[direction] block: time +51 us, level 71 dB (room 50), top end at 172, level of the axis 0.99
+[direction] sound: time +51 us (7 blocks, range 11 us), 80 degrees from the top end, bearing 252 or 92, 10 us of error is 2.0 degrees
+[direction] block: time +50 us, level 69 dB (room 50), top end at 172, level of the axis 0.99
+[direction] block: time +48 us, level 73 dB (room 50), top end at 172, level of the axis 0.99
+[direction] sound: time +49 us (7 blocks, range 7 us), 80 degrees from the top end, bearing 252 or 92, 10 us of error is 2.0 degrees
+[direction] block: time +49 us, level 73 dB (room 50), top end at 172, level of the axis 0.99
+[direction] block: time +42 us, level 72 dB (room 50), top end at 172, level of the axis 0.99
+[direction] sound: time +49 us (7 blocks, range 10 us), 80 degrees from the top end, bearing 252 or 92, 10 us of error is 2.0 degrees
+[direction] block: time +45 us, level 70 dB (room 50), top end at 172, level of the axis 0.99
+[direction] block: time +43 us, level 71 dB (room 50), top end at 172, level of the axis 0.99
+[compass] system 172, motion 171, field 55 uT, accuracy of the system compass 10 degrees
+[direction] block: time -260 us, level 71 dB (room 50), top end at 95, level of the axis 1.00
+[direction] block: time -253 us, level 81 dB (room 50), top end at 95, level of the axis 1.00
+[direction] sound: time -253 us (2 blocks, range 7 us), 150 degrees from the top end, bearing 245 or 305, 10 us of error is 3.9 degrees
+[pair] tracker: the iPhone moved 0.08 m toward 268, up -0.03 m, in 1.63 s, started 1.8 s ago
+[direction] block: time -250 us, level 79 dB (room 50), top end at 95, level of the axis 1.00
+[direction] block: time -254 us, level 77 dB (room 50), top end at 95, level of the axis 1.00
+[direction] sound: time -253 us (4 blocks, range 11 us), 150 degrees from the top end, bearing 245 or 305, 10 us of error is 3.9 degrees
+[direction] block: time -253 us, level 77 dB (room 50), top end at 95, level of the axis 1.00
+[compass] system 95, motion 95, field 65 uT, accuracy of the system compass 10 degrees
+[direction] block: time -254 us, level 71 dB (room 50), top end at 95, level of the axis 1.00
+[direction] sound: time -253 us (6 blocks, range 11 us), 150 degrees from the top end, bearing 245 or 304, 10 us of error is 4.0 degrees
+[direction] block: time -254 us, level 74 dB (room 50), top end at 95, level of the axis 1.00
+[direction] block: time -254 us, level 73 dB (room 50), top end at 94, level of the axis 1.00
+[direction] block: time -259 us, level 74 dB (room 50), top end at 94, level of the axis 1.00
+[direction] sound: time -254 us (7 blocks, range 10 us), 150 degrees from the top end, bearing 245 or 304, 10 us of error is 4.0 degrees
+[direction] block: time -261 us, level 74 dB (room 50), top end at 93, level of the axis 1.00
+[direction] block: time -263 us, level 75 dB (room 50), top end at 93, level of the axis 1.00
+[direction] sound: time -254 us (7 blocks, range 9 us), 151 degrees from the top end, bearing 244 or 303, 10 us of error is 4.0 degrees
+[direction] block: time -264 us, level 71 dB (room 50), top end at 93, level of the axis 1.00
+[direction] block: time -268 us, level 70 dB (room 50), top end at 93, level of the axis 1.00
+[direction] sound: time -261 us (6 blocks, range 14 us), 153 degrees from the top end, bearing 247 or 300, 10 us of error is 4.4 degrees
+[direction] block: time -263 us, level 73 dB (room 50), top end at 93, level of the axis 1.00
+[direction] block: time -262 us, level 64 dB (room 50), top end at 93, level of the axis 1.00
+[compass] system 67, motion 66, field 74 uT, accuracy of the system compass 10 degrees
+[direction] block: time +327 us, level 69 dB (room 50), top end at 47, level of the axis 1.00
+[direction] block: time -277 us, level 66 dB (room 50), top end at 46, level of the axis 1.00
+[direction] block: time +101 us, level 66 dB (room 50), top end at 355, level of the axis 0.97
+[direction] block: time +94 us, level 80 dB (room 50), top end at 355, level of the axis 0.97
+[pair] tracker: the iPhone moved 0.15 m toward 323, up +0.06 m, in 2.03 s, started 2.2 s ago
+[direction] block: time +102 us, level 76 dB (room 50), top end at 355, level of the axis 0.97
+[direction] block: time +95 us, level 73 dB (room 50), top end at 356, level of the axis 0.98
+[direction] sound: time +101 us (4 blocks, range 8 us), 70 degrees from the top end, bearing 65 or 286, 10 us of error is 2.1 degrees
+[direction] block: time +91 us, level 73 dB (room 50), top end at 356, level of the axis 0.98
+[compass] system 355, motion 356, field 62 uT, accuracy of the system compass 10 degrees
+[direction] block: time +76 us, level 69 dB (room 50), top end at 356, level of the axis 0.98
+[direction] sound: time +95 us (4 blocks, range 27 us), 71 degrees from the top end, bearing 67 or 285, 10 us of error is 2.1 degrees
+[direction] block: time +73 us, level 71 dB (room 49), top end at 357, level of the axis 0.98
+[compass] system 356, motion 357, field 62 uT, accuracy of the system compass 10 degrees
+[direction] block: time +65 us, level 74 dB (room 49), top end at 357, level of the axis 0.98
+[direction] sound: time +73 us (2 blocks, range 8 us), 75 degrees from the top end, bearing 73 or 282, 10 us of error is 2.0 degrees
+[direction] block: time +62 us, level 63 dB (room 49), top end at 357, level of the axis 0.98
+[direction] block: time +68 us, level 78 dB (room 49), top end at 357, level of the axis 0.98
+[direction] sound: time +68 us (4 blocks, range 11 us), 76 degrees from the top end, bearing 74 or 281, 10 us of error is 2.0 degrees
+[direction] block: time -106 us, level 64 dB (room 49), top end at 357, level of the axis 0.98
+[direction] block: time +52 us, level 74 dB (room 49), top end at 357, level of the axis 0.98
+[direction] block: time +68 us, level 73 dB (room 49), top end at 357, level of the axis 0.98
+[direction] block: time +56 us, level 69 dB (room 49), top end at 357, level of the axis 0.98
+[direction] block: time +64 us, level 73 dB (room 49), top end at 357, level of the axis 0.98
+[direction] block: time +68 us, level 70 dB (room 49), top end at 357, level of the axis 0.98
+[direction] block: time +59 us, level 74 dB (room 49), top end at 359, level of the axis 0.98
+[direction] sound: time +64 us (6 blocks, range 16 us), 77 degrees from the top end, bearing 76 or 282, 10 us of error is 2.0 degrees
+[direction] block: time -249 us, level 62 dB (room 49), top end at 354, level of the axis 1.00
+[compass] system 338, motion 339, field 60 uT, accuracy of the system compass 10 degrees
+[pair] tracker: the iPhone moved 0.08 m toward 220, up +0.11 m, in 2.03 s, started 2.2 s ago
+[direction] block: time +364 us, level 84 dB (room 49), top end at 264, level of the axis 0.99
+[direction] block: time +362 us, level 82 dB (room 49), top end at 257, level of the axis 0.99
+[direction] sound: time +364 us (2 blocks, range 2 us), 0 degrees from the top end, bearing 257 or 257, 10 us of error is 44.0 degrees
+[direction] block: time +359 us, level 77 dB (room 49), top end at 254, level of the axis 1.00
+[direction] block: time +361 us, level 80 dB (room 49), top end at 250, level of the axis 0.99
+[direction] sound: time +362 us (4 blocks, range 4 us), 0 degrees from the top end, bearing 250 or 250, 10 us of error is 44.0 degrees
+[direction] block: time +361 us, level 79 dB (room 49), top end at 247, level of the axis 1.00
+[compass] system 243, motion 243, field 55 uT, accuracy of the system compass 10 degrees
+[compass] system 181, motion 180, field 55 uT, accuracy of the system compass 10 degrees
+[direction] block: time +353 us, level 77 dB (room 49), top end at 180, level of the axis 1.00
+[direction] block: time +350 us, level 77 dB (room 49), top end at 179, level of the axis 1.00
+[direction] sound: time +353 us (2 blocks, range 3 us), 0 degrees from the top end, bearing 179 or 179, 10 us of error is 44.0 degrees
+[direction] block: time +350 us, level 76 dB (room 49), top end at 179, level of the axis 1.00
+[direction] block: time +349 us, level 76 dB (room 49), top end at 179, level of the axis 1.00
+[direction] sound: time +350 us (4 blocks, range 4 us), 0 degrees from the top end, bearing 179 or 179, 10 us of error is 44.0 degrees
+[direction] block: time +349 us, level 77 dB (room 49), top end at 179, level of the axis 1.00
+[direction] block: time +350 us, level 78 dB (room 49), top end at 179, level of the axis 1.00
+[direction] sound: time +350 us (6 blocks, range 4 us), 0 degrees from the top end, bearing 179 or 179, 10 us of error is 44.0 degrees
+[direction] block: time +351 us, level 75 dB (room 49), top end at 179, level of the axis 1.00
+[direction] block: time +341 us, level 73 dB (room 49), top end at 179, level of the axis 1.00
+[direction] block: time +353 us, level 75 dB (room 49), top end at 180, level of the axis 1.00
+[direction] sound: time +350 us (7 blocks, range 12 us), 0 degrees from the top end, bearing 180 or 180, 10 us of error is 44.0 degrees
+[compass] system 218, motion 219, field 56 uT, accuracy of the system compass 10 degrees
+[compass] system 312, motion 310, field 40 uT, accuracy of the system compass 19 degrees
+[pair] tracker: the iPhone moved 0.07 m toward 314, up -0.58 m, in 3.82 s, started 4.0 s ago
+[pair] tracker: the watch moved for 4.8 s without a rest
+[pair] tracker: the watch moved for 0.0 s without a rest
+[compass] system 311, motion 309, field 111 uT, accuracy of the system compass 30 degrees
+[compass] system 311, motion 309, field 111 uT, accuracy of the system compass 30 degrees
+[direction] block: time -291 us, level 62 dB (room 50), top end at 309, level of the axis 0.99
+[direction] block: time -295 us, level 63 dB (room 50), top end at 309, level of the axis 0.99
+[direction] sound: time -291 us (2 blocks, range 4 us), 177 degrees from the top end, bearing 126 or 132, 10 us of error is 39.8 degrees
+[direction] block: time -298 us, level 63 dB (room 50), top end at 309, level of the axis 0.99
+[compass] system 311, motion 309, field 106 uT, accuracy of the system compass 30 degrees
+[direction] block: time -299 us, level 62 dB (room 50), top end at 309, level of the axis 0.99
+[direction] sound: time -295 us (4 blocks, range 8 us), 180 degrees from the top end, bearing 129 or 129, 10 us of error is 44.0 degrees
+[direction] block: time -300 us, level 61 dB (room 50), top end at 309, level of the axis 0.99
+[direction] block: time -303 us, level 62 dB (room 50), top end at 309, level of the axis 0.99
+[direction] sound: time -299 us (5 blocks, range 8 us), 180 degrees from the top end, bearing 129 or 129, 10 us of error is 44.0 degrees
+[pair] tracker: the watch moved 0.06 m toward 157 in its own frame, compass not trusted, tracker has no north yet, up -0.10 m, in 1.99 s, started 2.5 s ago
+[direction] block: time -296 us, level 60 dB (room 50), top end at 309, level of the axis 0.99
+[direction] block: time -298 us, level 62 dB (room 50), top end at 309, level of the axis 0.99
+[direction] sound: time -299 us (5 blocks, range 6 us), 180 degrees from the top end, bearing 129 or 129, 10 us of error is 44.0 degrees
+[direction] block: time -300 us, level 62 dB (room 50), top end at 309, level of the axis 0.99
+[direction] block: time -299 us, level 61 dB (room 50), top end at 309, level of the axis 0.99
+[direction] block: time -298 us, level 60 dB (room 50), top end at 309, level of the axis 0.99
+[direction] sound: time -299 us (7 blocks, range 6 us), 180 degrees from the top end, bearing 129 or 129, 10 us of error is 44.0 degrees
+[direction] block: time -296 us, level 60 dB (room 50), top end at 309, level of the axis 0.99
+[direction] block: time -293 us, level 62 dB (room 50), top end at 309, level of the axis 0.99
+[direction] sound: time -298 us (7 blocks, range 6 us), 180 degrees from the top end, bearing 129 or 129, 10 us of error is 44.0 degrees
+[direction] block: time -293 us, level 60 dB (room 50), top end at 309, level of the axis 0.99
+[direction] block: time -295 us, level 60 dB (room 50), top end at 309, level of the axis 0.99
+[direction] sound: time -296 us (7 blocks, range 6 us), 180 degrees from the top end, bearing 129 or 129, 10 us of error is 44.0 degrees
+[compass] system 311, motion 309, field 101 uT, accuracy of the system compass 30 degrees
+[direction] block: time -294 us, level 60 dB (room 50), top end at 309, level of the axis 0.99
+[direction] block: time -297 us, level 65 dB (room 50), top end at 309, level of the axis 0.99
+[direction] sound: time -294 us (6 blocks, range 3 us), 180 degrees from the top end, bearing 129 or 129, 10 us of error is 44.0 degrees
+[direction] block: time -292 us, level 62 dB (room 50), top end at 309, level of the axis 0.99
+[direction] block: time -296 us, level 60 dB (room 50), top end at 309, level of the axis 0.99
+[direction] sound: time -294 us (6 blocks, range 5 us), 180 degrees from the top end, bearing 129 or 129, 10 us of error is 44.0 degrees
+[direction] block: time -295 us, level 61 dB (room 50), top end at 309, level of the axis 0.99
+[direction] sound: time -295 us (5 blocks, range 5 us), 180 degrees from the top end, bearing 129 or 129, 10 us of error is 44.0 degrees
+[direction] block: time -292 us, level 61 dB (room 50), top end at 309, level of the axis 0.99
+[direction] block: time -308 us, level 61 dB (room 50), top end at 309, level of the axis 0.99
+[direction] sound: time -295 us (4 blocks, range 16 us), 180 degrees from the top end, bearing 129 or 129, 10 us of error is 44.0 degrees
+[compass] system 311, motion 309, field 100 uT, accuracy of the system compass 30 degrees
+[direction] block: time -299 us, level 61 dB (room 50), top end at 309, level of the axis 0.99
+[direction] sound: time -299 us (2 blocks, range 10 us), 180 degrees from the top end, bearing 129 or 129, 10 us of error is 44.0 degrees
+[direction] block: time -312 us, level 61 dB (room 50), top end at 309, level of the axis 1.00
+[direction] sound: time -299 us (2 blocks, range 13 us), 180 degrees from the top end, bearing 129 or 129, 10 us of error is 44.0 degrees
+[compass] system 307, motion 307, field 30 uT, accuracy of the system compass 30 degrees
+[pair] tracker: the watch moved 0.21 m toward 151 in its own frame, compass not trusted, tracker has no north yet, up +0.10 m, in 2.99 s, started 3.5 s ago

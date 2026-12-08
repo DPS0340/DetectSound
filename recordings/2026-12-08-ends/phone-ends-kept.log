@@ -1,0 +1,353 @@
+Launched application with com.StudiedPeople.DetectSound bundle identifier.
+Waiting for the application to terminate…
+[compass] correction 0 degrees
+[dump] test on: the sound of each paired sound goes to ambient.bin, open
+[pair] activation 2 : reachable=true paired=true watchAppInstalled=true
+[compass] correction 0 degrees
+[stereo] microphone Bottom: patterns ["Omnidirectional"]
+[stereo] microphone Front: patterns ["Omnidirectional", "Cardioid", "Cardioid", "Stereo"]
+[stereo] microphone Back: patterns ["Omnidirectional", "Subcardioid", "Stereo"]
+[stereo] asked for stereo from Front, input channels now 2
+[direction] without beacons: input 2 channels, 48000 Hz, mode AVAudioSessionModeDefault
+[pair] ambient: no clear place for the sound of the watch (search, level 24 dB)
+[pair] clock: drift from the last run 13.4 ppm
+[pair] uwb: this device can measure distance=true direction=false camera assistance=true
+[pair] ambient: no clear place for the sound of the watch (search, level 27 dB)
+[compass] system 318, motion 328, field 51 uT, accuracy of the system compass 30 degrees
+[pair] uwb: measurement started
+[direction] block: time -132 us, level 51 dB (room 0), top end at 328, level of the axis 0.81
+[direction] block: time -134 us, level 53 dB (room 0), top end at 328, level of the axis 0.81
+[direction] sound: time -132 us (2 blocks, range 3 us), 128 degrees from the top end, bearing 97 or 200, 10 us of error is 2.4 degrees
+[direction] block: time -119 us, level 57 dB (room 0), top end at 329, level of the axis 0.81
+[pair] ambient: no clear place for the sound of the watch (search, level 24 dB)
+[pair] uwb: distance 0.49 m, direction none
+[direction] block: time -87 us, level 59 dB (room 0), top end at 330, level of the axis 0.82
+[direction] sound: time -119 us (4 blocks, range 47 us), 125 degrees from the top end, bearing 95 or 205, 10 us of error is 2.3 degrees
+[pair] ambient: no clear place for the sound of the watch (search, level 24 dB)
+[direction] block: time -90 us, level 57 dB (room 0), top end at 330, level of the axis 0.99
+[direction] sound: time -119 us (5 blocks, range 47 us), 125 degrees from the top end, bearing 95 or 205, 10 us of error is 2.3 degrees
+[direction] block: time +499 us, level 48 dB (room 0), top end at 334, level of the axis 0.94
+[pair] ambient: no clear place for the sound of the watch (search, level 25 dB)
+[direction] block: time -95 us, level 51 dB (room 0), top end at 336, level of the axis 0.89
+[pair] ambient: no clear place for the sound of the watch (search, level 24 dB)
+[direction] block: time -83 us, level 53 dB (room 0), top end at 335, level of the axis 0.86
+[direction] block: time +229 us, level 54 dB (room 0), top end at 337, level of the axis 0.87
+[direction] block: time -126 us, level 52 dB (room 0), top end at 338, level of the axis 0.90
+[pair] ambient: no clear place for the sound of the watch (search, level 25 dB)
+[compass] system 338, motion 339, field 55 uT, accuracy of the system compass 15 degrees
+[direction] block: time +308 us, level 53 dB (room 0), top end at 340, level of the axis 0.92
+[pair] ambient: no clear place for the sound of the watch (search, level 24 dB)
+[direction] block: time -139 us, level 54 dB (room 0), top end at 338, level of the axis 0.93
+[direction] block: time -142 us, level 53 dB (room 0), top end at 337, level of the axis 0.94
+[pair] ambient: no clear place for the sound of the watch (search, level 25 dB)
+[direction] block: time -128 us, level 51 dB (room 0), top end at 337, level of the axis 0.93
+[pair] tracker: the iPhone moved 0.11 m toward 312, up +0.32 m, in 3.49 s, started 3.6 s ago
+[direction] block: time -114 us, level 51 dB (room 0), top end at 337, level of the axis 0.93
+[pair] ambient: no clear place for the sound of the watch (search, level 25 dB)
+[direction] block: time -111 us, level 52 dB (room 0), top end at 336, level of the axis 0.93
+[direction] block: time -122 us, level 75 dB (room 52), top end at 337, level of the axis 0.93
+[direction] sound: time -122 us (6 blocks, range 31 us), 126 degrees from the top end, bearing 102 or 211, 10 us of error is 2.4 degrees
+[pair] ambient: no clear place for the sound of the watch (search, level 43 dB)
+[direction] block: time -123 us, level 79 dB (room 52), top end at 337, level of the axis 0.93
+[direction] block: time -120 us, level 70 dB (room 52), top end at 337, level of the axis 0.93
+[pair] ambient: watch=6053.670754 tau=-31863.982204 stereo=-122.7 top=336.7 flat=0.93 score=0.34 contrast=1.00 level=25 clock=search uwb=0.543 phoneMoves=1 phoneMoving=0 watchMoves=7 watchMoving=0
+[pair] uwb: distance 0.55 m, direction none
+[compass] system 337, motion 337, field 67 uT, accuracy of the system compass 16 degrees
+[pair] ambient: no clear place for the sound of the watch (search, level 26 dB)
+[pair] ambient: no clear place for the sound of the watch (search, level 26 dB)
+[pair] ambient: no clear place for the sound of the watch (search, level 25 dB)
+[pair] ambient: no clear place for the sound of the watch (search, level 24 dB)
+[pair] ambient: no clear place for the sound of the watch (search, level 26 dB)
+[pair] ambient: no clear place for the sound of the watch (search, level 24 dB)
+[compass] system 327, motion 329, field 77 uT, accuracy of the system compass 24 degrees
+[pair] ambient: no clear place for the sound of the watch (search, level 25 dB)
+[direction] block: time -102 us, level 80 dB (room 52), top end at 324, level of the axis 1.00
+[pair] ambient: watch=6058.179219 tau=-31863.982000 stereo=-98.7 top=321.2 flat=0.99 score=0.16 contrast=1.00 level=27 clock=search uwb=none phoneMoves=1 phoneMoving=1 watchMoves=7 watchMoving=0
+[direction] block: time -90 us, level 82 dB (room 52), top end at 318, level of the axis 1.00
+[direction] sound: time -90 us (2 blocks, range 13 us), 119 degrees from the top end, bearing 76 or 199, 10 us of error is 2.2 degrees
+[pair] ambient: no clear place for the sound of the watch (search, level 24 dB)
+[direction] block: time -258 us, level 72 dB (room 52), top end at 317, level of the axis 1.00
+[pair] ambient: no clear place for the sound of the watch (search, level 42 dB)
+[pair] ambient: no clear place for the sound of the watch (search, level 28 dB)
+[compass] system 318, motion 317, field 125 uT, accuracy of the system compass 21 degrees
+[pair] ambient: watch=6060.393296 tau=-31863.984240 stereo=-257.7 top=317.2 flat=1.00 score=0.23 contrast=3.83 level=30 clock=search uwb=none phoneMoves=1 phoneMoving=0 watchMoves=7 watchMoving=1
+[direction] block: time -259 us, level 62 dB (room 48), top end at 317, level of the axis 1.00
+[direction] block: time -88 us, level 61 dB (room 48), top end at 317, level of the axis 1.00
+[pair] ambient: no clear place for the sound of the watch (search, level 23 dB)
+[pair] ambient: watch=6061.487835 tau=-31863.982796 stereo=-87.2 top=317.1 flat=1.00 score=0.15 contrast=1.91 level=37 clock=search uwb=none phoneMoves=1 phoneMoving=0 watchMoves=7 watchMoving=1
+[pair] ambient: no clear place for the sound of the watch (known, level 77 dB)
+[pair] ambient: no clear place for the sound of the watch (known, level 79 dB)
+[pair] tracker: the watch moved 0.49 m toward 89 in its own frame, compass not trusted, tracker has no north yet, up +0.19 m, in 3.87 s, started 4.4 s ago
+[compass] system 318, motion 317, field 123 uT, accuracy of the system compass 21 degrees
+[pair] ambient: no clear place for the sound of the watch (known, level 71 dB)
+[pair] ambient: watch=6063.776472 tau=-31863.983984 stereo=+7.9 top=317.1 flat=1.00 score=0.27 contrast=5.01 level=59 clock=known uwb=none phoneMoves=1 phoneMoving=0 watchMoves=8 watchMoving=1
+[pair] ambient: watch=6064.293148 tau=-31863.985521 stereo=+42.7 top=317.1 flat=1.00 score=0.09 contrast=2.14 level=50 clock=known uwb=none phoneMoves=1 phoneMoving=0 watchMoves=8 watchMoving=0
+[pair] ambient: watch=6064.871198 tau=-31863.983215 stereo=-261.1 top=317.1 flat=1.00 score=0.07 contrast=1.94 level=37 clock=known uwb=none phoneMoves=1 phoneMoving=0 watchMoves=8 watchMoving=0
+[pair] ambient: watch=6065.389375 tau=-31863.984353 stereo=-255.8 top=317.1 flat=1.00 score=0.13 contrast=3.32 level=32 clock=known uwb=none phoneMoves=1 phoneMoving=0 watchMoves=8 watchMoving=0
+[pair] ambient: watch=6065.999736 tau=-31863.983274 stereo=-107.2 top=317.1 flat=1.00 score=0.11 contrast=2.22 level=23 clock=known uwb=none phoneMoves=1 phoneMoving=0 watchMoves=8 watchMoving=1
+[compass] system 318, motion 317, field 123 uT, accuracy of the system compass 21 degrees
+[pair] ambient: watch=6066.574349 tau=-31863.983327 stereo=-271.6 top=317.1 flat=1.00 score=0.11 contrast=2.87 level=26 clock=known uwb=none phoneMoves=1 phoneMoving=0 watchMoves=8 watchMoving=0
+[pair] ambient: no clear place for the sound of the watch (known, level 25 dB)
+[pair] ambient: watch=6067.666700 tau=-31863.981483 stereo=-267.9 top=317.1 flat=1.00 score=0.10 contrast=2.55 level=25 clock=known uwb=none phoneMoves=1 phoneMoving=0 watchMoves=8 watchMoving=0
+[pair] ambient: watch=6068.183002 tau=-31863.983315 stereo=-256.7 top=317.1 flat=1.00 score=0.11 contrast=2.10 level=44 clock=known uwb=none phoneMoves=1 phoneMoving=0 watchMoves=8 watchMoving=0
+[pair] ambient: watch=6068.787239 tau=-31863.983388 stereo=-105.3 top=317.1 flat=1.00 score=0.12 contrast=1.66 level=27 clock=known uwb=none phoneMoves=1 phoneMoving=0 watchMoves=8 watchMoving=0
+[compass] system 318, motion 317, field 124 uT, accuracy of the system compass 21 degrees
+[pair] ambient: watch=6069.376351 tau=-31863.983367 stereo=-103.1 top=317.1 flat=1.00 score=0.14 contrast=2.62 level=25 clock=known uwb=none phoneMoves=1 phoneMoving=0 watchMoves=8 watchMoving=0
+[pair] uwb: distance 0.32 m, direction none
+[pair] ambient: no clear place for the sound of the watch (known, level 25 dB)
+[pair] ambient: watch=6070.474702 tau=-31863.983379 stereo=-267.3 top=317.1 flat=1.00 score=0.12 contrast=2.68 level=28 clock=known uwb=0.344 phoneMoves=1 phoneMoving=0 watchMoves=8 watchMoving=0
+[pair] ambient: watch=6070.988254 tau=-31863.983326 stereo=-107.1 top=317.1 flat=1.00 score=0.11 contrast=2.85 level=22 clock=known uwb=0.353 phoneMoves=1 phoneMoving=0 watchMoves=8 watchMoving=0
+[pair] ambient: watch=6071.596803 tau=-31863.983328 stereo=-109.3 top=317.3 flat=1.00 score=0.20 contrast=4.70 level=26 clock=known uwb=0.261 phoneMoves=1 phoneMoving=0 watchMoves=8 watchMoving=1
+[compass] system 318, motion 317, field 129 uT, accuracy of the system compass 21 degrees
+[pair] ambient: no clear place for the sound of the watch (known, level 23 dB)
+[direction] block: time -230 us, level 63 dB (room 50), top end at 317, level of the axis 1.00
+[pair] ambient: no clear place for the sound of the watch (known, level 37 dB)
+[pair] ambient: no clear place for the sound of the watch (known, level 24 dB)
+[pair] tracker: the watch moved 0.23 m toward 265 in its own frame, compass not trusted, tracker has no north yet, up -0.26 m, in 1.73 s, started 2.2 s ago
+[pair] ambient: no clear place for the sound of the watch (known, level 28 dB)
+[direction] block: time -76 us, level 68 dB (room 50), top end at 317, level of the axis 1.00
+[direction] block: time -246 us, level 78 dB (room 50), top end at 317, level of the axis 1.00
+[pair] ambient: no clear place for the sound of the watch (known, level 28 dB)
+[direction] block: time -251 us, level 78 dB (room 50), top end at 317, level of the axis 1.00
+[pair] uwb: distance 0.44 m, direction none
+[pair] ambient: no clear place for the sound of the watch (known, level 25 dB)
+[compass] system 310, motion 309, field 90 uT, accuracy of the system compass 22 degrees
+[direction] block: time -252 us, level 73 dB (room 50), top end at 309, level of the axis 0.99
+[direction] block: time -554 us, level 71 dB (room 50), top end at 293, level of the axis 0.94
+[pair] ambient: no clear place for the sound of the watch (known, level 26 dB)
+[pair] ambient: no clear place for the sound of the watch (known, level 27 dB)
+[pair] ambient: no clear place for the sound of the watch (known, level 24 dB)
+[pair] ambient: no clear place for the sound of the watch (known, level 26 dB)
+[pair] ambient: no clear place for the sound of the watch (known, level 28 dB)
+[compass] system 335, motion 336, field 364 uT, accuracy of the system compass 22 degrees
+[pair] ambient: no clear place for the sound of the watch (known, level 27 dB)
+[pair] ambient: no clear place for the sound of the watch (known, level 25 dB)
+[pair] ambient: no clear place for the sound of the watch (known, level 23 dB)
+[pair] ambient: no clear place for the sound of the watch (known, level 24 dB)
+[pair] uwb: distance 0.44 m, direction none
+[pair] ambient: no clear place for the sound of the watch (known, level 22 dB)
+[pair] ambient: no clear place for the sound of the watch (known, level 25 dB)
+[compass] system 336, motion 338, field 723 uT, accuracy of the system compass 30 degrees
+[pair] ambient: no clear place for the sound of the watch (known, level 21 dB)
+[pair] ambient: no clear place for the sound of the watch (known, level 22 dB)
+[pair] ambient: watch=6082.790748 tau=-31863.982605 stereo=-91.0 top=338.3 flat=0.93 score=0.16 contrast=2.93 level=25 clock=known uwb=0.443 phoneMoves=1 phoneMoving=0 watchMoves=9 watchMoving=0
+[pair] ambient: no clear place for the sound of the watch (known, level 23 dB)
+[pair] ambient: no clear place for the sound of the watch (known, level 26 dB)
+[compass] system 336, motion 338, field 705 uT, accuracy of the system compass 30 degrees
+[pair] ambient: no clear place for the sound of the watch (known, level 23 dB)
+[pair] ambient: no clear place for the sound of the watch (known, level 24 dB)
+[pair] uwb: distance 0.44 m, direction none
+[pair] ambient: no clear place for the sound of the watch (known, level 26 dB)
+[pair] ambient: no clear place for the sound of the watch (known, level 24 dB)
+[pair] ambient: no clear place for the sound of the watch (known, level 23 dB)
+[compass] system 336, motion 338, field 625 uT, accuracy of the system compass 30 degrees
+[pair] ambient: no clear place for the sound of the watch (known, level 24 dB)
+[pair] ambient: no clear place for the sound of the watch (known, level 25 dB)
+[pair] ambient: no clear place for the sound of the watch (known, level 24 dB)
+[pair] ambient: no clear place for the sound of the watch (known, level 23 dB)
+[pair] ambient: no clear place for the sound of the watch (known, level 25 dB)
+[pair] ambient: no clear place for the sound of the watch (known, level 24 dB)
+[compass] system 336, motion 338, field 618 uT, accuracy of the system compass 30 degrees
+[pair] ambient: no clear place for the sound of the watch (known, level 27 dB)
+[pair] ambient: no clear place for the sound of the watch (known, level 23 dB)
+[pair] ambient: no clear place for the sound of the watch (known, level 24 dB)
+[pair] ambient: no clear place for the sound of the watch (known, level 24 dB)
+[pair] ambient: no clear place for the sound of the watch (known, level 24 dB)
+[compass] system 336, motion 338, field 614 uT, accuracy of the system compass 30 degrees
+[direction] block: time +178 us, level 62 dB (room 51), top end at 338, level of the axis 0.94
+[direction] block: time +177 us, level 65 dB (room 51), top end at 338, level of the axis 0.94
+[direction] sound: time +178 us (2 blocks, range 1 us), 66 degrees from the top end, bearing 44 or 273, 10 us of error is 2.1 degrees
+[pair] ambient: no clear place for the sound of the watch (known, level 28 dB)
+[direction] block: time +177 us, level 65 dB (room 51), top end at 338, level of the axis 0.94
+[direction] block: time +177 us, level 65 dB (room 51), top end at 338, level of the axis 0.94
+[pair] ambient: no clear place for the sound of the watch (known, level 26 dB)
+[direction] block: time +176 us, level 64 dB (room 51), top end at 338, level of the axis 0.94
+[direction] sound: time +177 us (5 blocks, range 2 us), 66 degrees from the top end, bearing 44 or 272, 10 us of error is 2.1 degrees
+[direction] block: time +175 us, level 64 dB (room 51), top end at 338, level of the axis 0.94
+[pair] ambient: no clear place for the sound of the watch (known, level 27 dB)
+[direction] block: time +180 us, level 63 dB (room 51), top end at 338, level of the axis 0.94
+[pair] ambient: no clear place for the sound of the watch (known, level 26 dB)
+[direction] block: time +177 us, level 63 dB (room 51), top end at 338, level of the axis 0.94
+[direction] sound: time +177 us (6 blocks, range 5 us), 66 degrees from the top end, bearing 44 or 272, 10 us of error is 2.1 degrees
+[direction] block: time +177 us, level 63 dB (room 51), top end at 338, level of the axis 0.94
+[direction] block: time +175 us, level 63 dB (room 51), top end at 339, level of the axis 0.93
+[direction] sound: time +177 us (6 blocks, range 5 us), 66 degrees from the top end, bearing 45 or 273, 10 us of error is 2.1 degrees
+[pair] ambient: watch=6095.786404 tau=-31863.982561 stereo=+175.3 top=339.0 flat=0.93 score=0.14 contrast=1.65 level=25 clock=known uwb=none phoneMoves=1 phoneMoving=1 watchMoves=9 watchMoving=0
+[direction] block: time +161 us, level 63 dB (room 51), top end at 343, level of the axis 0.92
+[compass] system 347, motion 348, field 501 uT, accuracy of the system compass 30 degrees
+[direction] block: time +308 us, level 63 dB (room 51), top end at 348, level of the axis 0.90
+[pair] ambient: no clear place for the sound of the watch (known, level 28 dB)
+[pair] ambient: no clear place for the sound of the watch (known, level 29 dB)
+[pair] ambient: no clear place for the sound of the watch (known, level 26 dB)
+[pair] ambient: no clear place for the sound of the watch (known, level 26 dB)
+[direction] block: time +155 us, level 65 dB (room 51), top end at 345, level of the axis 0.92
+[pair] ambient: watch=6098.593531 tau=-31863.984522 stereo=none top=345.1 flat=0.92 score=0.14 contrast=1.83 level=27 clock=known uwb=none phoneMoves=1 phoneMoving=0 watchMoves=9 watchMoving=0
+[direction] block: time -100 us, level 64 dB (room 51), top end at 345, level of the axis 0.92
+[pair] ambient: no clear place for the sound of the watch (known, level 30 dB)
+[compass] system 344, motion 344, field 422 uT, accuracy of the system compass 30 degrees
+[direction] block: time +157 us, level 65 dB (room 51), top end at 344, level of the axis 0.93
+[pair] ambient: no clear place for the sound of the watch (known, level 26 dB)
+[pair] ambient: no clear place for the sound of the watch (known, level 25 dB)
+[pair] ambient: no clear place for the sound of the watch (known, level 24 dB)
+[pair] ambient: no clear place for the sound of the watch (known, level 24 dB)
+[pair] ambient: no clear place for the sound of the watch (known, level 24 dB)
+[compass] system 334, motion 335, field 257 uT, accuracy of the system compass 30 degrees
+[pair] ambient: no clear place for the sound of the watch (known, level 25 dB)
+[pair] ambient: watch=6103.108933 tau=-31863.982185 stereo=-137.6 top=335.6 flat=0.89 score=0.08 contrast=1.86 level=24 clock=known uwb=none phoneMoves=1 phoneMoving=0 watchMoves=9 watchMoving=0
+[pair] ambient: no clear place for the sound of the watch (known, level 25 dB)
+[pair] ambient: no clear place for the sound of the watch (known, level 27 dB)
+[pair] ambient: no clear place for the sound of the watch (known, level 22 dB)
+[compass] system 337, motion 338, field 515 uT, accuracy of the system compass 30 degrees
+[pair] ambient: watch=6105.291572 tau=-31863.982832 stereo=-95.7 top=337.7 flat=0.96 score=0.12 contrast=2.36 level=22 clock=known uwb=none phoneMoves=1 phoneMoving=1 watchMoves=9 watchMoving=0
+[pair] ambient: no clear place for the sound of the watch (known, level 22 dB)
+[pair] ambient: no clear place for the sound of the watch (known, level 25 dB)
+[pair] ambient: no clear place for the sound of the watch (known, level 24 dB)
+[pair] ambient: no clear place for the sound of the watch (known, level 26 dB)
+[pair] ambient: no clear place for the sound of the watch (known, level 26 dB)
+[compass] system 337, motion 338, field 473 uT, accuracy of the system compass 30 degrees
+[pair] ambient: no clear place for the sound of the watch (known, level 23 dB)
+[pair] ambient: no clear place for the sound of the watch (known, level 26 dB)
+[pair] ambient: no clear place for the sound of the watch (known, level 24 dB)
+[pair] ambient: no clear place for the sound of the watch (known, level 25 dB)
+[pair] ambient: no clear place for the sound of the watch (known, level 26 dB)
+[compass] system 65, motion 47, field 81 uT, accuracy of the system compass 10 degrees
+[pair] ambient: no clear place for the sound of the watch (known, level 25 dB)
+[direction] block: time -291 us, level 77 dB (room 51), top end at 92, level of the axis 0.98
+[pair] ambient: no clear place for the sound of the watch (known, level 24 dB)
+[pair] ambient: no clear place for the sound of the watch (known, level 24 dB)
+[pair] tracker: the iPhone moved 0.12 m toward 98, up -0.14 m, in 2.91 s, started 3.1 s ago
+[pair] ambient: no clear place for the sound of the watch (known, level 22 dB)
+[pair] ambient: no clear place for the sound of the watch (known, level 24 dB)
+[compass] system 124, motion 124, field 51 uT, accuracy of the system compass 10 degrees
+[pair] ambient: no clear place for the sound of the watch (known, level 23 dB)
+[pair] ambient: no clear place for the sound of the watch (known, level 25 dB)
+[pair] ambient: watch=6115.392228 tau=-31863.982849 stereo=+259.6 top=128.3 flat=1.00 score=0.29 contrast=4.63 level=23 clock=known uwb=none phoneMoves=2 phoneMoving=0 watchMoves=9 watchMoving=0
+[pair] ambient: no clear place for the sound of the watch (known, level 23 dB)
+[pair] ambient: no clear place for the sound of the watch (known, level 24 dB)
+[pair] ambient: no clear place for the sound of the watch (known, level 25 dB)
+[compass] system 128, motion 128, field 48 uT, accuracy of the system compass 10 degrees
+[pair] ambient: watch=6117.680991 tau=-31863.984660 stereo=-514.0 top=127.9 flat=1.00 score=0.09 contrast=1.84 level=25 clock=known uwb=none phoneMoves=2 phoneMoving=0 watchMoves=9 watchMoving=0
+[pair] ambient: no clear place for the sound of the watch (known, level 26 dB)
+[pair] ambient: no clear place for the sound of the watch (known, level 24 dB)
+[pair] ambient: no clear place for the sound of the watch (known, level 25 dB)
+[pair] ambient: watch=6119.889881 tau=-31863.984757 stereo=-517.2 top=127.9 flat=1.00 score=0.09 contrast=1.86 level=22 clock=known uwb=none phoneMoves=2 phoneMoving=0 watchMoves=9 watchMoving=0
+[compass] system 128, motion 128, field 48 uT, accuracy of the system compass 10 degrees
+[pair] ambient: no clear place for the sound of the watch (known, level 26 dB)
+[pair] ambient: no clear place for the sound of the watch (known, level 24 dB)
+[pair] ambient: no clear place for the sound of the watch (known, level 27 dB)
+[pair] ambient: no clear place for the sound of the watch (known, level 23 dB)
+[direction] block: time +48 us, level 74 dB (room 52), top end at 34, level of the axis 0.99
+[direction] block: time +45 us, level 74 dB (room 52), top end at 348, level of the axis 0.98
+[direction] sound: time +48 us (2 blocks, range 2 us), 91 degrees from the top end, bearing 79 or 257, 10 us of error is 1.9 degrees
+[pair] ambient: no clear place for the sound of the watch (known, level 26 dB)
+[direction] block: time +49 us, level 68 dB (room 52), top end at 321, level of the axis 1.00
+[pair] ambient: no clear place for the sound of the watch (known, level 27 dB)
+[compass] system 336, motion 336, field 60 uT, accuracy of the system compass 10 degrees
+[pair] ambient: no clear place for the sound of the watch (known, level 26 dB)
+[pair] tracker: the iPhone moved 0.10 m toward 321, up +0.03 m, in 2.47 s, started 2.6 s ago
+[pair] ambient: no clear place for the sound of the watch (known, level 25 dB)
+[direction] block: time -384 us, level 80 dB (room 52), top end at 318, level of the axis 0.99
+[pair] ambient: watch=6124.892022 tau=-31863.983386 stereo=-384.5 top=318.1 flat=0.99 score=0.29 contrast=5.22 level=33 clock=known uwb=none phoneMoves=3 phoneMoving=0 watchMoves=9 watchMoving=0
+[direction] block: time -398 us, level 62 dB (room 52), top end at 318, level of the axis 0.99
+[direction] block: time -382 us, level 78 dB (room 52), top end at 318, level of the axis 0.99
+[direction] block: time -381 us, level 66 dB (room 52), top end at 318, level of the axis 0.99
+[pair] ambient: watch=6125.494572 tau=-31863.983389 stereo=-382.4 top=318.2 flat=0.99 score=0.24 contrast=4.90 level=26 clock=known uwb=none phoneMoves=3 phoneMoving=0 watchMoves=9 watchMoving=0
+[direction] block: time -386 us, level 77 dB (room 52), top end at 318, level of the axis 1.00
+[pair] ambient: watch=6126.076683 tau=-31863.983386 stereo=-385.3 top=318.2 flat=1.00 score=0.37 contrast=5.85 level=26 clock=known uwb=none phoneMoves=3 phoneMoving=0 watchMoves=9 watchMoving=0
+[direction] block: time -386 us, level 77 dB (room 52), top end at 318, level of the axis 1.00
+[compass] system 318, motion 318, field 57 uT, accuracy of the system compass 10 degrees
+[pair] ambient: watch=6126.590298 tau=-31863.983389 stereo=-384.6 top=318.2 flat=1.00 score=0.38 contrast=6.22 level=24 clock=known uwb=none phoneMoves=3 phoneMoving=0 watchMoves=9 watchMoving=0
+[direction] block: time -380 us, level 78 dB (room 52), top end at 318, level of the axis 1.00
+[pair] ambient: watch=6127.183972 tau=-31863.984241 stereo=-380.4 top=318.3 flat=1.00 score=0.15 contrast=2.91 level=37 clock=known uwb=none phoneMoves=3 phoneMoving=0 watchMoves=9 watchMoving=0
+[direction] block: time -386 us, level 77 dB (room 52), top end at 318, level of the axis 1.00
+[pair] ambient: watch=6127.690774 tau=-31863.983411 stereo=-385.6 top=318.3 flat=1.00 score=0.28 contrast=5.80 level=30 clock=known uwb=none phoneMoves=3 phoneMoving=0 watchMoves=9 watchMoving=0
+[direction] block: time -380 us, level 76 dB (room 52), top end at 318, level of the axis 1.00
+[direction] block: time -388 us, level 69 dB (room 52), top end at 318, level of the axis 1.00
+[direction] block: time -385 us, level 75 dB (room 52), top end at 318, level of the axis 1.00
+[pair] ambient: watch=6128.298011 tau=-31863.983422 stereo=-383.9 top=318.3 flat=1.00 score=0.29 contrast=3.60 level=40 clock=known uwb=none phoneMoves=3 phoneMoving=0 watchMoves=9 watchMoving=0
+[direction] block: time -389 us, level 75 dB (room 52), top end at 318, level of the axis 1.00
+[direction] block: time -380 us, level 62 dB (room 52), top end at 318, level of the axis 1.00
+[pair] ambient: watch=6128.870373 tau=-31863.983431 stereo=-384.6 top=318.3 flat=1.00 score=0.35 contrast=7.03 level=40 clock=known uwb=none phoneMoves=3 phoneMoving=0 watchMoves=9 watchMoving=0
+[direction] block: time -375 us, level 76 dB (room 52), top end at 318, level of the axis 1.00
+[direction] block: time -376 us, level 67 dB (room 52), top end at 318, level of the axis 1.00
+[pair] ambient: watch=6129.394237 tau=-31863.983409 stereo=-374.8 top=318.3 flat=1.00 score=0.19 contrast=3.66 level=38 clock=known uwb=none phoneMoves=3 phoneMoving=0 watchMoves=9 watchMoving=0
+[compass] system 318, motion 318, field 60 uT, accuracy of the system compass 10 degrees
+[direction] block: time -380 us, level 72 dB (room 52), top end at 318, level of the axis 1.00
+[pair] ambient: no clear place for the sound of the watch (known, level 24 dB)
+[direction] block: time +47 us, level 62 dB (room 52), top end at 327, level of the axis 1.00
+[pair] ambient: no clear place for the sound of the watch (known, level 24 dB)
+[pair] ambient: no clear place for the sound of the watch (known, level 25 dB)
+[direction] block: time +211 us, level 87 dB (room 52), top end at 330, level of the axis 1.00
+[direction] block: time +210 us, level 83 dB (room 52), top end at 330, level of the axis 1.00
+[pair] ambient: watch=6131.681625 tau=-31863.983371 stereo=+208.7 top=330.1 flat=1.00 score=0.54 contrast=12.36 level=26 clock=known uwb=none phoneMoves=3 phoneMoving=0 watchMoves=9 watchMoving=0
+[direction] block: time +203 us, level 78 dB (room 52), top end at 330, level of the axis 1.00
+[direction] block: time +205 us, level 83 dB (room 52), top end at 330, level of the axis 1.00
+[direction] sound: time +210 us (4 blocks, range 8 us), 59 degrees from the top end, bearing 29 or 271, 10 us of error is 2.2 degrees
+[pair] ambient: watch=6132.183739 tau=-31863.983383 stereo=+204.5 top=330.1 flat=1.00 score=0.50 contrast=11.45 level=27 clock=known uwb=none phoneMoves=3 phoneMoving=0 watchMoves=9 watchMoving=0
+[direction] block: time +205 us, level 74 dB (room 52), top end at 330, level of the axis 1.00
+[compass] system 330, motion 330, field 61 uT, accuracy of the system compass 10 degrees
+[direction] block: time +212 us, level 75 dB (room 52), top end at 330, level of the axis 1.00
+[direction] block: time +204 us, level 81 dB (room 52), top end at 330, level of the axis 1.00
+[direction] sound: time +205 us (6 blocks, range 9 us), 60 degrees from the top end, bearing 30 or 270, 10 us of error is 2.2 degrees
+[pair] ambient: watch=6132.778226 tau=-31863.983384 stereo=+206.0 top=330.1 flat=1.00 score=0.56 contrast=12.00 level=47 clock=known uwb=none phoneMoves=3 phoneMoving=0 watchMoves=9 watchMoving=0
+[direction] block: time +204 us, level 78 dB (room 52), top end at 330, level of the axis 1.00
+[direction] block: time +544 us, level 84 dB (room 52), top end at 330, level of the axis 1.00
+[pair] ambient: watch=6133.376088 tau=-31863.983372 stereo=+203.1 top=330.2 flat=1.00 score=0.43 contrast=7.62 level=50 clock=known uwb=none phoneMoves=3 phoneMoving=0 watchMoves=9 watchMoving=0
+[direction] block: time +547 us, level 81 dB (room 52), top end at 330, level of the axis 1.00
+[direction] block: time +218 us, level 79 dB (room 52), top end at 330, level of the axis 1.00
+[pair] ambient: watch=6133.897827 tau=-31863.983388 stereo=+545.4 top=330.2 flat=1.00 score=0.19 contrast=4.09 level=43 clock=known uwb=none phoneMoves=3 phoneMoving=0 watchMoves=9 watchMoving=0
+[direction] block: time +519 us, level 75 dB (room 52), top end at 330, level of the axis 1.00
+[direction] block: time +206 us, level 79 dB (room 52), top end at 330, level of the axis 1.00
+[direction] block: time +217 us, level 82 dB (room 52), top end at 330, level of the axis 1.00
+[pair] ambient: watch=6134.477689 tau=-31863.983391 stereo=+204.1 top=330.2 flat=1.00 score=0.48 contrast=8.29 level=40 clock=known uwb=none phoneMoves=3 phoneMoving=0 watchMoves=9 watchMoving=0
+[direction] block: time +208 us, level 80 dB (room 52), top end at 330, level of the axis 1.00
+[direction] block: time +210 us, level 81 dB (room 52), top end at 330, level of the axis 1.00
+[pair] ambient: watch=6134.991803 tau=-31863.983392 stereo=+211.7 top=330.3 flat=1.00 score=0.33 contrast=6.71 level=38 clock=known uwb=none phoneMoves=3 phoneMoving=0 watchMoves=9 watchMoving=0
+[direction] block: time +214 us, level 77 dB (room 52), top end at 330, level of the axis 1.00
+[compass] system 330, motion 330, field 59 uT, accuracy of the system compass 10 degrees
+[direction] block: time +212 us, level 79 dB (room 52), top end at 330, level of the axis 1.00
+[pair] ambient: watch=6135.573540 tau=-31863.983397 stereo=+211.8 top=330.3 flat=1.00 score=0.31 contrast=7.41 level=30 clock=known uwb=none phoneMoves=3 phoneMoving=0 watchMoves=9 watchMoving=0
+[direction] block: time +212 us, level 80 dB (room 52), top end at 330, level of the axis 1.00
+[direction] sound: time +212 us (7 blocks, range 11 us), 58 degrees from the top end, bearing 29 or 272, 10 us of error is 2.2 degrees
+[pair] ambient: watch=6136.090592 tau=-31863.983409 stereo=+211.3 top=330.5 flat=1.00 score=0.56 contrast=14.32 level=24 clock=known uwb=none phoneMoves=3 phoneMoving=0 watchMoves=9 watchMoving=0
+[pair] ambient: no clear place for the sound of the watch (known, level 23 dB)
+[pair] ambient: no clear place for the sound of the watch (known, level 23 dB)
+[pair] ambient: no clear place for the sound of the watch (known, level 24 dB)
+[pair] ambient: no clear place for the sound of the watch (known, level 23 dB)
+[compass] system 330, motion 330, field 52 uT, accuracy of the system compass 10 degrees
+[pair] ambient: no clear place for the sound of the watch (known, level 25 dB)
+[pair] ambient: watch=6139.497518 tau=-31863.984315 stereo=+494.8 top=330.7 flat=0.99 score=0.09 contrast=2.03 level=24 clock=known uwb=none phoneMoves=3 phoneMoving=0 watchMoves=9 watchMoving=0
+[pair] ambient: no clear place for the sound of the watch (known, level 24 dB)
+[pair] ambient: no clear place for the sound of the watch (known, level 24 dB)
+[pair] ambient: watch=6141.177794 tau=-31863.984397 stereo=+625.0 top=330.4 flat=0.99 score=0.11 contrast=2.04 level=26 clock=known uwb=none phoneMoves=3 phoneMoving=0 watchMoves=9 watchMoving=0
+[compass] system 330, motion 330, field 53 uT, accuracy of the system compass 10 degrees
+[pair] ambient: no clear place for the sound of the watch (known, level 24 dB)
+[pair] ambient: no clear place for the sound of the watch (known, level 27 dB)
+[pair] ambient: no clear place for the sound of the watch (known, level 24 dB)
+[pair] ambient: no clear place for the sound of the watch (known, level 26 dB)
+[pair] ambient: no clear place for the sound of the watch (known, level 25 dB)
+[pair] ambient: no clear place for the sound of the watch (known, level 25 dB)
+[compass] system 315, motion 317, field 59 uT, accuracy of the system compass 10 degrees
+[pair] ambient: no clear place for the sound of the watch (known, level 25 dB)
+[pair] ambient: no clear place for the sound of the watch (known, level 25 dB)
+[pair] ambient: no clear place for the sound of the watch (known, level 26 dB)
+[pair] ambient: watch=6146.764860 tau=-31863.984070 stereo=none top=329.5 flat=1.00 score=0.12 contrast=2.01 level=24 clock=known uwb=none phoneMoves=3 phoneMoving=1 watchMoves=9 watchMoving=0
+[pair] tracker: the iPhone moved for 4.8 s without a rest
+[pair] tracker: the iPhone moved for 0.0 s without a rest
+[pair] ambient: no clear place for the sound of the watch (known, level 29 dB)
+[compass] system 329, motion 330, field 52 uT, accuracy of the system compass 11 degrees
+[direction] block: time +43 us, level 69 dB (room 52), top end at 330, level of the axis 1.00
+[pair] ambient: watch=6147.897273 tau=-31863.983361 stereo=none top=329.6 flat=1.00 score=0.17 contrast=2.67 level=28 clock=known uwb=none phoneMoves=5 phoneMoving=0 watchMoves=9 watchMoving=0
+[direction] block: time +44 us, level 68 dB (room 52), top end at 330, level of the axis 1.00
+[direction] sound: time +44 us (2 blocks, range 1 us), 92 degrees from the top end, bearing 62 or 238, 10 us of error is 1.9 degrees
+[direction] block: time +24 us, level 66 dB (room 52), top end at 330, level of the axis 1.00
+[pair] ambient: no clear place for the sound of the watch (known, level 27 dB)
+[direction] block: time +26 us, level 66 dB (room 52), top end at 329, level of the axis 1.00
+[direction] sound: time +43 us (4 blocks, range 20 us), 92 degrees from the top end, bearing 62 or 237, 10 us of error is 1.9 degrees
+[pair] ambient: no clear place for the sound of the watch (known, level 26 dB)
+[direction] block: time +37 us, level 67 dB (room 52), top end at 330, level of the axis 1.00
+[direction] sound: time +37 us (5 blocks, range 20 us), 93 degrees from the top end, bearing 63 or 236, 10 us of error is 1.9 degrees
+[direction] block: time +39 us, level 66 dB (room 52), top end at 330, level of the axis 1.00
+[direction] block: time +41 us, level 69 dB (room 52), top end at 330, level of the axis 1.00
+[direction] sound: time +37 us (5 blocks, range 18 us), 93 degrees from the top end, bearing 63 or 237, 10 us of error is 1.9 degrees
+[pair] ambient: watch=6149.577361 tau=-31863.983421 stereo=+40.0 top=330.0 flat=1.00 score=0.12 contrast=2.14 level=25 clock=known uwb=none phoneMoves=5 phoneMoving=0 watchMoves=9 watchMoving=0

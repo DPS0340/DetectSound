@@ -1,0 +1,1409 @@
+Launched application with com.StudiedPeople.DetectSound bundle identifier.
+Waiting for the application to terminate…
+[compass] correction 0 degrees
+[dump] test on: the recording around each beacon goes to beacons.bin, open
+[pair] barometer: started, permission state 3
+[pair] activation 2 : reachable=true paired=true watchAppInstalled=true
+[compass] correction 0 degrees
+[move] test on: hold the watch still, move it, hold it still
+[move] record: move.csv open
+[pair] clock: drift from the last run 18.7 ppm
+[pair] uwb: this device can measure distance=true direction=false camera assistance=true
+[pair] uwb: measurement started
+[pair] beacon 1 played: distance 0.70 m, in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.70 microphones Bottom,Front,Back, in use Bottom, speaker channel 0
+[compass] system 80, motion 80, field 4007 uT, accuracy of the system compass 30 degrees
+[pair] uwb: distance 0.56 m, direction none
+[pair] clock: the watch plays a beacon too, the distance comes from sound
+[pair] beacon 11: no chirp that both devices heard
+[pair] beacon 1: phone up: ratio 12.7 at 149.3 ms (other 1.8 at 249.8); down: ratio 12.5 at 259.3 ms (other 2.2 at 162.7)
+[pair] beacon 2 played: distance 0.54 m, in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.70 microphones Bottom,Front,Back, in use Bottom, speaker channel 1
+[pair] beacon 1: phone hears the watch up: ratio 9.7 at 3.8 ms (other 4.0 at 11.0); down: ratio 9.7 at 113.8 ms (other 4.2 at 120.9)
+[pair] beacon 1: barometer: iPhone 100918.6 Pa (2.3 s old, value 1), watch 100853.0 Pa (-818364087.1 s old, value 4), difference +65.6 Pa = watch +5.47 m above the iPhone before the correction of the sensors
+[pair] beacon 1: 0 of 2 chirps accepted, fine - coarse = 6.2 ms
+[pair] beacon 2: phone up: ratio 12.1 at 85.3 ms (other 2.7 at 214.2); down: ratio 12.1 at 195.3 ms (other 2.3 at 204.1)
+[pair] beacon 3 played: distance 0.55 m, in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.70 microphones Bottom,Front,Back, in use Bottom, speaker both
+[pair] beacon 2: phone hears the watch up: ratio 8.0 at 18.4 ms (other 3.9 at 25.4); down: ratio 8.4 at 128.6 ms (other 4.5 at 135.4)
+[pair] beacon 2: barometer: iPhone 100918.5 Pa (2.3 s old, value 2), watch 100853.0 Pa (-818364086.0 s old, value 4), difference +65.5 Pa = watch +5.46 m above the iPhone before the correction of the sensors
+[pair] beacon 2: two beacons offset ms +0.000 (error +0.000), +0.100 (error +0.000), drift 18.7 ppm, 2 points, UWB 0.55 m, sound 0.427 m 0.465 m
+[pair] beacon 2: 2 of 2 chirps accepted, fine - coarse = 6.1 ms
+[pair] clocks synchronized
+[pair] event: score 0.23, contrast 3.11, level 25 dB, time difference 1.38 ms (now 1.38) of 1.36, level difference -6.7 dB (raw -15.1, microphones -8.4), angle 180, range 0.65 m, device distance 0.47 m
+[pair] event: axis 348 from the compass of the iPhone (heading 80), microphone of the watch at 286
+[pair] beacon 3: phone up: ratio 13.9 at 99.5 ms (other 1.8 at 217.2); down: ratio 14.1 at 209.5 ms (other 1.7 at 104.8)
+[pair] beacon 4 played: distance 0.55 m, in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.70 microphones Bottom,Front,Back, in use Bottom, speaker channel 0
+[compass] system 80, motion 80, field 4491 uT, accuracy of the system compass 30 degrees
+[pair] beacon 4: phone up: ratio 13.8 at 100.6 ms (other 2.0 at 218.1); down: ratio 13.8 at 210.6 ms (other 1.8 at 118.1)
+[pair] beacon 3: phone hears the watch at the expected time, up: 24 dB at +0.19 ms; down: 27 dB at +0.25 ms
+[pair] beacon 3: barometer: iPhone 100918.4 Pa (2.6 s old, value 3), watch 100852.9 Pa (-818364087.4 s old, value 5), difference +65.6 Pa = watch +5.46 m above the iPhone before the correction of the sensors
+[pair] beacon 3: not for the tracker, chirps 0.338 0.345 m, clock -0.697 ms from the expected value
+[pair] beacon 3: one beacon offset ms not used, the distance is far from UWB: -0.643 ms 0.338 m, drift 18.7 ppm, 2 points, UWB 0.55 m, sound 
+[pair] beacon 3: 0 of 2 chirps accepted, fine - coarse = 5.8 ms
+[pair] event: score 0.25, contrast 3.87, level 28 dB, time difference 1.38 ms (now 1.38) of 1.36, level difference -6.7 dB (raw -15.8, microphones -8.4), angle 180, range 0.66 m, device distance 0.47 m
+[pair] event: axis 348 from the compass of the iPhone (heading 80), microphone of the watch at 286
+[pair] beacon 5 played: distance 0.53 m, in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.70 microphones Bottom,Front,Back, in use Bottom, speaker channel 1
+[pair] beacon 4: phone hears the watch at the expected time, up: 22 dB at +0.13 ms; down: 27 dB at +0.20 ms
+[pair] beacon 4: barometer: iPhone 100918.4 Pa (2.2 s old, value 4), watch 100852.9 Pa (-818364086.6 s old, value 5), difference +65.5 Pa = watch +5.46 m above the iPhone before the correction of the sensors
+[pair] beacon 4: not for the tracker, chirps 0.321 0.333 m, clock -0.707 ms from the expected value
+[pair] beacon 4: one beacon offset ms not used, the distance is far from UWB: -0.638 ms 0.321 m, drift 18.7 ppm, 2 points, UWB 0.56 m, sound 
+[pair] beacon 4: 0 of 2 chirps accepted, fine - coarse = -4.4 ms
+[pair] beacon 5: phone up: ratio 11.4 at 101.9 ms (other 2.4 at 231.1); down: ratio 11.1 at 211.9 ms (other 2.2 at 83.9)
+[pair] event: score 0.19, contrast 2.55, level 26 dB, time difference 1.38 ms (now 1.38) of 1.36, level difference -7.3 dB (raw -17.2, microphones -8.4), angle 180, range 0.61 m, device distance 0.47 m
+[pair] event: axis 348 from the compass of the iPhone (heading 80), microphone of the watch at 286
+[pair] beacon 6 played: distance 0.54 m, in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.70 microphones Bottom,Front,Back, in use Bottom, speaker both
+[pair] uwb: distance 0.54 m, direction none
+[pair] beacon 5: watch delay 3.305 ms from 12 values (lowest 3.272, middle 3.321), now 3.343 3.340
+[pair] beacon 5: phone hears the watch at the expected time, up: 30 dB at +0.65 ms; down: 26 dB at +0.73 ms
+[pair] beacon 5: barometer: iPhone 100918.2 Pa (2.4 s old, value 5), watch 100852.9 Pa (-818364085.5 s old, value 5), difference +65.3 Pa = watch +5.45 m above the iPhone before the correction of the sensors
+[pair] beacon 5: one beacon offset ms not used, the distance is far from UWB: -0.184 ms 0.350 m, drift 18.7 ppm, 2 points, UWB 0.55 m, sound 
+[pair] beacon 5: 0 of 2 chirps accepted, fine - coarse = -4.1 ms
+[pair] beacon 6: phone up: ratio 13.4 at 95.8 ms (other 1.9 at 196.8); down: ratio 13.5 at 205.8 ms (other 2.0 at 105.9)
+[pair] event: score 0.25, contrast 3.71, level 24 dB, time difference 1.38 ms (now 1.40) of 1.36, level difference -7.9 dB (raw -16.4, microphones -8.4), angle 180, range 0.57 m, device distance 0.47 m
+[pair] event: axis 348 from the compass of the iPhone (heading 80), microphone of the watch at 286
+[pair] beacon 7 played: distance 0.55 m, in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.70 microphones Bottom,Front,Back, in use Bottom, speaker channel 0
+[compass] system 80, motion 80, field 651 uT, accuracy of the system compass 30 degrees
+[pair] beacon 6: phone hears the watch at the expected time, up: 20 dB at -0.14 ms; down: 25 dB at -0.11 ms
+[pair] beacon 6: barometer: iPhone 100918.1 Pa (3.0 s old, value 6), watch 100852.2 Pa (-818364087.2 s old, value 6), difference +65.9 Pa = watch +5.49 m above the iPhone before the correction of the sensors
+[pair] beacon 6: not for the tracker, chirps 0.284 0.289 m, clock -0.884 ms from the expected value
+[pair] beacon 6: one beacon offset ms not used, the distance is far from UWB: -0.770 ms 0.284 m, drift 18.7 ppm, 2 points, UWB 0.55 m, sound 
+[pair] beacon 6: 0 of 2 chirps accepted, fine - coarse = -4.5 ms
+[pair] beacon 7: phone up: ratio 13.5 at 95.2 ms (other 2.0 at 219.6); down: ratio 13.7 at 205.2 ms (other 2.0 at 105.6)
+[pair] event: score 0.18, contrast 2.52, level 27 dB, time difference 1.38 ms (now 1.38) of 1.25, level difference -7.9 dB (raw -15.7, microphones -8.4), angle 180, range far, device distance 0.43 m
+[pair] event: axis 348 from the compass of the iPhone (heading 80), microphone of the watch at 286
+[pair] beacon 8 played: distance 0.52 m, in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.70 microphones Bottom,Front,Back, in use Bottom, speaker channel 1
+[pair] beacon 7: phone hears the watch at the expected time, up: 32 dB at -0.01 ms; down: 36 dB at -0.06 ms
+[pair] beacon 7: barometer: iPhone 100918.0 Pa (3.1 s old, value 7), watch 100852.2 Pa (-818364086.0 s old, value 6), difference +65.8 Pa = watch +5.48 m above the iPhone before the correction of the sensors
+[pair] beacon 7: not for the tracker, chirps 0.296 0.292 m, clock -0.812 ms from the expected value
+[pair] beacon 7: one beacon offset ms not used, the distance is far from UWB: -0.652 ms 0.296 m, drift 18.7 ppm, 2 points, UWB 0.51 m, sound 
+[pair] beacon 7: 0 of 2 chirps accepted, fine - coarse = -4.4 ms
+[pair] beacon 8: phone up: ratio 17.1 at 90.9 ms (other 1.2 at 191.7); down: ratio 5.4 at 201.6 ms (other 2.7 at 100.1)
+[pair] beacon 9 played: distance 0.51 m, in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.70 microphones Bottom,Front,Back, in use Bottom, speaker both
+[pair] event: score 0.17, contrast 3.00, level 27 dB, time difference 1.38 ms (now 1.29) of 1.30, level difference -7.9 dB (raw -16.4, microphones -8.4), angle 180, range 0.59 m, device distance 0.45 m
+[pair] event: axis 348 from the compass of the iPhone (heading 80), microphone of the watch at 285
+[pair] beacon 8: phone hears the watch at the expected time, up: 39 dB at -0.18 ms; down: 38 dB at -0.15 ms
+[pair] beacon 8: barometer: iPhone 100917.9 Pa (3.0 s old, value 8), watch 100852.2 Pa (-818364085.0 s old, value 6), difference +65.7 Pa = watch +5.48 m above the iPhone before the correction of the sensors
+[pair] beacon 8: chirp pair: 0.159 m, speed +0.06 m/s (to the watch +0.13, to the iPhone -0.00), no device reports a move
+[pair] beacon 8: not for the tracker, chirps 0.205 0.114 m, clock -0.550 ms from the expected value
+[pair] beacon 8: one beacon offset ms not used, the chirps disagree: -0.531 ms 0.205 m, drift 18.7 ppm, 2 points, UWB 0.53 m, sound 
+[pair] beacon 8: 0 of 2 chirps accepted, fine - coarse = -3.5 ms
+[pair] beacon 9: phone up: ratio 12.8 at 85.6 ms (other 2.0 at 180.0); down: ratio 12.5 at 195.6 ms (other 1.8 at 75.6)
+[pair] beacon 10 played: distance 0.53 m, in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.70 microphones Bottom,Front,Back, in use Bottom, speaker channel 0
+[compass] system 80, motion 80, field 3965 uT, accuracy of the system compass 30 degrees
+[pair] event: score 0.18, contrast 2.24, level 25 dB, time difference 1.38 ms (now 1.45) of 1.31, level difference -7.2 dB (raw -14.6, microphones -8.4), angle 180, range 0.63 m, device distance 0.45 m
+[pair] event: axis 348 from the compass of the iPhone (heading 80), microphone of the watch at 284
+[pair] beacon 10: phone up: ratio 13.8 at 102.2 ms (other 2.0 at 215.0); down: ratio 13.6 at 212.2 ms (other 2.0 at 102.8)
+[pair] beacon 10: level with the beacon 44 dB, measured 42 dB
+[pair] beacon 9: phone hears the watch at the expected time, up: 42 dB at +0.04 ms; down: 43 dB at -0.13 ms
+[pair] beacon 9: barometer: iPhone 100917.8 Pa (3.0 s old, value 9), watch 100852.1 Pa (-818364086.6 s old, value 7), difference +65.8 Pa = watch +5.48 m above the iPhone before the correction of the sensors
+[pair] beacon 9: not for the tracker, chirps 0.329 0.277 m, clock -0.846 ms from the expected value
+[pair] beacon 9: two beacons offset ms -0.657 (error -0.836), -0.676 (error -0.808), drift 18.7 ppm, 4 points, UWB 0.52 m, sound 0.329 m 0.277 m
+[pair] beacon 9: 2 of 2 chirps accepted, fine - coarse = -4.4 ms
+[pair] beacon 11 played: distance 0.54 m, in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.70 microphones Bottom,Front,Back, in use Bottom, speaker channel 1
+[pair] event: score 0.18, contrast 1.85, level 26 dB, time difference 1.29 ms (now 1.01) of 1.36, level difference -7.0 dB (raw -15.5, microphones -8.4), angle 163, range 0.57 m, device distance 0.47 m
+[pair] event: axis 348 from the compass of the iPhone (heading 80), microphone of the watch at 276
+[pair] uwb: distance 0.52 m, direction none
+[pair] beacon 11: phone up: ratio 12.5 at 85.5 ms (other 2.6 at 214.8); down: ratio 12.9 at 195.6 ms (other 1.9 at 120.5)
+[pair] beacon 10: ring: iPhone 9 buffers, typical difference 0.000 ms, largest -0.001 ms; watch 10 buffers, typical 0.002 ms, largest -0.002 ms
+[pair] beacon 10: watch delay 3.279 ms from 22 values (lowest 3.158, middle 3.323), now 3.326 3.577
+[pair] beacon 10: phone hears the watch at the expected time, up: 41 dB at +0.50 ms; down: 35 dB at +0.74 ms
+[pair] beacon 10: barometer: iPhone 100917.7 Pa (3.0 s old, value 10), watch 100852.1 Pa (-818364085.5 s old, value 7), difference +65.7 Pa = watch +5.47 m above the iPhone before the correction of the sensors
+[pair] tracker: no report of a move of the watch
+[pair] tracker: watch at 174, 0.34 m, +0.00 m up, spread 180 degrees, not sure
+[pair] beacon 10: two beacons offset ms -0.615 (error -0.371), -0.472 (error +0.141), drift 18.7 ppm, 6 points, UWB 0.52 m, sound 0.326 m 0.358 m
+[pair] beacon 10: 2 of 2 chirps accepted, fine - coarse = -4.4 ms
+[pair] beacon 12 played: distance 0.50 m, in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.70 microphones Bottom,Front,Back, in use Bottom, speaker both
+[pair] beacon 11: phone hears the watch at the expected time, up: 39 dB at +0.69 ms; down: 43 dB at +0.87 ms
+[pair] beacon 11: barometer: iPhone 100917.7 Pa (3.8 s old, value 10), watch 100852.0 Pa (-818364087.3 s old, value 8), difference +65.7 Pa = watch +5.48 m above the iPhone before the correction of the sensors
+[pair] beacon 11: one beacon offset ms not used, the distance is far from UWB: -0.469 ms 0.227 m, drift 18.7 ppm, 6 points, UWB 0.49 m, sound 
+[pair] beacon 11: 0 of 2 chirps accepted, fine - coarse = -4.1 ms
+[pair] event: score 0.27, contrast 3.22, level 24 dB, time difference 1.01 ms (now 0.58) of 1.04, level difference -6.2 dB (raw -13.8, microphones -8.4), angle 167, range 0.51 m, device distance 0.36 m
+[pair] event: axis 347 from the compass of the iPhone (heading 80), microphone of the watch at 279
+[pair] beacon 12: phone up: ratio 10.6 at 87.3 ms (other 2.4 at 188.1); down: ratio 10.6 at 197.3 ms (other 2.5 at 97.7)
+[pair] beacon 13 played: distance 0.50 m, in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.70 microphones Bottom,Front,Back, in use Bottom, speaker channel 0
+[compass] system 80, motion 80, field 1067 uT, accuracy of the system compass 30 degrees
+[pair] beacon 12: phone hears the watch at the expected time, up: 42 dB at +0.76 ms; down: 41 dB at +0.79 ms
+[pair] beacon 12: barometer: iPhone 100917.7 Pa (3.7 s old, value 11), watch 100852.0 Pa (-818364086.3 s old, value 8), difference +65.6 Pa = watch +5.47 m above the iPhone before the correction of the sensors
+[pair] tracker: watch at 166, 0.33 m, +0.01 m up, spread 180 degrees, not sure
+[pair] beacon 12: two beacons offset ms -0.612 (error -0.053), -0.581 (error +0.020), drift 18.7 ppm, 8 points, UWB 0.49 m, sound 0.306 m 0.305 m
+[pair] beacon 12: 2 of 2 chirps accepted, fine - coarse = 12.2 ms
+[pair] beacon 13: phone up: ratio 11.5 at 103.1 ms (other 2.2 at 204.3); down: ratio 11.5 at 213.1 ms (other 2.3 at 107.7)
+[pair] event: score 0.25, contrast 3.40, level 24 dB, time difference 0.58 ms (now 0.55) of 0.96, level difference -7.0 dB (raw -17.1, microphones -8.4), angle 134, range 0.22 m, device distance 0.33 m
+[pair] event: axis 347 from the compass of the iPhone (heading 80), microphone of the watch at 279
+[pair] beacon 14 played: distance 0.49 m, in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.70 microphones Bottom,Front,Back, in use Bottom, speaker channel 1
+[pair] beacon 13: phone hears the watch at the expected time, up: 41 dB at +0.85 ms; down: 41 dB at +0.85 ms
+[pair] beacon 13: barometer: iPhone 100917.6 Pa (3.7 s old, value 12), watch 100852.0 Pa (-818364085.2 s old, value 8), difference +65.6 Pa = watch +5.46 m above the iPhone before the correction of the sensors
+[pair] tracker: watch at 159, 0.32 m, +0.01 m up, spread 180 degrees, not sure
+[pair] beacon 13: two beacons offset ms -0.544 (error +0.035), -0.531 (error +0.041), drift 18.7 ppm, 10 points, UWB 0.50 m, sound 0.307 m 0.302 m
+[pair] beacon 13: 2 of 2 chirps accepted, fine - coarse = 12.2 ms
+[pair] beacon 14: phone up: ratio 10.4 at 87.5 ms (other 2.8 at 208.0); down: ratio 10.5 at 197.5 ms (other 2.5 at 86.7)
+[pair] event: score 0.24, contrast 3.28, level 25 dB, time difference 0.56 ms (now 0.56) of 0.90, level difference -8.1 dB (raw -16.5, microphones -8.4), angle 138, range 0.19 m, device distance 0.31 m
+[pair] event: axis 347 from the compass of the iPhone (heading 80), microphone of the watch at 279
+[pair] beacon 15 played: distance 0.49 m, in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.70 microphones Bottom,Front,Back, in use Bottom, speaker both
+[pair] beacon 14: phone hears the watch at the expected time, up: 40 dB at +0.82 ms; down: 44 dB at +0.82 ms
+[pair] beacon 14: barometer: iPhone 100917.5 Pa (3.6 s old, value 13), watch 100851.8 Pa (-818364086.8 s old, value 9), difference +65.6 Pa = watch +5.47 m above the iPhone before the correction of the sensors
+[pair] beacon 14: one beacon offset ms not used, the distance is far from UWB: -0.290 ms 0.221 m, drift 18.7 ppm, 10 points, UWB 0.49 m, sound 
+[pair] beacon 14: 0 of 2 chirps accepted, fine - coarse = 12.7 ms
+[pair] beacon 15: phone up: ratio 11.8 at 102.6 ms (other 2.3 at 203.4); down: ratio 11.8 at 212.6 ms (other 2.4 at 113.1)
+[pair] event: score 0.17, contrast 2.19, level 25 dB, time difference 0.56 ms (now 0.57) of 0.90, level difference -8.1 dB (raw -16.4, microphones -8.4), angle 138, range 0.19 m, device distance 0.31 m
+[pair] event: axis 347 from the compass of the iPhone (heading 80), microphone of the watch at 279
+[pair] beacon 16 played: distance 0.50 m, in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.70 microphones Bottom,Front,Back, in use Bottom, speaker channel 0
+[compass] system 80, motion 80, field 1056 uT, accuracy of the system compass 30 degrees
+[pair] uwb: distance 0.50 m, direction none
+[pair] beacon 16: phone up: ratio 11.2 at 104.4 ms (other 2.3 at 205.5); down: ratio 11.5 at 214.4 ms (other 2.3 at 114.1)
+[pair] beacon 15: watch delay 3.279 ms from 32 values (lowest 3.142, middle 3.323), now 3.320 3.332
+[pair] beacon 15: phone hears the watch at the expected time, up: 40 dB at +0.75 ms; down: 39 dB at +0.69 ms
+[pair] beacon 15: barometer: iPhone 100917.4 Pa (3.8 s old, value 14), watch 100851.8 Pa (-818364085.7 s old, value 9), difference +65.5 Pa = watch +5.46 m above the iPhone before the correction of the sensors
+[pair] tracker: watch at 154, 0.31 m, +0.01 m up, spread 180 degrees, not sure
+[pair] beacon 15: two beacons offset ms -0.574 (error -0.043), -0.602 (error -0.067), drift 18.7 ppm, 12 points, UWB 0.50 m, sound 0.299 m 0.288 m
+[pair] beacon 15: 2 of 2 chirps accepted, fine - coarse = 12.2 ms
+[pair] event: score 0.28, contrast 4.17, level 23 dB, time difference 0.56 ms (now 0.56) of 0.89, level difference -8.1 dB (raw -16.5, microphones -8.4), angle 138, range 0.19 m, device distance 0.31 m
+[pair] event: axis 347 from the compass of the iPhone (heading 80), microphone of the watch at 279
+[pair] beacon 17 played: distance 0.50 m, in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.70 microphones Bottom,Front,Back, in use Bottom, speaker channel 1
+[pair] beacon 16: phone hears the watch at the expected time, up: 37 dB at +0.71 ms; down: 44 dB at +0.75 ms
+[pair] beacon 16: barometer: iPhone 100917.3 Pa (3.5 s old, value 15), watch 100851.7 Pa (-818364087.4 s old, value 10), difference +65.6 Pa = watch +5.46 m above the iPhone before the correction of the sensors
+[pair] beacon 16: one beacon offset ms not used, the distance is far from UWB: -0.562 ms 0.285 m, drift 18.7 ppm, 12 points, UWB 0.50 m, sound 
+[pair] beacon 16: 0 of 2 chirps accepted, fine - coarse = 12.2 ms
+[pair] event: score 0.24, contrast 3.79, level 24 dB, time difference 0.57 ms (now 0.57) of 0.89, level difference -7.9 dB (raw -16.3, microphones -8.4), angle 138, range 0.20 m, device distance 0.31 m
+[pair] event: axis 347 from the compass of the iPhone (heading 80), microphone of the watch at 279
+[pair] beacon 17: phone up: ratio 9.8 at 100.0 ms (other 2.7 at 229.3); down: ratio 9.6 at 210.0 ms (other 2.2 at 87.1)
+[pair] beacon 18 played: distance 0.50 m, in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.70 microphones Bottom,Front,Back, in use Bottom, speaker both
+[pair] beacon 17: phone hears the watch at the expected time, up: 36 dB at +0.68 ms; down: 43 dB at +0.72 ms
+[pair] beacon 17: barometer: iPhone 100917.2 Pa (3.5 s old, value 16), watch 100851.7 Pa (-818364086.4 s old, value 10), difference +65.5 Pa = watch +5.46 m above the iPhone before the correction of the sensors
+[pair] beacon 17: one beacon offset ms not used, the distance is far from UWB: -0.297 ms 0.189 m, drift 18.7 ppm, 12 points, UWB 0.50 m, sound 
+[pair] beacon 17: 0 of 2 chirps accepted, fine - coarse = 12.8 ms
+[pair] event: score 0.20, contrast 3.15, level 29 dB, time difference 0.57 ms (now 0.58) of 0.89, level difference -7.8 dB (raw -15.5, microphones -8.4), angle 138, range 0.20 m, device distance 0.31 m
+[pair] event: axis 347 from the compass of the iPhone (heading 80), microphone of the watch at 279
+[pair] beacon 18: phone up: ratio 11.4 at 98.4 ms (other 2.2 at 199.2); down: ratio 11.5 at 208.4 ms (other 2.1 at 108.5)
+[pair] beacon 19 played: distance 0.49 m, in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.70 microphones Bottom,Front,Back, in use Bottom, speaker channel 0
+[compass] system 80, motion 80, field 849 uT, accuracy of the system compass 30 degrees
+[pair] beacon 18: phone hears the watch at the expected time, up: 39 dB at +0.69 ms; down: 42 dB at +0.75 ms
+[pair] beacon 18: barometer: iPhone 100917.1 Pa (3.4 s old, value 17), watch 100851.7 Pa (-818364085.3 s old, value 10), difference +65.4 Pa = watch +5.45 m above the iPhone before the correction of the sensors
+[pair] beacon 18: one beacon offset ms not used, the distance is far from UWB: -0.565 ms 0.290 m, drift 18.7 ppm, 12 points, UWB 0.49 m, sound 
+[pair] beacon 18: 0 of 2 chirps accepted, fine - coarse = 12.2 ms
+[pair] event: score 0.28, contrast 3.63, level 30 dB, time difference 0.58 ms (now 0.58) of 0.89, level difference -7.1 dB (raw -15.6, microphones -8.4), angle 137, range 0.23 m, device distance 0.31 m
+[pair] event: axis 347 from the compass of the iPhone (heading 80), microphone of the watch at 279
+[pair] beacon 19: phone up: ratio 11.2 at 102.4 ms (other 2.0 at 203.3); down: ratio 11.1 at 212.4 ms (other 2.1 at 112.6)
+[pair] beacon 20 played: distance 0.50 m, in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.70 microphones Bottom,Front,Back, in use Bottom, speaker channel 1
+[pair] beacon 19: phone hears the watch at the expected time, up: 38 dB at +0.69 ms; down: 41 dB at +0.72 ms
+[pair] beacon 19: barometer: iPhone 100917.0 Pa (3.3 s old, value 18), watch 100851.5 Pa (-818364086.9 s old, value 11), difference +65.5 Pa = watch +5.46 m above the iPhone before the correction of the sensors
+[pair] beacon 19: one beacon offset ms not used, the distance is far from UWB: -0.531 ms 0.285 m, drift 18.7 ppm, 12 points, UWB 0.50 m, sound 
+[pair] beacon 19: 0 of 2 chirps accepted, fine - coarse = 10.2 ms
+[pair] event: score 0.27, contrast 3.73, level 23 dB, time difference 0.58 ms (now 0.60) of 0.89, level difference -7.1 dB (raw -13.7, microphones -8.4), angle 137, range 0.23 m, device distance 0.31 m
+[pair] event: axis 347 from the compass of the iPhone (heading 80), microphone of the watch at 279
+[pair] beacon 20: phone up: ratio 9.8 at 99.6 ms (other 2.7 at 220.3); down: ratio 10.1 at 209.6 ms (other 2.3 at 98.8)
+[pair] beacon 20: level with the beacon 40 dB, measured 40 dB
+[pair] beacon 21 played: distance 0.51 m, in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.70 microphones Bottom,Front,Back, in use Bottom, speaker both
+[pair] beacon 20: ring: iPhone 11 buffers, typical difference 0.000 ms, largest -0.001 ms; watch 10 buffers, typical 0.002 ms, largest -0.002 ms
+[pair] beacon 20: watch delay 3.279 ms from 42 values (lowest 3.142, middle 3.324), now 3.250 3.269
+[pair] uwb: distance 0.51 m, direction none
+[pair] beacon 20: phone hears the watch at the expected time, up: 41 dB at +0.70 ms; down: 40 dB at +0.64 ms
+[pair] beacon 20: barometer: iPhone 100916.9 Pa (3.3 s old, value 19), watch 100851.5 Pa (-818364085.9 s old, value 11), difference +65.5 Pa = watch +5.45 m above the iPhone before the correction of the sensors
+[pair] beacon 20: one beacon offset ms not used, the distance is far from UWB: -0.242 ms 0.197 m, drift 18.7 ppm, 12 points, UWB 0.51 m, sound 
+[pair] beacon 20: 0 of 2 chirps accepted, fine - coarse = 10.8 ms
+[pair] event: score 0.29, contrast 3.02, level 24 dB, time difference 0.60 ms (now 0.61) of 0.93, level difference -7.0 dB (raw -15.4, microphones -8.4), angle 136, range 0.24 m, device distance 0.32 m
+[pair] event: axis 347 from the compass of the iPhone (heading 80), microphone of the watch at 279
+[pair] beacon 21: phone up: ratio 12.4 at 91.7 ms (other 2.0 at 192.8); down: ratio 12.5 at 201.7 ms (other 2.0 at 108.8)
+[pair] beacon 22 played: distance 0.50 m, in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.70 microphones Bottom,Front,Back, in use Bottom, speaker channel 0
+[compass] system 80, motion 80, field 818 uT, accuracy of the system compass 30 degrees
+[pair] beacon 21: phone hears the watch at the expected time, up: 37 dB at +0.76 ms; down: 39 dB at +0.69 ms
+[pair] beacon 21: barometer: iPhone 100916.8 Pa (3.2 s old, value 20), watch 100851.5 Pa (-818364084.9 s old, value 11), difference +65.3 Pa = watch +5.44 m above the iPhone before the correction of the sensors
+[pair] beacon 21: one beacon offset ms not used, the distance is far from UWB: -0.499 ms 0.313 m, drift 18.7 ppm, 12 points, UWB 0.54 m, sound 
+[pair] beacon 21: 0 of 2 chirps accepted, fine - coarse = 10.3 ms
+[pair] event: score 0.23, contrast 3.69, level 23 dB, time difference 0.61 ms (now 0.66) of 1.01, level difference -6.8 dB (raw -15.2, microphones -8.4), angle 134, range 0.24 m, device distance 0.35 m
+[pair] event: axis 347 from the compass of the iPhone (heading 80), microphone of the watch at 278
+[pair] beacon 22: phone up: ratio 13.6 at 103.2 ms (other 1.8 at 204.3); down: ratio 13.6 at 213.2 ms (other 2.2 at 108.4)
+[pair] beacon 23 played: distance 0.56 m, in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.70 microphones Bottom,Front,Back, in use Bottom, speaker channel 1
+[pair] beacon 22: phone hears the watch at the expected time, up: 33 dB at +1.08 ms; down: 35 dB at +0.66 ms
+[pair] beacon 22: barometer: iPhone 100916.7 Pa (3.1 s old, value 21), watch 100851.3 Pa (-818364086.5 s old, value 12), difference +65.4 Pa = watch +5.45 m above the iPhone before the correction of the sensors
+[pair] beacon 22: chirp pair: 0.329 m, speed +0.07 m/s (to the watch +0.04, to the iPhone +0.10), no device reports a move
+[pair] beacon 22: one beacon offset ms not used, the chirps disagree: -0.359 ms 0.380 m, drift 18.7 ppm, 12 points, UWB 0.62 m, sound 
+[pair] beacon 22: 0 of 2 chirps accepted, fine - coarse = 10.3 ms
+[pair] event: score 0.11, contrast 2.13, level 25 dB, time difference 0.61 ms (now 0.44) of 1.25, level difference -6.8 dB (raw -12.4, microphones -8.4), angle 131, range 0.21 m, device distance 0.43 m
+[pair] event: axis 348 from the compass of the iPhone (heading 80), microphone of the watch at 279
+[pair] beacon 23: phone up: ratio 9.8 at 96.2 ms (other 2.9 at 206.2); down: ratio 9.9 at 206.2 ms (other 2.3 at 89.5)
+[pair] beacon 24 played: distance 0.65 m, in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.70 microphones Bottom,Front,Back, in use Bottom, speaker both
+[pair] beacon 23: phone hears the watch at the expected time, up: 28 dB at +0.99 ms; down: 34 dB at +0.83 ms
+[pair] beacon 23: barometer: iPhone 100916.7 Pa (3.1 s old, value 22), watch 100851.3 Pa (-818364085.4 s old, value 12), difference +65.3 Pa = watch +5.45 m above the iPhone before the correction of the sensors
+[pair] beacon 23: one beacon offset ms not used, the distance is far from UWB: -0.320 ms 0.341 m, drift 18.7 ppm, 12 points, UWB 0.62 m, sound 
+[pair] beacon 23: 0 of 2 chirps accepted, fine - coarse = 0.9 ms
+[pair] event: score 0.14, contrast 2.24, level 23 dB, time difference 0.66 ms (now 1.05) of 1.29, level difference -4.0 dB (raw -8.6, microphones -8.4), angle 124, range 0.47 m, device distance 0.44 m
+[pair] event: axis 348 from the compass of the iPhone (heading 80), microphone of the watch at 280
+[pair] beacon 24: phone up: ratio 13.1 at 99.3 ms (other 1.9 at 199.8); down: ratio 13.1 at 209.3 ms (other 2.2 at 104.8)
+[pair] beacon 25 played: distance 0.60 m, in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.70 microphones Bottom,Front,Back, in use Bottom, speaker channel 0
+[compass] system 80, motion 80, field 465 uT, accuracy of the system compass 30 degrees
+[pair] beacon 25: phone up: ratio 12.5 at 104.6 ms (other 2.4 at 208.9); down: ratio 13.6 at 214.6 ms (other 2.5 at 217.9)
+[pair] beacon 24: phone hears the watch at the expected time, up: 30 dB at +1.14 ms; down: 36 dB at +1.19 ms
+[pair] beacon 24: barometer: iPhone 100916.6 Pa (3.3 s old, value 23), watch 100851.2 Pa (-818364087.0 s old, value 13), difference +65.4 Pa = watch +5.45 m above the iPhone before the correction of the sensors
+[pair] beacon 24: chirp pair: 0.422 m, speed +0.02 m/s (to the watch +0.04, to the iPhone -0.01)
+[pair] beacon 24: for the tracker, a device moves, chirps 0.435 0.410 m
+[pair] beacon 24: two beacons offset ms -0.423 (error -0.049), -0.300 (error +0.077), drift 17.9 ppm, 14 points, UWB 0.40 m, sound 0.435 m 0.410 m
+[pair] beacon 24: 2 of 2 chirps accepted, fine - coarse = 0.7 ms
+[pair] event: score 0.08, contrast 1.14, level 26 dB, too low
+[pair] beacon 26 played: distance 0.40 m, in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.70 microphones Bottom,Front,Back, in use Bottom, speaker channel 1
+[pair] beacon 25: watch delay 3.272 ms from 52 values (lowest 3.142, middle 3.321), now 3.171 3.195
+[pair] beacon 25: phone hears the watch at the expected time, up: 36 dB at +0.28 ms; down: 39 dB at +1.45 ms
+[pair] beacon 25: barometer: iPhone 100916.6 Pa (2.9 s old, value 24), watch 100851.2 Pa (-818364086.0 s old, value 13), difference +65.4 Pa = watch +5.45 m above the iPhone before the correction of the sensors
+[pair] beacon 25: chirp pair: 0.346 m, speed -0.22 m/s (to the watch -0.16, to the iPhone -0.27)
+[pair] beacon 25: for the tracker, a device moves, chirps 0.183 0.508 m
+[pair] beacon 25: one beacon offset ms not used, the chirps disagree: -0.539 ms 0.183 m, drift 17.9 ppm, 14 points, UWB 0.37 m, sound 
+[pair] beacon 25: 0 of 2 chirps accepted, fine - coarse = 0.3 ms
+[pair] tracker: the watch moved 0.08 m toward 88 in its own frame, compass says turned 8, tracker says turned 7, spread 14, up -0.09 m, in 1.34 s, started 1.6 s ago
+[pair] tracker: beacon in a move used: 0.18 0.51 m, speed -0.22 m/s, the guesses expect -0.01
+[pair] tracker: watch at 141, 0.34 m, -0.05 m up, spread 80 degrees, not sure
+[pair] beacon 26: phone up: ratio 14.1 at 88.9 ms (other 2.1 at 197.6); down: ratio 12.1 at 199.5 ms (other 2.1 at 93.9)
+[pair] uwb: distance 0.36 m, direction none
+[pair] event: score 0.28, contrast 4.54, level 30 dB, time difference 0.44 ms (now 0.26) of 0.90, level difference -3.4 dB (raw -11.8, microphones -8.4), angle 122, range 0.37 m, device distance 0.31 m
+[pair] event: axis 345 from the compass of the iPhone (heading 79), microphone of the watch at 256
+[pair] beacon 27 played: distance 0.35 m, in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.70 microphones Bottom,Front,Back, in use Bottom, speaker both
+[pair] beacon 26: phone hears the watch at the expected time, up: 53 dB at +0.16 ms; down: 59 dB at +0.27 ms
+[pair] beacon 26: barometer: iPhone 100916.6 Pa (3.0 s old, value 25), watch 100851.2 Pa (-818364084.9 s old, value 13), difference +65.4 Pa = watch +5.45 m above the iPhone before the correction of the sensors
+[pair] beacon 26: chirp pair: 0.059 m, speed +0.02 m/s (to the watch +0.06, to the iPhone -0.02)
+[pair] beacon 26: for the tracker, a device moves, chirps 0.074 0.044 m
+[pair] tracker: beacon in a move used: 0.07 0.04 m, speed +0.02 m/s, the guesses expect -0.01
+[pair] tracker: watch at 198, 0.25 m, +0.09 m up, spread 75 degrees, not sure
+[pair] beacon 26: one beacon offset ms not used, the distance is far from UWB: -0.319 ms 0.074 m, drift 17.9 ppm, 14 points, UWB 0.38 m, sound 
+[pair] beacon 26: 0 of 2 chirps accepted, fine - coarse = 1.2 ms
+[pair] beacon 27: phone up: ratio 13.4 at 85.5 ms (other 1.8 at 191.9); down: ratio 12.1 at 195.5 ms (other 2.1 at 94.3)
+[pair] event: score 0.43, contrast 9.62, level 27 dB, time difference 0.26 ms (now 0.23) of 0.90, level difference -3.4 dB (raw -14.1, microphones -8.4), angle 112, range 0.18 m, device distance 0.31 m
+[pair] event: axis 346 from the compass of the iPhone (heading 79), microphone of the watch at 231
+[pair] beacon 28 played: distance 0.43 m, in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.70 microphones Bottom,Front,Back, in use Bottom, speaker channel 0
+[compass] system 79, motion 79, field 2339 uT, accuracy of the system compass 30 degrees
+[pair] beacon 27: phone hears the watch at the expected time, up: 34 dB at +1.26 ms; down: 28 dB at +0.73 ms
+[pair] beacon 27: barometer: iPhone 100916.6 Pa (2.9 s old, value 26), watch 100850.7 Pa (-818364086.5 s old, value 14), difference +65.9 Pa = watch +5.49 m above the iPhone before the correction of the sensors
+[pair] beacon 27: chirp pair: 0.228 m, speed +0.07 m/s (to the watch +0.01, to the iPhone +0.12)
+[pair] beacon 27: not for the tracker, chirps 0.278 0.179 m, clock +0.409 ms from the expected value
+[pair] beacon 27: one beacon offset ms not used, the chirps disagree: +0.203 ms 0.278 m, drift 17.9 ppm, 14 points, UWB 0.36 m, sound 
+[pair] beacon 27: 0 of 2 chirps accepted, fine - coarse = 0.8 ms
+[pair] beacon 28: phone up: ratio 12.9 at 102.8 ms (other 1.9 at 216.2); down: ratio 13.3 at 212.9 ms (other 2.0 at 111.3)
+[pair] event: score 0.26, contrast 5.05, level 28 dB, time difference 0.23 ms (now 0.19) of 0.90, level difference -3.4 dB (raw -10.9, microphones -8.4), angle 112, range 0.15 m, device distance 0.31 m
+[pair] event: axis 346 from the compass of the iPhone (heading 79), microphone of the watch at 276
+[pair] beacon 29 played: distance 0.41 m, in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.70 microphones Bottom,Front,Back, in use Bottom, speaker channel 1
+[pair] tracker: the watch moved 0.09 m toward 2 in its own frame, compass says turned 8, tracker says turned 8, spread 14, up -0.02 m, in 1.83 s, started 2.1 s ago
+[pair] tracker: watch at 340, 0.23 m, +0.07 m up, spread 143 degrees, not sure
+[pair] beacon 28: the watch trusted 1 chirps, the expected times give 2
+[pair] beacon 28: phone hears the watch at the expected time, up: 22 dB at +1.27 ms; down: 28 dB at +1.60 ms
+[pair] beacon 28: barometer: iPhone 100916.6 Pa (2.8 s old, value 27), watch 100850.7 Pa (-818364085.5 s old, value 14), difference +65.9 Pa = watch +5.49 m above the iPhone before the correction of the sensors
+[pair] beacon 28: chirp pair: 0.570 m, speed -0.54 m/s (to the watch -1.01, to the iPhone -0.07), the two directions disagree, no device reports a move
+[pair] tracker: beacon in a move used: 0.16 0.98 m, speed -0.54 m/s, the guesses expect -0.44
+[pair] tracker: watch at 306, 0.29 m, -0.05 m up, spread 40 degrees, not sure
+[pair] beacon 28: one beacon offset ms rejected: 0.98 m, not used, one chirp only: +0.577 ms 0.160 m, drift 17.9 ppm, 14 points, UWB 0.35 m, sound 
+[pair] beacon 28: 0 of 2 chirps accepted, fine - coarse = -2.8 ms
+[pair] beacon 29: phone up: ratio 10.8 at 87.0 ms (other 2.2 at 201.8); down: ratio 13.9 at 196.8 ms (other 2.0 at 100.9)
+[pair] event: score 0.24, contrast 4.02, level 29 dB, time difference 0.19 ms (now -0.16) of 0.90, level difference -5.7 dB (raw -15.9, microphones -8.4), angle 180, range 0.03 m, device distance 0.31 m
+[pair] event: axis 346 from the compass of the iPhone (heading 79), microphone of the watch at 270
+[pair] beacon 30 played: distance 0.37 m, in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.70 microphones Bottom,Front,Back, in use Bottom, speaker both
+[pair] beacon 29: phone hears the watch at the expected time, up: 34 dB at +1.84 ms; down: 28 dB at +1.64 ms
+[pair] beacon 29: barometer: iPhone 100916.6 Pa (3.7 s old, value 27), watch 100850.5 Pa (-818364087.1 s old, value 15), difference +66.0 Pa = watch +5.50 m above the iPhone before the correction of the sensors
+[pair] beacon 29: chirp pair: 0.314 m, speed +0.02 m/s (to the watch +0.00, to the iPhone +0.05)
+[pair] beacon 29: not for the tracker, chirps 0.332 0.297 m, clock +0.901 ms from the expected value
+[pair] beacon 29: two beacons offset ms +0.659 (error +0.951), +0.559 (error +0.875), drift 17.7 ppm, 16 points, UWB 0.34 m, sound 0.332 m 0.297 m
+[pair] beacon 29: 0 of 2 chirps accepted, fine - coarse = 1.2 ms
+[pair] beacon 30: phone up: ratio 12.5 at 96.1 ms (other 2.2 at 192.5); down: ratio 13.4 at 206.2 ms (other 1.6 at 93.8)
+[pair] beacon 30: level with the beacon 47 dB, measured 43 dB
+[pair] beacon 31 played: distance 0.43 m, in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.70 microphones Bottom,Front,Back, in use Bottom, speaker channel 0
+[pair] event: score 0.23, contrast 4.48, level 27 dB, time difference -0.09 ms (now -0.09) of 0.97, level difference -6.0 dB (raw -14.5, microphones -8.5), angle 84, range far, device distance 0.33 m
+[pair] event: axis 346 from the compass of the iPhone (heading 79), microphone of the watch at 269
+[compass] system 79, motion 79, field 2371 uT, accuracy of the system compass 30 degrees
+[pair] beacon 30: ring: iPhone 11 buffers, typical difference 0.000 ms, largest -0.001 ms; watch 10 buffers, typical 0.002 ms, largest -0.002 ms
+[pair] beacon 30: watch delay 3.203 ms from 60 values (lowest 3.142, middle 3.314), now 3.192 3.203
+[pair] beacon 30: phone hears the watch at the expected time, up: 26 dB at +0.76 ms; down: 32 dB at +2.05 ms
+[pair] beacon 30: barometer: iPhone 100916.6 Pa (3.7 s old, value 28), watch 100850.5 Pa (-818364086.1 s old, value 15), difference +66.1 Pa = watch +5.51 m above the iPhone before the correction of the sensors
+[pair] beacon 30: chirp pair: 0.360 m, speed -0.17 m/s (to the watch -0.05, to the iPhone -0.29), the two directions disagree
+[pair] beacon 30: not for the tracker, chirps 0.230 0.490 m, clock +0.436 ms from the expected value
+[pair] beacon 30: one beacon offset ms not used, the chirps disagree: -0.093 ms 0.230 m, drift 17.7 ppm, 16 points, UWB 0.43 m, sound 
+[pair] beacon 30: 0 of 2 chirps accepted, fine - coarse = 0.4 ms
+[pair] beacon 31: phone up: ratio 12.1 at 103.2 ms (other 1.9 at 209.0); down: ratio 12.3 at 213.1 ms (other 2.2 at 114.9)
+[pair] uwb: distance 0.41 m, direction none
+[pair] event: score 0.34, contrast 7.01, level 27 dB, time difference -0.09 ms (now 0.41) of 0.97, level difference -6.6 dB (raw -15.0, microphones -8.5), angle 84, range far, device distance 0.33 m
+[pair] event: axis 346 from the compass of the iPhone (heading 79), microphone of the watch at 274
+[pair] beacon 32 played: distance 0.38 m, in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.70 microphones Bottom,Front,Back, in use Bottom, speaker channel 1
+[pair] beacon 31: phone hears the watch at the expected time, up: 36 dB at +1.63 ms; down: 39 dB at +1.60 ms
+[pair] beacon 31: barometer: iPhone 100916.6 Pa (3.6 s old, value 29), watch 100850.5 Pa (-818364085.2 s old, value 15), difference +66.1 Pa = watch +5.51 m above the iPhone before the correction of the sensors
+[pair] beacon 31: chirp pair: 0.361 m, speed -0.00 m/s (to the watch -0.02, to the iPhone +0.01)
+[pair] beacon 31: not for the tracker, chirps 0.358 0.365 m, clock +0.642 ms from the expected value
+[pair] beacon 31: two beacons offset ms +0.422 (error +0.668), +0.371 (error +0.619), drift 22.1 ppm, 18 points, UWB 0.36 m, sound 0.358 m 0.365 m
+[pair] beacon 31: 0 of 2 chirps accepted, fine - coarse = -12.8 ms
+[pair] beacon 32: phone up: ratio 11.9 at 95.6 ms (other 2.2 at 191.8); down: ratio 9.8 at 205.4 ms (other 2.6 at 208.4)
+[pair] beacon 33 played: distance 0.35 m, in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.70 microphones Bottom,Front,Back, in use Bottom, speaker both
+[pair] event: score 0.24, contrast 4.86, level 29 dB, time difference 0.40 ms (now 0.40) of 1.06, level difference -6.0 dB (raw -13.0, microphones -8.5), angle 131, range 0.12 m, device distance 0.36 m
+[pair] event: axis 345 from the compass of the iPhone (heading 78), microphone of the watch at 276
+[pair] beacon 33: phone up: ratio 12.8 at 83.9 ms (other 1.8 at 211.8); down: ratio 14.0 at 193.9 ms (other 1.7 at 92.6)
+[pair] beacon 32: phone hears the watch at the expected time, up: 38 dB at +0.23 ms; down: 34 dB at +0.35 ms
+[pair] beacon 32: barometer: iPhone 100916.7 Pa (3.7 s old, value 30), watch 100850.8 Pa (-818364086.5 s old, value 16), difference +65.9 Pa = watch +5.49 m above the iPhone before the correction of the sensors
+[pair] beacon 32: one beacon offset ms not used, the distance is far from UWB: -0.093 ms 0.089 m, drift 22.1 ppm, 18 points, UWB 0.32 m, sound 
+[pair] beacon 32: 0 of 2 chirps accepted, fine - coarse = -12.9 ms
+[pair] beacon 34 played: distance 0.32 m, in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.70 microphones Bottom,Front,Back, in use Bottom, speaker channel 0
+[pair] event: score 0.24, contrast 5.65, level 28 dB, time difference 0.40 ms (now 0.39) of 1.06, level difference -5.6 dB (raw -14.0, microphones -8.5), angle 125, range 0.15 m, device distance 0.36 m
+[pair] event: axis 344 from the compass of the iPhone (heading 77), microphone of the watch at 276
+[compass] system 77, motion 77, field 3127 uT, accuracy of the system compass 30 degrees
+[pair] beacon 33: phone hears the watch at the expected time, up: 43 dB at +0.22 ms; down: 47 dB at +0.28 ms
+[pair] beacon 33: barometer: iPhone 100916.7 Pa (3.6 s old, value 31), watch 100850.8 Pa (-818364085.5 s old, value 16), difference +65.9 Pa = watch +5.49 m above the iPhone before the correction of the sensors
+[pair] tracker: watch at 290, 0.23 m, +0.02 m up, spread 49 degrees, not sure
+[pair] beacon 33: two beacons offset ms -0.248 (error -0.122), -0.218 (error -0.098), drift 19.2 ppm, 20 points, UWB 0.32 m, sound 0.145 m 0.156 m
+[pair] beacon 33: 2 of 2 chirps accepted, fine - coarse = -13.0 ms
+[pair] beacon 34: phone up: ratio 12.8 at 100.9 ms (other 2.0 at 202.6); down: ratio 12.1 at 210.9 ms (other 2.0 at 103.2)
+[pair] beacon 35 played: distance 0.37 m, in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.70 microphones Bottom,Front,Back, in use Bottom, speaker channel 1
+[pair] event: score 0.21, contrast 3.63, level 29 dB, time difference 0.39 ms (now 0.31) of 0.97, level difference -5.2 dB (raw -13.7, microphones -8.5), angle 123, range 0.17 m, device distance 0.33 m
+[pair] event: axis 342 from the compass of the iPhone (heading 75), microphone of the watch at 274
+[pair] beacon 34: phone hears the watch at the expected time, up: 40 dB at +0.12 ms; down: 46 dB at +0.40 ms
+[pair] beacon 34: barometer: iPhone 100916.7 Pa (3.5 s old, value 32), watch 100851.5 Pa (-818364087.2 s old, value 17), difference +65.2 Pa = watch +5.44 m above the iPhone before the correction of the sensors
+[pair] beacon 34: one beacon offset ms not used, the distance is far from UWB: -0.190 ms 0.074 m, drift 19.2 ppm, 20 points, UWB 0.49 m, sound 
+[pair] beacon 34: 0 of 2 chirps accepted, fine - coarse = -12.8 ms
+[pair] beacon 35: phone up: ratio 6.5 at 105.0 ms (other 2.8 at 211.3); down: ratio 16.4 at 214.9 ms (other 1.4 at 223.9)
+[pair] beacon 36 played: distance 0.57 m, in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.70 microphones Bottom,Front,Back, in use Bottom, speaker both
+[pair] event: score 0.16, contrast 2.86, level 24 dB, time difference 0.39 ms (now 0.56) of 0.97, level difference -5.6 dB (raw -15.8, microphones -8.5), angle 125, range 0.15 m, device distance 0.33 m
+[pair] event: axis 342 from the compass of the iPhone (heading 75), microphone of the watch at 274
+[pair] beacon 35: watch delay 3.195 ms from 60 values (lowest 3.114, middle 3.280), now 3.243 3.238
+[pair] beacon 35: phone hears the watch at the expected time, up: 37 dB at +0.94 ms; down: 37 dB at +0.27 ms
+[pair] beacon 35: barometer: iPhone 100916.7 Pa (3.5 s old, value 33), watch 100851.5 Pa (-818364086.1 s old, value 17), difference +65.3 Pa = watch +5.44 m above the iPhone before the correction of the sensors
+[pair] beacon 35: chirp pair: 0.182 m, speed +0.14 m/s (to the watch +0.13, to the iPhone +0.15), no device reports a move
+[pair] beacon 35: one beacon offset ms not used, the chirps disagree: +0.032 ms 0.288 m, drift 19.2 ppm, 20 points, UWB 0.55 m, sound 
+[pair] beacon 35: 0 of 2 chirps accepted, fine - coarse = -12.5 ms
+[pair] beacon 36: phone up: ratio 13.1 at 99.1 ms (other 1.9 at 201.9); down: ratio 12.9 at 209.1 ms (other 2.0 at 108.1)
+[pair] uwb: distance 0.57 m, direction none
+[pair] beacon 37 played: distance 0.57 m, in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.70 microphones Bottom,Front,Back, in use Bottom, speaker channel 0
+[compass] system 75, motion 75, field 5593 uT, accuracy of the system compass 30 degrees
+[pair] beacon 36: phone hears the watch at the expected time, up: 28 dB at +1.27 ms; down: 29 dB at +1.13 ms
+[pair] beacon 36: barometer: iPhone 100916.7 Pa (3.3 s old, value 34), watch 100851.5 Pa (-818364085.2 s old, value 17), difference +65.3 Pa = watch +5.44 m above the iPhone before the correction of the sensors
+[pair] beacon 36: chirp pair: 0.397 m, speed +0.06 m/s (to the watch +0.08, to the iPhone +0.03)
+[pair] beacon 36: for the tracker, a device moves, chirps 0.440 0.355 m
+[pair] beacon 36: two beacons offset ms -0.069 (error +0.063), +0.046 (error +0.170), drift 20.4 ppm, 22 points, UWB 0.36 m, sound 0.440 m 0.355 m
+[pair] beacon 36: 2 of 2 chirps accepted, fine - coarse = -12.6 ms
+[pair] beacon 37: phone up: ratio 14.0 at 103.9 ms (other 2.0 at 205.5); down: ratio 12.2 at 213.9 ms (other 2.0 at 104.9)
+[pair] event: score 0.23, contrast 3.67, level 29 dB, time difference 0.56 ms (now 0.91) of 1.06, level difference -7.3 dB (raw -17.1, microphones -8.5), angle 133, range 0.18 m, device distance 0.36 m
+[pair] event: axis 342 from the compass of the iPhone (heading 75), microphone of the watch at 271
+[pair] beacon 38 played: distance 0.32 m, in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.70 microphones Bottom,Front,Back, in use Bottom, speaker channel 1
+[pair] tracker: the watch moved 0.12 m toward 8 in its own frame, compass says turned 8, tracker says turned 7, spread 15, up -0.12 m, in 1.28 s, started 1.5 s ago
+[pair] tracker: watch at 324, 0.28 m, -0.10 m up, spread 39 degrees, not sure
+[pair] beacon 37: phone hears the watch at the expected time, up: 48 dB at -0.41 ms; down: 50 dB at +0.76 ms
+[pair] beacon 37: barometer: iPhone 100916.7 Pa (3.3 s old, value 35), watch 100851.8 Pa (-818364086.7 s old, value 18), difference +64.9 Pa = watch +5.41 m above the iPhone before the correction of the sensors
+[pair] beacon 37: chirp pair: 0.227 m, speed -0.29 m/s (to the watch -0.31, to the iPhone -0.26), no device reports a move
+[pair] beacon 37: not for the tracker, chirps 0.011 0.443 m, clock -0.406 ms from the expected value
+[pair] beacon 37: one beacon offset ms not used, the chirps disagree: -0.435 ms 0.011 m, drift 20.4 ppm, 22 points, UWB 0.31 m, sound 
+[pair] beacon 37: 0 of 2 chirps accepted, fine - coarse = -13.4 ms
+[pair] beacon 38: phone up: ratio 13.6 at 87.1 ms (other 1.9 at 192.6); down: ratio 12.4 at 197.0 ms (other 2.0 at 98.1)
+[pair] event: score 0.25, contrast 3.71, level 29 dB, time difference 0.56 ms (now 0.35) of 1.06, level difference -7.3 dB (raw -12.8, microphones -8.5), angle 133, range 0.18 m, device distance 0.36 m
+[pair] event: axis 342 from the compass of the iPhone (heading 75), microphone of the watch at 255
+[pair] beacon 39 played: distance 0.29 m, in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.70 microphones Bottom,Front,Back, in use Bottom, speaker both
+[pair] beacon 38: phone hears the watch at the expected time, up: 48 dB at +0.09 ms; down: 53 dB at +0.12 ms
+[pair] beacon 38: barometer: iPhone 100916.7 Pa (3.1 s old, value 36), watch 100851.8 Pa (-818364085.8 s old, value 18), difference +64.9 Pa = watch +5.41 m above the iPhone before the correction of the sensors
+[pair] tracker: beacon in a move used: 0.03 0.04 m, speed -0.00 m/s, the guesses expect -0.00
+[pair] tracker: watch at 334, 0.19 m, -0.03 m up, spread 59 degrees, not sure
+[pair] beacon 38: one beacon offset ms not used, the distance is far from UWB: +0.027 ms 0.031 m, drift 20.4 ppm, 22 points, UWB 0.30 m, sound 
+[pair] beacon 38: 0 of 2 chirps accepted, fine - coarse = -12.4 ms
+[pair] event: score 0.22, contrast 4.79, level 29 dB, time difference 0.35 ms (now 0.22) of 1.06, level difference -5.3 dB (raw -13.8, microphones -8.5), angle 131, range 0.10 m, device distance 0.36 m
+[pair] event: axis 342 from the compass of the iPhone (heading 75), microphone of the watch at 254
+[pair] beacon 39: phone up: ratio 13.2 at 106.0 ms (other 1.9 at 224.5); down: ratio 12.8 at 216.0 ms (other 2.0 at 105.5)
+[pair] beacon 40 played: distance 0.30 m, in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.70 microphones Bottom,Front,Back, in use Bottom, speaker channel 0
+[compass] system 75, motion 75, field 4524 uT, accuracy of the system compass 30 degrees
+[pair] beacon 39: phone hears the watch at the expected time, up: 49 dB at +0.06 ms; down: 54 dB at +0.07 ms
+[pair] beacon 39: barometer: iPhone 100916.7 Pa (3.1 s old, value 37), watch 100851.7 Pa (-818364087.3 s old, value 19), difference +65.0 Pa = watch +5.42 m above the iPhone before the correction of the sensors
+[pair] beacon 39: one beacon offset ms not used, the distance is far from UWB: -0.133 ms 0.082 m, drift 20.4 ppm, 22 points, UWB 0.29 m, sound 
+[pair] beacon 39: 0 of 2 chirps accepted, fine - coarse = -12.8 ms
+[pair] beacon 40: phone up: ratio 13.3 at 85.7 ms (other 1.8 at 192.8); down: ratio 13.1 at 195.7 ms (other 1.8 at 78.0)
+[pair] beacon 40: level with the beacon 50 dB, measured 44 dB
+[pair] event: score 0.27, contrast 5.92, level 29 dB, time difference 0.24 ms (now 0.24) of 1.06, level difference -5.3 dB (raw -14.3, microphones -8.5), angle 180, range 0.04 m, device distance 0.36 m
+[pair] event: axis 342 from the compass of the iPhone (heading 75), microphone of the watch at 254
+[pair] beacon 41 played: distance 0.30 m, in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.70 microphones Bottom,Front,Back, in use Bottom, speaker channel 1
+[pair] beacon 40: ring: iPhone 10 buffers, typical difference 0.000 ms, largest -0.001 ms; watch 10 buffers, typical 0.002 ms, largest -0.002 ms
+[pair] beacon 40: watch delay 3.197 ms from 60 values (lowest 3.114, middle 3.278), now 3.281 3.288
+[pair] beacon 40: phone hears the watch at the expected time, up: 48 dB at +0.04 ms; down: 54 dB at +0.07 ms
+[pair] beacon 40: barometer: iPhone 100916.7 Pa (3.1 s old, value 38), watch 100851.7 Pa (-818364086.3 s old, value 19), difference +65.0 Pa = watch +5.41 m above the iPhone before the correction of the sensors
+[pair] beacon 40: one beacon offset ms not used, the distance is far from UWB: -0.148 ms 0.087 m, drift 20.4 ppm, 22 points, UWB 0.30 m, sound 
+[pair] beacon 40: 0 of 2 chirps accepted, fine - coarse = -12.8 ms
+[pair] event: score 0.27, contrast 4.36, level 27 dB, time difference 0.24 ms (now 0.25) of 0.89, level difference -5.6 dB (raw -14.1, microphones -8.5), angle 180, range 0.04 m, device distance 0.30 m
+[pair] event: axis 341 from the compass of the iPhone (heading 75), microphone of the watch at 255
+[pair] beacon 41: phone up: ratio 11.3 at 84.6 ms (other 2.7 at 211.6); down: ratio 11.8 at 194.6 ms (other 2.9 at 77.9)
+[pair] beacon 42 played: distance 0.30 m, in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.70 microphones Bottom,Front,Back, in use Bottom, speaker both
+[pair] uwb: distance 0.29 m, direction none
+[pair] beacon 41: phone hears the watch at the expected time, up: 49 dB at +0.07 ms; down: 54 dB at +0.07 ms
+[pair] beacon 41: barometer: iPhone 100916.6 Pa (3.0 s old, value 39), watch 100851.7 Pa (-818364085.3 s old, value 19), difference +64.9 Pa = watch +5.41 m above the iPhone before the correction of the sensors
+[pair] beacon 41: one beacon offset ms not used, the distance is far from UWB: -0.085 ms 0.083 m, drift 20.4 ppm, 22 points, UWB 0.30 m, sound 
+[pair] beacon 41: 0 of 2 chirps accepted, fine - coarse = -12.7 ms
+[pair] event: score 0.30, contrast 5.86, level 28 dB, time difference 0.25 ms (now 0.40) of 0.89, level difference -5.6 dB (raw -14.0, microphones -8.5), angle 180, range 0.04 m, device distance 0.31 m
+[pair] event: axis 341 from the compass of the iPhone (heading 75), microphone of the watch at 255
+[pair] beacon 42: phone up: ratio 13.1 at 86.4 ms (other 2.0 at 210.9); down: ratio 13.2 at 196.4 ms (other 1.9 at 67.8)
+[pair] beacon 43 played: distance 0.29 m, in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.70 microphones Bottom,Front,Back, in use Bottom, speaker channel 0
+[compass] system 75, motion 75, field 4258 uT, accuracy of the system compass 30 degrees
+[pair] beacon 42: phone hears the watch at the expected time, up: 47 dB at +0.03 ms; down: 52 dB at +0.05 ms
+[pair] beacon 42: barometer: iPhone 100916.5 Pa (2.9 s old, value 40), watch 100851.6 Pa (-818364086.9 s old, value 20), difference +65.0 Pa = watch +5.41 m above the iPhone before the correction of the sensors
+[pair] tracker: watch at 343, 0.17 m, -0.01 m up, spread 67 degrees, not sure
+[pair] beacon 42: two beacons offset ms -0.190 (error -0.216), -0.173 (error -0.235), drift 18.9 ppm, 24 points, UWB 0.29 m, sound 0.113 m 0.114 m
+[pair] beacon 42: 2 of 2 chirps accepted, fine - coarse = -9.6 ms
+[pair] event: score 0.30, contrast 6.43, level 28 dB, time difference 0.35 ms (now 0.35) of 0.45, level difference -5.5 dB (raw -13.4, microphones -8.5), angle 143, range 0.19 m, device distance 0.16 m
+[pair] event: axis 338 from the compass of the iPhone (heading 75), microphone of the watch at 255
+[pair] beacon 43: phone up: ratio 13.3 at 95.4 ms (other 2.0 at 219.7); down: ratio 13.4 at 205.4 ms (other 1.9 at 87.1)
+[pair] beacon 44 played: distance 0.30 m, in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.70 microphones Bottom,Front,Back, in use Bottom, speaker channel 1
+[pair] beacon 43: phone hears the watch at the expected time, up: 47 dB at +0.08 ms; down: 53 dB at +0.09 ms
+[pair] beacon 43: barometer: iPhone 100916.4 Pa (3.0 s old, value 41), watch 100851.6 Pa (-818364085.7 s old, value 20), difference +64.8 Pa = watch +5.40 m above the iPhone before the correction of the sensors
+[pair] tracker: watch at 353, 0.15 m, -0.00 m up, spread 74 degrees, not sure
+[pair] beacon 43: two beacons offset ms -0.156 (error -0.148), -0.149 (error -0.135), drift 18.7 ppm, 26 points, UWB 0.30 m, sound 0.107 m 0.106 m
+[pair] beacon 43: 2 of 2 chirps accepted, fine - coarse = -9.6 ms
+[pair] beacon 44: phone up: ratio 10.9 at 87.4 ms (other 2.6 at 204.2); down: ratio 11.5 at 197.4 ms (other 2.6 at 80.6)
+[pair] event: score 0.26, contrast 3.83, level 29 dB, time difference 0.35 ms (now 0.34) of 0.33, level difference -5.0 dB (raw -12.5, microphones -8.5), angle 180, range 0.23 m, device distance 0.11 m
+[pair] event: axis 335 from the compass of the iPhone (heading 75), microphone of the watch at 255
+[pair] beacon 45 played: distance 0.30 m, in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.70 microphones Bottom,Front,Back, in use Bottom, speaker both
+[pair] beacon 44: phone hears the watch at the expected time, up: 48 dB at +0.16 ms; down: 49 dB at +0.13 ms
+[pair] beacon 44: barometer: iPhone 100916.3 Pa (2.8 s old, value 42), watch 100851.7 Pa (-818364087.4 s old, value 21), difference +64.6 Pa = watch +5.39 m above the iPhone before the correction of the sensors
+[pair] beacon 44: one beacon offset ms not used, the distance is far from UWB: +0.011 ms 0.075 m, drift 18.7 ppm, 26 points, UWB 0.30 m, sound 
+[pair] beacon 44: 0 of 2 chirps accepted, fine - coarse = -9.3 ms
+[pair] beacon 45: phone up: ratio 13.4 at 99.2 ms (other 2.0 at 231.1); down: ratio 13.7 at 209.3 ms (other 2.1 at 74.8)
+[pair] event: score 0.27, contrast 5.36, level 29 dB, time difference 0.35 ms (now 0.35) of 0.33, level difference -5.0 dB (raw -13.9, microphones -8.5), angle 180, range 0.23 m, device distance 0.11 m
+[pair] event: axis 335 from the compass of the iPhone (heading 75), microphone of the watch at 255
+[pair] beacon 46 played: distance 0.29 m, in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.70 microphones Bottom,Front,Back, in use Bottom, speaker channel 0
+[compass] system 75, motion 75, field 2530 uT, accuracy of the system compass 30 degrees
+[pair] beacon 45: watch delay 3.201 ms from 60 values (lowest 3.114, middle 3.279), now 3.287 3.316
+[pair] beacon 45: phone hears the watch at the expected time, up: 43 dB at +0.06 ms; down: 54 dB at +0.10 ms
+[pair] beacon 45: barometer: iPhone 100916.1 Pa (2.8 s old, value 43), watch 100851.7 Pa (-818364086.4 s old, value 21), difference +64.5 Pa = watch +5.37 m above the iPhone before the correction of the sensors
+[pair] tracker: watch at 359, 0.14 m, +0.00 m up, spread 76 degrees, not sure
+[pair] beacon 45: two beacons offset ms -0.199 (error -0.210), -0.173 (error -0.176), drift 17.2 ppm, 28 points, UWB 0.31 m, sound 0.121 m 0.124 m
+[pair] beacon 45: 2 of 2 chirps accepted, fine - coarse = -9.6 ms
+[pair] beacon 46: phone up: ratio 13.6 at 93.2 ms (other 1.9 at 225.2); down: ratio 13.5 at 203.2 ms (other 1.9 at 69.0)
+[pair] event: score 0.22, contrast 3.90, level 25 dB, time difference 0.34 ms (now 0.30) of 0.33, level difference -5.5 dB (raw -14.0, microphones -8.5), angle 180, range 0.20 m, device distance 0.11 m
+[pair] event: axis 335 from the compass of the iPhone (heading 75), microphone of the watch at 255
+[pair] beacon 47 played: distance 0.29 m, in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.70 microphones Bottom,Front,Back, in use Bottom, speaker channel 1
+[pair] uwb: distance 0.30 m, direction none
+[pair] beacon 46: phone hears the watch at the expected time, up: 46 dB at +0.14 ms; down: 44 dB at +0.15 ms
+[pair] beacon 46: barometer: iPhone 100916.1 Pa (3.8 s old, value 43), watch 100851.7 Pa (-818364085.4 s old, value 21), difference +64.5 Pa = watch +5.37 m above the iPhone before the correction of the sensors
+[pair] tracker: watch at 4, 0.14 m, +0.00 m up, spread 78 degrees, not sure
+[pair] beacon 46: two beacons offset ms -0.141 (error -0.122), -0.134 (error -0.099), drift 15.6 ppm, 30 points, UWB 0.30 m, sound 0.115 m 0.118 m
+[pair] beacon 46: 2 of 2 chirps accepted, fine - coarse = -9.6 ms
+[pair] beacon 47: phone up: ratio 12.6 at 103.8 ms (other 2.0 at 211.2); down: ratio 12.3 at 213.8 ms (other 2.5 at 115.1)
+[pair] event: score 0.26, contrast 4.21, level 28 dB, time difference 0.30 ms (now 0.11) of 0.34, level difference -5.5 dB (raw -12.9, microphones -8.5), angle 153, range 0.17 m, device distance 0.12 m
+[pair] event: axis 336 from the compass of the iPhone (heading 75), microphone of the watch at 255
+[pair] beacon 48 played: distance 0.30 m, in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.70 microphones Bottom,Front,Back, in use Bottom, speaker both
+[pair] beacon 47: phone hears the watch at the expected time, up: 45 dB at +0.18 ms; down: 54 dB at +0.19 ms
+[pair] beacon 47: barometer: iPhone 100915.8 Pa (2.8 s old, value 45), watch 100851.2 Pa (-818364086.8 s old, value 22), difference +64.6 Pa = watch +5.38 m above the iPhone before the correction of the sensors
+[pair] beacon 47: chirp pair: 0.059 m, speed -0.00 m/s (to the watch +0.00, to the iPhone -0.00)
+[pair] beacon 47: not for the tracker, chirps 0.059 0.059 m, clock +0.096 ms from the expected value
+[pair] beacon 47: one beacon offset ms not used, the distance is far from UWB: +0.036 ms 0.059 m, drift 15.6 ppm, 30 points, UWB 0.58 m, sound 
+[pair] beacon 47: 0 of 2 chirps accepted, fine - coarse = -9.2 ms
+[pair] beacon 48: phone up: ratio 10.9 at 99.6 ms (other 1.8 at 203.4); down: ratio 11.6 at 209.6 ms (other 2.5 at 112.8)
+[pair] beacon 49 played: distance 0.58 m, in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.70 microphones Bottom,Front,Back, in use Bottom, speaker channel 0
+[pair] event: score 0.11, contrast 2.38, level 28 dB, time difference 0.20 ms (now 0.20) of 0.34, level difference -5.5 dB (raw -14.5, microphones -8.5), angle 130, range 0.10 m, device distance 0.12 m
+[pair] event: axis 336 from the compass of the iPhone (heading 75), microphone of the watch at 268
+[pair] tracker: the watch moved 0.10 m toward 170 in its own frame, compass says turned 8, tracker says turned 15, spread 12, up +0.14 m, in 1.14 s, started 1.4 s ago
+[pair] tracker: watch at 174, 0.19 m, +0.14 m up, spread 95 degrees, not sure
+[compass] system 75, motion 75, field 3862 uT, accuracy of the system compass 30 degrees
+[pair] beacon 49: phone up: ratio 12.8 at 88.4 ms (other 1.8 at 91.4); down: ratio 13.3 at 198.4 ms (other 2.0 at 105.5)
+[pair] beacon 48: phone hears the watch at the expected time, up: 32 dB at +1.22 ms; down: 38 dB at +1.17 ms
+[pair] beacon 48: barometer: iPhone 100915.8 Pa (3.7 s old, value 45), watch 100851.2 Pa (-818364085.9 s old, value 22), difference +64.6 Pa = watch +5.38 m above the iPhone before the correction of the sensors
+[pair] beacon 48: chirp pair: 0.298 m, speed +0.13 m/s (to the watch +0.25, to the iPhone +0.01), the two directions disagree, no device reports a move
+[pair] beacon 48: not for the tracker, chirps 0.398 0.198 m, clock +0.405 ms from the expected value
+[pair] beacon 48: one beacon offset ms not used, the chirps disagree: +0.097 ms 0.398 m, drift 15.6 ppm, 30 points, UWB 0.64 m, sound 
+[pair] beacon 48: 0 of 2 chirps accepted, fine - coarse = -9.0 ms
+[pair] event: score 0.10, contrast 2.13, level 21 dB, time difference 0.20 ms (now 0.48) of 0.34, level difference -4.4 dB (raw -9.4, microphones -8.5), angle 128, range 0.13 m, device distance 0.12 m
+[pair] event: axis 337 from the compass of the iPhone (heading 75), microphone of the watch at 274
+[pair] beacon 50 played: distance 0.68 m, in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.70 microphones Bottom,Front,Back, in use Bottom, speaker channel 1
+[pair] beacon 49: phone hears the watch at the expected time, up: 35 dB at +1.38 ms; down: 37 dB at +1.26 ms
+[pair] beacon 49: barometer: iPhone 100915.5 Pa (3.4 s old, value 46), watch 100851.2 Pa (-818364085.1 s old, value 22), difference +64.4 Pa = watch +5.36 m above the iPhone before the correction of the sensors
+[pair] beacon 49: chirp pair: 0.441 m, speed +0.11 m/s (to the watch +0.19, to the iPhone +0.03), the two directions disagree, no device reports a move
+[pair] tracker: beacon in a move used: 0.52 0.36 m, speed +0.11 m/s, the guesses expect +0.02
+[pair] tracker: watch at 179, 0.25 m, +0.20 m up, spread 68 degrees, not sure
+[pair] beacon 49: one beacon offset ms not used, the chirps disagree: -0.093 ms 0.522 m, drift 15.6 ppm, 30 points, UWB 0.64 m, sound 
+[pair] beacon 49: 0 of 2 chirps accepted, fine - coarse = -9.1 ms
+[pair] beacon 50: phone up: ratio 11.6 at 91.0 ms (other 2.3 at 194.2); down: ratio 11.7 at 201.0 ms (other 3.7 at 204.1)
+[pair] beacon 50: level with the beacon 31 dB, measured 30 dB
+[pair] beacon 51 played: distance 0.34 m, in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.70 microphones Bottom,Front,Back, in use Bottom, speaker both
+[pair] event: score 0.10, contrast 2.13, level 31 dB, time difference 0.35 ms (now 0.35) of 0.34, level difference -0.9 dB (raw -5.5, microphones -8.5), angle 180, range far, device distance 0.12 m
+[pair] event: axis 336 from the compass of the iPhone (heading 75), microphone of the watch at 251
+[pair] tracker: the watch moved 0.08 m toward 356 in its own frame, compass says turned 8, tracker says turned 14, spread 11, up -0.12 m, in 1.18 s, started 1.4 s ago
+[pair] tracker: watch at 67, 0.16 m, +0.08 m up, spread 129 degrees, not sure
+[pair] beacon 50: ring: iPhone 14 buffers, typical difference 0.000 ms, largest -0.001 ms; watch 13 buffers, typical 0.002 ms, largest -0.002 ms
+[pair] beacon 50: watch delay 3.195 ms from 60 values (lowest 2.405, middle 3.273), now 3.159 2.405
+[pair] beacon 50: phone hears the watch at the expected time, up: 35 dB at +0.20 ms; down: 49 dB at +1.76 ms
+[pair] beacon 50: barometer: iPhone 100915.4 Pa (3.7 s old, value 47), watch 100850.8 Pa (-818364086.3 s old, value 23), difference +64.6 Pa = watch +5.39 m above the iPhone before the correction of the sensors
+[pair] beacon 50: chirp pair: 0.356 m, speed -0.25 m/s (to the watch -0.14, to the iPhone -0.35), the two directions disagree, no device reports a move
+[pair] tracker: beacon in a move used: 0.17 0.54 m, speed -0.25 m/s, the guesses expect -0.13
+[pair] tracker: watch at 166, 0.16 m, +0.10 m up, spread 131 degrees, not sure
+[pair] beacon 50: one beacon offset ms not used, the chirps disagree: -0.220 ms 0.169 m, drift 15.6 ppm, 30 points, UWB 0.33 m, sound 
+[pair] beacon 50: 0 of 2 chirps accepted, fine - coarse = -4.6 ms
+[pair] beacon 51: phone up: ratio 12.7 at 88.8 ms (other 1.7 at 200.5); down: ratio 12.9 at 198.8 ms (other 2.2 at 99.2)
+[pair] beacon 52 played: distance 0.34 m, in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.70 microphones Bottom,Front,Back, in use Bottom, speaker channel 0
+[pair] event: score 0.14, contrast 4.00, level 27 dB, time difference 0.35 ms (now -0.66) of 0.45, level difference -0.9 dB (raw -10.0, microphones -8.5), angle 141, range far, device distance 0.16 m
+[pair] event: axis 338 from the compass of the iPhone (heading 75), microphone of the watch at 257
+[pair] uwb: distance 0.33 m, direction none
+[compass] system 75, motion 75, field 3716 uT, accuracy of the system compass 30 degrees
+[pair] beacon 51: phone hears the watch at the expected time, up: 49 dB at +0.24 ms; down: 52 dB at +0.18 ms
+[pair] beacon 51: barometer: iPhone 100915.2 Pa (3.5 s old, value 48), watch 100850.8 Pa (-818364085.4 s old, value 23), difference +64.4 Pa = watch +5.37 m above the iPhone before the correction of the sensors
+[pair] tracker: beacon in a move used: 0.16 0.10 m, speed +0.04 m/s, the guesses expect +0.01
+[pair] tracker: watch at 166, 0.16 m, +0.09 m up, spread 142 degrees, not sure
+[pair] beacon 51: two beacons offset ms -0.147 (error -0.154), -0.039 (error -0.012), drift 14.8 ppm, 32 points, UWB 0.33 m, sound 0.161 m 0.104 m
+[pair] beacon 51: 2 of 2 chirps accepted, fine - coarse = -4.6 ms
+[pair] beacon 52: phone up: ratio 13.2 at 103.7 ms (other 1.7 at 228.0); down: ratio 13.2 at 213.7 ms (other 1.8 at 113.7)
+[pair] event: score 0.15, contrast 3.15, level 27 dB, time difference 0.16 ms (now 0.16) of 0.36, level difference 2.0 dB (raw -6.5, microphones -8.5), angle 117, range far, device distance 0.12 m
+[pair] event: axis 336 from the compass of the iPhone (heading 75), microphone of the watch at 258
+[pair] beacon 53 played: distance 0.34 m, in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.70 microphones Bottom,Front,Back, in use Bottom, speaker channel 1
+[pair] beacon 52: phone hears the watch at the expected time, up: 50 dB at +0.31 ms; down: 50 dB at +0.27 ms
+[pair] beacon 52: barometer: iPhone 100915.0 Pa (3.5 s old, value 49), watch 100849.2 Pa (-818364087.0 s old, value 24), difference +65.8 Pa = watch +5.48 m above the iPhone before the correction of the sensors
+[pair] beacon 52: not for the tracker, chirps 0.312 0.304 m, clock -0.530 ms from the expected value
+[pair] beacon 52: two beacons offset ms -0.541 (error -0.522), -0.557 (error -0.537), drift 14.5 ppm, 34 points, UWB 0.34 m, sound 0.312 m 0.304 m
+[pair] beacon 52: 0 of 2 chirps accepted, fine - coarse = -23.8 ms
+[pair] beacon 53: phone up: ratio 11.4 at 95.3 ms (other 2.5 at 221.9); down: ratio 11.0 at 205.3 ms (other 2.7 at 88.6)
+[pair] beacon 54 played: distance 0.33 m, in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.70 microphones Bottom,Front,Back, in use Bottom, speaker both
+[pair] event: score 0.12, contrast 2.83, level 29 dB, time difference 0.14 ms (now 0.14) of 0.47, level difference 2.0 dB (raw -5.5, microphones -8.5), angle 108, range far, device distance 0.16 m
+[pair] event: axis 338 from the compass of the iPhone (heading 75), microphone of the watch at 258
+[pair] beacon 53: phone hears the watch at the expected time, up: 48 dB at +0.21 ms; down: 52 dB at +0.26 ms
+[pair] beacon 53: barometer: iPhone 100914.8 Pa (3.4 s old, value 50), watch 100849.2 Pa (-818364086.0 s old, value 24), difference +65.6 Pa = watch +5.47 m above the iPhone before the correction of the sensors
+[pair] tracker: watch at 178, 0.17 m, +0.10 m up, spread 134 degrees, not sure
+[pair] beacon 53: two beacons offset ms -0.424 (error -0.414), -0.367 (error -0.356), drift 12.3 ppm, 36 points, UWB 0.34 m, sound 0.242 m 0.237 m
+[pair] beacon 53: 0 of 2 chirps accepted, fine - coarse = -23.4 ms
+[pair] beacon 54: phone up: ratio 13.2 at 86.5 ms (other 2.0 at 201.2); down: ratio 13.2 at 196.5 ms (other 2.1 at 84.6)
+[pair] beacon 55 played: distance 0.33 m, in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.70 microphones Bottom,Front,Back, in use Bottom, speaker channel 0
+[pair] event: score 0.13, contrast 2.62, level 24 dB, time difference 0.14 ms (now 0.11) of 0.71, level difference 2.0 dB (raw -12.3, microphones -8.5), angle 102, range far, device distance 0.24 m
+[pair] event: axis 340 from the compass of the iPhone (heading 75), microphone of the watch at 258
+[compass] system 75, motion 75, field 4999 uT, accuracy of the system compass 30 degrees
+[pair] beacon 54: phone hears the watch at the expected time, up: 48 dB at +0.26 ms; down: 54 dB at +0.26 ms
+[pair] beacon 54: barometer: iPhone 100914.6 Pa (3.2 s old, value 51), watch 100849.2 Pa (-818364085.1 s old, value 24), difference +65.4 Pa = watch +5.45 m above the iPhone before the correction of the sensors
+[pair] beacon 54: not for the tracker, chirps 0.353 0.358 m, clock -0.696 ms from the expected value
+[pair] beacon 54: two beacons offset ms -0.725 (error -0.689), -0.739 (error -0.700), drift 13.0 ppm, 38 points, UWB 0.34 m, sound 0.353 m 0.358 m
+[pair] beacon 54: 0 of 2 chirps accepted, fine - coarse = -9.6 ms
+[pair] beacon 55: phone up: ratio 13.5 at 86.5 ms (other 1.9 at 193.5); down: ratio 13.4 at 196.5 ms (other 1.9 at 91.0)
+[pair] beacon 56 played: distance 0.34 m, in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.70 microphones Bottom,Front,Back, in use Bottom, speaker channel 1
+[pair] event: score 0.15, contrast 3.51, level 22 dB, time difference 0.13 ms (now 0.13) of 0.91, level difference -2.4 dB (raw -10.9, microphones -8.5), angle 180, range 0.02 m, device distance 0.31 m
+[pair] event: axis 341 from the compass of the iPhone (heading 75), microphone of the watch at 258
+[pair] beacon 55: watch delay 3.201 ms from 60 values (lowest 2.405, middle 3.278), now 3.223 3.222
+[pair] beacon 55: phone hears the watch at the expected time, up: 47 dB at +0.22 ms; down: 52 dB at +0.23 ms
+[pair] beacon 55: barometer: iPhone 100914.4 Pa (3.4 s old, value 52), watch 100849.0 Pa (-818364086.4 s old, value 25), difference +65.5 Pa = watch +5.46 m above the iPhone before the correction of the sensors
+[pair] beacon 55: not for the tracker, chirps 0.307 0.303 m, clock -0.584 ms from the expected value
+[pair] beacon 55: two beacons offset ms -0.600 (error -0.594), -0.579 (error -0.570), drift 6.6 ppm, 40 points, UWB 0.34 m, sound 0.307 m 0.303 m
+[pair] beacon 55: 0 of 2 chirps accepted, fine - coarse = -9.3 ms
+[pair] beacon 56: phone up: ratio 10.6 at 96.0 ms (other 2.4 at 220.0); down: ratio 10.4 at 206.0 ms (other 2.3 at 215.0)
+[pair] beacon 57 played: distance 0.34 m, in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.70 microphones Bottom,Front,Back, in use Bottom, speaker both
+[pair] event: score 0.16, contrast 4.24, level 29 dB, time difference 0.11 ms (now -0.09) of 0.90, level difference -2.4 dB (raw -7.8, microphones -8.4), angle 180, range 0.02 m, device distance 0.31 m
+[pair] event: axis 341 from the compass of the iPhone (heading 75), microphone of the watch at 258
+[pair] uwb: distance 0.34 m, direction none
+[pair] beacon 56: phone hears the watch at the expected time, up: 48 dB at +0.45 ms; down: 53 dB at +0.46 ms
+[pair] beacon 56: barometer: iPhone 100914.3 Pa (3.2 s old, value 53), watch 100849.0 Pa (-818364085.5 s old, value 25), difference +65.3 Pa = watch +5.44 m above the iPhone before the correction of the sensors
+[pair] beacon 56: one beacon offset ms not used, the distance is far from UWB: +0.120 ms 0.064 m, drift 6.6 ppm, 40 points, UWB 0.34 m, sound 
+[pair] beacon 56: 0 of 2 chirps accepted, fine - coarse = -7.9 ms
+[pair] beacon 57: phone up: ratio 13.5 at 100.6 ms (other 2.0 at 207.9); down: ratio 13.4 at 210.6 ms (other 2.0 at 105.1)
+[pair] beacon 58 played: distance 0.33 m, in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.70 microphones Bottom,Front,Back, in use Bottom, speaker channel 0
+[compass] system 75, motion 75, field 2984 uT, accuracy of the system compass 30 degrees
+[pair] event: score 0.14, contrast 2.82, level 25 dB, time difference -0.00 ms (now -0.00) of 0.90, level difference -1.1 dB (raw -9.5, microphones -8.4), angle 90, range far, device distance 0.31 m
+[pair] event: axis 341 from the compass of the iPhone (heading 75), microphone of the watch at 258
+[pair] beacon 57: phone hears the watch at the expected time, up: 48 dB at +0.44 ms; down: 52 dB at +0.44 ms
+[pair] beacon 57: barometer: iPhone 100914.1 Pa (3.3 s old, value 54), watch 100849.1 Pa (-818364086.9 s old, value 26), difference +64.9 Pa = watch +5.41 m above the iPhone before the correction of the sensors
+[pair] beacon 57: two beacons offset ms -0.251 (error -0.041), -0.226 (error +0.001), drift 5.5 ppm, 42 points, UWB 0.34 m, sound 0.191 m 0.183 m
+[pair] beacon 57: 2 of 2 chirps accepted, fine - coarse = -8.6 ms
+[pair] beacon 58: phone up: ratio 13.6 at 87.2 ms (other 1.8 at 194.4); down: ratio 13.7 at 197.2 ms (other 1.8 at 84.9)
+[pair] beacon 59 played: distance 0.34 m, in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.70 microphones Bottom,Front,Back, in use Bottom, speaker channel 1
+[pair] event: score 0.15, contrast 2.96, level 24 dB, time difference -0.00 ms (now 0.22) of 0.90, level difference -1.1 dB (raw -13.3, microphones -8.4), angle 90, range far, device distance 0.31 m
+[pair] event: axis 341 from the compass of the iPhone (heading 75), microphone of the watch at 258
+[pair] beacon 58: phone hears the watch at the expected time, up: 46 dB at +0.48 ms; down: 52 dB at +0.49 ms
+[pair] beacon 58: barometer: iPhone 100913.9 Pa (3.2 s old, value 55), watch 100849.1 Pa (-818364086.0 s old, value 26), difference +64.7 Pa = watch +5.39 m above the iPhone before the correction of the sensors
+[pair] beacon 58: one beacon offset ms not used, the distance is far from UWB: +0.032 ms 0.102 m, drift 5.5 ppm, 42 points, UWB 0.33 m, sound 
+[pair] beacon 58: 0 of 2 chirps accepted, fine - coarse = -8.1 ms
+[pair] beacon 59: phone up: ratio 8.9 at 86.6 ms (other 2.2 at 95.6); down: ratio 9.0 at 196.6 ms (other 2.3 at 103.7)
+[pair] beacon 60 played: distance 0.34 m, in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.70 microphones Bottom,Front,Back, in use Bottom, speaker both
+[pair] beacon 60: phone up: ratio 13.7 at 90.7 ms (other 1.8 at 205.9); down: ratio 13.6 at 200.7 ms (other 1.8 at 88.2)
+[pair] beacon 60: level with the beacon 43 dB, measured 34 dB
+[pair] beacon 59: phone hears the watch at the expected time, up: 45 dB at +0.46 ms; down: 51 dB at +0.47 ms
+[pair] beacon 59: barometer: iPhone 100913.7 Pa (3.1 s old, value 56), watch 100849.1 Pa (-818364085.0 s old, value 26), difference +64.6 Pa = watch +5.38 m above the iPhone before the correction of the sensors
+[pair] beacon 59: one beacon offset ms not used, the distance is far from UWB: +0.127 ms 0.062 m, drift 5.5 ppm, 42 points, UWB 0.34 m, sound 
+[pair] beacon 59: 0 of 2 chirps accepted, fine - coarse = -7.9 ms
+[pair] event: score 0.15, contrast 3.02, level 23 dB, time difference -0.00 ms (now -0.14) of 0.90, level difference -1.1 dB (raw -9.2, microphones -8.4), angle 90, range far, device distance 0.31 m
+[pair] event: axis 341 from the compass of the iPhone (heading 75), microphone of the watch at 258
+[pair] beacon 61 played: distance 0.34 m, in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.70 microphones Bottom,Front,Back, in use Bottom, speaker channel 0
+[compass] system 75, motion 75, field 4049 uT, accuracy of the system compass 30 degrees
+[pair] beacon 60: ring: iPhone 8 buffers, typical difference 0.000 ms, largest -0.001 ms; watch 7 buffers, typical 0.002 ms, largest -0.002 ms
+[pair] beacon 60: watch delay 3.240 ms from 60 values (lowest 2.405, middle 3.272), now 3.247 3.234
+[pair] beacon 60: phone hears the watch at the expected time, up: 48 dB at +0.47 ms; down: 52 dB at +0.47 ms
+[pair] beacon 60: barometer: iPhone 100913.5 Pa (2.8 s old, value 57), watch 100848.7 Pa (-818364086.8 s old, value 27), difference +64.8 Pa = watch +5.40 m above the iPhone before the correction of the sensors
+[pair] beacon 60: not for the tracker, chirps 0.377 0.370 m, clock -0.543 ms from the expected value
+[pair] beacon 60: two beacons offset ms -0.771 (error -0.552), -0.753 (error -0.484), drift 4.5 ppm, 44 points, UWB 0.35 m, sound 0.377 m 0.370 m
+[pair] beacon 60: 0 of 2 chirps accepted, fine - coarse = 2.0 ms
+[pair] event: score 0.19, contrast 4.87, level 23 dB, time difference 0.12 ms (now 0.12) of 0.90, level difference -4.9 dB (raw -13.7, microphones -8.4), angle 180, range 0.02 m, device distance 0.31 m
+[pair] event: axis 341 from the compass of the iPhone (heading 75), microphone of the watch at 257
+[pair] beacon 61: phone up: ratio 14.3 at 104.0 ms (other 1.7 at 210.3); down: ratio 12.8 at 214.0 ms (other 1.9 at 99.1)
+[pair] beacon 62 played: distance 0.40 m, in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.70 microphones Bottom,Front,Back, in use Bottom, speaker channel 1
+[pair] uwb: distance 0.41 m, direction none
+[pair] beacon 61: phone hears the watch at the expected time, up: 43 dB at +0.62 ms; down: 46 dB at +0.54 ms
+[pair] beacon 61: barometer: iPhone 100913.4 Pa (2.8 s old, value 58), watch 100848.7 Pa (-818364085.7 s old, value 27), difference +64.7 Pa = watch +5.39 m above the iPhone before the correction of the sensors
+[pair] beacon 61: one beacon offset ms not used, the distance is far from UWB: +0.056 ms 0.124 m, drift 4.5 ppm, 44 points, UWB 0.41 m, sound 
+[pair] beacon 61: 0 of 2 chirps accepted, fine - coarse = 3.5 ms
+[pair] event: score 0.15, contrast 2.81, level 24 dB, time difference -0.14 ms (now -0.17) of 0.90, level difference -5.3 dB (raw -15.0, microphones -8.4), angle 81, range far, device distance 0.31 m
+[pair] event: axis 341 from the compass of the iPhone (heading 75), microphone of the watch at 247
+[pair] beacon 62: phone up: ratio 11.4 at 99.1 ms (other 2.2 at 212.1); down: ratio 13.6 at 209.2 ms (other 2.0 at 104.5)
+[pair] beacon 63 played: distance 0.38 m, in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.70 microphones Bottom,Front,Back, in use Bottom, speaker both
+[pair] beacon 62: phone hears the watch at the expected time, up: 49 dB at +0.84 ms; down: 48 dB at +0.66 ms
+[pair] beacon 62: barometer: iPhone 100913.3 Pa (2.8 s old, value 59), watch 100848.5 Pa (-818364087.2 s old, value 28), difference +64.7 Pa = watch +5.40 m above the iPhone before the correction of the sensors
+[pair] beacon 62: chirp pair: 0.116 m, speed +0.07 m/s (to the watch +0.09, to the iPhone +0.04), no device reports a move
+[pair] beacon 62: not for the tracker, chirps 0.167 0.066 m, clock +0.486 ms from the expected value
+[pair] beacon 62: one beacon offset ms not used, the chirps disagree: +0.155 ms 0.167 m, drift 4.5 ppm, 44 points, UWB 0.42 m, sound 
+[pair] beacon 62: 0 of 2 chirps accepted, fine - coarse = 4.0 ms
+[pair] event: score 0.18, contrast 3.02, level 22 dB, time difference 0.12 ms (now 0.18) of 0.90, level difference -5.3 dB (raw -9.6, microphones -8.4), angle 180, range 0.02 m, device distance 0.31 m
+[pair] event: axis 341 from the compass of the iPhone (heading 75), microphone of the watch at 237
+[pair] beacon 63: phone up: ratio 11.5 at 92.3 ms (other 2.3 at 189.5); down: ratio 11.1 at 202.3 ms (other 1.7 at 105.6)
+[pair] beacon 64 played: distance 0.53 m, in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.70 microphones Bottom,Front,Back, in use Bottom, speaker channel 0
+[compass] system 75, motion 74, field 2456 uT, accuracy of the system compass 30 degrees
+[pair] beacon 63: phone hears the watch at the expected time, up: 41 dB at +1.11 ms; down: 44 dB at +0.59 ms
+[pair] beacon 63: barometer: iPhone 100913.3 Pa (3.7 s old, value 59), watch 100848.5 Pa (-818364086.3 s old, value 28), difference +64.7 Pa = watch +5.40 m above the iPhone before the correction of the sensors
+[pair] beacon 63: chirp pair: 0.575 m, speed +0.09 m/s (to the watch +0.06, to the iPhone +0.12)
+[pair] beacon 63: not for the tracker, chirps 0.641 0.509 m, clock -0.749 ms from the expected value
+[pair] beacon 63: one beacon offset ms not used, the chirps disagree: -0.950 ms 0.641 m, drift 4.5 ppm, 44 points, UWB 0.62 m, sound 
+[pair] beacon 63: 0 of 2 chirps accepted, fine - coarse = 1.3 ms
+[pair] event: score 0.14, contrast 2.98, level 22 dB, time difference -0.17 ms (now -0.30) of 0.90, level difference -6.5 dB (raw -15.5, microphones -8.4), angle 79, range far, device distance 0.31 m
+[pair] event: axis 341 from the compass of the iPhone (heading 75), microphone of the watch at 243
+[pair] beacon 64: phone up: ratio 13.1 at 83.3 ms (other 2.6 at 86.8); down: ratio 13.3 at 193.4 ms (other 2.3 at 97.0)
+[pair] beacon 65 played: distance 0.66 m, in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.70 microphones Bottom,Front,Back, in use Bottom, speaker channel 1
+[pair] beacon 64: phone hears the watch at the expected time, up: 33 dB at +1.89 ms; down: 36 dB at +1.21 ms
+[pair] beacon 64: barometer: iPhone 100913.2 Pa (3.6 s old, value 60), watch 100848.5 Pa (-818364085.3 s old, value 28), difference +64.7 Pa = watch +5.39 m above the iPhone before the correction of the sensors
+[pair] beacon 64: chirp pair: 0.598 m, speed +0.11 m/s (to the watch +0.06, to the iPhone +0.15), no device reports a move
+[pair] beacon 64: one beacon offset ms not used, the chirps disagree: -0.287 ms 0.680 m, drift 4.5 ppm, 44 points, UWB 0.69 m, sound 
+[pair] beacon 64: 0 of 2 chirps accepted, fine - coarse = 2.4 ms
+[pair] event: score 0.08, contrast 1.28, level 23 dB, too low
+[pair] beacon 65: phone up: ratio 12.2 at 103.0 ms (other 2.3 at 215.0); down: ratio 12.5 at 213.0 ms (other 2.5 at 108.6)
+[pair] beacon 66 played: distance 0.70 m, in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.70 microphones Bottom,Front,Back, in use Bottom, speaker both
+[pair] beacon 65: watch delay 3.242 ms from 60 values (lowest 2.405, middle 3.272), now 3.235 3.242
+[pair] beacon 65: phone hears the watch at the expected time, up: 39 dB at +2.79 ms; down: 46 dB at +2.76 ms
+[pair] beacon 65: barometer: iPhone 100913.0 Pa (3.6 s old, value 61), watch 100847.6 Pa (-818364086.9 s old, value 29), difference +65.4 Pa = watch +5.45 m above the iPhone before the correction of the sensors
+[pair] beacon 65: chirp pair: 0.659 m, speed +0.07 m/s (to the watch +0.14, to the iPhone +0.01), no device reports a move
+[pair] beacon 65: not for the tracker, chirps 0.714 0.603 m, clock +0.928 ms from the expected value
+[pair] beacon 65: one beacon offset ms not used, the chirps disagree: +0.521 ms 0.714 m, drift 4.5 ppm, 44 points, UWB 0.75 m, sound 
+[pair] beacon 65: 0 of 2 chirps accepted, fine - coarse = 3.8 ms
+[pair] event: score 0.11, contrast 0.94, level 23 dB, too low
+[pair] beacon 66: phone up: ratio 12.8 at 106.1 ms (other 2.0 at 209.5); down: ratio 12.8 at 216.1 ms (other 2.1 at 114.1)
+[pair] beacon 67 played: distance 0.75 m, in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.70 microphones Bottom,Front,Back, in use Bottom, speaker channel 0
+[compass] system 75, motion 75, field 2438 uT, accuracy of the system compass 30 degrees
+[pair] uwb: distance 0.74 m, direction none
+[pair] beacon 66: phone hears the watch at the expected time, up: 48 dB at +1.90 ms; down: 49 dB at +1.92 ms
+[pair] beacon 66: barometer: iPhone 100913.0 Pa (3.6 s old, value 62), watch 100847.6 Pa (-818364085.7 s old, value 29), difference +65.4 Pa = watch +5.45 m above the iPhone before the correction of the sensors
+[pair] beacon 66: not for the tracker, chirps 0.541 0.542 m, clock +0.406 ms from the expected value
+[pair] beacon 66: two beacons offset ms +0.144 (error +0.400), +0.158 (error +0.424), drift 3.7 ppm, 46 points, UWB 0.74 m, sound 0.541 m 0.542 m
+[pair] beacon 66: 0 of 2 chirps accepted, fine - coarse = 3.4 ms
+[pair] beacon 67: phone up: ratio 13.0 at 97.2 ms (other 2.1 at 205.2); down: ratio 13.0 at 207.2 ms (other 2.1 at 100.0)
+[pair] event: score 0.10, contrast 1.63, level 25 dB, too low
+[pair] beacon 68 played: distance 0.74 m, in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.70 microphones Bottom,Front,Back, in use Bottom, speaker channel 1
+[pair] beacon 67: phone hears the watch at the expected time, up: 40 dB at +1.75 ms; down: 44 dB at +1.69 ms
+[pair] beacon 67: barometer: iPhone 100912.9 Pa (3.5 s old, value 63), watch 100846.4 Pa (-818364087.4 s old, value 30), difference +66.6 Pa = watch +5.55 m above the iPhone before the correction of the sensors
+[pair] beacon 67: two beacons offset ms +0.110 (error +0.363), +0.078 (error +0.308), drift 3.7 ppm, 48 points, UWB 0.62 m, sound 0.500 m 0.492 m
+[pair] beacon 67: 0 of 2 chirps accepted, fine - coarse = 3.6 ms
+[pair] beacon 68: phone up: ratio 12.1 at 87.3 ms (other 2.3 at 190.9); down: ratio 12.0 at 197.3 ms (other 2.8 at 200.4)
+[pair] event: score 0.06, contrast 0.92, level 23 dB, too low
+[pair] beacon 69 played: distance 0.59 m, in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.70 microphones Bottom,Front,Back, in use Bottom, speaker both
+[pair] beacon 68: phone hears the watch at the expected time, up: 45 dB at +1.07 ms; down: 45 dB at +1.52 ms
+[pair] beacon 68: barometer: iPhone 100912.8 Pa (3.5 s old, value 64), watch 100846.4 Pa (-818364086.3 s old, value 30), difference +66.5 Pa = watch +5.54 m above the iPhone before the correction of the sensors
+[pair] beacon 68: chirp pair: 0.370 m, speed -0.10 m/s (to the watch -0.10, to the iPhone -0.10)
+[pair] beacon 68: for the tracker, a device moves, chirps 0.293 0.447 m
+[pair] beacon 68: one beacon offset ms not used, the chirps disagree: +0.074 ms 0.293 m, drift 3.7 ppm, 48 points, UWB 0.51 m, sound 
+[pair] beacon 68: 0 of 2 chirps accepted, fine - coarse = -12.5 ms
+[pair] beacon 69: phone up: ratio 14.0 at 97.1 ms (other 2.0 at 200.4); down: ratio 12.4 at 207.2 ms (other 2.1 at 97.3)
+[pair] event: score 0.09, contrast 1.58, level 24 dB, too low
+[pair] beacon 70 played: distance 0.52 m, in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.70 microphones Bottom,Front,Back, in use Bottom, speaker channel 0
+[pair] tracker: the watch moved 0.04 m toward 206 in its own frame, compass says turned 8, tracker says turned 12, spread 12, up +0.13 m, in 1.57 s, started 1.7 s ago
+[pair] tracker: beacon in a move used: 0.29 0.45 m, speed -0.10 m/s, the guesses expect +0.01
+[pair] tracker: watch at 224, 0.30 m, +0.25 m up, spread 96 degrees, not sure
+[compass] system 75, motion 75, field 4462 uT, accuracy of the system compass 30 degrees
+[pair] beacon 69: phone hears the watch at the expected time, up: 31 dB at +0.99 ms; down: 31 dB at +1.18 ms
+[pair] beacon 69: barometer: iPhone 100912.7 Pa (3.3 s old, value 65), watch 100846.4 Pa (-818364085.4 s old, value 30), difference +66.3 Pa = watch +5.53 m above the iPhone before the correction of the sensors
+[pair] beacon 69: chirp pair: 0.310 m, speed -0.06 m/s (to the watch -0.09, to the iPhone -0.04), no device reports a move
+[pair] tracker: beacon in a move used: 0.26 0.36 m, speed -0.06 m/s, the guesses expect +0.08
+[pair] tracker: watch at 219, 0.30 m, +0.25 m up, spread 93 degrees, not sure
+[pair] beacon 69: one beacon offset ms not used, the chirps disagree: +0.089 ms 0.261 m, drift 3.7 ppm, 48 points, UWB 0.49 m, sound 
+[pair] beacon 69: 0 of 2 chirps accepted, fine - coarse = -12.7 ms
+[pair] beacon 70: phone up: ratio 13.4 at 93.3 ms (other 1.9 at 210.4); down: ratio 12.8 at 203.3 ms (other 2.4 at 206.4)
+[pair] beacon 70: level with the beacon 43 dB, measured 34 dB
+[pair] beacon 71 played: distance 0.49 m, in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.70 microphones Bottom,Front,Back, in use Bottom, speaker channel 1
+[pair] event: score 0.14, contrast 2.56, level 25 dB, time difference 0.42 ms (now 0.42) of 1.46, level difference -6.1 dB (raw -14.5, microphones -8.4), angle 180, range 0.07 m, device distance 0.50 m
+[pair] event: axis 343 from the compass of the iPhone (heading 75), microphone of the watch at 273
+[pair] beacon 70: ring: iPhone 10 buffers, typical difference 0.000 ms, largest -0.001 ms; watch 10 buffers, typical 0.002 ms, largest -0.002 ms
+[pair] beacon 70: watch delay 3.240 ms from 60 values (lowest 2.405, middle 3.272), now 3.083 2.981
+[pair] beacon 70: phone hears the watch at the expected time, up: 36 dB at +1.07 ms; down: 41 dB at +1.37 ms
+[pair] beacon 70: barometer: iPhone 100912.6 Pa (3.3 s old, value 66), watch 100845.7 Pa (-818364087.0 s old, value 31), difference +67.0 Pa = watch +5.58 m above the iPhone before the correction of the sensors
+[pair] beacon 70: two beacons offset ms +0.055 (error +0.268), +0.250 (error +0.456), drift 3.7 ppm, 50 points, UWB 0.49 m, sound 0.299 m 0.336 m
+[pair] beacon 70: 1 of 2 chirps accepted, fine - coarse = -1.8 ms
+[pair] beacon 71: phone up: ratio 12.5 at 92.2 ms (other 2.7 at 205.1); down: ratio 12.6 at 202.2 ms (other 2.3 at 120.6)
+[pair] beacon 72 played: distance 0.47 m, in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.70 microphones Bottom,Front,Back, in use Bottom, speaker both
+[pair] event: score 0.21, contrast 2.84, level 25 dB, time difference 0.42 ms (now 0.38) of 1.46, level difference -5.5 dB (raw -13.9, microphones -8.4), angle 180, range 0.07 m, device distance 0.50 m
+[pair] event: axis 343 from the compass of the iPhone (heading 75), microphone of the watch at 273
+[pair] beacon 71: phone hears the watch at the expected time, up: 38 dB at +1.19 ms; down: 41 dB at +1.20 ms
+[pair] beacon 71: barometer: iPhone 100912.6 Pa (3.2 s old, value 67), watch 100845.7 Pa (-818364085.9 s old, value 31), difference +66.9 Pa = watch +5.58 m above the iPhone before the correction of the sensors
+[pair] beacon 71: not for the tracker, chirps 0.266 0.263 m, clock +0.497 ms from the expected value
+[pair] beacon 71: one beacon offset ms not used, the distance is far from UWB: +0.298 ms 0.266 m, drift 3.7 ppm, 50 points, UWB 0.48 m, sound 
+[pair] beacon 71: 0 of 2 chirps accepted, fine - coarse = -1.6 ms
+[pair] uwb: distance 0.48 m, direction none
+[pair] beacon 72: phone up: ratio 13.7 at 88.3 ms (other 1.8 at 186.3); down: ratio 13.6 at 198.3 ms (other 1.9 at 96.5)
+[pair] beacon 73 played: distance 0.49 m, in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.70 microphones Bottom,Front,Back, in use Bottom, speaker channel 0
+[pair] event: score 0.24, contrast 3.84, level 23 dB, time difference 0.38 ms (now 0.36) of 1.46, level difference -6.1 dB (raw -16.9, microphones -8.4), angle 180, range 0.07 m, device distance 0.50 m
+[pair] event: axis 343 from the compass of the iPhone (heading 75), microphone of the watch at 273
+[compass] system 75, motion 75, field 4406 uT, accuracy of the system compass 30 degrees
+[pair] beacon 72: phone hears the watch at the expected time, up: 39 dB at +1.17 ms; down: 41 dB at +1.17 ms
+[pair] beacon 72: barometer: iPhone 100912.5 Pa (3.1 s old, value 68), watch 100845.7 Pa (-818364085.0 s old, value 31), difference +66.8 Pa = watch +5.57 m above the iPhone before the correction of the sensors
+[pair] beacon 72: two beacons offset ms +0.183 (error +0.372), +0.182 (error +0.348), drift 3.7 ppm, 52 points, UWB 0.48 m, sound 0.298 m 0.299 m
+[pair] beacon 72: 0 of 2 chirps accepted, fine - coarse = 9.2 ms
+[pair] beacon 73: phone up: ratio 13.5 at 87.1 ms (other 2.0 at 195.6); down: ratio 13.5 at 197.1 ms (other 2.0 at 95.5)
+[pair] beacon 74 played: distance 0.48 m, in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.70 microphones Bottom,Front,Back, in use Bottom, speaker channel 1
+[pair] event: score 0.16, contrast 3.58, level 24 dB, time difference 0.38 ms (now 0.40) of 0.98, level difference -7.3 dB (raw -15.8, microphones -8.4), angle 180, range 0.07 m, device distance 0.34 m
+[pair] event: axis 342 from the compass of the iPhone (heading 75), microphone of the watch at 273
+[pair] beacon 73: phone hears the watch at the expected time, up: 36 dB at +1.10 ms; down: 38 dB at +1.12 ms
+[pair] beacon 73: barometer: iPhone 100912.5 Pa (3.1 s old, value 69), watch 100846.7 Pa (-818364086.5 s old, value 32), difference +65.8 Pa = watch +5.48 m above the iPhone before the correction of the sensors
+[pair] tracker: watch at 225, 0.30 m, +0.26 m up, spread 96 degrees, not sure
+[pair] beacon 73: two beacons offset ms +0.159 (error +0.314), +0.173 (error +0.307), drift 3.7 ppm, 54 points, UWB 0.47 m, sound 0.296 m 0.296 m
+[pair] beacon 73: 0 of 2 chirps accepted, fine - coarse = 9.2 ms
+[pair] beacon 74: phone up: ratio 12.6 at 102.8 ms (other 2.5 at 215.7); down: ratio 12.7 at 212.8 ms (other 2.6 at 127.2)
+[pair] beacon 75 played: distance 0.48 m, in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.70 microphones Bottom,Front,Back, in use Bottom, speaker both
+[pair] event: score 0.19, contrast 2.84, level 25 dB, time difference 0.40 ms (now 0.42) of 0.87, level difference -8.3 dB (raw -16.8, microphones -8.4), angle 158, range 0.08 m, device distance 0.30 m
+[pair] event: axis 342 from the compass of the iPhone (heading 75), microphone of the watch at 273
+[pair] beacon 74: phone hears the watch at the expected time, up: 39 dB at +1.11 ms; down: 43 dB at +1.13 ms
+[pair] beacon 74: barometer: iPhone 100912.5 Pa (3.1 s old, value 70), watch 100846.7 Pa (-818364085.4 s old, value 32), difference +65.8 Pa = watch +5.48 m above the iPhone before the correction of the sensors
+[pair] beacon 74: not for the tracker, chirps 0.257 0.258 m, clock +0.446 ms from the expected value
+[pair] beacon 74: one beacon offset ms not used, the distance is far from UWB: +0.310 ms 0.257 m, drift 3.7 ppm, 54 points, UWB 0.47 m, sound 
+[pair] beacon 74: 0 of 2 chirps accepted, fine - coarse = 9.5 ms
+[pair] beacon 75: phone up: ratio 13.5 at 102.3 ms (other 2.0 at 211.2); down: ratio 13.5 at 212.3 ms (other 1.9 at 100.4)
+[pair] beacon 76 played: distance 0.48 m, in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.70 microphones Bottom,Front,Back, in use Bottom, speaker channel 0
+[pair] event: score 0.15, contrast 3.37, level 26 dB, time difference 0.40 ms (now 0.39) of 0.87, level difference -7.4 dB (raw -15.9, microphones -8.4), angle 137, range 0.11 m, device distance 0.30 m
+[pair] event: axis 342 from the compass of the iPhone (heading 75), microphone of the watch at 273
+[compass] system 75, motion 75, field 2268 uT, accuracy of the system compass 30 degrees
+[pair] beacon 75: watch delay 3.232 ms from 60 values (lowest 2.405, middle 3.259), now 3.013 2.986
+[pair] beacon 75: phone hears the watch at the expected time, up: 40 dB at +1.17 ms; down: 43 dB at +1.15 ms
+[pair] beacon 75: barometer: iPhone 100912.5 Pa (3.1 s old, value 71), watch 100847.7 Pa (-818364086.9 s old, value 33), difference +64.8 Pa = watch +5.40 m above the iPhone before the correction of the sensors
+[pair] beacon 75: two beacons offset ms +0.205 (error +0.326), +0.186 (error +0.301), drift 4.1 ppm, 56 points, UWB 0.48 m, sound 0.316 m 0.314 m
+[pair] beacon 75: 0 of 2 chirps accepted, fine - coarse = 9.1 ms
+[pair] beacon 76: phone up: ratio 13.4 at 102.0 ms (other 2.0 at 215.1); down: ratio 13.5 at 212.0 ms (other 1.9 at 100.4)
+[pair] beacon 77 played: distance 0.48 m, in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.70 microphones Bottom,Front,Back, in use Bottom, speaker channel 1
+[pair] beacon 76: phone hears the watch at the expected time, up: 38 dB at +1.15 ms; down: 42 dB at +1.17 ms
+[pair] beacon 76: barometer: iPhone 100912.5 Pa (3.0 s old, value 72), watch 100847.7 Pa (-818364086.0 s old, value 33), difference +64.8 Pa = watch +5.40 m above the iPhone before the correction of the sensors
+[pair] beacon 76: two beacons offset ms +0.195 (error +0.288), +0.215 (error +0.302), drift 3.8 ppm, 58 points, UWB 0.47 m, sound 0.320 m 0.320 m
+[pair] beacon 76: 1 of 2 chirps accepted, fine - coarse = 9.2 ms
+[pair] event: score 0.20, contrast 3.45, level 27 dB, time difference 0.41 ms (now 0.41) of 0.92, level difference -7.4 dB (raw -12.6, microphones -8.4), angle 139, range 0.10 m, device distance 0.32 m
+[pair] event: axis 342 from the compass of the iPhone (heading 75), microphone of the watch at 273
+[pair] beacon 77: phone up: ratio 12.4 at 88.2 ms (other 2.4 at 217.9); down: ratio 12.3 at 198.2 ms (other 2.2 at 103.2)
+[pair] uwb: distance 0.47 m, direction none
+[pair] beacon 78 played: distance 0.47 m, in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.70 microphones Bottom,Front,Back, in use Bottom, speaker both
+[pair] event: score 0.17, contrast 2.91, level 23 dB, time difference 0.40 ms (now 0.40) of 0.92, level difference -7.4 dB (raw -17.2, microphones -8.4), angle 142, range 0.09 m, device distance 0.32 m
+[pair] event: axis 342 from the compass of the iPhone (heading 75), microphone of the watch at 273
+[pair] beacon 77: phone hears the watch at the expected time, up: 38 dB at +1.15 ms; down: 41 dB at +1.17 ms
+[pair] beacon 77: barometer: iPhone 100912.5 Pa (3.0 s old, value 73), watch 100847.7 Pa (-818364085.0 s old, value 33), difference +64.8 Pa = watch +5.40 m above the iPhone before the correction of the sensors
+[pair] beacon 77: not for the tracker, chirps 0.274 0.275 m, clock +0.433 ms from the expected value
+[pair] beacon 77: one beacon offset ms not used, the distance is far from UWB: +0.337 ms 0.274 m, drift 3.8 ppm, 58 points, UWB 0.49 m, sound 
+[pair] beacon 77: 0 of 2 chirps accepted, fine - coarse = 9.4 ms
+[pair] beacon 78: phone up: ratio 13.2 at 103.3 ms (other 2.1 at 216.1); down: ratio 13.2 at 213.3 ms (other 2.0 at 101.8)
+[pair] beacon 79 played: distance 0.48 m, in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.70 microphones Bottom,Front,Back, in use Bottom, speaker channel 0
+[compass] system 75, motion 75, field 2832 uT, accuracy of the system compass 30 degrees
+[pair] beacon 78: phone hears the watch at the expected time, up: 37 dB at +1.18 ms; down: 42 dB at +1.19 ms
+[pair] beacon 78: barometer: iPhone 100912.4 Pa (2.7 s old, value 74), watch 100847.5 Pa (-818364086.6 s old, value 34), difference +64.9 Pa = watch +5.41 m above the iPhone before the correction of the sensors
+[pair] beacon 78: two beacons offset ms +0.225 (error +0.309), +0.240 (error +0.319), drift 3.7 ppm, 60 points, UWB 0.48 m, sound 0.323 m 0.324 m
+[pair] beacon 78: 0 of 2 chirps accepted, fine - coarse = 9.2 ms
+[pair] event: score 0.19, contrast 2.95, level 27 dB, time difference 0.40 ms (now 0.40) of 0.93, level difference -7.0 dB (raw -15.5, microphones -8.4), angle 137, range 0.11 m, device distance 0.32 m
+[pair] event: axis 342 from the compass of the iPhone (heading 75), microphone of the watch at 273
+[pair] beacon 79: phone up: ratio 13.2 at 96.9 ms (other 2.1 at 209.9); down: ratio 13.2 at 206.9 ms (other 2.1 at 95.4)
+[pair] beacon 80 played: distance 0.49 m, in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.70 microphones Bottom,Front,Back, in use Bottom, speaker channel 1
+[pair] beacon 79: phone hears the watch at the expected time, up: 43 dB at +1.26 ms; down: 43 dB at +1.26 ms
+[pair] beacon 79: barometer: iPhone 100912.4 Pa (3.8 s old, value 74), watch 100847.5 Pa (-818364085.6 s old, value 34), difference +64.9 Pa = watch +5.41 m above the iPhone before the correction of the sensors
+[pair] beacon 79: two beacons offset ms +0.283 (error +0.356), +0.293 (error +0.359), drift 5.8 ppm, 62 points, UWB 0.48 m, sound 0.334 m 0.333 m
+[pair] beacon 79: 0 of 2 chirps accepted, fine - coarse = 9.2 ms
+[pair] event: score 0.20, contrast 3.32, level 26 dB, time difference 0.40 ms (now 0.50) of 0.94, level difference -7.0 dB (raw -15.4, microphones -8.4), angle 138, range 0.10 m, device distance 0.32 m
+[pair] event: axis 342 from the compass of the iPhone (heading 75), microphone of the watch at 273
+[pair] beacon 80: phone up: ratio 12.2 at 97.3 ms (other 2.8 at 106.2); down: ratio 12.4 at 207.2 ms (other 2.9 at 216.2)
+[pair] beacon 80: level with the beacon 40 dB, measured 40 dB
+[pair] beacon 81 played: distance 0.47 m, in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.70 microphones Bottom,Front,Back, in use Bottom, speaker both
+[pair] beacon 80: ring: iPhone 11 buffers, typical difference 0.000 ms, largest -0.001 ms; watch 10 buffers, typical 0.002 ms, largest -0.002 ms
+[pair] beacon 80: watch delay 3.188 ms from 60 values (lowest 2.904, middle 3.250), now 3.876 3.883
+[pair] beacon 80: phone hears the watch at the expected time, up: 41 dB at +1.14 ms; down: 46 dB at +1.15 ms
+[pair] beacon 80: barometer: iPhone 100912.4 Pa (3.7 s old, value 75), watch 100847.5 Pa (-818364087.1 s old, value 35), difference +64.9 Pa = watch +5.41 m above the iPhone before the correction of the sensors
+[pair] beacon 80: two beacons offset ms +0.393 (error +0.361), +0.407 (error +0.368), drift 6.8 ppm, 64 points, UWB 0.47 m, sound 0.291 m 0.293 m
+[pair] beacon 80: 0 of 2 chirps accepted, fine - coarse = -3.9 ms
+[pair] event: score 0.20, contrast 3.52, level 25 dB, time difference 0.50 ms (now 0.53) of 0.94, level difference -7.0 dB (raw -16.3, microphones -8.4), angle 132, range 0.18 m, device distance 0.32 m
+[pair] event: axis 342 from the compass of the iPhone (heading 75), microphone of the watch at 273
+[pair] beacon 81: phone up: ratio 13.3 at 104.0 ms (other 2.0 at 216.6); down: ratio 13.2 at 214.0 ms (other 1.9 at 112.0)
+[pair] beacon 82 played: distance 0.48 m, in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.70 microphones Bottom,Front,Back, in use Bottom, speaker channel 0
+[compass] system 75, motion 75, field 4490 uT, accuracy of the system compass 30 degrees
+[pair] beacon 81: phone hears the watch at the expected time, up: 41 dB at +1.12 ms; down: 45 dB at +1.12 ms
+[pair] beacon 81: barometer: iPhone 100912.3 Pa (3.7 s old, value 76), watch 100847.5 Pa (-818364086.2 s old, value 35), difference +64.8 Pa = watch +5.40 m above the iPhone before the correction of the sensors
+[pair] beacon 81: two beacons offset ms +0.280 (error +0.187), +0.290 (error +0.201), drift 7.3 ppm, 66 points, UWB 0.48 m, sound 0.345 m 0.342 m
+[pair] beacon 81: 2 of 2 chirps accepted, fine - coarse = -4.2 ms
+[pair] event: score 0.23, contrast 4.20, level 25 dB, time difference 0.53 ms (now 0.56) of 0.98, level difference -7.0 dB (raw -14.9, microphones -8.4), angle 132, range 0.20 m, device distance 0.33 m
+[pair] event: axis 342 from the compass of the iPhone (heading 75), microphone of the watch at 273
+[pair] beacon 82: phone up: ratio 13.3 at 98.2 ms (other 2.0 at 211.2); down: ratio 13.3 at 208.2 ms (other 2.0 at 96.2)
+[pair] uwb: distance 0.49 m, direction none
+[pair] beacon 83 played: distance 0.49 m, in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.70 microphones Bottom,Front,Back, in use Bottom, speaker channel 1
+[pair] beacon 82: phone hears the watch at the expected time, up: 40 dB at +1.09 ms; down: 44 dB at +1.10 ms
+[pair] beacon 82: barometer: iPhone 100912.2 Pa (3.7 s old, value 77), watch 100847.5 Pa (-818364085.0 s old, value 35), difference +64.7 Pa = watch +5.39 m above the iPhone before the correction of the sensors
+[pair] beacon 82: two beacons offset ms +0.314 (error +0.188), +0.322 (error +0.192), drift 9.3 ppm, 68 points, UWB 0.49 m, sound 0.334 m 0.335 m
+[pair] beacon 82: 2 of 2 chirps accepted, fine - coarse = -4.1 ms
+[pair] event: score 0.14, contrast 2.65, level 25 dB, time difference 0.56 ms (now 0.65) of 0.98, level difference -7.9 dB (raw -17.2, microphones -8.4), angle 136, range 0.18 m, device distance 0.33 m
+[pair] event: axis 342 from the compass of the iPhone (heading 75), microphone of the watch at 273
+[pair] beacon 83: phone up: ratio 11.8 at 103.1 ms (other 2.8 at 216.2); down: ratio 11.7 at 213.2 ms (other 2.8 at 222.1)
+[pair] beacon 84 played: distance 0.48 m, in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.70 microphones Bottom,Front,Back, in use Bottom, speaker both
+[pair] beacon 83: phone hears the watch at the expected time, up: 42 dB at +1.11 ms; down: 46 dB at +1.11 ms
+[pair] beacon 83: barometer: iPhone 100912.1 Pa (3.6 s old, value 78), watch 100847.3 Pa (-818364086.6 s old, value 36), difference +64.8 Pa = watch +5.40 m above the iPhone before the correction of the sensors
+[pair] beacon 83: two beacons offset ms +0.486 (error +0.263), +0.498 (error +0.269), drift 10.5 ppm, 70 points, UWB 0.48 m, sound 0.315 m 0.311 m
+[pair] beacon 83: 2 of 2 chirps accepted, fine - coarse = -3.9 ms
+[pair] event: score 0.25, contrast 3.78, level 26 dB, time difference 0.65 ms (now 0.69) of 0.98, level difference -7.7 dB (raw -16.1, microphones -8.4), angle 139, range 0.24 m, device distance 0.33 m
+[pair] event: axis 342 from the compass of the iPhone (heading 75), microphone of the watch at 272
+[pair] beacon 84: phone up: ratio 13.4 at 90.3 ms (other 1.9 at 193.4); down: ratio 13.4 at 200.3 ms (other 1.9 at 98.9)
+[pair] beacon 85 played: distance 0.48 m, in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.70 microphones Bottom,Front,Back, in use Bottom, speaker channel 0
+[compass] system 75, motion 75, field 3518 uT, accuracy of the system compass 30 degrees
+[pair] beacon 84: phone hears the watch at the expected time, up: 37 dB at +0.97 ms; down: 46 dB at +1.01 ms
+[pair] beacon 84: barometer: iPhone 100912.0 Pa (3.4 s old, value 79), watch 100847.3 Pa (-818364085.8 s old, value 36), difference +64.7 Pa = watch +5.39 m above the iPhone before the correction of the sensors
+[pair] beacon 84: two beacons offset ms +0.317 (error +0.040), +0.330 (error +0.051), drift 11.5 ppm, 72 points, UWB 0.49 m, sound 0.347 m 0.353 m
+[pair] beacon 84: 2 of 2 chirps accepted, fine - coarse = -4.2 ms
+[pair] event: score 0.23, contrast 3.30, level 23 dB, time difference 0.69 ms (now 0.72) of 0.98, level difference -7.7 dB (raw -15.2, microphones -8.4), angle 141, range 0.26 m, device distance 0.33 m
+[pair] event: axis 342 from the compass of the iPhone (heading 75), microphone of the watch at 272
+[pair] beacon 85: phone up: ratio 13.4 at 83.5 ms (other 1.9 at 196.8); down: ratio 13.4 at 193.5 ms (other 1.9 at 81.7)
+[pair] beacon 86 played: distance 0.49 m, in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.70 microphones Bottom,Front,Back, in use Bottom, speaker channel 1
+[pair] beacon 86: phone up: ratio 11.3 at 100.5 ms (other 3.0 at 213.5); down: ratio 11.6 at 210.5 ms (other 2.8 at 219.5)
+[pair] beacon 85: watch delay 3.188 ms from 60 values (lowest 2.904, middle 3.258), now 3.762 3.747
+[pair] beacon 85: phone hears the watch at the expected time, up: 40 dB at +0.98 ms; down: 48 dB at +1.02 ms
+[pair] beacon 85: barometer: iPhone 100911.9 Pa (3.6 s old, value 80), watch 100847.1 Pa (-818364087.0 s old, value 37), difference +64.8 Pa = watch +5.40 m above the iPhone before the correction of the sensors
+[pair] beacon 85: two beacons offset ms +0.368 (error +0.049), +0.396 (error +0.079), drift 12.0 ppm, 74 points, UWB 0.49 m, sound 0.347 m 0.349 m
+[pair] beacon 85: 2 of 2 chirps accepted, fine - coarse = -4.1 ms
+[pair] event: score 0.15, contrast 2.47, level 22 dB, time difference 0.72 ms (now 0.74) of 1.02, level difference -6.8 dB (raw -11.8, microphones -8.4), angle 139, range 0.31 m, device distance 0.35 m
+[pair] event: axis 342 from the compass of the iPhone (heading 75), microphone of the watch at 272
+[pair] beacon 87 played: distance 0.47 m, in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.70 microphones Bottom,Front,Back, in use Bottom, speaker both
+[pair] beacon 86: phone hears the watch at the expected time, up: 45 dB at +1.01 ms; down: 48 dB at +1.03 ms
+[pair] beacon 86: barometer: iPhone 100911.7 Pa (3.3 s old, value 81), watch 100847.1 Pa (-818364086.3 s old, value 37), difference +64.6 Pa = watch +5.39 m above the iPhone before the correction of the sensors
+[pair] beacon 86: two beacons offset ms +0.538 (error +0.194), +0.556 (error +0.210), drift 12.6 ppm, 76 points, UWB 0.48 m, sound 0.305 m 0.308 m
+[pair] beacon 86: 2 of 2 chirps accepted, fine - coarse = -3.8 ms
+[pair] event: score 0.15, contrast 3.09, level 24 dB, time difference 0.74 ms (now 0.75) of 1.02, level difference -3.4 dB (raw -9.7, microphones -8.4), angle 138, range 0.64 m, device distance 0.35 m
+[pair] event: axis 342 from the compass of the iPhone (heading 75), microphone of the watch at 272
+[pair] beacon 87: phone up: ratio 13.3 at 88.8 ms (other 2.1 at 195.0); down: ratio 13.3 at 198.8 ms (other 2.2 at 97.9)
+[pair] uwb: distance 0.48 m, direction none
+[pair] beacon 88 played: distance 0.48 m, in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.70 microphones Bottom,Front,Back, in use Bottom, speaker channel 0
+[compass] system 75, motion 75, field 2673 uT, accuracy of the system compass 30 degrees
+[pair] beacon 87: phone hears the watch at the expected time, up: 41 dB at +0.96 ms; down: 43 dB at +0.97 ms
+[pair] beacon 87: barometer: iPhone 100911.7 Pa (3.4 s old, value 82), watch 100847.1 Pa (-818364085.2 s old, value 37), difference +64.6 Pa = watch +5.38 m above the iPhone before the correction of the sensors
+[pair] beacon 87: two beacons offset ms +0.379 (error +0.002), +0.387 (error +0.009), drift 12.6 ppm, 78 points, UWB 0.48 m, sound 0.354 m 0.357 m
+[pair] beacon 87: 2 of 2 chirps accepted, fine - coarse = -3.6 ms
+[pair] beacon 88: phone up: ratio 13.2 at 106.0 ms (other 2.1 at 211.9); down: ratio 13.1 at 216.0 ms (other 2.2 at 114.3)
+[pair] event: score 0.12, contrast 2.20, level 26 dB, time difference 0.75 ms (now 0.75) of 1.02, level difference -1.9 dB (raw -10.4, microphones -8.4), angle 137, range 1.14 m, device distance 0.35 m
+[pair] event: axis 342 from the compass of the iPhone (heading 75), microphone of the watch at 272
+[pair] beacon 89 played: distance 0.47 m, in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.70 microphones Bottom,Front,Back, in use Bottom, speaker channel 1
+[pair] beacon 88: phone hears the watch at the expected time, up: 41 dB at +0.96 ms; down: 44 dB at +0.97 ms
+[pair] beacon 88: barometer: iPhone 100911.5 Pa (3.2 s old, value 83), watch 100846.7 Pa (-818364086.8 s old, value 38), difference +64.8 Pa = watch +5.40 m above the iPhone before the correction of the sensors
+[pair] beacon 88: chirp pair: 0.352 m, speed -0.00 m/s (to the watch +0.00, to the iPhone -0.00)
+[pair] beacon 88: for the tracker, a device moves, chirps 0.352 0.352 m
+[pair] beacon 88: two beacons offset ms +0.402 (error +0.013), +0.406 (error +0.015), drift 12.6 ppm, 80 points, UWB 0.54 m, sound 0.352 m 0.352 m
+[pair] beacon 88: 2 of 2 chirps accepted, fine - coarse = -3.6 ms
+[pair] beacon 89: phone up: ratio 11.3 at 105.7 ms (other 2.5 at 228.6); down: ratio 7.8 at 215.4 ms (other 6.3 at 218.5)
+[pair] event: score 0.08, contrast 1.95, level 30 dB, time difference 0.75 ms (now 0.30) of 1.03, level difference -1.2 dB (raw -8.7, microphones -8.4), angle 137, range 1.83 m, device distance 0.35 m
+[pair] event: axis 342 from the compass of the iPhone (heading 75), microphone of the watch at 224
+[pair] beacon 90 played: distance 0.27 m, in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.70 microphones Bottom,Front,Back, in use Bottom, speaker both
+[pair] beacon 89: phone hears the watch at the expected time, up: none; down: none
+[pair] beacon 89: barometer: iPhone 100911.4 Pa (3.3 s old, value 84), watch 100846.7 Pa (-818364085.7 s old, value 38), difference +64.7 Pa = watch +5.39 m above the iPhone before the correction of the sensors
+[pair] beacon 89: 0 of 2 chirps accepted, fine - coarse = -4.2 ms
+[pair] tracker: the watch moved 0.59 m toward 359 in its own frame, compass says turned 8, tracker says turned 12, spread 12, up -0.04 m, in 1.75 s, started 1.9 s ago
+[pair] tracker: watch at 8, 0.61 m, +0.23 m up, spread 19 degrees
+[pair] beacon 90: phone up: ratio 9.8 at 103.4 ms (other 1.7 at 217.7); down: ratio 12.3 at 213.5 ms (other 2.4 at 108.6)
+[pair] beacon 90: level with the beacon 43 dB, measured 37 dB
+[pair] event: score 0.10, contrast 1.99, level 25 dB, time difference 0.30 ms (now 0.12) of 1.03, level difference -1.9 dB (raw -12.4, microphones -8.5), angle 108, range 0.43 m, device distance 0.35 m
+[pair] event: axis 6 from the tracker (heading 75), microphone of the watch at 226
+[pair] beacon 91 played: distance 0.23 m, in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.70 microphones Bottom,Front,Back, in use Bottom, speaker channel 0
+[compass] system 75, motion 74, field 5121 uT, accuracy of the system compass 30 degrees
+[pair] beacon 90: ring: iPhone 8 buffers, typical difference 0.000 ms, largest -0.001 ms; watch 8 buffers, typical 0.002 ms, largest -0.002 ms
+[pair] beacon 90: watch delay 3.188 ms from 60 values (lowest 2.904, middle 3.282), now 3.240 3.251
+[pair] beacon 90: phone hears the watch at the expected time, up: 25 dB at +1.95 ms; down: 23 dB at +2.02 ms
+[pair] beacon 90: barometer: iPhone 100911.3 Pa (3.1 s old, value 85), watch 100846.7 Pa (-818364084.9 s old, value 38), difference +64.6 Pa = watch +5.38 m above the iPhone before the correction of the sensors
+[pair] tracker: beacon in a move used: 0.60 0.60 m, speed +0.01 m/s, the guesses expect -0.01
+[pair] beacon 90: one beacon offset ms not used, the distance is far from UWB: +0.681 ms 0.605 m, drift 12.6 ppm, 80 points, UWB 0.23 m, sound 
+[pair] beacon 90: 0 of 2 chirps accepted, fine - coarse = -4.5 ms
+[pair] beacon 91: phone up: ratio 11.7 at 86.2 ms (other 2.2 at 188.4); down: ratio 10.6 at 196.2 ms (other 2.2 at 91.3)
+[pair] event: score 0.25, contrast 5.00, level 24 dB, time difference 0.12 ms (now 0.12) of 1.03, level difference -3.9 dB (raw -14.2, microphones -9.0), angle 180, range 0.02 m, device distance 0.35 m
+[pair] event: axis 7 from the tracker (heading 75), microphone of the watch at 225
+[pair] beacon 92 played: distance 0.21 m, in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.70 microphones Bottom,Front,Back, in use Bottom, speaker channel 1
+[pair] beacon 91: phone hears the watch at the expected time, up: 18 dB at +1.95 ms; down: 21 dB at +1.91 ms
+[pair] beacon 91: barometer: iPhone 100911.2 Pa (3.0 s old, value 86), watch 100846.1 Pa (-818364086.4 s old, value 39), difference +65.1 Pa = watch +5.43 m above the iPhone before the correction of the sensors
+[pair] beacon 91: not for the tracker, chirps 0.505 0.511 m, clock +0.527 ms from the expected value
+[pair] beacon 91: one beacon offset ms not used, the distance is far from UWB: +0.980 ms 0.505 m, drift 12.6 ppm, 80 points, UWB 0.23 m, sound 
+[pair] beacon 91: 0 of 2 chirps accepted, fine - coarse = -4.2 ms
+[pair] beacon 92: phone up: ratio 12.5 at 89.8 ms (other 2.1 at 213.4); down: ratio 12.9 at 199.8 ms (other 2.0 at 86.8)
+[pair] event: score 0.31, contrast 4.35, level 24 dB, time difference 0.12 ms (now 0.11) of 1.03, level difference -5.3 dB (raw -16.3, microphones -9.4), angle 180, range 0.02 m, device distance 0.35 m
+[pair] event: axis 7 from the tracker (heading 75), microphone of the watch at 232
+[pair] beacon 93 played: distance 0.23 m, in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.70 microphones Bottom,Front,Back, in use Bottom, speaker both
+[pair] uwb: distance 0.23 m, direction none
+[pair] beacon 92: phone hears the watch at the expected time, up: 22 dB at +1.05 ms; down: 24 dB at +1.26 ms
+[pair] beacon 92: barometer: iPhone 100911.1 Pa (3.0 s old, value 87), watch 100846.1 Pa (-818364085.4 s old, value 39), difference +65.0 Pa = watch +5.42 m above the iPhone before the correction of the sensors
+[pair] beacon 92: not for the tracker, chirps 0.217 0.260 m, clock +0.537 ms from the expected value
+[pair] beacon 92: two beacons offset ms +0.932 (error +0.493), +1.020 (error +0.580), drift 12.1 ppm, 82 points, UWB 0.22 m, sound 0.217 m 0.260 m
+[pair] beacon 92: 0 of 2 chirps accepted, fine - coarse = 4.5 ms
+[pair] beacon 93: phone up: ratio 11.3 at 88.3 ms (other 1.9 at 180.1); down: ratio 11.5 at 198.3 ms (other 2.1 at 106.8)
+[pair] event: score 0.32, contrast 7.03, level 23 dB, time difference 0.11 ms (now 0.04) of 1.03, level difference -5.3 dB (raw -13.7, microphones -9.5), angle 180, range 0.02 m, device distance 0.35 m
+[pair] event: axis 6 from the tracker (heading 75), microphone of the watch at 235
+[pair] beacon 94 played: distance 0.23 m, in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.70 microphones Bottom,Front,Back, in use Bottom, speaker channel 0
+[compass] system 75, motion 74, field 5293 uT, accuracy of the system compass 30 degrees
+[pair] beacon 93: phone hears the watch at the expected time, up: 24 dB at +1.41 ms; down: 26 dB at +1.40 ms
+[pair] beacon 93: barometer: iPhone 100911.0 Pa (2.9 s old, value 88), watch 100846.1 Pa (-818364087.0 s old, value 40), difference +64.9 Pa = watch +5.41 m above the iPhone before the correction of the sensors
+[pair] beacon 93: one beacon offset ms not used, the distance is far from UWB: +0.098 ms 0.628 m, drift 12.1 ppm, 82 points, UWB 0.21 m, sound 
+[pair] beacon 93: 0 of 2 chirps accepted, fine - coarse = 3.7 ms
+[pair] beacon 94: phone up: ratio 13.4 at 83.6 ms (other 1.6 at 175.5); down: ratio 13.4 at 193.6 ms (other 1.8 at 102.2)
+[pair] event: score 0.27, contrast 5.16, level 23 dB, time difference 0.04 ms (now 0.04) of 1.03, level difference -5.5 dB (raw -15.1, microphones -9.6), angle 180, range 0.01 m, device distance 0.35 m
+[pair] event: axis 6 from the tracker (heading 75), microphone of the watch at 238
+[pair] beacon 95 played: distance 0.20 m, in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.70 microphones Bottom,Front,Back, in use Bottom, speaker channel 1
+[pair] beacon 94: phone hears the watch at the expected time, up: 24 dB at +1.29 ms; down: 22 dB at +1.46 ms
+[pair] beacon 94: barometer: iPhone 100910.8 Pa (2.8 s old, value 89), watch 100846.1 Pa (-818364085.9 s old, value 40), difference +64.8 Pa = watch +5.40 m above the iPhone before the correction of the sensors
+[pair] tracker: watch at 10, 0.50 m, +0.22 m up, spread 18 degrees
+[pair] beacon 94: two beacons offset ms +0.640 (error +0.192), +0.737 (error +0.287), drift 12.3 ppm, 84 points, UWB 0.22 m, sound 0.404 m 0.428 m
+[pair] beacon 94: 2 of 2 chirps accepted, fine - coarse = 5.0 ms
+[pair] beacon 95: phone up: ratio 11.9 at 103.1 ms (other 2.1 at 210.4); down: ratio 11.7 at 213.0 ms (other 2.2 at 105.3)
+[pair] beacon 96 played: distance 0.24 m, in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.70 microphones Bottom,Front,Back, in use Bottom, speaker both
+[pair] event: score 0.31, contrast 4.15, level 26 dB, time difference 0.04 ms (now 0.03) of 1.03, level difference -4.2 dB (raw -13.8, microphones -9.7), angle 180, range 0.01 m, device distance 0.35 m
+[pair] event: axis 7 from the tracker (heading 75), microphone of the watch at 238
+[pair] beacon 95: watch delay 3.188 ms from 60 values (lowest 2.904, middle 3.277), now 3.277 3.278
+[pair] beacon 95: phone hears the watch at the expected time, up: 22 dB at +1.45 ms; down: 23 dB at +1.45 ms
+[pair] beacon 95: barometer: iPhone 100910.7 Pa (2.9 s old, value 90), watch 100845.9 Pa (-818364087.3 s old, value 41), difference +64.8 Pa = watch +5.40 m above the iPhone before the correction of the sensors
+[pair] beacon 95: not for the tracker, chirps 0.198 0.216 m, clock +0.921 ms from the expected value
+[pair] beacon 95: two beacons offset ms +1.415 (error +0.947), +1.364 (error +0.895), drift 12.9 ppm, 86 points, UWB 0.21 m, sound 0.198 m 0.216 m
+[pair] beacon 95: 0 of 2 chirps accepted, fine - coarse = 6.2 ms
+[pair] beacon 96: phone up: ratio 13.5 at 104.0 ms (other 1.9 at 215.7); down: ratio 13.5 at 214.0 ms (other 1.9 at 99.4)
+[pair] beacon 97 played: distance 0.23 m, in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.70 microphones Bottom,Front,Back, in use Bottom, speaker channel 0
+[compass] system 75, motion 74, field 5198 uT, accuracy of the system compass 30 degrees
+[pair] beacon 96: phone hears the watch at the expected time, up: 19 dB at +1.38 ms; down: 20 dB at +1.50 ms
+[pair] beacon 96: barometer: iPhone 100910.6 Pa (2.7 s old, value 91), watch 100845.9 Pa (-818364086.5 s old, value 41), difference +64.7 Pa = watch +5.39 m above the iPhone before the correction of the sensors
+[pair] beacon 96: one beacon offset ms not used, the distance is far from UWB: +0.248 ms 0.588 m, drift 12.9 ppm, 86 points, UWB 0.22 m, sound 
+[pair] beacon 96: 0 of 2 chirps accepted, fine - coarse = 4.1 ms
+[pair] event: score 0.28, contrast 5.68, level 26 dB, time difference 0.04 ms (now 0.05) of 0.76, level difference -4.3 dB (raw -14.1, microphones -9.8), angle 180, range 0.01 m, device distance 0.26 m
+[pair] event: axis 6 from the tracker (heading 75), microphone of the watch at 238
+[pair] beacon 97: phone up: ratio 13.8 at 90.5 ms (other 1.8 at 202.2); down: ratio 13.6 at 200.5 ms (other 1.8 at 90.9)
+[pair] beacon 98 played: distance 0.23 m, in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.70 microphones Bottom,Front,Back, in use Bottom, speaker channel 1
+[pair] uwb: distance 0.21 m, direction none
+[pair] beacon 97: phone hears the watch at the expected time, up: 26 dB at +1.53 ms; down: 25 dB at +1.56 ms
+[pair] beacon 97: barometer: iPhone 100910.6 Pa (3.6 s old, value 91), watch 100845.9 Pa (-818364085.5 s old, value 41), difference +64.7 Pa = watch +5.39 m above the iPhone before the correction of the sensors
+[pair] beacon 97: one beacon offset ms not used, the distance is far from UWB: +0.823 ms 0.444 m, drift 12.9 ppm, 86 points, UWB 0.23 m, sound 
+[pair] beacon 97: 0 of 2 chirps accepted, fine - coarse = -2.5 ms
+[pair] event: score 0.11, contrast 2.23, level 28 dB, time difference 0.03 ms (now -0.78) of 0.76, level difference -4.1 dB (raw -11.5, microphones -9.8), angle 180, range 0.00 m, device distance 0.26 m
+[pair] event: axis 6 from the tracker (heading 75), microphone of the watch at 238
+[pair] beacon 98: phone up: ratio 12.5 at 87.7 ms (other 2.0 at 188.2); down: ratio 11.8 at 197.7 ms (other 2.2 at 90.0)
+[pair] beacon 99 played: distance 0.23 m, in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.70 microphones Bottom,Front,Back, in use Bottom, speaker both
+[pair] beacon 98: phone hears the watch at the expected time, up: 26 dB at +1.47 ms; down: 27 dB at +1.51 ms
+[pair] beacon 98: barometer: iPhone 100910.5 Pa (3.6 s old, value 92), watch 100845.8 Pa (-818364087.0 s old, value 42), difference +64.7 Pa = watch +5.39 m above the iPhone before the correction of the sensors
+[pair] beacon 98: not for the tracker, chirps 0.236 0.245 m, clock +0.868 ms from the expected value
+[pair] beacon 98: two beacons offset ms +1.388 (error +0.861), +1.402 (error +0.874), drift 13.2 ppm, 88 points, UWB 0.24 m, sound 0.236 m 0.245 m
+[pair] beacon 98: 0 of 2 chirps accepted, fine - coarse = -1.3 ms
+[pair] event: score 0.22, contrast 4.27, level 26 dB, time difference 0.05 ms (now 0.07) of 0.71, level difference -2.6 dB (raw -12.4, microphones -9.8), angle 180, range 0.01 m, device distance 0.24 m
+[pair] event: axis 6 from the tracker (heading 75), microphone of the watch at 238
+[pair] beacon 99: phone up: ratio 13.5 at 87.3 ms (other 1.8 at 208.6); down: ratio 13.6 at 197.3 ms (other 1.9 at 77.5)
+[pair] beacon 100 played: distance 0.23 m, in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.70 microphones Bottom,Front,Back, in use Bottom, speaker channel 0
+[compass] system 75, motion 74, field 3183 uT, accuracy of the system compass 30 degrees
+[pair] beacon 99: phone hears the watch at the expected time, up: 21 dB at +1.40 ms; down: 21 dB at +1.37 ms
+[pair] beacon 99: barometer: iPhone 100910.3 Pa (3.6 s old, value 93), watch 100845.8 Pa (-818364086.0 s old, value 42), difference +64.5 Pa = watch +5.38 m above the iPhone before the correction of the sensors
+[pair] beacon 99: one beacon offset ms not used, the distance is far from UWB: +0.680 ms 0.468 m, drift 13.2 ppm, 88 points, UWB 0.22 m, sound 
+[pair] beacon 99: 0 of 2 chirps accepted, fine - coarse = -2.6 ms
+[pair] event: score 0.35, contrast 6.80, level 25 dB, time difference 0.07 ms (now 0.08) of 0.71, level difference -2.6 dB (raw -14.1, microphones -10.3), angle 180, range 0.01 m, device distance 0.24 m
+[pair] event: axis 6 from the tracker (heading 75), microphone of the watch at 237
+[pair] beacon 100: phone up: ratio 13.2 at 96.0 ms (other 1.9 at 205.5); down: ratio 13.4 at 206.0 ms (other 1.8 at 99.4)
+[pair] beacon 100: level with the beacon 43 dB, measured 38 dB
+[pair] beacon 101 played: distance 0.21 m, in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.70 microphones Bottom,Front,Back, in use Bottom, speaker channel 1
+[pair] beacon 100: ring: iPhone 9 buffers, typical difference 0.000 ms, largest +0.000 ms; watch 9 buffers, typical 0.002 ms, largest -0.002 ms
+[pair] beacon 100: watch delay 3.225 ms from 60 values (lowest 2.904, middle 3.280), now 3.271 3.268
+[pair] beacon 100: phone hears the watch at the expected time, up: 21 dB at +1.40 ms; down: 21 dB at +1.29 ms
+[pair] beacon 100: barometer: iPhone 100910.2 Pa (3.5 s old, value 94), watch 100845.8 Pa (-818364085.1 s old, value 42), difference +64.4 Pa = watch +5.37 m above the iPhone before the correction of the sensors
+[pair] beacon 100: two beacons offset ms +0.867 (error +0.291), +0.817 (error +0.237), drift 13.2 ppm, 90 points, UWB 0.23 m, sound 0.405 m 0.387 m
+[pair] beacon 100: 2 of 2 chirps accepted, fine - coarse = -2.3 ms
+[pair] event: score 0.29, contrast 6.18, level 25 dB, time difference 0.08 ms (now 0.09) of 0.71, level difference -3.3 dB (raw -14.2, microphones -10.9), angle 180, range 0.01 m, device distance 0.24 m
+[pair] event: axis 7 from the tracker (heading 75), microphone of the watch at 237
+[pair] beacon 101: phone up: ratio 11.4 at 102.7 ms (other 2.2 at 210.5); down: ratio 11.6 at 212.7 ms (other 2.2 at 105.0)
+[pair] beacon 102 played: distance 0.22 m, in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.70 microphones Bottom,Front,Back, in use Bottom, speaker both
+[pair] beacon 101: phone hears the watch at the expected time, up: none; down: none
+[pair] beacon 101: barometer: iPhone 100910.0 Pa (3.5 s old, value 95), watch 100845.6 Pa (-818364086.5 s old, value 43), difference +64.5 Pa = watch +5.37 m above the iPhone before the correction of the sensors
+[pair] beacon 101: 0 of 2 chirps accepted, fine - coarse = -1.1 ms
+[pair] event: score 0.27, contrast 4.14, level 22 dB, time difference 0.09 ms (now 0.09) of 0.71, level difference -3.8 dB (raw -19.0, microphones -12.4), angle 180, range 0.01 m, device distance 0.24 m
+[pair] event: axis 7 from the tracker (heading 75), microphone of the watch at 237
+[pair] beacon 102: phone up: ratio 13.3 at 103.2 ms (other 1.8 at 215.3); down: ratio 13.7 at 213.2 ms (other 1.8 at 103.1)
+[pair] beacon 103 played: distance 0.21 m, in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.70 microphones Bottom,Front,Back, in use Bottom, speaker channel 0
+[pair] uwb: distance 0.25 m, direction none
+[compass] system 75, motion 74, field 5415 uT, accuracy of the system compass 30 degrees
+[pair] beacon 102: phone hears the watch at the expected time, up: 19 dB at +1.18 ms; down: 19 dB at +1.16 ms
+[pair] beacon 102: barometer: iPhone 100909.8 Pa (3.4 s old, value 96), watch 100845.6 Pa (-818364085.6 s old, value 43), difference +64.2 Pa = watch +5.35 m above the iPhone before the correction of the sensors
+[pair] beacon 102: chirp pair: 0.410 m, speed -0.01 m/s (to the watch -0.02, to the iPhone +0.00)
+[pair] beacon 102: for the tracker, a device moves, chirps 0.403 0.417 m
+[pair] beacon 102: two beacons offset ms +0.689 (error +0.082), +0.632 (error +0.022), drift 13.1 ppm, 92 points, UWB 0.22 m, sound 0.403 m 0.417 m
+[pair] beacon 102: 2 of 2 chirps accepted, fine - coarse = -2.6 ms
+[pair] event: score 0.30, contrast 5.01, level 25 dB, time difference 0.09 ms (now 0.08) of 1.18, level difference -3.3 dB (raw -14.6, microphones -12.4), angle 180, range 0.01 m, device distance 0.41 m
+[pair] event: axis 9 from the tracker (heading 75), microphone of the watch at 221
+[pair] beacon 103: phone up: ratio 12.8 at 100.4 ms (other 1.9 at 203.0); down: ratio 14.0 at 210.4 ms (other 1.9 at 78.3)
+[pair] beacon 104 played: distance 0.12 m, in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.70 microphones Bottom,Front,Back, in use Bottom, speaker channel 1
+[pair] beacon 103: phone hears the watch at the expected time, up: 21 dB at +2.28 ms; down: 26 dB at +1.46 ms
+[pair] beacon 103: barometer: iPhone 100909.6 Pa (3.4 s old, value 97), watch 100844.7 Pa (-818364087.1 s old, value 44), difference +64.8 Pa = watch +5.40 m above the iPhone before the correction of the sensors
+[pair] beacon 103: chirp pair: 0.520 m, speed +0.04 m/s (to the watch -0.11, to the iPhone +0.19), the two directions disagree
+[pair] beacon 103: not for the tracker, chirps 0.549 0.490 m, clock +0.435 ms from the expected value
+[pair] beacon 103: one beacon offset ms not used, the chirps disagree: +1.373 ms 0.549 m, drift 13.1 ppm, 92 points, UWB 0.08 m, sound 
+[pair] beacon 103: 0 of 2 chirps accepted, fine - coarse = -2.7 ms
+[pair] event: score 0.16, contrast 3.03, level 26 dB, time difference 0.08 ms (now -0.06) of 1.18, level difference -2.9 dB (raw -16.6, microphones -13.7), angle 180, range 0.01 m, device distance 0.41 m
+[pair] event: axis 9 from the tracker (heading 75), microphone of the watch at 204
+[pair] beacon 104: phone up: ratio 11.8 at 85.4 ms (other 2.8 at 208.8); down: ratio 11.1 at 195.4 ms (other 2.2 at 91.8)
+[pair] tracker: the watch moved 0.30 m toward 199 in its own frame, compass says turned 8, tracker says turned 14, spread 10, up +0.01 m, in 1.81 s, started 2.0 s ago
+[pair] tracker: watch at 322, 0.31 m, +0.22 m up, spread 48 degrees, not sure
+[pair] beacon 105 played: distance 0.09 m, in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.70 microphones Bottom,Front,Back, in use Bottom, speaker both
+[pair] beacon 104: phone hears the watch at the expected time, up: 31 dB at +0.35 ms; down: 28 dB at +0.26 ms
+[pair] beacon 104: barometer: iPhone 100909.4 Pa (3.4 s old, value 98), watch 100844.7 Pa (-818364086.1 s old, value 44), difference +64.7 Pa = watch +5.39 m above the iPhone before the correction of the sensors
+[pair] tracker: beacon in a move used: 0.08 0.07 m, speed +0.00 m/s, the guesses expect -0.04
+[pair] tracker: watch at 349, 0.24 m, +0.17 m up, spread 56 degrees, not sure
+[pair] beacon 104: two beacons offset ms +0.827 (error +0.198), +0.754 (error +0.120), drift 12.9 ppm, 94 points, UWB 0.08 m, sound 0.079 m 0.074 m
+[pair] beacon 104: 2 of 2 chirps accepted, fine - coarse = -1.7 ms
+[pair] beacon 105: phone up: ratio 13.3 at 95.9 ms (other 2.1 at 201.0); down: ratio 13.4 at 205.9 ms (other 2.0 at 106.8)
+[pair] event: score 0.29, contrast 5.72, level 26 dB, time difference -0.06 ms (now -0.07) of 1.18, level difference -2.1 dB (raw -14.3, microphones -13.7), angle 87, range far, device distance 0.41 m
+[pair] event: axis 343 from the compass of the iPhone (heading 75), microphone of the watch at 206
+[pair] beacon 106 played: distance 0.09 m, in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.70 microphones Bottom,Front,Back, in use Bottom, speaker channel 0
+[pair] beacon 105: watch delay 3.223 ms from 60 values (lowest 2.904, middle 3.277), now 3.220 3.222
+[pair] beacon 105: phone hears the watch at the expected time, up: 31 dB at +0.30 ms; down: 33 dB at +0.30 ms
+[pair] beacon 105: barometer: iPhone 100909.2 Pa (3.1 s old, value 99), watch 100844.7 Pa (-818364085.2 s old, value 44), difference +64.4 Pa = watch +5.37 m above the iPhone before the correction of the sensors
+[pair] tracker: watch at 357, 0.22 m, +0.16 m up, spread 57 degrees, not sure
+[pair] beacon 105: two beacons offset ms +0.486 (error -0.156), +0.489 (error -0.149), drift 12.7 ppm, 96 points, UWB 0.09 m, sound 0.184 m 0.183 m
+[pair] beacon 105: 2 of 2 chirps accepted, fine - coarse = -3.9 ms
+[compass] system 75, motion 75, field 2176 uT, accuracy of the system compass 30 degrees
+[pair] beacon 106: phone up: ratio 13.4 at 91.5 ms (other 1.9 at 196.5); down: ratio 13.6 at 201.5 ms (other 1.8 at 96.1)
+[pair] event: score 0.21, contrast 4.12, level 28 dB, time difference -0.07 ms (now -0.09) of 0.54, level difference -0.6 dB (raw -13.2, microphones -13.7), angle 83, range far, device distance 0.18 m
+[pair] event: axis 341 from the compass of the iPhone (heading 75), microphone of the watch at 206
+[pair] beacon 107 played: distance 0.09 m, in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.70 microphones Bottom,Front,Back, in use Bottom, speaker channel 1
+[pair] beacon 106: phone hears the watch at the expected time, up: 28 dB at +0.29 ms; down: 27 dB at +0.33 ms
+[pair] beacon 106: barometer: iPhone 100909.0 Pa (3.1 s old, value 100), watch 100844.4 Pa (-818364086.7 s old, value 45), difference +64.6 Pa = watch +5.39 m above the iPhone before the correction of the sensors
+[pair] beacon 106: two beacons offset ms +0.462 (error -0.177), +0.484 (error -0.154), drift 12.9 ppm, 98 points, UWB 0.09 m, sound 0.187 m 0.192 m
+[pair] beacon 106: 2 of 2 chirps accepted, fine - coarse = -4.0 ms
+[pair] beacon 107: phone up: ratio 11.6 at 92.6 ms (other 2.4 at 189.4); down: ratio 11.4 at 202.6 ms (other 2.7 at 114.2)
+[pair] event: score 0.25, contrast 5.90, level 29 dB, time difference -0.08 ms (now -0.08) of 0.54, level difference 0.5 dB (raw -12.4, microphones -13.7), angle 82, range far, device distance 0.18 m
+[pair] event: axis 341 from the compass of the iPhone (heading 75), microphone of the watch at 206
+[pair] beacon 108 played: distance 0.09 m, in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.70 microphones Bottom,Front,Back, in use Bottom, speaker both
+[pair] uwb: distance 0.10 m, direction none
+[pair] beacon 107: phone hears the watch at the expected time, up: 23 dB at +0.28 ms; down: 26 dB at +0.30 ms
+[pair] beacon 107: barometer: iPhone 100908.9 Pa (3.0 s old, value 101), watch 100844.4 Pa (-818364085.7 s old, value 45), difference +64.5 Pa = watch +5.37 m above the iPhone before the correction of the sensors
+[pair] tracker: watch at 17, 0.19 m, +0.13 m up, spread 55 degrees, not sure
+[pair] beacon 107: two beacons offset ms +0.791 (error +0.135), +0.809 (error +0.147), drift 13.3 ppm, 100 points, UWB 0.09 m, sound 0.076 m 0.078 m
+[pair] beacon 107: 2 of 2 chirps accepted, fine - coarse = -3.3 ms
+[pair] beacon 108: phone up: ratio 13.3 at 92.0 ms (other 1.9 at 197.1); down: ratio 13.3 at 202.0 ms (other 1.9 at 105.0)
+[pair] beacon 109 played: distance 0.09 m, in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.70 microphones Bottom,Front,Back, in use Bottom, speaker channel 0
+[pair] event: score 0.37, contrast 7.02, level 30 dB, time difference -0.08 ms (now -0.05) of 0.54, level difference 0.6 dB (raw -13.1, microphones -13.7), angle 82, range far, device distance 0.18 m
+[pair] event: axis 341 from the compass of the iPhone (heading 75), microphone of the watch at 206
+[compass] system 75, motion 75, field 3761 uT, accuracy of the system compass 30 degrees
+[pair] beacon 108: phone hears the watch at the expected time, up: 26 dB at +0.24 ms; down: 27 dB at +0.27 ms
+[pair] beacon 108: barometer: iPhone 100908.7 Pa (3.0 s old, value 102), watch 100844.2 Pa (-818364087.2 s old, value 46), difference +64.5 Pa = watch +5.38 m above the iPhone before the correction of the sensors
+[pair] beacon 108: two beacons offset ms +0.483 (error -0.209), +0.506 (error -0.185), drift 13.4 ppm, 102 points, UWB 0.09 m, sound 0.181 m 0.182 m
+[pair] beacon 108: 2 of 2 chirps accepted, fine - coarse = -3.9 ms
+[pair] beacon 109: phone up: ratio 13.2 at 101.9 ms (other 2.0 at 200.4); down: ratio 13.2 at 211.9 ms (other 2.0 at 115.0)
+[pair] beacon 110 played: distance 0.09 m, in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.70 microphones Bottom,Front,Back, in use Bottom, speaker channel 1
+[pair] event: score 0.29, contrast 5.05, level 28 dB, time difference -0.05 ms (now -0.05) of 0.53, level difference 0.6 dB (raw -14.8, microphones -13.8), angle 84, range far, device distance 0.18 m
+[pair] event: axis 341 from the compass of the iPhone (heading 75), microphone of the watch at 207
+[pair] beacon 109: phone hears the watch at the expected time, up: 31 dB at +0.27 ms; down: 33 dB at +0.29 ms
+[pair] beacon 109: barometer: iPhone 100908.5 Pa (3.0 s old, value 103), watch 100844.2 Pa (-818364086.2 s old, value 46), difference +64.4 Pa = watch +5.36 m above the iPhone before the correction of the sensors
+[pair] beacon 109: two beacons offset ms +0.485 (error -0.221), +0.488 (error -0.219), drift 12.9 ppm, 104 points, UWB 0.09 m, sound 0.194 m 0.199 m
+[pair] beacon 109: 2 of 2 chirps accepted, fine - coarse = -4.0 ms
+[pair] beacon 110: phone up: ratio 12.2 at 87.3 ms (other 2.2 at 195.0); down: ratio 12.4 at 197.3 ms (other 2.3 at 108.9)
+[pair] beacon 110: level with the beacon 41 dB, measured 41 dB
+[pair] beacon 111 played: distance 0.09 m, in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.70 microphones Bottom,Front,Back, in use Bottom, speaker both
+[pair] event: score 0.29, contrast 6.75, level 26 dB, time difference -0.05 ms (now -0.08) of 0.53, level difference 0.2 dB (raw -13.6, microphones -13.8), angle 84, range far, device distance 0.18 m
+[pair] event: axis 341 from the compass of the iPhone (heading 75), microphone of the watch at 207
+[pair] beacon 110: ring: iPhone 10 buffers, typical difference 0.000 ms, largest -0.001 ms; watch 10 buffers, typical 0.002 ms, largest -0.002 ms
+[pair] beacon 110: watch delay 3.225 ms from 60 values (lowest 3.178, middle 3.270), now 3.244 3.244
+[pair] beacon 110: phone hears the watch at the expected time, up: 29 dB at +0.29 ms; down: 33 dB at +0.31 ms
+[pair] beacon 110: barometer: iPhone 100908.4 Pa (2.9 s old, value 104), watch 100844.2 Pa (-818364085.2 s old, value 46), difference +64.2 Pa = watch +5.35 m above the iPhone before the correction of the sensors
+[pair] beacon 110: two beacons offset ms +0.835 (error +0.146), +0.852 (error +0.156), drift 13.0 ppm, 106 points, UWB 0.10 m, sound 0.075 m 0.078 m
+[pair] beacon 110: 2 of 2 chirps accepted, fine - coarse = -3.3 ms
+[pair] beacon 111: phone up: ratio 13.3 at 83.7 ms (other 2.0 at 183.2); down: ratio 13.2 at 193.7 ms (other 2.0 at 96.5)
+[pair] beacon 112 played: distance 0.10 m, in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.70 microphones Bottom,Front,Back, in use Bottom, speaker channel 0
+[pair] event: score 0.33, contrast 7.43, level 25 dB, time difference -0.07 ms (now -0.07) of 0.53, level difference -0.4 dB (raw -14.5, microphones -14.1), angle 83, range far, device distance 0.18 m
+[pair] event: axis 341 from the compass of the iPhone (heading 75), microphone of the watch at 207
+[compass] system 75, motion 75, field 4291 uT, accuracy of the system compass 30 degrees
+[pair] beacon 111: phone hears the watch at the expected time, up: 29 dB at +0.30 ms; down: 25 dB at +0.30 ms
+[pair] beacon 111: barometer: iPhone 100908.1 Pa (2.9 s old, value 105), watch 100843.9 Pa (-818364086.7 s old, value 47), difference +64.3 Pa = watch +5.36 m above the iPhone before the correction of the sensors
+[pair] beacon 111: two beacons offset ms +0.534 (error -0.178), +0.543 (error -0.168), drift 13.2 ppm, 108 points, UWB 0.10 m, sound 0.189 m 0.189 m
+[pair] beacon 111: 2 of 2 chirps accepted, fine - coarse = -3.9 ms
+[pair] beacon 112: phone up: ratio 13.3 at 104.3 ms (other 1.9 at 209.6); down: ratio 13.3 at 214.3 ms (other 1.9 at 108.6)
+[pair] beacon 113 played: distance 0.81 m, in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.70 microphones Bottom,Front,Back, in use Bottom, speaker channel 1
+[pair] event: score 0.12, contrast 2.91, level 27 dB, time difference -0.07 ms (now -0.05) of 0.55, level difference 0.2 dB (raw -13.6, microphones -14.1), angle 83, range far, device distance 0.19 m
+[pair] event: axis 341 from the compass of the iPhone (heading 75), microphone of the watch at 209
+[pair] uwb: distance 0.48 m, direction none
+[pair] beacon 112: phone hears the watch at the expected time, up: 25 dB at +0.69 ms; down: 23 dB at -0.91 ms
+[pair] beacon 112: barometer: iPhone 100908.0 Pa (2.9 s old, value 106), watch 100843.9 Pa (-818364085.6 s old, value 47), difference +64.1 Pa = watch +5.34 m above the iPhone before the correction of the sensors
+[pair] beacon 112: chirp pair: 0.123 m, speed +0.18 m/s (to the watch -0.00, to the iPhone +0.36), the two directions disagree
+[pair] beacon 112: for the tracker, a device moves, chirps 0.259 -0.013 m
+[pair] beacon 112: one beacon offset ms rejected: -0.01 m, not used, one chirp only: +0.744 ms 0.259 m, drift 13.2 ppm, 108 points, UWB 0.46 m, sound 
+[pair] beacon 112: 0 of 2 chirps accepted, fine - coarse = -3.9 ms
+[pair] beacon 113: phone up: ratio 12.5 at 89.6 ms (other 2.4 at 190.4); down: ratio 12.2 at 199.6 ms (other 2.7 at 90.1)
+[pair] beacon 114 played: distance 0.52 m, in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.70 microphones Bottom,Front,Back, in use Bottom, speaker both
+[pair] tracker: the watch moved 0.08 m toward 99 in its own frame, compass says turned 8, tracker says turned 11, spread 5, up +0.49 m, in 1.46 s, started 1.6 s ago
+[pair] tracker: beacon in a move used: 0.26 -0.01 m, speed +0.18 m/s, the guesses expect +0.18
+[pair] tracker: watch at 53, 0.65 m, +0.63 m up, spread 50 degrees, not sure
+[pair] beacon 113: the watch trusted 1 chirps, the expected times give 2
+[pair] beacon 113: phone hears the watch at the expected time, up: 21 dB at +1.48 ms; down: 21 dB at +1.33 ms
+[pair] beacon 113: barometer: iPhone 100907.8 Pa (2.8 s old, value 107), watch 100843.6 Pa (-818364087.2 s old, value 48), difference +64.2 Pa = watch +5.35 m above the iPhone before the correction of the sensors
+[pair] beacon 113: chirp pair: 0.429 m, speed +0.13 m/s (to the watch +0.23, to the iPhone +0.03), the two directions disagree, no device reports a move
+[pair] tracker: beacon in a move used: 0.53 0.33 m, speed +0.13 m/s, the guesses expect +0.15
+[pair] tracker: watch at 38, 0.51 m, +0.49 m up, spread 52 degrees, not sure
+[pair] beacon 113: one beacon offset ms not used, the chirps disagree: +0.756 ms 0.527 m, drift 13.2 ppm, 108 points, UWB 0.59 m, sound 
+[pair] beacon 113: 0 of 2 chirps accepted, fine - coarse = -2.3 ms
+[pair] event: score 0.07, contrast 1.10, level 24 dB, too low
+[pair] beacon 114: phone up: ratio 13.5 at 103.5 ms (other 2.0 at 208.0); down: ratio 13.5 at 213.5 ms (other 1.9 at 113.1)
+[pair] beacon 115 played: distance 0.55 m, in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.70 microphones Bottom,Front,Back, in use Bottom, speaker channel 0
+[compass] system 75, motion 75, field 2455 uT, accuracy of the system compass 30 degrees
+[pair] beacon 114: phone hears the watch at the expected time, up: 18 dB at +1.33 ms; down: 24 dB at +1.32 ms
+[pair] beacon 114: barometer: iPhone 100907.8 Pa (3.7 s old, value 107), watch 100843.6 Pa (-818364086.4 s old, value 48), difference +64.2 Pa = watch +5.35 m above the iPhone before the correction of the sensors
+[pair] beacon 114: two beacons offset ms +0.607 (error -0.146), +0.625 (error -0.129), drift 13.3 ppm, 110 points, UWB 0.39 m, sound 0.534 m 0.524 m
+[pair] beacon 114: 2 of 2 chirps accepted, fine - coarse = -11.9 ms
+[pair] event: score 0.07, contrast 0.91, level 27 dB, too low
+[pair] beacon 115: phone up: ratio 13.5 at 102.8 ms (other 1.9 at 207.5); down: ratio 13.6 at 212.8 ms (other 1.8 at 112.4)
+[pair] beacon 116 played: distance 0.38 m, in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.70 microphones Bottom,Front,Back, in use Bottom, speaker channel 1
+[pair] beacon 115: watch delay 3.217 ms from 60 values (lowest 3.167, middle 3.254), now 3.216 3.215
+[pair] beacon 115: phone hears the watch at the expected time, up: 22 dB at +2.40 ms; down: 21 dB at +1.60 ms
+[pair] beacon 115: barometer: iPhone 100907.7 Pa (3.7 s old, value 108), watch 100843.6 Pa (-818364085.4 s old, value 48), difference +64.1 Pa = watch +5.34 m above the iPhone before the correction of the sensors
+[pair] beacon 115: chirp pair: 0.865 m, speed +0.09 m/s (to the watch -0.00, to the iPhone +0.18), the two directions disagree, no device reports a move
+[pair] beacon 115: not for the tracker, chirps 0.934 0.797 m, clock -0.446 ms from the expected value
+[pair] beacon 115: one beacon offset ms rejected: 0.93 m, not used, one chirp only: +0.122 ms 0.797 m, drift 13.3 ppm, 110 points, UWB 0.38 m, sound 
+[pair] beacon 115: 0 of 2 chirps accepted, fine - coarse = -7.0 ms
+[pair] event: score 0.08, contrast 0.88, level 24 dB, too low
+[pair] beacon 116: phone up: ratio 12.6 at 103.9 ms (other 2.2 at 205.3); down: ratio 12.5 at 213.9 ms (other 2.1 at 120.9)
+[pair] beacon 117 played: distance 0.49 m, in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.70 microphones Bottom,Front,Back, in use Bottom, speaker both
+[pair] beacon 116: phone hears the watch at the expected time, up: 25 dB at +2.39 ms; down: 24 dB at +2.40 ms
+[pair] beacon 116: barometer: iPhone 100907.6 Pa (3.6 s old, value 109), watch 100841.3 Pa (-818364086.9 s old, value 49), difference +66.3 Pa = watch +5.53 m above the iPhone before the correction of the sensors
+[pair] beacon 116: two beacons offset ms +0.798 (error +0.013), +0.814 (error +0.024), drift 14.5 ppm, 112 points, UWB 0.71 m, sound 0.841 m 0.839 m
+[pair] beacon 116: 2 of 2 chirps accepted, fine - coarse = -6.9 ms
+[pair] event: score 0.15, contrast 2.13, level 25 dB, time difference 1.14 ms (now 1.14) of 1.56, level difference 1.7 dB (raw -12.4, microphones -14.1), angle 137, range far, device distance 0.53 m
+[pair] event: axis 343 from the compass of the iPhone (heading 75), microphone of the watch at 208
+[pair] beacon 117: phone up: ratio 13.6 at 86.5 ms (other 1.8 at 187.5); down: ratio 13.5 at 196.5 ms (other 1.9 at 96.0)
+[pair] beacon 118 played: distance 0.64 m, in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.70 microphones Bottom,Front,Back, in use Bottom, speaker channel 0
+[compass] system 75, motion 75, field 5076 uT, accuracy of the system compass 30 degrees
+[pair] uwb: distance 0.69 m, direction none
+[pair] beacon 117: phone hears the watch at the expected time, up: 21 dB at +1.33 ms; down: 18 dB at +1.29 ms
+[pair] beacon 117: barometer: iPhone 100907.5 Pa (3.6 s old, value 110), watch 100841.3 Pa (-818364085.9 s old, value 49), difference +66.2 Pa = watch +5.52 m above the iPhone before the correction of the sensors
+[pair] beacon 117: two beacons offset ms +0.739 (error -0.118), +0.706 (error -0.145), drift 14.6 ppm, 114 points, UWB 0.69 m, sound 0.524 m 0.522 m
+[pair] beacon 117: 2 of 2 chirps accepted, fine - coarse = -5.8 ms
+[pair] beacon 118: phone up: ratio 13.5 at 86.0 ms (other 1.8 at 193.3); down: ratio 13.4 at 196.0 ms (other 1.9 at 84.1)
+[pair] event: score 0.12, contrast 1.99, level 25 dB, time difference 1.14 ms (now 0.49) of 1.56, level difference 1.7 dB (raw -18.4, microphones -14.1), angle 137, range far, device distance 0.53 m
+[pair] event: axis 343 from the compass of the iPhone (heading 75), microphone of the watch at 208
+[pair] beacon 119 played: distance 0.79 m, in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.70 microphones Bottom,Front,Back, in use Bottom, speaker channel 1
+[pair] beacon 118: phone hears the watch at the expected time, up: 18 dB at +1.21 ms; down: 19 dB at +1.31 ms
+[pair] beacon 118: barometer: iPhone 100907.5 Pa (3.6 s old, value 111), watch 100841.3 Pa (-818364084.9 s old, value 49), difference +66.2 Pa = watch +5.51 m above the iPhone before the correction of the sensors
+[pair] beacon 118: not for the tracker, chirps 0.723 0.740 m, clock -0.795 ms from the expected value
+[pair] beacon 118: two beacons offset ms +0.047 (error -0.818), +0.093 (error -0.773), drift 14.1 ppm, 116 points, UWB 0.64 m, sound 0.723 m 0.740 m
+[pair] beacon 118: 0 of 2 chirps accepted, fine - coarse = -8.7 ms
+[pair] beacon 119: phone up: ratio 12.0 at 83.6 ms (other 2.2 at 202.4); down: ratio 12.0 at 193.6 ms (other 2.5 at 73.5)
+[pair] event: score 0.14, contrast 2.24, level 23 dB, time difference 1.07 ms (now 1.07) of 2.16, level difference 1.7 dB (raw -10.5, microphones -14.1), angle 120, range far, device distance 0.74 m
+[pair] event: axis 344 from the compass of the iPhone (heading 75), microphone of the watch at 208
+[pair] beacon 120 played: distance 0.75 m, in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.70 microphones Bottom,Front,Back, in use Bottom, speaker both
+[pair] beacon 119: phone hears the watch at the expected time, up: 20 dB at +1.27 ms; down: 25 dB at +1.31 ms
+[pair] beacon 119: barometer: iPhone 100907.4 Pa (3.4 s old, value 112), watch 100837.6 Pa (-818364086.4 s old, value 50), difference +69.7 Pa = watch +5.81 m above the iPhone before the correction of the sensors
+[pair] beacon 119: two beacons offset ms +1.054 (error +0.195), +1.024 (error +0.158), drift 14.5 ppm, 118 points, UWB 0.58 m, sound 0.397 m 0.420 m
+[pair] beacon 119: 2 of 2 chirps accepted, fine - coarse = -6.4 ms
+[pair] beacon 120: phone up: ratio 13.5 at 104.0 ms (other 2.1 at 209.2); down: ratio 13.3 at 214.0 ms (other 2.0 at 112.5)
+[pair] beacon 120: level with the beacon 43 dB, measured 38 dB
+[pair] event: score 0.09, contrast 1.02, level 30 dB, too low
+[pair] beacon 121 played: distance 0.24 m, in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.70 microphones Bottom,Front,Back, in use Bottom, speaker channel 0
+[pair] beacon 120: ring: iPhone 9 buffers, typical difference 0.000 ms, largest -0.001 ms; watch 10 buffers, typical 0.002 ms, largest -0.002 ms
+[pair] beacon 120: the watch trusted 1 chirps, the expected times give 2
+[pair] beacon 120: watch delay 3.216 ms from 60 values (lowest 3.167, middle 3.241), now 3.254 3.259
+[pair] beacon 120: phone hears the watch at the expected time, up: 20 dB at +0.86 ms; down: 29 dB at +2.65 ms
+[pair] beacon 120: barometer: iPhone 100907.3 Pa (3.3 s old, value 113), watch 100837.6 Pa (-818364085.4 s old, value 50), difference +69.7 Pa = watch +5.81 m above the iPhone before the correction of the sensors
+[pair] beacon 120: chirp pair: 0.692 m, speed -0.35 m/s (to the watch -0.29, to the iPhone -0.41)
+[pair] beacon 120: for the tracker, a device moves, chirps 0.428 0.956 m
+[pair] beacon 120: one beacon offset ms rejected: 0.96 m, not used, one chirp only: +0.582 ms 0.428 m, drift 14.5 ppm, 118 points, UWB 0.25 m, sound 
+[pair] beacon 120: 0 of 2 chirps accepted, fine - coarse = -8.2 ms
+[compass] system 75, motion 75, field 2408 uT, accuracy of the system compass 30 degrees
+[pair] beacon 121: phone up: ratio 12.7 at 90.8 ms (other 1.8 at 194.0); down: ratio 14.5 at 200.8 ms (other 1.6 at 99.7)
+[pair] tracker: the watch moved 0.09 m toward 256 in its own frame, compass says turned 8, tracker says turned 12, spread 5, up -0.32 m, in 1.34 s, started 1.5 s ago
+[pair] tracker: beacon in a move does not fit (0.01)
+[pair] tracker: watch at 346, 0.20 m, +0.15 m up, spread 64 degrees, not sure
+[pair] beacon 122 played: distance 0.19 m, in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.70 microphones Bottom,Front,Back, in use Bottom, speaker channel 1
+[pair] event: score 0.32, contrast 7.85, level 29 dB, time difference 0.49 ms (now 0.02) of 1.53, level difference 1.1 dB (raw -12.7, microphones -13.8), angle 109, range far, device distance 0.52 m
+[pair] event: axis 344 from the compass of the iPhone (heading 75), microphone of the watch at 205
+[pair] beacon 121: phone hears the watch at the expected time, up: 34 dB at +0.05 ms; down: 39 dB at +0.14 ms
+[pair] beacon 121: barometer: iPhone 100907.3 Pa (3.3 s old, value 114), watch 100837.3 Pa (-818364087.0 s old, value 51), difference +70.0 Pa = watch +5.83 m above the iPhone before the correction of the sensors
+[pair] beacon 121: chirp pair: 0.156 m, speed -0.10 m/s (to the watch -0.18, to the iPhone -0.02), the two directions disagree, no device reports a move
+[pair] tracker: beacon in a move used: 0.08 0.23 m, speed -0.10 m/s, the guesses expect -0.06
+[pair] beacon 121: one beacon offset ms not used, the chirps disagree: +0.805 ms 0.081 m, drift 14.5 ppm, 118 points, UWB 0.19 m, sound 
+[pair] beacon 121: 0 of 2 chirps accepted, fine - coarse = -8.0 ms
+[pair] beacon 122: phone up: ratio 12.3 at 87.2 ms (other 2.5 at 193.8); down: ratio 11.4 at 197.1 ms (other 2.5 at 84.4)
+[pair] beacon 123 played: distance 0.19 m, in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.70 microphones Bottom,Front,Back, in use Bottom, speaker both
+[pair] event: score 0.38, contrast 7.32, level 30 dB, time difference 0.02 ms (now 0.02) of 1.53, level difference 1.1 dB (raw -13.2, microphones -13.8), angle 91, range far, device distance 0.52 m
+[pair] event: axis 344 from the compass of the iPhone (heading 75), microphone of the watch at 205
+[pair] uwb: distance 0.20 m, direction none
+[pair] beacon 122: phone hears the watch at the expected time, up: 37 dB at +0.14 ms; down: 40 dB at +0.14 ms
+[pair] beacon 122: barometer: iPhone 100907.2 Pa (3.4 s old, value 115), watch 100837.3 Pa (-818364085.9 s old, value 51), difference +69.9 Pa = watch +5.83 m above the iPhone before the correction of the sensors
+[pair] tracker: watch at 353, 0.15 m, +0.10 m up, spread 66 degrees, not sure
+[pair] beacon 122: two beacons offset ms +0.944 (error +0.017), +0.919 (error -0.009), drift 14.7 ppm, 120 points, UWB 0.20 m, sound 0.069 m 0.078 m
+[pair] beacon 122: 2 of 2 chirps accepted, fine - coarse = -7.2 ms
+[pair] beacon 123: phone up: ratio 13.4 at 83.6 ms (other 1.9 at 204.6); down: ratio 13.4 at 193.6 ms (other 1.8 at 76.4)
+[pair] beacon 124 played: distance 0.20 m, in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.70 microphones Bottom,Front,Back, in use Bottom, speaker channel 0
+[pair] event: score 0.44, contrast 8.51, level 30 dB, time difference 0.02 ms (now 0.03) of 1.23, level difference 1.1 dB (raw -9.1, microphones -13.8), angle 91, range far, device distance 0.42 m
+[pair] event: axis 343 from the compass of the iPhone (heading 75), microphone of the watch at 205
+[compass] system 75, motion 75, field 4181 uT, accuracy of the system compass 30 degrees
+[pair] beacon 123: phone hears the watch at the expected time, up: 31 dB at +0.10 ms; down: 34 dB at +0.10 ms
+[pair] beacon 123: barometer: iPhone 100907.2 Pa (3.2 s old, value 116), watch 100837.3 Pa (-818364084.9 s old, value 51), difference +69.8 Pa = watch +5.82 m above the iPhone before the correction of the sensors
+[pair] beacon 123: two beacons offset ms +0.612 (error -0.336), +0.615 (error -0.336), drift 14.7 ppm, 122 points, UWB 0.20 m, sound 0.175 m 0.175 m
+[pair] beacon 123: 0 of 2 chirps accepted, fine - coarse = -7.8 ms
+[pair] beacon 124: phone up: ratio 13.2 at 89.8 ms (other 2.0 at 210.6); down: ratio 13.2 at 199.8 ms (other 2.1 at 87.9)
+[pair] beacon 125 played: distance 0.20 m, in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.70 microphones Bottom,Front,Back, in use Bottom, speaker channel 1
+[pair] event: score 0.35, contrast 6.50, level 28 dB, time difference 0.02 ms (now 0.02) of 0.51, level difference 0.6 dB (raw -13.4, microphones -13.8), angle 92, range far, device distance 0.18 m
+[pair] event: axis 341 from the compass of the iPhone (heading 75), microphone of the watch at 205
+[pair] beacon 124: phone hears the watch at the expected time, up: 35 dB at +0.07 ms; down: 38 dB at +0.09 ms
+[pair] beacon 124: barometer: iPhone 100907.1 Pa (3.2 s old, value 117), watch 100840.1 Pa (-818364086.4 s old, value 52), difference +67.0 Pa = watch +5.58 m above the iPhone before the correction of the sensors
+[pair] beacon 124: two beacons offset ms +0.679 (error -0.277), +0.669 (error -0.285), drift 14.0 ppm, 124 points, UWB 0.20 m, sound 0.147 m 0.157 m
+[pair] beacon 124: 2 of 2 chirps accepted, fine - coarse = -7.7 ms
+[pair] beacon 125: phone up: ratio 10.7 at 89.5 ms (other 2.8 at 92.5); down: ratio 10.9 at 199.5 ms (other 2.7 at 202.5)
+[pair] beacon 126 played: distance 0.20 m, in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.70 microphones Bottom,Front,Back, in use Bottom, speaker both
+[pair] beacon 125: watch delay 3.216 ms from 60 values (lowest 3.039, middle 3.244), now 3.260 3.256
+[pair] beacon 125: phone hears the watch at the expected time, up: 30 dB at +0.08 ms; down: 32 dB at +0.08 ms
+[pair] beacon 125: barometer: iPhone 100907.0 Pa (3.1 s old, value 118), watch 100840.1 Pa (-818364085.5 s old, value 52), difference +66.9 Pa = watch +5.58 m above the iPhone before the correction of the sensors
+[pair] tracker: watch at 358, 0.14 m, +0.09 m up, spread 67 degrees, not sure
+[pair] beacon 125: two beacons offset ms +0.894 (error -0.038), +0.902 (error -0.030), drift 14.1 ppm, 126 points, UWB 0.20 m, sound 0.068 m 0.065 m
+[pair] beacon 125: 2 of 2 chirps accepted, fine - coarse = -7.1 ms
+[pair] beacon 126: phone up: ratio 13.2 at 95.2 ms (other 2.1 at 200.8); down: ratio 13.1 at 205.2 ms (other 1.9 at 103.3)
+[pair] event: score 0.35, contrast 5.97, level 30 dB, time difference 0.02 ms (now -0.01) of 0.46, level difference 0.8 dB (raw -13.0, microphones -13.8), angle 93, range far, device distance 0.16 m
+[pair] event: axis 340 from the compass of the iPhone (heading 75), microphone of the watch at 205
+[pair] beacon 127 played: distance 0.19 m, in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.70 microphones Bottom,Front,Back, in use Bottom, speaker channel 0
+[pair] beacon 126: phone hears the watch at the expected time, up: 34 dB at +0.09 ms; down: 35 dB at +0.11 ms
+[pair] beacon 126: barometer: iPhone 100906.9 Pa (2.9 s old, value 119), watch 100842.3 Pa (-818364087.1 s old, value 53), difference +64.6 Pa = watch +5.38 m above the iPhone before the correction of the sensors
+[pair] beacon 126: two beacons offset ms +0.617 (error -0.332), +0.632 (error -0.315), drift 14.3 ppm, 128 points, UWB 0.19 m, sound 0.172 m 0.172 m
+[pair] beacon 126: 0 of 2 chirps accepted, fine - coarse = -6.1 ms
+[pair] event: score 0.30, contrast 6.71, level 25 dB, time difference -0.00 ms (now -0.00) of 0.46, level difference 0.8 dB (raw -10.2, microphones -13.8), angle 90, range far, device distance 0.16 m
+[pair] event: axis 340 from the compass of the iPhone (heading 75), microphone of the watch at 205
+[compass] system 75, motion 75, field 2748 uT, accuracy of the system compass 30 degrees
+[pair] beacon 127: phone up: ratio 13.1 at 84.7 ms (other 1.9 at 190.3); down: ratio 13.3 at 194.7 ms (other 1.9 at 82.6)
+[pair] beacon 128 played: distance 0.20 m, in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.70 microphones Bottom,Front,Back, in use Bottom, speaker channel 1
+[pair] beacon 127: phone hears the watch at the expected time, up: 37 dB at +0.08 ms; down: 39 dB at +0.09 ms
+[pair] beacon 127: barometer: iPhone 100906.8 Pa (2.8 s old, value 120), watch 100842.3 Pa (-818364086.1 s old, value 53), difference +64.5 Pa = watch +5.37 m above the iPhone before the correction of the sensors
+[pair] beacon 127: two beacons offset ms +0.686 (error -0.279), +0.706 (error -0.261), drift 13.9 ppm, 130 points, UWB 0.19 m, sound 0.151 m 0.146 m
+[pair] beacon 127: 2 of 2 chirps accepted, fine - coarse = -6.0 ms
+[pair] event: score 0.25, contrast 4.34, level 27 dB, time difference -0.01 ms (now -0.03) of 0.44, level difference 1.9 dB (raw -11.9, microphones -13.7), angle 88, range far, device distance 0.15 m
+[pair] event: axis 340 from the compass of the iPhone (heading 75), microphone of the watch at 205
+[pair] beacon 128: phone up: ratio 11.6 at 91.4 ms (other 3.1 at 94.5); down: ratio 11.2 at 201.4 ms (other 3.0 at 204.5)
+[pair] uwb: distance 0.20 m, direction none
+[pair] beacon 129 played: distance 0.20 m, in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.70 microphones Bottom,Front,Back, in use Bottom, speaker both
+[pair] beacon 128: phone hears the watch at the expected time, up: 37 dB at +0.12 ms; down: 39 dB at +0.14 ms
+[pair] beacon 128: barometer: iPhone 100906.7 Pa (2.8 s old, value 121), watch 100842.3 Pa (-818364085.1 s old, value 53), difference +64.4 Pa = watch +5.37 m above the iPhone before the correction of the sensors
+[pair] beacon 128: two beacons offset ms +0.930 (error -0.029), +0.946 (error -0.014), drift 13.8 ppm, 132 points, UWB 0.20 m, sound 0.079 m 0.078 m
+[pair] beacon 128: 2 of 2 chirps accepted, fine - coarse = -5.6 ms
+[pair] event: score 0.30, contrast 6.10, level 29 dB, time difference -0.03 ms (now -0.03) of 0.44, level difference 2.1 dB (raw -11.5, microphones -13.6), angle 0, range 0.00 m, device distance 0.15 m
+[pair] event: axis 340 from the compass of the iPhone (heading 75), microphone of the watch at 205
+[pair] beacon 129: phone up: ratio 12.7 at 83.5 ms (other 2.4 at 189.4); down: ratio 12.8 at 193.5 ms (other 2.3 at 90.0)
+[pair] beacon 130 played: distance 0.19 m, in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.70 microphones Bottom,Front,Back, in use Bottom, speaker channel 0
+[pair] beacon 129: phone hears the watch at the expected time, up: 37 dB at +0.12 ms; down: 37 dB at +0.13 ms
+[pair] beacon 129: barometer: iPhone 100906.7 Pa (3.8 s old, value 121), watch 100843.0 Pa (-818364086.7 s old, value 54), difference +63.7 Pa = watch +5.31 m above the iPhone before the correction of the sensors
+[pair] beacon 129: two beacons offset ms +0.656 (error -0.308), +0.669 (error -0.293), drift 13.8 ppm, 134 points, UWB 0.19 m, sound 0.174 m 0.172 m
+[pair] beacon 129: 1 of 2 chirps accepted, fine - coarse = 2.9 ms
+[pair] event: score 0.27, contrast 7.02, level 30 dB, time difference -0.03 ms (now -0.03) of 0.44, level difference 2.1 dB (raw -9.8, microphones -13.6), angle 0, range 0.01 m, device distance 0.15 m
+[pair] event: axis 340 from the compass of the iPhone (heading 75), microphone of the watch at 205
+[compass] system 75, motion 75, field 2094 uT, accuracy of the system compass 30 degrees
+[pair] beacon 130: phone up: ratio 12.9 at 101.6 ms (other 2.3 at 215.3); down: ratio 12.8 at 211.6 ms (other 2.3 at 107.0)
+[pair] beacon 130: level with the beacon 44 dB, measured 40 dB
+[pair] beacon 131 played: distance 0.38 m, in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.70 microphones Bottom,Front,Back, in use Bottom, speaker channel 1
+[pair] beacon 130: ring: iPhone 11 buffers, typical difference 0.000 ms, largest -0.001 ms; watch 11 buffers, typical 0.002 ms, largest -0.002 ms
+[pair] beacon 130: watch delay 3.215 ms from 60 values (lowest 3.039, middle 3.244), now 3.267 3.150
+[pair] beacon 130: phone hears the watch at the expected time, up: 34 dB at +0.14 ms; down: 37 dB at +0.12 ms
+[pair] beacon 130: barometer: iPhone 100906.6 Pa (3.8 s old, value 122), watch 100843.0 Pa (-818364085.6 s old, value 54), difference +63.6 Pa = watch +5.30 m above the iPhone before the correction of the sensors
+[pair] beacon 130: chirp pair: 0.159 m, speed +0.00 m/s (to the watch +0.00, to the iPhone +0.00)
+[pair] beacon 130: for the tracker, a device moves, chirps 0.161 0.158 m
+[pair] beacon 130: one beacon offset ms not used, the distance is far from UWB: +0.719 ms 0.161 m, drift 13.8 ppm, 134 points, UWB 0.46 m, sound 
+[pair] beacon 130: 0 of 2 chirps accepted, fine - coarse = 3.0 ms
+[pair] event: score 0.12, contrast 2.37, level 25 dB, time difference -0.03 ms (now -0.29) of 0.44, level difference 3.8 dB (raw -9.2, microphones -13.6), angle 86, range far, device distance 0.15 m
+[pair] event: axis 338 from the compass of the iPhone (heading 75), microphone of the watch at 235
+[pair] beacon 131: phone up: ratio 13.0 at 85.6 ms (other 2.5 at 89.2); down: ratio 9.9 at 195.6 ms (other 2.5 at 59.4)
+[pair] beacon 132 played: distance 0.57 m, in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.70 microphones Bottom,Front,Back, in use Bottom, speaker both
+[pair] tracker: the watch moved 0.20 m toward 193 in its own frame, compass says turned 8, tracker says turned 11, spread 5, up +0.19 m, in 1.89 s, started 2.1 s ago
+[pair] tracker: beacon in a move used: 0.16 0.16 m, speed +0.00 m/s, the guesses expect +0.02
+[pair] tracker: watch at 217, 0.33 m, +0.28 m up, spread 29 degrees, not sure
+[pair] beacon 131: phone hears the watch at the expected time, up: 29 dB at +2.43 ms; down: 34 dB at +2.70 ms
+[pair] beacon 131: barometer: iPhone 100906.4 Pa (2.8 s old, value 124), watch 100842.3 Pa (-818364087.0 s old, value 55), difference +64.1 Pa = watch +5.34 m above the iPhone before the correction of the sensors
+[pair] tracker: beacon in a move does not fit (0.00)
+[pair] beacon 131: one beacon offset ms not used, the chirps disagree: +1.003 ms 0.854 m, drift 13.8 ppm, 134 points, UWB 0.70 m, sound 
+[pair] beacon 131: 0 of 2 chirps accepted, fine - coarse = 2.2 ms
+[pair] beacon 132: phone up: ratio 13.2 at 91.6 ms (other 2.0 at 198.6); down: ratio 13.3 at 201.6 ms (other 2.0 at 98.6)
+[pair] event: score 0.08, contrast 1.45, level 25 dB, too low
+[pair] beacon 133 played: distance 0.67 m, in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.70 microphones Bottom,Front,Back, in use Bottom, speaker channel 0
+[pair] beacon 132: the watch trusted 1 chirps, the expected times give 2
+[pair] beacon 132: phone hears the watch at the expected time, up: 35 dB at +1.54 ms; down: 42 dB at +1.69 ms
+[pair] beacon 132: barometer: iPhone 100906.4 Pa (3.6 s old, value 124), watch 100842.3 Pa (-818364086.2 s old, value 55), difference +64.1 Pa = watch +5.34 m above the iPhone before the correction of the sensors
+[pair] beacon 132: chirp pair: 0.649 m, speed -0.18 m/s (to the watch -0.32, to the iPhone -0.03), the two directions disagree, no device reports a move
+[pair] tracker: beacon in a move does not fit (0.02)
+[pair] beacon 132: one beacon offset ms not used, the chirps disagree: +1.121 ms 0.515 m, drift 13.8 ppm, 134 points, UWB 0.61 m, sound 
+[pair] beacon 132: 0 of 2 chirps accepted, fine - coarse = 2.0 ms
+[compass] system 74, motion 74, field 1414 uT, accuracy of the system compass 30 degrees
+[pair] event: score 0.10, contrast 1.80, level 25 dB, time difference -0.03 ms (now 0.42) of 0.44, level difference 3.8 dB (raw -13.5, microphones -13.6), angle 86, range far, device distance 0.15 m
+[pair] event: axis 337 from the compass of the iPhone (heading 74), microphone of the watch at 266
+[pair] beacon 133: phone up: ratio 12.7 at 88.6 ms (other 1.8 at 206.8); down: ratio 11.6 at 198.6 ms (other 2.5 at 201.6)
+[pair] uwb: distance 0.39 m, direction none
+[pair] beacon 134 played: distance 0.35 m, in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.70 microphones Bottom,Front,Back, in use Bottom, speaker channel 1
+[pair] tracker: the watch moved 0.04 m toward 22 in its own frame, compass says turned 8, tracker says turned 11, spread 5, up -0.13 m, in 1.10 s, started 1.3 s ago
+[pair] tracker: watch at 218, 0.21 m, +0.15 m up, spread 45 degrees, not sure
+[pair] beacon 133: phone hears the watch at the expected time, up: 27 dB at -0.01 ms; down: 31 dB at +2.09 ms
+[pair] beacon 133: barometer: iPhone 100906.3 Pa (3.6 s old, value 125), watch 100842.3 Pa (-818364085.2 s old, value 55), difference +64.0 Pa = watch +5.33 m above the iPhone before the correction of the sensors
+[pair] beacon 133: chirp pair: 0.402 m, speed -0.31 m/s (to the watch -0.15, to the iPhone -0.48), the two directions disagree
+[pair] beacon 133: for the tracker, a device moves, chirps 0.165 0.639 m
+[pair] tracker: beacon in a move used: 0.17 0.64 m, speed -0.31 m/s, the guesses expect -0.11
+[pair] tracker: watch at 210, 0.21 m, +0.16 m up, spread 39 degrees, not sure
+[pair] beacon 133: one beacon offset ms not used, the chirps disagree: +0.599 ms 0.165 m, drift 13.8 ppm, 134 points, UWB 0.34 m, sound 
+[pair] beacon 133: 0 of 2 chirps accepted, fine - coarse = 3.5 ms
+[pair] beacon 134: phone up: ratio 15.9 at 93.5 ms (other 1.8 at 192.4); down: ratio 7.6 at 203.9 ms (other 2.4 at 93.7)
+[pair] event: score 0.12, contrast 2.87, level 31 dB, time difference 0.25 ms (now 0.25) of 0.87, level difference 4.4 dB (raw -6.6, microphones -13.6), angle 107, range far, device distance 0.30 m
+[pair] event: axis 340 from the compass of the iPhone (heading 74), microphone of the watch at 263
+[pair] beacon 135 played: distance 0.35 m, in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.70 microphones Bottom,Front,Back, in use Bottom, speaker both
+[pair] beacon 134: phone hears the watch at the expected time, up: 58 dB at +0.24 ms; down: 62 dB at +0.22 ms
+[pair] beacon 134: barometer: iPhone 100906.2 Pa (3.5 s old, value 126), watch 100841.0 Pa (-818364086.8 s old, value 56), difference +65.2 Pa = watch +5.44 m above the iPhone before the correction of the sensors
+[pair] tracker: beacon in a move used: 0.07 0.05 m, speed +0.01 m/s, the guesses expect -0.01
+[pair] tracker: watch at 211, 0.16 m, +0.12 m up, spread 49 degrees, not sure
+[pair] beacon 134: one beacon offset ms not used, the distance is far from UWB: +1.141 ms 0.069 m, drift 13.8 ppm, 134 points, UWB 0.35 m, sound 
+[pair] beacon 134: 0 of 2 chirps accepted, fine - coarse = 4.2 ms
+[pair] beacon 135: phone up: ratio 11.0 at 101.7 ms (other 2.1 at 196.1); down: ratio 10.7 at 211.7 ms (other 2.3 at 116.6)
+[pair] event: score 0.18, contrast 3.53, level 27 dB, time difference 0.25 ms (now 0.25) of 0.91, level difference 3.0 dB (raw -10.7, microphones -13.6), angle 106, range far, device distance 0.31 m
+[pair] event: axis 340 from the compass of the iPhone (heading 74), microphone of the watch at 263
+[pair] beacon 136 played: distance 0.34 m, in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.70 microphones Bottom,Front,Back, in use Bottom, speaker channel 0
+[pair] beacon 135: watch delay 3.215 ms from 60 values (lowest 3.039, middle 3.244), now 3.438 3.454
+[pair] beacon 135: phone hears the watch at the expected time, up: 52 dB at +0.24 ms; down: 55 dB at +0.23 ms
+[pair] beacon 135: barometer: iPhone 100906.0 Pa (3.4 s old, value 127), watch 100841.0 Pa (-818364085.8 s old, value 56), difference +65.1 Pa = watch +5.42 m above the iPhone before the correction of the sensors
+[pair] beacon 135: one beacon offset ms not used, the distance is far from UWB: +1.093 ms 0.090 m, drift 13.8 ppm, 134 points, UWB 0.35 m, sound 
+[pair] beacon 135: 0 of 2 chirps accepted, fine - coarse = 4.0 ms
+[compass] system 74, motion 74, field 2487 uT, accuracy of the system compass 30 degrees
+[pair] beacon 136: phone up: ratio 11.5 at 89.9 ms (other 1.9 at 192.9); down: ratio 10.8 at 199.9 ms (other 2.0 at 94.9)
+[pair] event: score 0.16, contrast 3.02, level 29 dB, time difference 0.25 ms (now 0.27) of 0.87, level difference 3.0 dB (raw -14.6, microphones -13.6), angle 107, range far, device distance 0.30 m
+[pair] event: axis 340 from the compass of the iPhone (heading 74), microphone of the watch at 263
+[pair] beacon 137 played: distance 0.33 m, in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.70 microphones Bottom,Front,Back, in use Bottom, speaker channel 1
+[pair] beacon 136: phone hears the watch at the expected time, up: 46 dB at +0.11 ms; down: 49 dB at +0.09 ms
+[pair] beacon 136: barometer: iPhone 100905.9 Pa (3.4 s old, value 128), watch 100839.8 Pa (-818364087.3 s old, value 57), difference +66.1 Pa = watch +5.51 m above the iPhone before the correction of the sensors
+[pair] beacon 136: one beacon offset ms not used, the distance is far from UWB: +1.046 ms 0.067 m, drift 13.8 ppm, 134 points, UWB 0.35 m, sound 
+[pair] beacon 136: 0 of 2 chirps accepted, fine - coarse = 4.0 ms
+[pair] beacon 137: phone up: ratio 12.3 at 98.7 ms (other 2.2 at 229.1); down: ratio 11.0 at 208.7 ms (other 2.2 at 87.9)
+[pair] event: score 0.30, contrast 7.06, level 27 dB, time difference 0.27 ms (now 0.27) of 0.90, level difference 1.7 dB (raw -11.9, microphones -13.6), angle 107, range far, device distance 0.31 m
+[pair] event: axis 340 from the compass of the iPhone (heading 74), microphone of the watch at 262
+[pair] beacon 138 played: distance 0.34 m, in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.70 microphones Bottom,Front,Back, in use Bottom, speaker both
+[pair] beacon 137: phone hears the watch at the expected time, up: 52 dB at +0.12 ms; down: 57 dB at +0.14 ms
+[pair] beacon 137: barometer: iPhone 100905.8 Pa (3.3 s old, value 129), watch 100839.8 Pa (-818364086.3 s old, value 57), difference +66.0 Pa = watch +5.50 m above the iPhone before the correction of the sensors
+[pair] beacon 137: chirp pair: 0.074 m, speed -0.00 m/s (to the watch +0.00, to the iPhone -0.01)
+[pair] beacon 137: for the tracker, a device moves, chirps 0.072 0.075 m
+[pair] beacon 137: one beacon offset ms not used, the distance is far from UWB: +1.056 ms 0.072 m, drift 13.8 ppm, 134 points, UWB 0.32 m, sound 
+[pair] beacon 137: 0 of 2 chirps accepted, fine - coarse = -12.0 ms
+[pair] beacon 138: phone up: ratio 11.1 at 89.8 ms (other 2.3 at 197.7); down: ratio 13.8 at 199.8 ms (other 1.9 at 101.6)
+[pair] event: score 0.24, contrast 4.88, level 32 dB, time difference 0.27 ms (now 0.27) of 1.60, level difference -0.4 dB (raw -14.1, microphones -13.6), angle 100, range far, device distance 0.55 m
+[pair] event: axis 342 from the compass of the iPhone (heading 74), microphone of the watch at 279
+[pair] uwb: distance 0.53 m, direction none
+[pair] beacon 139 played: distance 0.53 m, in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.70 microphones Bottom,Front,Back, in use Bottom, speaker channel 0
+[pair] beacon 138: phone hears the watch at the expected time, up: 35 dB at +1.49 ms; down: 37 dB at +0.05 ms
+[pair] beacon 138: barometer: iPhone 100905.7 Pa (3.3 s old, value 130), watch 100839.8 Pa (-818364085.3 s old, value 57), difference +65.9 Pa = watch +5.50 m above the iPhone before the correction of the sensors
+[pair] beacon 138: chirp pair: 0.254 m, speed +0.20 m/s (to the watch +0.08, to the iPhone +0.33), the two directions disagree
+[pair] beacon 138: for the tracker, a device moves, chirps 0.407 0.102 m
+[pair] beacon 138: one beacon offset ms not used, the chirps disagree: +1.462 ms 0.407 m, drift 13.8 ppm, 134 points, UWB 0.46 m, sound 
+[pair] beacon 138: 0 of 2 chirps accepted, fine - coarse = -12.2 ms
+[compass] system 74, motion 74, field 5165 uT, accuracy of the system compass 30 degrees
+[pair] beacon 139: phone up: ratio 11.8 at 103.1 ms (other 2.6 at 222.5); down: ratio 12.9 at 213.2 ms (other 1.6 at 77.6)
+[pair] tracker: the watch moved 0.18 m toward 132 in its own frame, compass says turned 8, tracker says turned 10, spread 5, up -0.01 m, in 1.57 s, started 1.7 s ago
+[pair] tracker: beacon in a move used: 0.41 0.10 m, speed +0.20 m/s, the guesses expect +0.15
+[pair] tracker: watch at 162, 0.28 m, +0.13 m up, spread 16 degrees
+[pair] event: score 0.23, contrast 4.67, level 32 dB, time difference 0.27 ms (now 0.55) of 1.09, level difference -0.4 dB (raw -14.6, microphones -13.6), angle 104, range far, device distance 0.37 m
+[pair] event: axis 164 from the tracker (heading 74), microphone of the watch at 281
+[pair] beacon 140 played: distance 0.37 m, in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.70 microphones Bottom,Front,Back, in use Bottom, speaker channel 1
+[pair] beacon 139: phone hears the watch at the expected time, up: 24 dB at +0.55 ms; down: 27 dB at +0.83 ms
+[pair] beacon 139: barometer: iPhone 100905.6 Pa (3.2 s old, value 131), watch 100839.9 Pa (-818364086.9 s old, value 58), difference +65.7 Pa = watch +5.48 m above the iPhone before the correction of the sensors
+[pair] tracker: beacon in a move used: 0.27 0.32 m, speed -0.03 m/s, the guesses expect -0.01
+[pair] beacon 139: two beacons offset ms +0.947 (error -0.150), +1.079 (error -0.017), drift 13.4 ppm, 136 points, UWB 0.35 m, sound 0.267 m 0.316 m
+[pair] beacon 139: 2 of 2 chirps accepted, fine - coarse = -12.1 ms
+[pair] beacon 140: phone up: ratio 16.1 at 85.8 ms (other 1.6 at 189.5); down: ratio 8.7 at 195.9 ms (other 2.4 at 85.9)
+[pair] beacon 140: level with the beacon 46 dB, measured 46 dB
+[pair] event: score 0.34, contrast 8.44, level 31 dB, time difference 0.37 ms (now 0.37) of 0.51, level difference -0.5 dB (raw -14.1, microphones -13.6), angle 136, range far, device distance 0.17 m
+[pair] event: axis 168 from the tracker (heading 74), microphone of the watch at 280
+[pair] beacon 141 played: distance 0.36 m, in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.70 microphones Bottom,Front,Back, in use Bottom, speaker both
+[pair] beacon 140: ring: iPhone 11 buffers, typical difference 0.000 ms, largest -0.001 ms; watch 11 buffers, typical 0.002 ms, largest -0.002 ms
+[pair] beacon 140: watch delay 3.185 ms from 60 values (lowest 3.039, middle 3.234), now 3.185 3.191
+[pair] beacon 140: phone hears the watch at the expected time, up: 21 dB at +0.44 ms; down: 24 dB at +0.58 ms
+[pair] beacon 140: barometer: iPhone 100905.6 Pa (3.2 s old, value 132), watch 100839.9 Pa (-818364085.8 s old, value 58), difference +65.7 Pa = watch +5.48 m above the iPhone before the correction of the sensors
+[pair] beacon 140: two beacons offset ms +1.155 (error +0.067), +1.258 (error +0.168), drift 13.5 ppm, 138 points, UWB 0.33 m, sound 0.154 m 0.166 m
+[pair] beacon 140: 2 of 2 chirps accepted, fine - coarse = -12.0 ms
+[pair] beacon 141: phone up: ratio 12.9 at 102.0 ms (other 1.9 at 228.6); down: ratio 13.0 at 212.0 ms (other 1.8 at 88.7)
+[pair] event: score 0.35, contrast 6.81, level 33 dB, time difference 0.37 ms (now 0.36) of 0.51, level difference -0.5 dB (raw -13.6, microphones -13.6), angle 136, range far, device distance 0.17 m
+[pair] event: axis 168 from the tracker (heading 74), microphone of the watch at 280
+[pair] beacon 142 played: distance 0.35 m, in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.70 microphones Bottom,Front,Back, in use Bottom, speaker channel 0
+[pair] beacon 141: phone hears the watch at the expected time, up: 23 dB at +0.46 ms; down: 26 dB at +0.46 ms
+[pair] beacon 141: barometer: iPhone 100905.5 Pa (3.0 s old, value 133), watch 100839.9 Pa (-818364084.9 s old, value 58), difference +65.6 Pa = watch +5.47 m above the iPhone before the correction of the sensors
+[pair] beacon 141: two beacons offset ms +1.096 (error -0.011), +1.102 (error -0.006), drift 13.5 ppm, 140 points, UWB 0.35 m, sound 0.188 m 0.186 m
+[pair] beacon 141: 2 of 2 chirps accepted, fine - coarse = -7.1 ms
+[compass] system 74, motion 74, field 3219 uT, accuracy of the system compass 30 degrees
+[pair] beacon 142: phone up: ratio 12.9 at 102.6 ms (other 1.9 at 215.3); down: ratio 13.0 at 212.6 ms (other 1.9 at 97.9)
+[pair] event: score 0.30, contrast 6.81, level 28 dB, time difference 0.36 ms (now 0.35) of 0.55, level difference 0.0 dB (raw -13.2, microphones -13.6), angle 131, range far, device distance 0.19 m
+[pair] event: axis 168 from the tracker (heading 74), microphone of the watch at 279
+[pair] beacon 143 played: distance 0.31 m, in=MicrophoneBuiltIn 48000Hz out=Speaker volume=0.70 microphones Bottom,Front,Back, in use Bottom, speaker channel 1
+App terminated due to signal 15.

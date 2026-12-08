@@ -1,0 +1,51 @@
+U5 five places of sound, 200 runs, 51 s
+  the start, no clock difference from before
+    place: likely or sure / sure (of these wrong by more than 10 cm). new sounds at the sides of the axis: one bearing (of these wrong)
+     8 sounds: none 0%/0% (0/0), 0% (-). right 10%/0% (0/0), 9% (1%). near 6%/0% (1/0), 6% (1%). wrong 0%/0% (0/0), 0% (-). mixed 5%/0% (0/0), 5% (1%).
+    12 sounds: none 20%/0% (4/0), 17% (1%). right 48%/0% (1/0), 42% (2%). near 48%/0% (8/0), 41% (2%). wrong 18%/0% (6/0), 16% (3%). mixed 40%/0% (5/0), 36% (2%).
+    16 sounds: none 42%/1% (4/0), 39% (1%). right 74%/4% (4/0), 65% (2%). near 68%/4% (5/0), 61% (2%). wrong 42%/1% (7/0), 37% (2%). mixed 63%/2% (1/0), 55% (1%).
+    24 sounds: none 75%/26% (8/0), 66% (2%). right 92%/44% (3/0), 77% (2%). near 87%/38% (5/0), 77% (1%). wrong 74%/26% (11/1), 66% (2%). mixed 86%/38% (4/1), 74% (1%).
+    32 sounds: none 90%/54% (12/3), 76% (1%). right 96%/70% (6/1), 81% (1%). near 92%/71% (6/3), 78% (1%). wrong 90%/54% (14/4), 76% (1%). mixed 94%/68% (5/1), 80% (1%).
+    48 sounds: none 97%/78% (11/5), 83% (1%). right 99%/87% (4/2), 84% (1%). near 97%/84% (4/2), 84% (1%). wrong 97%/78% (12/6), 82% (1%). mixed 97%/85% (4/1), 83% (0%).
+    64 sounds: none 98%/86% (9/5), 84% (1%). right 99%/90% (3/3), 84% (1%). near 98%/90% (5/3), 85% (1%). wrong 98%/88% (9/6), 84% (1%). mixed 98%/87% (6/2), 85% (0%).
+  a new place 15 to 25 cm away, with the clock difference of the first place
+    place: likely or sure / sure (of these wrong by more than 10 cm). new sounds at the sides of the axis: one bearing (of these wrong)
+     3 sounds: none 0%/0% (0/0), 0% (-). right 0%/0% (0/0), 0% (-). near 0%/0% (0/0), 0% (-). wrong 0%/0% (0/0), 0% (-). mixed 0%/0% (0/0), 0% (-).
+     5 sounds: none 0%/0% (0/0), 0% (-). right 10%/0% (0/0), 9% (0%). near 7%/0% (4/0), 7% (0%). wrong 4%/0% (5/0), 3% (1%). mixed 6%/0% (1/0), 6% (0%).
+     8 sounds: none 16%/0% (1/0), 15% (1%). right 45%/0% (5/0), 39% (1%). near 34%/0% (8/0), 30% (2%). wrong 27%/0% (14/0), 24% (1%). mixed 38%/0% (3/0), 32% (1%).
+    12 sounds: none 54%/4% (18/0), 49% (1%). right 76%/10% (14/0), 68% (1%). near 70%/8% (26/0), 63% (1%). wrong 62%/6% (34/0), 56% (2%). mixed 66%/9% (14/0), 59% (1%).
+    20 sounds: none 84%/32% (17/5), 76% (1%). right 92%/40% (13/4), 80% (1%). near 88%/38% (21/3), 78% (1%). wrong 84%/36% (29/8), 75% (2%). mixed 90%/40% (13/3), 80% (1%).
+U3 three places of sound, 200 runs, 50 s
+  the start, no clock difference from before
+    place: likely or sure / sure (of these wrong by more than 10 cm). new sounds at the sides of the axis: one bearing (of these wrong)
+     8 sounds: none 1%/0% (2/0), 1% (11%). right 4%/0% (2/0), 2% (8%). near 2%/0% (1/0), 2% (0%). wrong 2%/0% (3/0), 1% (19%). mixed 2%/0% (1/0), 2% (0%).
+    12 sounds: none 3%/0% (6/0), 2% (23%). right 20%/0% (6/0), 15% (4%). near 13%/0% (9/0), 10% (6%). wrong 4%/0% (9/0), 3% (11%). mixed 10%/0% (5/0), 5% (11%).
+    16 sounds: none 11%/0% (15/0), 6% (19%). right 30%/0% (12/0), 22% (4%). near 27%/0% (17/0), 21% (4%). wrong 13%/0% (19/0), 8% (30%). mixed 22%/0% (16/0), 16% (10%).
+    24 sounds: none 31%/0% (31/0), 20% (9%). right 50%/2% (16/2), 39% (3%). near 44%/2% (24/1), 35% (4%). wrong 30%/0% (34/0), 20% (11%). mixed 44%/2% (21/1), 33% (5%).
+    32 sounds: none 46%/5% (41/5), 34% (6%). right 62%/6% (23/2), 50% (3%). near 55%/5% (28/2), 43% (4%). wrong 49%/6% (50/6), 37% (9%). mixed 57%/4% (29/1), 44% (5%).
+    48 sounds: none 64%/16% (55/11), 45% (6%). right 72%/18% (32/6), 55% (3%). near 74%/15% (43/7), 56% (3%). wrong 66%/16% (61/13), 46% (6%). mixed 73%/16% (44/7), 52% (4%).
+    64 sounds: none 74%/24% (67/18), 51% (6%). right 78%/27% (39/10), 56% (4%). near 82%/26% (53/12), 59% (5%). wrong 74%/24% (70/20), 51% (7%). mixed 82%/24% (54/13), 58% (4%).
+  a new place 15 to 25 cm away, with the clock difference of the first place
+    place: likely or sure / sure (of these wrong by more than 10 cm). new sounds at the sides of the axis: one bearing (of these wrong)
+     3 sounds: none 0%/0% (0/0), 0% (-). right 0%/0% (0/0), 0% (-). near 0%/0% (0/0), 0% (-). wrong 0%/0% (0/0), 0% (-). mixed 0%/0% (0/0), 0% (-).
+     5 sounds: none 0%/0% (0/0), 0% (-). right 4%/0% (0/0), 3% (0%). near 2%/0% (0/0), 2% (2%). wrong 2%/0% (2/0), 1% (14%). mixed 1%/0% (0/0), 1% (0%).
+     8 sounds: none 4%/0% (1/0), 4% (0%). right 18%/0% (2/0), 15% (2%). near 14%/0% (7/0), 11% (0%). wrong 12%/0% (13/0), 9% (2%). mixed 13%/0% (2/0), 13% (0%).
+    12 sounds: none 16%/0% (11/0), 14% (1%). right 44%/1% (8/0), 37% (2%). near 38%/0% (22/0), 33% (2%). wrong 30%/0% (30/0), 24% (3%). mixed 38%/0% (13/0), 30% (2%).
+    20 sounds: none 50%/9% (35/5), 44% (2%). right 72%/13% (23/2), 60% (2%). near 64%/10% (40/3), 54% (2%). wrong 65%/14% (48/6), 54% (3%). mixed 68%/11% (27/3), 56% (2%).
+U2 two places of sound, 200 runs, 49 s
+  the start, no clock difference from before
+    place: likely or sure / sure (of these wrong by more than 10 cm). new sounds at the sides of the axis: one bearing (of these wrong)
+     8 sounds: none 0%/0% (1/0), 0% (8%). right 1%/0% (0/0), 0% (77%). near 1%/0% (1/0), 0% (100%). wrong 0%/0% (0/0), 0% (-). mixed 0%/0% (1/0), 0% (0%).
+    12 sounds: none 2%/0% (3/0), 1% (19%). right 4%/0% (2/0), 1% (44%). near 4%/0% (4/0), 2% (35%). wrong 2%/0% (3/0), 1% (26%). mixed 2%/0% (4/0), 1% (36%).
+    16 sounds: none 4%/0% (8/0), 2% (41%). right 7%/0% (8/0), 4% (40%). near 6%/0% (6/0), 3% (32%). wrong 4%/0% (9/0), 2% (49%). mixed 6%/0% (8/0), 3% (50%).
+    24 sounds: none 13%/0% (26/0), 7% (36%). right 14%/0% (19/0), 8% (22%). near 14%/0% (22/0), 7% (26%). wrong 14%/0% (29/0), 8% (34%). mixed 14%/0% (25/0), 8% (33%).
+    32 sounds: none 21%/0% (39/0), 12% (32%). right 22%/0% (27/0), 11% (29%). near 22%/0% (34/0), 11% (28%). wrong 18%/0% (36/0), 10% (36%). mixed 20%/0% (28/0), 11% (36%).
+    48 sounds: none 28%/1% (43/2), 16% (17%). right 35%/2% (32/0), 19% (11%). near 32%/2% (37/1), 18% (14%). wrong 27%/1% (43/2), 15% (21%). mixed 36%/2% (44/0), 20% (18%).
+    64 sounds: none 34%/4% (54/4), 15% (21%). right 42%/4% (43/3), 20% (9%). near 41%/4% (52/2), 19% (14%). wrong 32%/4% (55/5), 16% (17%). mixed 38%/4% (45/3), 18% (14%).
+  a new place 15 to 25 cm away, with the clock difference of the first place
+    place: likely or sure / sure (of these wrong by more than 10 cm). new sounds at the sides of the axis: one bearing (of these wrong)
+     3 sounds: none 0%/0% (0/0), 0% (-). right 0%/0% (0/0), 0% (-). near 0%/0% (0/0), 0% (-). wrong 0%/0% (0/0), 0% (-). mixed 0%/0% (0/0), 0% (-).
+     5 sounds: none 0%/0% (0/0), 0% (-). right 0%/0% (0/0), 0% (-). near 0%/0% (0/0), 0% (-). wrong 0%/0% (0/0), 0% (0%). mixed 0%/0% (1/0), 0% (0%).
+     8 sounds: none 1%/0% (0/0), 1% (0%). right 6%/0% (2/0), 5% (1%). near 4%/0% (5/0), 3% (0%). wrong 4%/0% (7/0), 3% (2%). mixed 4%/0% (2/0), 3% (0%).
+    12 sounds: none 4%/0% (4/0), 3% (0%). right 20%/0% (8/0), 17% (0%). near 16%/0% (13/0), 14% (1%). wrong 14%/0% (19/0), 10% (2%). mixed 14%/0% (8/0), 11% (1%).
+    20 sounds: none 17%/2% (16/1), 12% (3%). right 40%/4% (12/1), 33% (1%). near 34%/4% (22/1), 27% (2%). wrong 30%/4% (31/3), 23% (2%). mixed 29%/3% (12/1), 22% (2%).

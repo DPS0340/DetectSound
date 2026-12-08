@@ -1,0 +1,9 @@
+# The speech sections by the clock of the watch: decibels under the loudest one, start, end. Found from the levels in the log.
+00 12541.896 12552.896
+06 12556.746 12567.746
+12 12571.596 12582.596
+18 12586.446 12597.446
+24 12601.296 12612.296
+30 12637.677 12648.677
+36 12652.527 12663.527
+42 12667.377 12678.377

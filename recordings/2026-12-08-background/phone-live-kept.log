@@ -1,0 +1,320 @@
+[pair] ambient: watch=12274.497688 tau=-31864.053951 stereo=+331.2 top=340.1 flat=0.97 score=0.53 contrast=11.05 level=62 clock=search uwb=0.153 phoneMoves=1 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-38 back=none plain=+331.2
+[pair] ambient: watch=12275.080922 tau=-31864.053953 stereo=+342.7 top=340.2 flat=0.97 score=0.50 contrast=14.06 level=54 clock=search uwb=0.153 phoneMoves=1 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-38 back=none plain=+342.7
+[pair] ambient: watch=12275.594974 tau=-31864.053951 stereo=+343.9 top=340.2 flat=0.97 score=0.48 contrast=13.79 level=46 clock=search uwb=0.144 phoneMoves=1 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-37 back=none plain=+343.9
+[pair] ambient: watch=12276.201397 tau=-31864.053953 stereo=+344.6 top=340.2 flat=0.97 score=0.51 contrast=14.75 level=39 clock=search uwb=0.146 phoneMoves=1 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-40 back=none plain=+344.6
+[pair] ambient: watch=12276.785072 tau=-31864.053961 stereo=+344.8 top=340.2 flat=0.97 score=0.56 contrast=13.04 level=41 clock=known uwb=0.144 phoneMoves=1 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-37 back=none plain=+344.8
+[pair] ambient: watch=12277.298685 tau=-31864.053969 stereo=+343.5 top=340.3 flat=0.97 score=0.49 contrast=10.00 level=42 clock=known uwb=0.157 phoneMoves=1 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-36 back=none plain=+343.5
+[pair] ambient: watch=12277.881047 tau=-31864.053977 stereo=+344.5 top=340.3 flat=0.97 score=0.50 contrast=13.87 level=37 clock=known uwb=0.171 phoneMoves=1 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-38 back=none plain=+344.5
+[pair] ambient: watch=12278.395223 tau=-31864.053985 stereo=+342.7 top=340.3 flat=0.97 score=0.54 contrast=13.71 level=36 clock=known uwb=0.197 phoneMoves=1 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-35 back=none plain=+342.7
+[pair] ambient: watch=12279.002084 tau=-31864.053991 stereo=+345.2 top=340.3 flat=0.97 score=0.56 contrast=13.62 level=40 clock=known uwb=0.189 phoneMoves=1 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-36 back=none plain=+345.2
+[pair] ambient: watch=12279.584884 tau=-31864.054008 stereo=+345.1 top=340.3 flat=0.97 score=0.56 contrast=14.22 level=39 clock=known uwb=0.171 phoneMoves=1 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-38 back=none plain=+345.1
+[pair] ambient: watch=12280.099123 tau=-31864.054007 stereo=+347.8 top=340.4 flat=0.97 score=0.57 contrast=21.71 level=32 clock=known uwb=0.137 phoneMoves=1 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-36 back=none plain=+347.8
+[pair] ambient: watch=12280.681672 tau=-31864.054018 stereo=+344.6 top=340.3 flat=0.97 score=0.51 contrast=8.91 level=38 clock=known uwb=0.134 phoneMoves=1 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-37 back=none plain=+344.6
+[pair] ambient: watch=12281.195536 tau=-31864.054027 stereo=+345.5 top=340.3 flat=0.97 score=0.53 contrast=11.27 level=43 clock=known uwb=0.140 phoneMoves=1 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-37 back=none plain=+345.5
+[pair] ambient: watch=12281.810460 tau=-31864.054048 stereo=+345.4 top=340.4 flat=0.97 score=0.41 contrast=9.51 level=36 clock=known uwb=0.143 phoneMoves=1 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-35 back=none plain=+345.4
+[pair] ambient: watch=12282.385259 tau=-31864.054049 stereo=+344.1 top=340.4 flat=0.97 score=0.45 contrast=10.53 level=35 clock=known uwb=0.137 phoneMoves=1 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-37 back=none plain=+344.1
+[pair] ambient: watch=12282.903123 tau=-31864.054071 stereo=+342.6 top=340.4 flat=0.97 score=0.47 contrast=10.98 level=40 clock=known uwb=0.138 phoneMoves=1 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-38 back=none plain=+342.6
+[pair] ambient: watch=12283.481860 tau=-31864.054044 stereo=+346.0 top=340.4 flat=0.97 score=0.43 contrast=9.28 level=40 clock=known uwb=0.139 phoneMoves=1 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-36 back=none plain=+346.0
+[pair] ambient: watch=12284.002599 tau=-31864.054071 stereo=+345.2 top=340.4 flat=0.97 score=0.34 contrast=6.77 level=39 clock=known uwb=0.130 phoneMoves=1 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-36 back=none plain=+345.2
+[pair] ambient: watch=12284.602898 tau=-31864.054067 stereo=+346.6 top=340.3 flat=0.97 score=0.42 contrast=7.03 level=37 clock=known uwb=0.127 phoneMoves=1 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-37 back=none plain=+346.6
+[pair] ambient: watch=12285.198385 tau=-31864.054060 stereo=none top=340.3 flat=0.97 score=0.50 contrast=14.43 level=41 clock=known uwb=0.135 phoneMoves=1 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-36 back=-39 plain=+344.8
+[pair] ambient: watch=12285.698499 tau=-31864.054090 stereo=none top=340.3 flat=0.97 score=0.35 contrast=7.69 level=39 clock=known uwb=0.128 phoneMoves=1 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-36 back=-39 plain=+338.1
+[pair] ambient: watch=12286.297360 tau=-31864.054089 stereo=none top=340.3 flat=0.97 score=0.49 contrast=11.04 level=30 clock=known uwb=0.130 phoneMoves=1 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-36 back=-39 plain=+340.5
+[pair] ambient: watch=12286.894222 tau=-31864.054089 stereo=none top=340.3 flat=0.97 score=0.51 contrast=13.83 level=43 clock=known uwb=0.133 phoneMoves=1 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-37 back=-39 plain=+343.5
+[pair] ambient: watch=12287.401961 tau=-31864.054109 stereo=none top=340.3 flat=0.97 score=0.46 contrast=9.41 level=40 clock=known uwb=0.141 phoneMoves=1 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-35 back=-39 plain=+343.2
+[pair] ambient: watch=12287.993135 tau=-31864.054122 stereo=none top=340.2 flat=0.97 score=0.51 contrast=8.27 level=33 clock=known uwb=0.127 phoneMoves=1 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-37 back=-39 plain=+343.6
+[pair] ambient: watch=12288.499062 tau=-31864.054118 stereo=none top=340.2 flat=0.97 score=0.46 contrast=13.89 level=43 clock=known uwb=0.143 phoneMoves=1 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-37 back=-39 plain=+345.7
+[pair] ambient: watch=12289.086236 tau=-31864.054146 stereo=none top=340.2 flat=0.97 score=0.49 contrast=13.01 level=42 clock=known uwb=0.141 phoneMoves=1 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-35 back=-39 plain=+341.6
+[pair] ambient: watch=12289.595975 tau=-31864.054145 stereo=none top=340.2 flat=0.97 score=0.45 contrast=10.60 level=39 clock=known uwb=0.134 phoneMoves=1 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-37 back=-39 plain=+345.6
+[pair] ambient: watch=12290.202211 tau=-31864.054137 stereo=none top=340.2 flat=0.97 score=0.42 contrast=8.27 level=42 clock=known uwb=0.136 phoneMoves=1 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-37 back=-39 plain=+346.5
+[pair] ambient: watch=12290.785073 tau=-31864.054126 stereo=none top=340.2 flat=0.97 score=0.53 contrast=17.63 level=38 clock=known uwb=0.138 phoneMoves=1 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-36 back=-39 plain=+349.8
+[pair] ambient: watch=12291.298500 tau=-31864.054134 stereo=none top=340.2 flat=0.97 score=0.49 contrast=13.81 level=41 clock=known uwb=0.137 phoneMoves=1 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-38 back=-39 plain=+345.3
+[pair] ambient: watch=12291.881424 tau=-31864.054137 stereo=none top=340.2 flat=0.97 score=0.49 contrast=11.18 level=42 clock=known uwb=0.135 phoneMoves=1 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-37 back=-39 plain=+345.4
+[pair] ambient: watch=12292.395475 tau=-31864.054152 stereo=none top=340.1 flat=0.97 score=0.46 contrast=11.80 level=41 clock=known uwb=0.137 phoneMoves=1 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-35 back=-39 plain=+343.6
+[pair] ambient: watch=12293.001650 tau=-31864.054154 stereo=none top=339.0 flat=0.97 score=0.54 contrast=15.22 level=40 clock=known uwb=0.142 phoneMoves=1 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-37 back=-39 plain=+346.2
+[pair] ambient: watch=12293.585636 tau=-31864.054168 stereo=none top=336.6 flat=0.97 score=0.49 contrast=12.57 level=39 clock=known uwb=0.204 phoneMoves=1 phoneMoving=0 watchMoves=0 watchMoving=1 phone=-37 back=-39 plain=+353.5
+[pair] ambient: watch=12294.098688 tau=-31864.054203 stereo=none top=332.1 flat=0.97 score=0.38 contrast=9.38 level=34 clock=known uwb=0.091 phoneMoves=1 phoneMoving=0 watchMoves=0 watchMoving=1 phone=-35 back=-39 plain=+357.4
+[pair] ambient: watch=12294.682549 tau=-31864.054210 stereo=none top=332.2 flat=0.97 score=0.32 contrast=5.65 level=38 clock=known uwb=0.190 phoneMoves=1 phoneMoving=0 watchMoves=0 watchMoving=1 phone=-38 back=-39 plain=+342.4
+[pair] ambient: watch=12295.194913 tau=-31864.054363 stereo=+222.6 top=330.4 flat=0.97 score=0.23 contrast=4.47 level=33 clock=known uwb=0.202 phoneMoves=1 phoneMoving=0 watchMoves=0 watchMoving=1 phone=-38 back=-39 plain=+226.4
+[pair] ambient: watch=12295.801463 tau=-31864.054400 stereo=none top=321.7 flat=0.90 score=0.30 contrast=5.65 level=35 clock=known uwb=0.108 phoneMoves=1 phoneMoving=1 watchMoves=0 watchMoving=0 phone=-36 back=-39 plain=+311.3
+[pair] ambient: watch=12296.385137 tau=-31864.054650 stereo=none top=326.1 flat=0.84 score=0.50 contrast=14.57 level=33 clock=known uwb=0.165 phoneMoves=1 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-41 back=-39 plain=+203.0
+[pair] ambient: watch=12296.898313 tau=-31864.054772 stereo=none top=326.6 flat=0.82 score=0.34 contrast=6.51 level=37 clock=known uwb=0.189 phoneMoves=1 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-42 back=-40 plain=+549.8
+[pair] ambient: watch=12297.482237 tau=-31864.054808 stereo=none top=327.2 flat=0.83 score=0.32 contrast=5.24 level=33 clock=known uwb=0.210 phoneMoves=1 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-41 back=-40 plain=none
+[pair] ambient: watch=12297.996101 tau=-31864.054802 stereo=none top=329.0 flat=0.88 score=0.30 contrast=5.79 level=34 clock=known uwb=0.177 phoneMoves=1 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-43 back=-41 plain=none
+[pair] ambient: watch=12298.601900 tau=-31864.054760 stereo=none top=334.4 flat=0.94 score=0.23 contrast=3.02 level=38 clock=known uwb=0.014 phoneMoves=1 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-41 back=-42 plain=+302.4
+[pair] ambient: watch=12299.185137 tau=-31864.054451 stereo=+308.4 top=337.7 flat=0.96 score=0.32 contrast=8.51 level=34 clock=known uwb=0.146 phoneMoves=1 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-38 back=-42 plain=+316.3
+[pair] ambient: watch=12299.698251 tau=-31864.054341 stereo=+327.6 top=337.5 flat=0.97 score=0.37 contrast=5.57 level=37 clock=known uwb=0.144 phoneMoves=1 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-37 back=-42 plain=+329.5
+[pair] ambient: watch=12300.281425 tau=-31864.054336 stereo=+343.4 top=337.3 flat=0.97 score=0.33 contrast=6.27 level=38 clock=known uwb=0.142 phoneMoves=1 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-38 back=-42 plain=+345.9
+[pair] ambient: watch=12300.794164 tau=-31864.054329 stereo=+348.7 top=336.8 flat=0.97 score=0.35 contrast=6.95 level=38 clock=known uwb=0.144 phoneMoves=1 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-39 back=-42 plain=+350.6
+[pair] ambient: watch=12301.401276 tau=-31864.054326 stereo=+344.4 top=335.9 flat=0.96 score=0.34 contrast=7.71 level=38 clock=known uwb=0.144 phoneMoves=1 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-37 back=-42 plain=+349.3
+[pair] ambient: watch=12301.984700 tau=-31864.054337 stereo=+345.1 top=335.8 flat=0.96 score=0.32 contrast=8.20 level=35 clock=known uwb=0.147 phoneMoves=1 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-38 back=-42 plain=+340.6
+[pair] ambient: watch=12302.498314 tau=-31864.054359 stereo=+332.7 top=336.1 flat=0.97 score=0.44 contrast=8.59 level=39 clock=known uwb=0.142 phoneMoves=1 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-39 back=-42 plain=+335.9
+[pair] ambient: watch=12303.081426 tau=-31864.054354 stereo=+345.1 top=336.0 flat=0.97 score=0.37 contrast=8.92 level=36 clock=known uwb=0.136 phoneMoves=1 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-37 back=-42 plain=+345.1
+[pair] ambient: watch=12303.590165 tau=-31864.054360 stereo=+348.2 top=335.8 flat=0.97 score=0.41 contrast=8.31 level=38 clock=known uwb=0.142 phoneMoves=1 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-40 back=-42 plain=+347.6
+[pair] ambient: watch=12304.200339 tau=-31864.054383 stereo=+342.5 top=335.8 flat=0.97 score=0.42 contrast=6.69 level=39 clock=known uwb=0.142 phoneMoves=1 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-39 back=-42 plain=+343.6
+[pair] ambient: watch=12304.783638 tau=-31864.054386 stereo=+348.9 top=335.8 flat=0.97 score=0.29 contrast=4.26 level=37 clock=known uwb=0.142 phoneMoves=1 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-36 back=-42 plain=+350.7
+[pair] ambient: watch=12305.297315 tau=-31864.054389 stereo=+351.5 top=335.8 flat=0.97 score=0.30 contrast=5.34 level=34 clock=known uwb=0.142 phoneMoves=1 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-39 back=-42 plain=+346.4
+[pair] ambient: watch=12305.881301 tau=-31864.054385 stereo=+344.7 top=335.8 flat=0.97 score=0.33 contrast=7.24 level=29 clock=known uwb=none phoneMoves=1 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-39 back=-42 plain=+345.2
+[pair] ambient: watch=12306.394853 tau=-31864.054387 stereo=none top=335.7 flat=0.97 score=0.31 contrast=6.51 level=37 clock=known uwb=none phoneMoves=1 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-38 back=-42 plain=+346.9
+[pair] ambient: watch=12307.000214 tau=-31864.054381 stereo=+345.1 top=335.6 flat=0.97 score=0.33 contrast=7.44 level=36 clock=known uwb=none phoneMoves=1 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-39 back=-42 plain=+344.3
+[pair] ambient: watch=12307.583576 tau=-31864.054394 stereo=none top=335.6 flat=0.96 score=0.35 contrast=8.17 level=32 clock=known uwb=none phoneMoves=1 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-39 back=-42 plain=+342.4
+[pair] ambient: watch=12308.097065 tau=-31864.054403 stereo=none top=336.1 flat=0.97 score=0.36 contrast=7.02 level=33 clock=known uwb=none phoneMoves=1 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-38 back=-42 plain=+344.4
+[pair] ambient: watch=12308.680302 tau=-31864.054411 stereo=+343.0 top=336.0 flat=0.97 score=0.42 contrast=11.59 level=38 clock=known uwb=none phoneMoves=1 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-39 back=-42 plain=+344.6
+[pair] ambient: watch=12309.194291 tau=-31864.054411 stereo=+356.4 top=335.8 flat=0.97 score=0.35 contrast=7.30 level=34 clock=known uwb=none phoneMoves=1 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-38 back=-42 plain=+349.3
+[pair] ambient: watch=12309.801465 tau=-31864.054425 stereo=none top=335.8 flat=0.97 score=0.41 contrast=8.07 level=32 clock=known uwb=none phoneMoves=1 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-37 back=-42 plain=+350.2
+[pair] ambient: watch=12310.384202 tau=-31864.054442 stereo=+347.4 top=335.7 flat=0.97 score=0.43 contrast=7.58 level=40 clock=known uwb=none phoneMoves=1 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-39 back=-42 plain=+345.6
+[pair] ambient: watch=12310.899628 tau=-31864.054444 stereo=none top=335.7 flat=0.97 score=0.33 contrast=7.07 level=37 clock=known uwb=none phoneMoves=1 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-38 back=-42 plain=+347.6
+[pair] ambient: watch=12311.480865 tau=-31864.054471 stereo=none top=335.7 flat=0.94 score=0.40 contrast=7.02 level=32 clock=known uwb=none phoneMoves=1 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-38 back=-42 plain=+344.9
+[pair] ambient: watch=12311.997104 tau=-31864.054503 stereo=+34.5 top=335.5 flat=0.95 score=0.44 contrast=9.10 level=33 clock=known uwb=none phoneMoves=1 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-39 back=-42 plain=+310.8
+[pair] ambient: watch=12312.600091 tau=-31864.054523 stereo=+44.3 top=335.4 flat=0.95 score=0.43 contrast=8.03 level=38 clock=known uwb=none phoneMoves=1 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-38 back=-42 plain=+323.9
+[pair] ambient: watch=12313.184077 tau=-31864.054537 stereo=+295.5 top=335.4 flat=0.95 score=0.44 contrast=10.96 level=34 clock=known uwb=none phoneMoves=1 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-39 back=-41 plain=+337.5
+[pair] ambient: watch=12313.696879 tau=-31864.054525 stereo=none top=335.2 flat=0.95 score=0.44 contrast=6.59 level=34 clock=known uwb=none phoneMoves=1 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-39 back=-41 plain=+321.6
+[pair] ambient: watch=12314.280865 tau=-31864.054548 stereo=+294.1 top=335.2 flat=0.95 score=0.42 contrast=7.20 level=40 clock=known uwb=none phoneMoves=1 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-37 back=-41 plain=+313.6
+[pair] ambient: watch=12314.794229 tau=-31864.054539 stereo=+301.6 top=335.2 flat=0.95 score=0.42 contrast=9.25 level=38 clock=known uwb=none phoneMoves=1 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-39 back=-41 plain=+319.6
+[pair] ambient: watch=12315.401216 tau=-31864.054554 stereo=+43.7 top=335.2 flat=0.95 score=0.34 contrast=7.38 level=34 clock=known uwb=none phoneMoves=1 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-40 back=-41 plain=+320.8
+[pair] ambient: watch=12315.985140 tau=-31864.054561 stereo=+295.6 top=335.2 flat=0.95 score=0.36 contrast=4.84 level=39 clock=known uwb=none phoneMoves=1 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-38 back=-41 plain=+324.4
+[pair] ambient: watch=12316.497754 tau=-31864.054547 stereo=+301.3 top=335.2 flat=0.95 score=0.36 contrast=5.24 level=40 clock=known uwb=none phoneMoves=1 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-39 back=-41 plain=+322.4
+[pair] ambient: watch=12317.082553 tau=-31864.054552 stereo=none top=335.2 flat=0.95 score=0.36 contrast=6.69 level=34 clock=known uwb=none phoneMoves=1 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-40 back=-41 plain=+327.3
+[pair] ambient: watch=12317.594417 tau=-31864.054575 stereo=+296.1 top=335.2 flat=0.96 score=0.36 contrast=4.20 level=33 clock=known uwb=none phoneMoves=1 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-38 back=-41 plain=+338.1
+[pair] ambient: watch=12318.201091 tau=-31864.054564 stereo=+301.5 top=335.1 flat=0.96 score=0.45 contrast=5.40 level=40 clock=known uwb=none phoneMoves=1 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-39 back=-41 plain=+323.4
+[pair] ambient: watch=12318.783266 tau=-31864.054607 stereo=+48.1 top=335.2 flat=0.96 score=0.32 contrast=6.54 level=34 clock=known uwb=none phoneMoves=1 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-39 back=-41 plain=+343.4
+[pair] ambient: watch=12319.297442 tau=-31864.054600 stereo=none top=335.2 flat=0.96 score=0.40 contrast=5.11 level=34 clock=known uwb=none phoneMoves=1 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-39 back=-41 plain=+342.4
+[pair] ambient: watch=12319.880741 tau=-31864.054587 stereo=+307.4 top=335.2 flat=0.96 score=0.41 contrast=6.35 level=39 clock=known uwb=none phoneMoves=1 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-39 back=-41 plain=+324.0
+[pair] ambient: watch=12320.394043 tau=-31864.054625 stereo=none top=335.2 flat=0.96 score=0.40 contrast=7.00 level=40 clock=known uwb=none phoneMoves=1 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-38 back=-41 plain=+351.7
+[pair] ambient: watch=12321.000654 tau=-31864.054637 stereo=+48.9 top=335.2 flat=0.96 score=0.37 contrast=6.11 level=35 clock=known uwb=none phoneMoves=1 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-39 back=-41 plain=+350.2
+[pair] ambient: watch=12321.584141 tau=-31864.054608 stereo=+320.6 top=335.1 flat=0.95 score=0.38 contrast=8.20 level=35 clock=known uwb=none phoneMoves=1 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-38 back=-41 plain=+325.5
+[pair] ambient: watch=12322.098568 tau=-31864.054649 stereo=+299.1 top=335.1 flat=0.96 score=0.34 contrast=8.86 level=39 clock=known uwb=none phoneMoves=1 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-38 back=-41 plain=+339.9
+[pair] ambient: watch=12322.681054 tau=-31864.054657 stereo=+307.8 top=333.6 flat=0.93 score=0.33 contrast=4.37 level=35 clock=known uwb=none phoneMoves=1 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-39 back=-41 plain=+332.0
+[pair] ambient: watch=12323.193981 tau=-31864.054695 stereo=+271.0 top=332.4 flat=0.90 score=0.48 contrast=10.49 level=35 clock=known uwb=none phoneMoves=1 phoneMoving=1 watchMoves=0 watchMoving=0 phone=-40 back=-41 plain=+263.3
+[pair] ambient: watch=12323.800968 tau=-31864.054823 stereo=+249.6 top=331.8 flat=0.88 score=0.49 contrast=8.20 level=38 clock=known uwb=none phoneMoves=1 phoneMoving=1 watchMoves=0 watchMoving=0 phone=-40 back=-41 plain=+249.0
+[pair] ambient: watch=12324.384017 tau=-31864.054917 stereo=none top=329.2 flat=0.90 score=0.37 contrast=5.43 level=36 clock=known uwb=none phoneMoves=1 phoneMoving=1 watchMoves=0 watchMoving=0 phone=-42 back=-41 plain=+287.2
+[pair] ambient: watch=12324.897256 tau=-31864.055019 stereo=none top=328.5 flat=0.92 score=0.41 contrast=6.79 level=34 clock=known uwb=none phoneMoves=1 phoneMoving=1 watchMoves=0 watchMoving=0 phone=-43 back=-41 plain=+238.4
+[pair] ambient: watch=12325.479617 tau=-31864.054954 stereo=none top=335.9 flat=0.94 score=0.21 contrast=4.23 level=38 clock=known uwb=none phoneMoves=1 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-49 back=-41 plain=+279.7
+[pair] ambient: watch=12325.995231 tau=-31864.054651 stereo=+325.9 top=336.0 flat=0.96 score=0.36 contrast=6.66 level=73 clock=known uwb=none phoneMoves=1 phoneMoving=0 watchMoves=0 watchMoving=1 phone=-45 back=-42 plain=+340.4
+[pair] ambient: watch=12326.601343 tau=-31864.054304 stereo=+340.8 top=336.0 flat=0.97 score=0.34 contrast=5.07 level=34 clock=known uwb=none phoneMoves=1 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-47 back=-42 plain=+350.5
+[pair] ambient: watch=12327.183455 tau=-31864.054309 stereo=none top=336.0 flat=0.97 score=0.25 contrast=3.99 level=34 clock=known uwb=none phoneMoves=1 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-47 back=-43 plain=+354.7
+[pair] ambient: watch=12327.697818 tau=-31864.054530 stereo=none top=336.0 flat=0.97 score=0.31 contrast=5.64 level=35 clock=known uwb=none phoneMoves=1 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-45 back=-43 plain=+354.0
+[pair] ambient: watch=12328.281430 tau=-31864.054332 stereo=none top=336.1 flat=0.97 score=0.40 contrast=7.11 level=34 clock=known uwb=none phoneMoves=1 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-47 back=-44 plain=+359.6
+[pair] ambient: watch=12328.793919 tau=-31864.054333 stereo=none top=336.1 flat=0.97 score=0.23 contrast=4.76 level=34 clock=known uwb=none phoneMoves=1 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-45 back=-44 plain=+359.9
+[pair] ambient: watch=12329.399593 tau=-31864.054554 stereo=none top=336.1 flat=0.97 score=0.31 contrast=5.54 level=35 clock=known uwb=none phoneMoves=1 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-45 back=-44 plain=+355.0
+[pair] ambient: watch=12329.983518 tau=-31864.054339 stereo=none top=336.2 flat=0.97 score=0.36 contrast=6.25 level=35 clock=known uwb=none phoneMoves=1 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-47 back=-45 plain=+363.7
+[pair] ambient: watch=12330.497382 tau=-31864.054568 stereo=none top=336.2 flat=0.97 score=0.24 contrast=4.71 level=35 clock=known uwb=none phoneMoves=1 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-46 back=-45 plain=+358.2
+[pair] ambient: watch=12331.080806 tau=-31864.054355 stereo=none top=336.3 flat=0.97 score=0.44 contrast=11.52 level=40 clock=known uwb=none phoneMoves=1 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-47 back=-45 plain=+593.5
+[pair] ambient: watch=12331.593483 tau=-31864.054363 stereo=none top=336.3 flat=0.97 score=0.35 contrast=5.53 level=34 clock=known uwb=none phoneMoves=1 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-46 back=-46 plain=+355.4
+[pair] ambient: watch=12332.199782 tau=-31864.054379 stereo=none top=336.3 flat=0.97 score=0.18 contrast=4.54 level=27 clock=known uwb=none phoneMoves=1 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-45 back=-46 plain=+361.4
+[pair] ambient: watch=12332.783144 tau=-31864.054312 stereo=none top=336.3 flat=0.97 score=0.12 contrast=2.52 level=22 clock=known uwb=none phoneMoves=1 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-49 back=-46 plain=+331.1
+[pair] ambient: watch=12333.297946 tau=-31864.054313 stereo=none top=336.2 flat=0.97 score=0.22 contrast=4.97 level=22 clock=known uwb=0.150 phoneMoves=1 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-49 back=-46 plain=+331.2
+[pair] ambient: watch=12333.880308 tau=-31864.054624 stereo=none top=336.3 flat=0.97 score=0.25 contrast=4.60 level=26 clock=known uwb=0.186 phoneMoves=1 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-46 back=-47 plain=+357.4
+[pair] ambient: watch=12334.393359 tau=-31864.054618 stereo=+387.6 top=336.3 flat=0.97 score=0.32 contrast=5.56 level=32 clock=known uwb=0.097 phoneMoves=1 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-44 back=-47 plain=+358.1
+[pair] ambient: watch=12335.000846 tau=-31864.054639 stereo=+399.4 top=335.7 flat=0.97 score=0.35 contrast=5.93 level=34 clock=known uwb=0.156 phoneMoves=1 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-42 back=-47 plain=+352.1
+[pair] ambient: watch=12335.584083 tau=-31864.054663 stereo=none top=333.7 flat=0.97 score=0.24 contrast=4.16 level=33 clock=known uwb=0.124 phoneMoves=1 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-43 back=-47 plain=+345.4
+[pair] ambient: watch=12336.097197 tau=-31864.054681 stereo=+375.3 top=334.0 flat=0.97 score=0.32 contrast=5.09 level=30 clock=known uwb=0.135 phoneMoves=1 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-43 back=-47 plain=+327.1
+[pair] ambient: watch=12336.680496 tau=-31864.054687 stereo=+356.3 top=334.5 flat=0.97 score=0.35 contrast=8.97 level=29 clock=known uwb=0.134 phoneMoves=1 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-45 back=-47 plain=+328.0
+[pair] ambient: watch=12337.193860 tau=-31864.054693 stereo=+327.5 top=334.2 flat=0.96 score=0.35 contrast=7.55 level=30 clock=known uwb=0.132 phoneMoves=1 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-46 back=-47 plain=+334.0
+[pair] ambient: watch=12337.799660 tau=-31864.054729 stereo=+381.0 top=332.1 flat=0.90 score=0.31 contrast=6.54 level=36 clock=known uwb=0.143 phoneMoves=1 phoneMoving=1 watchMoves=0 watchMoving=0 phone=-43 back=-47 plain=+313.4
+[pair] ambient: watch=12338.383021 tau=-31864.054838 stereo=+342.3 top=334.6 flat=0.96 score=0.27 contrast=6.10 level=31 clock=known uwb=0.142 phoneMoves=1 phoneMoving=1 watchMoves=0 watchMoving=0 phone=-43 back=-47 plain=+320.2
+[pair] ambient: watch=12338.896573 tau=-31864.054878 stereo=+366.1 top=327.2 flat=0.98 score=0.16 contrast=3.16 level=41 clock=known uwb=0.151 phoneMoves=1 phoneMoving=1 watchMoves=0 watchMoving=0 phone=-44 back=-47 plain=+327.8
+[pair] ambient: watch=12339.480310 tau=-31864.054769 stereo=+44.9 top=325.2 flat=0.96 score=0.53 contrast=16.46 level=32 clock=known uwb=0.077 phoneMoves=1 phoneMoving=1 watchMoves=0 watchMoving=0 phone=-26 back=-47 plain=+48.9
+[pair] ambient: watch=12339.993861 tau=-31864.054228 stereo=-277.2 top=324.3 flat=0.96 score=0.36 contrast=9.88 level=32 clock=known uwb=0.147 phoneMoves=1 phoneMoving=1 watchMoves=0 watchMoving=1 phone=-19 back=-47 plain=-275.0
+[pair] ambient: watch=12340.616910 tau=-31864.054488 stereo=-100.9 top=324.1 flat=0.96 score=0.24 contrast=3.10 level=43 clock=known uwb=0.144 phoneMoves=2 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-35 back=-47 plain=-100.3
+[pair] ambient: radar 70 or 219 (iPhone alone: 70 or 219), level 43 dB, from iPhone
+[pair] ambient: watch=12341.183335 tau=-31864.054872 stereo=+389.0 top=324.1 flat=0.96 score=0.28 contrast=6.22 level=45 clock=known uwb=0.156 phoneMoves=2 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-42 back=-47 plain=+331.3
+[pair] ambient: watch=12341.708199 tau=-31864.054890 stereo=+388.4 top=324.1 flat=0.96 score=0.35 contrast=5.07 level=39 clock=known uwb=0.147 phoneMoves=2 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-42 back=-47 plain=+330.9
+[pair] ambient: watch=12342.280873 tau=-31864.054887 stereo=+389.6 top=324.1 flat=0.96 score=0.31 contrast=6.13 level=37 clock=known uwb=0.151 phoneMoves=2 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-38 back=-47 plain=+341.3
+[pair] ambient: radar 324 or 324 (iPhone alone: 324 or 324), level 37 dB, from iPhone
+[pair] ambient: watch=12342.797487 tau=-31864.054897 stereo=+380.5 top=324.1 flat=0.96 score=0.40 contrast=8.27 level=37 clock=known uwb=0.150 phoneMoves=2 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-39 back=-47 plain=+338.8
+[pair] ambient: radar 324 or 324 (iPhone alone: 324 or 324), level 37 dB, from iPhone
+[pair] ambient: watch=12343.404599 tau=-31864.054902 stereo=+389.9 top=324.1 flat=0.96 score=0.37 contrast=6.30 level=35 clock=known uwb=0.147 phoneMoves=2 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-38 back=-47 plain=+342.5
+[pair] ambient: radar 324 or 324 (iPhone alone: 324 or 324), level 35 dB, from iPhone
+[pair] ambient: watch=12343.983523 tau=-31864.054910 stereo=+410.9 top=324.1 flat=0.96 score=0.35 contrast=8.99 level=33 clock=known uwb=0.139 phoneMoves=2 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-41 back=-47 plain=+341.4
+[pair] ambient: watch=12344.499762 tau=-31864.054914 stereo=+399.0 top=324.0 flat=0.95 score=0.39 contrast=8.87 level=33 clock=known uwb=0.135 phoneMoves=2 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-39 back=-47 plain=+345.7
+[pair] ambient: watch=12345.080311 tau=-31864.054928 stereo=+428.3 top=323.7 flat=0.95 score=0.37 contrast=8.26 level=31 clock=known uwb=0.150 phoneMoves=2 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-38 back=-47 plain=+337.4
+[pair] ambient: watch=12345.598550 tau=-31864.054937 stereo=+474.7 top=323.7 flat=0.95 score=0.46 contrast=7.28 level=30 clock=known uwb=0.152 phoneMoves=2 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-41 back=-47 plain=+474.8
+[pair] ambient: watch=12346.099477 tau=-31864.054954 stereo=+436.9 top=323.7 flat=0.95 score=0.31 contrast=5.93 level=31 clock=known uwb=0.147 phoneMoves=2 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-41 back=-47 plain=+348.4
+[pair] ambient: watch=12346.601591 tau=-31864.054952 stereo=+429.8 top=323.7 flat=0.95 score=0.34 contrast=5.77 level=33 clock=known uwb=0.159 phoneMoves=2 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-39 back=-47 plain=none
+[pair] place: sounds=8 weak=0 groups=2 belief=0.47 reach=0.18 fromTop=77 side=left-assumed uwb=0.15 drift=-20.1 sure=0 cost=0.00 moves=0 restarts=0
+[pair] ambient: watch=12347.193703 tau=-31864.054957 stereo=+482.5 top=324.4 flat=0.95 score=0.31 contrast=2.84 level=38 clock=known uwb=0.153 phoneMoves=2 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-37 back=-47 plain=none
+[pair] ambient: watch=12347.693879 tau=-31864.054982 stereo=none top=328.2 flat=0.97 score=0.29 contrast=6.49 level=32 clock=known uwb=0.087 phoneMoves=2 phoneMoving=1 watchMoves=0 watchMoving=0 phone=-29 back=-47 plain=+500.9
+[pair] ambient: watch=12348.301241 tau=-31864.054823 stereo=+504.5 top=328.5 flat=0.97 score=0.33 contrast=8.78 level=34 clock=known uwb=0.169 phoneMoves=2 phoneMoving=1 watchMoves=0 watchMoving=0 phone=-40 back=-47 plain=+345.7
+[pair] ambient: watch=12348.883290 tau=-31864.054875 stereo=+309.3 top=327.8 flat=0.96 score=0.34 contrast=7.74 level=31 clock=known uwb=0.174 phoneMoves=2 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-41 back=-47 plain=+289.5
+[pair] ambient: watch=12349.397342 tau=-31864.054900 stereo=+285.7 top=329.0 flat=0.96 score=0.37 contrast=5.77 level=35 clock=known uwb=0.180 phoneMoves=2 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-41 back=-47 plain=+266.4
+[pair] ambient: watch=12349.986453 tau=-31864.054873 stereo=+304.1 top=329.2 flat=0.96 score=0.25 contrast=6.03 level=34 clock=known uwb=0.183 phoneMoves=2 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-39 back=-47 plain=+272.5
+[pair] ambient: watch=12350.493130 tau=-31864.054865 stereo=+303.2 top=329.3 flat=0.96 score=0.39 contrast=8.74 level=38 clock=known uwb=0.181 phoneMoves=2 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-41 back=-47 plain=+274.8
+[pair] ambient: watch=12351.100367 tau=-31864.054876 stereo=none top=327.7 flat=0.98 score=0.29 contrast=7.92 level=28 clock=known uwb=0.152 phoneMoves=2 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-40 back=-47 plain=+273.2
+[pair] ambient: watch=12351.684041 tau=-31864.054876 stereo=+398.6 top=326.7 flat=1.00 score=0.24 contrast=6.23 level=26 clock=known uwb=0.134 phoneMoves=2 phoneMoving=1 watchMoves=0 watchMoving=0 phone=-37 back=-47 plain=-134.8
+[pair] ambient: watch=12352.197342 tau=-31864.054622 stereo=+409.5 top=326.6 flat=1.00 score=0.31 contrast=8.62 level=30 clock=known uwb=0.184 phoneMoves=2 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-38 back=-46 plain=-284.1
+[pair] place: sounds=11 weak=0 groups=2 belief=0.29 reach=0.19 fromTop=5 side=left-assumed uwb=0.15 drift=8.3 sure=0 cost=0.00 moves=0 restarts=0
+[pair] ambient: watch=12352.780954 tau=-31864.054842 stereo=-247.1 top=326.5 flat=1.00 score=0.31 contrast=7.41 level=34 clock=known uwb=0.191 phoneMoves=2 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-36 back=-46 plain=+498.1
+[pair] ambient: watch=12353.292505 tau=-31864.054830 stereo=+467.2 top=326.7 flat=1.00 score=0.33 contrast=8.69 level=37 clock=known uwb=0.190 phoneMoves=2 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-37 back=-46 plain=+519.5
+[pair] ambient: radar 327 or 327 (iPhone alone: 327 or 327), level 37 dB, from iPhone
+[pair] ambient: watch=12353.899930 tau=-31864.054619 stereo=+482.7 top=326.7 flat=1.00 score=0.31 contrast=9.31 level=30 clock=known uwb=0.194 phoneMoves=2 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-38 back=-46 plain=+518.2
+[pair] ambient: watch=12354.484292 tau=-31864.054842 stereo=+372.2 top=326.7 flat=1.00 score=0.32 contrast=7.29 level=32 clock=known uwb=0.186 phoneMoves=2 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-38 back=-46 plain=+514.9
+[pair] ambient: watch=12354.997093 tau=-31864.054839 stereo=+452.1 top=326.7 flat=1.00 score=0.34 contrast=9.55 level=34 clock=known uwb=0.190 phoneMoves=2 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-39 back=-46 plain=-284.0
+[pair] ambient: watch=12355.580642 tau=-31864.054845 stereo=+453.9 top=326.7 flat=1.00 score=0.27 contrast=6.43 level=37 clock=known uwb=0.196 phoneMoves=2 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-36 back=-46 plain=+514.8
+[pair] ambient: radar 327 or 327 (iPhone alone: 327 or 327), level 37 dB, from iPhone
+[pair] ambient: watch=12356.093756 tau=-31864.054851 stereo=+439.9 top=326.7 flat=1.00 score=0.39 contrast=12.52 level=38 clock=known uwb=0.190 phoneMoves=2 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-37 back=-46 plain=-283.8
+[pair] ambient: radar 327 or 327 (iPhone alone: 327 or 327), level 38 dB, from iPhone
+[pair] ambient: watch=12356.700118 tau=-31864.054862 stereo=+519.2 top=326.7 flat=1.00 score=0.37 contrast=9.99 level=32 clock=known uwb=0.191 phoneMoves=2 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-38 back=-46 plain=+518.5
+[pair] ambient: watch=12357.283605 tau=-31864.054879 stereo=+503.3 top=325.5 flat=1.00 score=0.38 contrast=9.82 level=39 clock=known uwb=0.197 phoneMoves=2 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-38 back=-46 plain=+517.5
+[pair] place: sounds=20 weak=0 groups=3 belief=0.54 reach=0.15 fromTop=40 side=left-assumed uwb=0.18 drift=3.9 sure=0 cost=0.01 moves=0 restarts=0
+[pair] ambient: watch=12357.795969 tau=-31864.055052 stereo=-219.6 top=313.1 flat=0.94 score=0.16 contrast=3.39 level=35 clock=known uwb=0.279 phoneMoves=2 phoneMoving=1 watchMoves=0 watchMoving=0 phone=-32 back=-46 plain=-219.7
+[pair] ambient: watch=12358.380456 tau=-31864.054976 stereo=none top=315.0 flat=0.82 score=0.36 contrast=5.54 level=38 clock=known uwb=0.274 phoneMoves=2 phoneMoving=1 watchMoves=0 watchMoving=0 phone=-41 back=-46 plain=+351.9
+[pair] ambient: watch=12358.896694 tau=-31864.055570 stereo=none top=320.3 flat=0.74 score=0.15 contrast=2.68 level=31 clock=known uwb=0.343 phoneMoves=3 phoneMoving=1 watchMoves=0 watchMoving=0 phone=-45 back=-46 plain=+230.3
+[pair] ambient: no clear place for the sound of the watch (known, level 36 dB)
+[pair] ambient: no clear place for the sound of the watch (known, level 28 dB)
+[pair] ambient: no clear place for the sound of the watch (known, level 34 dB)
+[pair] ambient: no clear place for the sound of the watch (known, level 37 dB)
+[pair] ambient: no clear place for the sound of the watch (known, level 37 dB)
+[pair] ambient: no clear place for the sound of the watch (known, level 32 dB)
+[pair] ambient: no clear place for the sound of the watch (known, level 35 dB)
+[pair] ambient: no clear place for the sound of the watch (known, level 32 dB)
+[pair] ambient: no clear place for the sound of the watch (known, level 33 dB)
+[pair] ambient: no clear place for the sound of the watch (known, level 31 dB)
+[pair] ambient: no clear place for the sound of the watch (known, level 29 dB)
+[pair] ambient: no clear place for the sound of the watch (known, level 32 dB)
+[pair] ambient: the clock from sounds was wrong by 11.4 ms, it starts again
+[pair] ambient: watch=12366.196658 tau=-31864.066037 stereo=none top=197.2 flat=0.91 score=0.15 contrast=2.17 level=30 clock=search uwb=1.321 phoneMoves=4 phoneMoving=1 watchMoves=0 watchMoving=0 phone=-50 back=-47 plain=none
+[pair] ambient: no clear place for the sound of the watch (search, level 35 dB)
+[pair] ambient: watch=12367.292259 tau=-31864.070104 stereo=none top=196.7 flat=0.91 score=0.12 contrast=1.87 level=31 clock=search uwb=1.321 phoneMoves=4 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-49 back=-47 plain=none
+[pair] ambient: watch=12367.899058 tau=-31864.067406 stereo=none top=197.5 flat=0.89 score=0.15 contrast=2.48 level=35 clock=search uwb=none phoneMoves=4 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-49 back=-47 plain=none
+[pair] ambient: watch=12368.482670 tau=-31864.067423 stereo=none top=197.7 flat=0.90 score=0.13 contrast=1.99 level=35 clock=search uwb=none phoneMoves=4 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-49 back=-47 plain=none
+[pair] ambient: watch=12368.995534 tau=-31864.067680 stereo=none top=197.2 flat=0.90 score=0.12 contrast=2.02 level=34 clock=known uwb=none phoneMoves=4 phoneMoving=1 watchMoves=0 watchMoving=0 phone=-49 back=-48 plain=none
+[pair] ambient: no clear place for the sound of the watch (known, level 32 dB)
+[pair] ambient: watch=12370.092385 tau=-31864.066086 stereo=none top=196.8 flat=0.89 score=0.12 contrast=2.03 level=31 clock=known uwb=none phoneMoves=4 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-49 back=-48 plain=none
+[pair] ambient: watch=12370.703747 tau=-31864.065891 stereo=none top=196.8 flat=0.89 score=0.14 contrast=2.67 level=34 clock=known uwb=none phoneMoves=4 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-49 back=-48 plain=none
+[pair] ambient: watch=12371.282796 tau=-31864.065912 stereo=none top=197.4 flat=0.90 score=0.13 contrast=1.40 level=33 clock=known uwb=none phoneMoves=4 phoneMoving=1 watchMoves=0 watchMoving=0 phone=-50 back=-48 plain=none
+[pair] ambient: watch=12371.798785 tau=-31864.065937 stereo=none top=196.3 flat=0.90 score=0.15 contrast=2.08 level=31 clock=known uwb=none phoneMoves=4 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-49 back=-48 plain=none
+[pair] ambient: watch=12372.378709 tau=-31864.065935 stereo=none top=195.9 flat=0.90 score=0.15 contrast=2.79 level=34 clock=known uwb=none phoneMoves=4 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-49 back=-49 plain=none
+[pair] ambient: watch=12372.896385 tau=-31864.067704 stereo=none top=195.9 flat=0.90 score=0.11 contrast=1.89 level=33 clock=known uwb=none phoneMoves=4 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-50 back=-49 plain=none
+[pair] ambient: watch=12373.498810 tau=-31864.068994 stereo=none top=195.7 flat=0.90 score=0.13 contrast=1.79 level=34 clock=known uwb=none phoneMoves=4 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-49 back=-49 plain=none
+[pair] ambient: watch=12374.083109 tau=-31864.069003 stereo=none top=195.7 flat=0.90 score=0.15 contrast=2.24 level=33 clock=known uwb=none phoneMoves=4 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-50 back=-49 plain=none
+[pair] ambient: watch=12374.595473 tau=-31864.068999 stereo=none top=195.6 flat=0.91 score=0.15 contrast=2.38 level=36 clock=known uwb=none phoneMoves=4 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-49 back=-49 plain=none
+[pair] ambient: watch=12375.179835 tau=-31864.069006 stereo=none top=192.8 flat=0.92 score=0.13 contrast=1.74 level=27 clock=known uwb=none phoneMoves=4 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-49 back=-49 plain=none
+[pair] ambient: watch=12375.692261 tau=-31864.066669 stereo=none top=193.5 flat=0.90 score=0.15 contrast=2.12 level=28 clock=known uwb=none phoneMoves=4 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-50 back=-49 plain=none
+[pair] ambient: no clear place for the sound of the watch (known, level 31 dB)
+[pair] ambient: no clear place for the sound of the watch (known, level 35 dB)
+[pair] ambient: watch=12377.396224 tau=-31864.069019 stereo=none top=194.8 flat=0.91 score=0.13 contrast=1.68 level=31 clock=known uwb=none phoneMoves=4 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-49 back=-49 plain=none
+[pair] ambient: watch=12377.983211 tau=-31864.070204 stereo=none top=194.6 flat=0.91 score=0.12 contrast=1.59 level=27 clock=known uwb=none phoneMoves=4 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-50 back=-49 plain=none
+[pair] ambient: watch=12378.492887 tau=-31864.070226 stereo=none top=194.6 flat=0.90 score=0.12 contrast=2.09 level=32 clock=known uwb=none phoneMoves=4 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-50 back=-50 plain=none
+[pair] ambient: no clear place for the sound of the watch (known, level 34 dB)
+[pair] ambient: no clear place for the sound of the watch (known, level 35 dB)
+[pair] ambient: no clear place for the sound of the watch (known, level 36 dB)
+[pair] ambient: watch=12380.779524 tau=-31864.068456 stereo=-118.1 top=194.7 flat=0.90 score=0.13 contrast=1.87 level=35 clock=known uwb=none phoneMoves=4 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-49 back=-50 plain=-121.9
+[pair] ambient: watch=12381.292701 tau=-31864.069078 stereo=none top=195.3 flat=0.91 score=0.11 contrast=2.11 level=25 clock=known uwb=none phoneMoves=4 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-50 back=-50 plain=none
+[pair] ambient: no clear place for the sound of the watch (known, level 35 dB)
+[pair] ambient: watch=12382.482987 tau=-31864.069065 stereo=none top=195.5 flat=0.89 score=0.12 contrast=1.47 level=38 clock=known uwb=none phoneMoves=4 phoneMoving=1 watchMoves=0 watchMoving=0 phone=-49 back=-50 plain=none
+[pair] ambient: watch=12382.996413 tau=-31864.068466 stereo=none top=263.3 flat=0.95 score=0.15 contrast=2.51 level=36 clock=known uwb=none phoneMoves=4 phoneMoving=1 watchMoves=0 watchMoving=0 phone=-49 back=-50 plain=none
+[pair] ambient: no clear place for the sound of the watch (known, level 34 dB)
+[pair] ambient: no clear place for the sound of the watch (known, level 35 dB)
+[pair] ambient: no clear place for the sound of the watch (known, level 39 dB)
+[pair] ambient: no clear place for the sound of the watch (known, level 34 dB)
+[pair] ambient: no clear place for the sound of the watch (known, level 35 dB)
+[pair] ambient: no clear place for the sound of the watch (known, level 35 dB)
+[pair] ambient: no clear place for the sound of the watch (known, level 35 dB)
+[pair] ambient: no clear place for the sound of the watch (known, level 39 dB)
+[pair] ambient: no clear place for the sound of the watch (known, level 37 dB)
+[pair] ambient: no clear place for the sound of the watch (known, level 35 dB)
+[pair] ambient: no clear place for the sound of the watch (known, level 37 dB)
+[pair] ambient: no clear place for the sound of the watch (known, level 35 dB)
+[pair] ambient: no clear place for the sound of the watch (known, level 39 dB)
+[pair] ambient: no clear place for the sound of the watch (known, level 34 dB)
+[pair] ambient: the clock from sounds was wrong by -13.0 ms, it starts again
+[pair] ambient: watch=12391.395791 tau=-31864.055473 stereo=+192.8 top=339.5 flat=0.94 score=0.48 contrast=8.92 level=33 clock=search uwb=none phoneMoves=5 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-42 back=-50 plain=+192.6
+[pair] ambient: watch=12391.979216 tau=-31864.055481 stereo=+200.6 top=339.1 flat=0.94 score=0.48 contrast=9.49 level=37 clock=search uwb=none phoneMoves=5 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-41 back=-50 plain=+200.9
+[pair] ambient: radar 35 or 283 (iPhone alone: 35 or 283), level 37 dB, from iPhone
+[pair] ambient: watch=12392.492455 tau=-31864.055485 stereo=+198.6 top=339.0 flat=0.94 score=0.50 contrast=16.32 level=36 clock=search uwb=none phoneMoves=5 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-40 back=-50 plain=+198.3
+[pair] ambient: radar 36 or 282 (iPhone alone: 36 or 282), level 36 dB, from iPhone
+[pair] ambient: watch=12393.099317 tau=-31864.055492 stereo=+200.2 top=339.0 flat=0.94 score=0.50 contrast=9.04 level=38 clock=search uwb=none phoneMoves=5 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-40 back=-50 plain=+199.8
+[pair] ambient: radar 35 or 283 (iPhone alone: 35 or 283), level 38 dB, from iPhone
+[pair] ambient: watch=12393.682741 tau=-31864.055490 stereo=+197.5 top=339.1 flat=0.95 score=0.51 contrast=9.09 level=35 clock=known uwb=none phoneMoves=5 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-42 back=-50 plain=+197.4
+[pair] ambient: radar 36 or 282 (iPhone alone: 36 or 282), level 35 dB, from iPhone
+[pair] ambient: watch=12394.195792 tau=-31864.055506 stereo=+201.6 top=339.1 flat=0.95 score=0.50 contrast=10.51 level=31 clock=known uwb=none phoneMoves=5 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-41 back=-50 plain=+201.9
+[pair] ambient: watch=12394.779092 tau=-31864.055512 stereo=+202.3 top=339.2 flat=0.95 score=0.52 contrast=11.18 level=36 clock=known uwb=none phoneMoves=5 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-42 back=-50 plain=+202.8
+[pair] ambient: radar 35 or 283 (iPhone alone: 35 or 283), level 36 dB, from iPhone
+[pair] ambient: watch=12395.292331 tau=-31864.055516 stereo=+201.9 top=339.1 flat=0.95 score=0.51 contrast=12.07 level=35 clock=known uwb=none phoneMoves=5 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-41 back=-50 plain=+202.6
+[pair] ambient: radar 35 or 283 (iPhone alone: 35 or 283), level 35 dB, from iPhone
+[pair] place: sounds=8 weak=0 groups=1 belief=0.01 reach=0.89 fromTop=105 side=left-assumed uwb=none drift=-8.7 sure=0 cost=0.08 moves=0 restarts=1
+[pair] ambient: watch=12395.899505 tau=-31864.055518 stereo=+196.1 top=339.1 flat=0.95 score=0.49 contrast=8.81 level=36 clock=known uwb=none phoneMoves=5 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-41 back=-50 plain=+196.2
+[pair] ambient: radar 36 or 282 (iPhone alone: 36 or 282), level 36 dB, from iPhone
+[pair] ambient: watch=12396.482367 tau=-31864.055529 stereo=+196.9 top=339.0 flat=0.95 score=0.48 contrast=8.63 level=35 clock=known uwb=none phoneMoves=5 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-41 back=-50 plain=+196.8
+[pair] ambient: radar 36 or 282 (iPhone alone: 36 or 282), level 35 dB, from iPhone
+[pair] ambient: watch=12396.996356 tau=-31864.055529 stereo=+205.0 top=339.1 flat=0.95 score=0.48 contrast=9.83 level=37 clock=known uwb=none phoneMoves=5 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-41 back=-50 plain=+205.1
+[pair] ambient: radar 35 or 284 (iPhone alone: 35 or 284), level 37 dB, from iPhone
+[pair] ambient: watch=12397.579093 tau=-31864.055538 stereo=+196.2 top=339.1 flat=0.95 score=0.48 contrast=10.00 level=35 clock=known uwb=none phoneMoves=5 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-40 back=-50 plain=+196.2
+[pair] ambient: radar 36 or 282 (iPhone alone: 36 or 282), level 35 dB, from iPhone
+[pair] ambient: watch=12398.092770 tau=-31864.055545 stereo=+200.2 top=338.9 flat=0.95 score=0.52 contrast=9.58 level=33 clock=known uwb=none phoneMoves=5 phoneMoving=1 watchMoves=0 watchMoving=0 phone=-41 back=-50 plain=+200.0
+[pair] ambient: watch=12398.700069 tau=-31864.055551 stereo=+201.7 top=338.5 flat=0.95 score=0.49 contrast=7.03 level=36 clock=known uwb=none phoneMoves=5 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-41 back=-50 plain=+202.0
+[pair] ambient: radar 35 or 282 (iPhone alone: 35 or 282), level 36 dB, from iPhone
+[pair] ambient: watch=12399.282743 tau=-31864.055562 stereo=+202.9 top=338.5 flat=0.95 score=0.50 contrast=10.39 level=37 clock=known uwb=none phoneMoves=5 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-41 back=-50 plain=+203.2
+[pair] ambient: radar 34 or 283 (iPhone alone: 34 or 283), level 37 dB, from iPhone
+[pair] ambient: watch=12399.795232 tau=-31864.055565 stereo=+203.0 top=338.6 flat=0.95 score=0.48 contrast=10.65 level=33 clock=known uwb=none phoneMoves=5 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-41 back=-50 plain=+202.8
+[pair] ambient: watch=12400.379219 tau=-31864.055572 stereo=+203.0 top=338.7 flat=0.95 score=0.52 contrast=12.27 level=35 clock=known uwb=none phoneMoves=5 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-42 back=-50 plain=+202.8
+[pair] place: sounds=16 weak=0 groups=2 belief=0.01 reach=0.87 fromTop=117 side=left-assumed uwb=none drift=-10.5 sure=0 cost=0.13 moves=0 restarts=1
+[pair] ambient: watch=12400.892583 tau=-31864.055574 stereo=+203.3 top=338.7 flat=0.95 score=0.49 contrast=11.99 level=35 clock=known uwb=none phoneMoves=5 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-41 back=-50 plain=+203.3
+[pair] ambient: radar 35 or 283 (iPhone alone: 35 or 283), level 35 dB, from iPhone
+[pair] ambient: sources 1:70|219 +0.0 n=1, 2:325|325 +0.0 n=6, 3:35|283 +0.0 n=13
+[pair] ambient: watch=12401.503258 tau=-31864.055581 stereo=+202.2 top=338.7 flat=0.95 score=0.51 contrast=12.60 level=36 clock=known uwb=none phoneMoves=5 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-41 back=-50 plain=+202.2
+[pair] ambient: radar 35 or 283 (iPhone alone: 35 or 283), level 36 dB, from iPhone
+[pair] ambient: watch=12402.082369 tau=-31864.055589 stereo=+203.0 top=338.7 flat=0.95 score=0.54 contrast=13.53 level=36 clock=known uwb=none phoneMoves=5 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-41 back=-50 plain=+203.0
+[pair] ambient: radar 35 or 283 (iPhone alone: 35 or 283), level 36 dB, from iPhone
+[pair] ambient: watch=12402.600859 tau=-31864.055594 stereo=+205.0 top=338.7 flat=0.95 score=0.48 contrast=9.63 level=34 clock=known uwb=none phoneMoves=5 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-41 back=-50 plain=+205.0
+[pair] ambient: watch=12403.179033 tau=-31864.055601 stereo=+203.4 top=338.7 flat=0.95 score=0.48 contrast=13.51 level=35 clock=known uwb=none phoneMoves=5 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-42 back=-50 plain=+203.4
+[pair] ambient: radar 35 or 283 (iPhone alone: 35 or 283), level 35 dB, from iPhone
+[pair] ambient: watch=12403.696647 tau=-31864.055603 stereo=+203.9 top=338.7 flat=0.95 score=0.53 contrast=12.73 level=33 clock=known uwb=none phoneMoves=5 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-42 back=-50 plain=+204.2
+[pair] ambient: watch=12404.298509 tau=-31864.055606 stereo=+201.8 top=338.7 flat=0.95 score=0.50 contrast=12.55 level=37 clock=known uwb=none phoneMoves=5 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-41 back=-50 plain=+201.5
+[pair] ambient: radar 35 or 283 (iPhone alone: 35 or 283), level 37 dB, from iPhone
+[pair] ambient: watch=12404.882371 tau=-31864.055616 stereo=+203.8 top=338.7 flat=0.95 score=0.48 contrast=11.97 level=38 clock=known uwb=none phoneMoves=5 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-40 back=-50 plain=+203.4
+[pair] ambient: radar 34 or 283 (iPhone alone: 34 or 283), level 38 dB, from iPhone
+[pair] ambient: watch=12405.395922 tau=-31864.055621 stereo=+204.0 top=338.6 flat=0.95 score=0.51 contrast=8.98 level=35 clock=known uwb=none phoneMoves=5 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-41 back=-50 plain=+204.1
+[pair] ambient: radar 34 or 283 (iPhone alone: 34 or 283), level 35 dB, from iPhone
+[pair] place: sounds=25 weak=0 groups=2 belief=0.02 reach=0.86 fromTop=115 side=left-assumed uwb=none drift=-10.3 sure=0 cost=0.19 moves=0 restarts=1
+[pair] ambient: watch=12405.979159 tau=-31864.055630 stereo=+204.0 top=338.7 flat=0.95 score=0.50 contrast=11.68 level=36 clock=known uwb=none phoneMoves=5 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-42 back=-50 plain=+203.9
+[pair] ambient: radar 34 or 283 (iPhone alone: 34 or 283), level 36 dB, from iPhone
+[pair] ambient: watch=12406.492211 tau=-31864.055637 stereo=+203.4 top=338.8 flat=0.95 score=0.51 contrast=9.24 level=36 clock=known uwb=none phoneMoves=5 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-41 back=-50 plain=+203.3
+[pair] ambient: radar 35 or 283 (iPhone alone: 35 or 283), level 36 dB, from iPhone
+[pair] ambient: watch=12407.099073 tau=-31864.055641 stereo=+199.3 top=338.9 flat=0.94 score=0.48 contrast=10.04 level=37 clock=known uwb=none phoneMoves=5 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-41 back=-50 plain=+199.2
+[pair] ambient: radar 35 or 282 (iPhone alone: 35 or 282), level 37 dB, from iPhone
+[pair] ambient: watch=12407.683747 tau=-31864.055652 stereo=+202.2 top=335.6 flat=0.93 score=0.53 contrast=12.78 level=38 clock=known uwb=none phoneMoves=5 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-41 back=-50 plain=+203.1
+[pair] ambient: radar 32 or 280 (iPhone alone: 32 or 280), level 38 dB, from iPhone
+[pair] ambient: watch=12408.195799 tau=-31864.055673 stereo=+203.2 top=334.2 flat=0.95 score=0.47 contrast=10.85 level=37 clock=known uwb=none phoneMoves=5 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-41 back=-50 plain=+202.8
+[pair] ambient: radar 30 or 278 (iPhone alone: 30 or 278), level 37 dB, from iPhone
+[pair] ambient: watch=12408.778035 tau=-31864.055698 stereo=+202.1 top=324.4 flat=0.96 score=0.53 contrast=15.38 level=33 clock=known uwb=none phoneMoves=5 phoneMoving=1 watchMoves=0 watchMoving=0 phone=-42 back=-50 plain=+202.5
+[pair] ambient: watch=12409.292837 tau=-31864.055713 stereo=+228.7 top=332.0 flat=0.96 score=0.54 contrast=11.98 level=34 clock=known uwb=none phoneMoves=5 phoneMoving=1 watchMoves=0 watchMoving=0 phone=-43 back=-50 plain=+228.9
+[pair] ambient: watch=12409.898949 tau=-31864.055672 stereo=+221.5 top=333.9 flat=0.96 score=0.50 contrast=10.51 level=35 clock=known uwb=none phoneMoves=5 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-44 back=-50 plain=+221.5
+[pair] ambient: watch=12410.482498 tau=-31864.055654 stereo=+224.4 top=334.0 flat=0.96 score=0.46 contrast=10.80 level=37 clock=known uwb=none phoneMoves=5 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-41 back=-50 plain=+224.4
+[pair] ambient: radar 26 or 282 (iPhone alone: 26 or 282), level 37 dB, from iPhone
+[pair] place: sounds=31 weak=0 groups=2 belief=0.01 reach=0.87 fromTop=57 side=left-assumed uwb=none drift=-10.4 sure=0 cost=0.21 moves=0 restarts=1
+[pair] ambient: watch=12410.995550 tau=-31864.055664 stereo=+224.0 top=334.0 flat=0.96 score=0.41 contrast=9.22 level=33 clock=known uwb=none phoneMoves=5 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-40 back=-50 plain=+224.0
+[pair] ambient: watch=12411.578849 tau=-31864.055666 stereo=+223.4 top=334.0 flat=0.96 score=0.43 contrast=9.03 level=36 clock=known uwb=none phoneMoves=5 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-41 back=-50 plain=+223.7
+[pair] ambient: radar 26 or 282 (iPhone alone: 26 or 282), level 36 dB, from iPhone
+[pair] ambient: watch=12412.092276 tau=-31864.055667 stereo=+224.0 top=333.9 flat=0.96 score=0.41 contrast=7.92 level=28 clock=known uwb=none phoneMoves=5 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-41 back=-50 plain=+224.1
+[pair] ambient: watch=12412.698888 tau=-31864.055682 stereo=+244.1 top=333.8 flat=0.96 score=0.50 contrast=12.26 level=27 clock=known uwb=none phoneMoves=5 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-44 back=-50 plain=+230.9
+[pair] ambient: watch=12413.281687 tau=-31864.055686 stereo=+236.2 top=332.7 flat=0.97 score=0.53 contrast=15.97 level=33 clock=known uwb=none phoneMoves=5 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-44 back=-50 plain=+225.7
+[pair] ambient: watch=12413.795613 tau=-31864.055688 stereo=+230.4 top=333.0 flat=0.97 score=0.32 contrast=9.44 level=37 clock=known uwb=none phoneMoves=5 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-43 back=-50 plain=+229.1
+[pair] ambient: radar 24 or 282 (iPhone alone: 24 or 282), level 37 dB, from iPhone
+[pair] ambient: watch=12414.378725 tau=-31864.055668 stereo=+229.1 top=332.9 flat=0.97 score=0.45 contrast=14.29 level=47 clock=known uwb=none phoneMoves=5 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-38 back=-50 plain=+229.1
+[pair] ambient: radar 24 or 282 (iPhone alone: 24 or 282), level 47 dB, from iPhone
+[pair] ambient: watch=12414.892089 tau=-31864.055682 stereo=+223.2 top=332.8 flat=0.97 score=0.51 contrast=18.93 level=48 clock=known uwb=none phoneMoves=5 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-32 back=-50 plain=+222.5
+[pair] ambient: radar 25 or 281 (iPhone alone: 25 or 281), level 48 dB, from iPhone
+[pair] ambient: watch=12415.498639 tau=-31864.055690 stereo=+218.9 top=332.9 flat=0.97 score=0.48 contrast=9.89 level=47 clock=known uwb=none phoneMoves=5 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-33 back=-50 plain=+211.7
+[pair] ambient: radar 26 or 280 (iPhone alone: 26 or 280), level 47 dB, from iPhone
+[pair] place: sounds=38 weak=0 groups=4 belief=0.02 reach=0.81 fromTop=58 side=left-assumed uwb=none drift=-10.2 sure=0 cost=0.25 moves=0 restarts=1
+[pair] ambient: watch=12416.082001 tau=-31864.055699 stereo=+209.0 top=332.9 flat=0.97 score=0.48 contrast=8.52 level=50 clock=known uwb=none phoneMoves=5 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-36 back=-50 plain=+208.5
+[pair] ambient: radar 28 or 278 (iPhone alone: 28 or 278), level 50 dB, from iPhone
+[pair] ambient: watch=12416.595302 tau=-31864.055715 stereo=+212.7 top=332.8 flat=0.97 score=0.51 contrast=10.33 level=48 clock=known uwb=none phoneMoves=5 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-30 back=-50 plain=+211.5
+[pair] ambient: radar 27 or 279 (iPhone alone: 27 or 279), level 48 dB, from iPhone
+[pair] ambient: watch=12417.178789 tau=-31864.055729 stereo=+210.8 top=332.8 flat=0.97 score=0.47 contrast=9.04 level=50 clock=known uwb=none phoneMoves=5 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-30 back=-50 plain=+209.5
+[pair] ambient: radar 27 or 278 (iPhone alone: 27 or 278), level 50 dB, from iPhone
+[pair] ambient: sources 1:70|219 +0.0 n=1, 2:325|325 +0.0 n=6, 3:27|280 +0.0 n=33
+[pair] ambient: watch=12417.691903 tau=-31864.055724 stereo=+212.2 top=332.7 flat=0.97 score=0.49 contrast=8.30 level=46 clock=known uwb=none phoneMoves=5 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-31 back=-50 plain=+210.9
+[pair] ambient: radar 27 or 279 (iPhone alone: 27 or 279), level 46 dB, from iPhone
+[pair] ambient: watch=12418.298828 tau=-31864.055737 stereo=+212.7 top=332.7 flat=0.97 score=0.34 contrast=5.48 level=43 clock=known uwb=none phoneMoves=5 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-33 back=-50 plain=+212.2
+[pair] ambient: radar 27 or 279 (iPhone alone: 27 or 279), level 43 dB, from iPhone
+[pair] ambient: watch=12418.882252 tau=-31864.055743 stereo=+207.8 top=332.7 flat=0.97 score=0.36 contrast=5.67 level=39 clock=known uwb=none phoneMoves=5 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-41 back=-50 plain=+203.3
+[pair] ambient: radar 28 or 278 (iPhone alone: 28 or 278), level 39 dB, from iPhone
+[pair] ambient: watch=12419.395241 tau=-31864.055741 stereo=+209.7 top=332.8 flat=0.97 score=0.43 contrast=11.63 level=31 clock=known uwb=none phoneMoves=5 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-41 back=-50 plain=+208.6
+[pair] ambient: watch=12419.978540 tau=-31864.055751 stereo=+212.1 top=333.2 flat=0.97 score=0.38 contrast=6.89 level=35 clock=known uwb=none phoneMoves=5 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-42 back=-50 plain=+206.9
+[pair] ambient: watch=12420.492092 tau=-31864.055760 stereo=+217.4 top=333.7 flat=0.96 score=0.40 contrast=6.09 level=31 clock=known uwb=none phoneMoves=5 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-43 back=-50 plain=+216.2
+[pair] ambient: watch=12421.098766 tau=-31864.055768 stereo=+229.4 top=334.0 flat=0.96 score=0.49 contrast=8.63 level=31 clock=known uwb=none phoneMoves=5 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-43 back=-50 plain=+228.2
+[pair] place: sounds=48 weak=0 groups=4 belief=0.02 reach=0.62 fromTop=57 side=left-assumed uwb=none drift=-9.9 sure=0 cost=0.31 moves=0 restarts=1
+[pair] ambient: watch=12421.681816 tau=-31864.055786 stereo=+224.5 top=334.4 flat=0.96 score=0.38 contrast=7.06 level=29 clock=known uwb=none phoneMoves=5 phoneMoving=0 watchMoves=0 watchMoving=0 phone=-41 back=-50 plain=+223.4

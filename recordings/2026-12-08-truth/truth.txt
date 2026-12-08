@@ -1,0 +1,14 @@
+Truth record of 2026-12-08. The user set it up by eye, with no ruler. UWB gave no distance in this record.
+
+Setup, as told to the user:
+- The iPhone lies flat in front of the keyboard of the Mac, about 30 cm from the front edge of the Mac, screen up, the top end to the left of the user. Compass bearing of the top end in the log: 210 to 211.
+- So the Mac is on the right side of the long axis of the iPhone (plus degrees from the top end, clockwise) and the user is on the left side.
+- The watch is on the left wrist. Place 1: on the desk about 30 cm from the iPhone toward the user. Place 2: about 20 cm to the left of place 1. Place 3: place 1 again.
+- Mac volume 69 percent. The user did not say if the iPhone had a case or what the surface was.
+
+Sounds (sections.txt has the parts by the clock of the watch): in each place a cue, speech from the left speaker, speech from the right speaker, 4 s of noise from each speaker, then the user counts from one to ten. The cues come from the left speaker.
+
+Known limits:
+- The two speakers gave nearly the same stereo time (+72 and +86 us in place 1, +113 and +146 in places 2 and 3), so they are one direction for the app.
+- The stereo time of the same speaker changed by 30 to 60 us between place 1 and place 2 with the iPhone not moved (only the arm of the user moved).
+- The direction of the wrist from the iPhone is not measured.

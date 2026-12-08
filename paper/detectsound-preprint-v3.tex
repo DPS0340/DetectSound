@@ -1,0 +1,1821 @@
+% Preprint draft. Version 3, status: 2026-12-08 (evening).
+%
+% Version 3 follows the app as it is now:
+% - no beacon. The phone finds the angle of a sound with its stereo
+%   microphones. The place of the watch comes from sounds of the room.
+% - new in version 3: stereo calibration with noise at known turns,
+%   background subtraction for quiet sounds, source tracking over time,
+%   the kept clock after a motion of the watch, the first recording with
+%   known sides, and the analysis of why distance is not possible.
+% - The earlier design with beacons is Section IX.
+%
+% - "simulation" = test on a Mac with a virtual room.
+% - "one session" = one recording with one user in one room.
+% - No controlled accuracy experiment is done. Each \tbd{} needs a
+%   measurement.
+% - The reference list was compared with Crossref and arXiv records.
+%   All 20 papers were read in full.
+% - The 11 works added later were all read in full.
+% - This file names no venue. The IEEEtran class is only the layout.
+%
+% Compile: tectonic detectsound-preprint-v3.tex
+
+\documentclass[journal]{IEEEtran}
+
+\usepackage[T1]{fontenc}
+\usepackage{amsmath}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{xcolor}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning}
+\usepackage{cite}
+
+\newcolumntype{Y}{>{\centering\arraybackslash}X}
+% A value that needs a measurement.
+\newcommand{\tbd}[1][TBD]{\textcolor{red}{[#1]}}
+% A note for the authors. Remove all of them before submission.
+\newcommand{\authornote}[1]{\textcolor{blue}{[Note: #1]}}
+\newcommand{\us}{~$\mu$s}
+
+\begin{document}
+
+\title{A Self-Calibrating Phone and Watch Microphone Array From Ambient
+Sound for Sound Direction Awareness}
+
+\author{Jiho Lee, \tbd[three team members], and Gwangil Jeon%
+\thanks{This is a preprint. It is not peer reviewed.}%
+\thanks{J. Lee and G. Jeon are with the Department of Computer
+Engineering, Tech University of Korea, Siheung, Republic of Korea
+(e-mail: jiholee@tukorea.ac.kr; gijeon@tukorea.ac.kr).
+\emph{(Corresponding author: Gwangil Jeon.)}}%
+\thanks{\tbd[Affiliations and e-mail addresses of the three team members.]}}
+
+\markboth{Preprint, December 2026}%
+{Lee \MakeLowercase{\textit{et al.}}: A Self-Calibrating Phone and Watch
+Microphone Array}
+
+\maketitle
+
+\begin{abstract}
+People who are deaf or hard of hearing need to know where a sound came
+from. The stereo microphones of a smartphone give the angle between a
+sound and one axis of the phone, but not the side of that axis. Earlier work with a two-microphone phone reports the same limit. A smartwatch on the wrist has one more microphone off that
+axis. It gives the side if the system knows the place of the watch and
+the difference between the two clocks. This paper presents a system that
+finds both from the sounds of the room. No device plays a signal, and the
+user does no setup. ReflecTrack, earlier work with the same devices,
+needs a watch that plays a signal and a reflecting surface. A tracker
+follows each source, so its side stays known when the wrist moves. In a
+simulation with a stereo noise of 15\us, the method was sure of the place
+of the watch in 171 of 200 runs (median error 3.0~cm), and with a wrist
+that moves between four places, 83 to 88\% of sounds got one direction.
+With a noise of 50\us{} or more, many sure places were wrong. On the devices, in one recording, the app drew 48 of 51
+sounds on the right side after a wrist motion, and none on the wrong
+side. The stereo angle of the phone is the weak part: its time offset
+changed by about 150\us{} along the axis. A controlled experiment is
+future work.
+\end{abstract}
+
+\begin{IEEEkeywords}
+Ad hoc microphone array, assistive technology, clock synchronization,
+inertial sensors, self-calibration, smartwatch, sound source localization,
+time difference of arrival.
+\end{IEEEkeywords}
+
+% ---------------------------------------------------------------------
+\section{Introduction}
+\label{sec:intro}
+
+\IEEEPARstart{A}{person} who is deaf or hard of hearing can miss a knock on
+the door, a name called from behind, or an alarm in another room. Sound
+awareness tools on phones and watches now tell the user that a sound
+occurred and what kind of sound it was \cite{soundwatch,goodman}. Studies of these users report that they also want to know where the sound came from. In a study with 16 participants, 13 responded positively to a filter by sound direction \cite{goodman}. In a field study of three weeks with 10 participants, five asked for more information such as the direction of the sound \cite{huang}. Direction is the subject of this paper.
+
+A sound direction comes from the difference in the arrival time of a sound
+at two or more microphones. A phone can record in stereo, which gives two
+channels at the two ends of one axis of the phone. The time difference
+between the channels gives the angle between the sound and that axis. It
+does not give the side of the axis. Each sound therefore has two possible
+directions, and the axis is the mirror between them. We call this the mirror ambiguity. Earlier work met the same
+limit: the authors of SpeechCompass ran their method on a phone with only
+two microphones and got a direction in a half circle of 180 degrees only
+\cite{speechcompass}. Research devices remove the ambiguity with more microphones on special hardware: a microphone array beside a head-mounted display \cite{hmd}, microphones on the head or on glasses \cite{visaural,glasses}, or a phone case \cite{speechcompass}. Most users do not own such hardware and do not want
+to wear it each day.
+
+Many users do own a phone and a watch. The watch has a microphone, and
+when the user sits near a phone on a desk, that microphone is 0.2 to
+0.8~m from the phone and usually not on its axis. A third microphone off
+the axis removes the mirror ambiguity. This is a known fact about
+microphone arrays. Earlier work used the same pair of devices for a
+different goal. ReflecTrack \cite{reflectrack} tracks a watch with the
+two microphones of a phone. There, the watch plays a signal without
+pause, a reflecting surface is necessary, and the user touches the watch
+to the phone at the start to set the clocks. The result is the place of
+the watch in a space of 60~cm near the phone, not the direction of a
+sound in the room. Our system plays no signal, needs no surface and no
+touch, and uses the watch as a microphone. The hard part is that the
+usual conditions of an array do not hold here.
+\begin{itemize}
+\item The position of the watch is not known, and it changes each time the
+user moves an arm. Its compass is not reliable: with a magnetic band and
+a magnetic charger on the desk, we measured 94 to 617~$\mu$T at the
+watch, where the field of the earth is about 50~$\mu$T (one session).
+\item The clocks of the two devices are not synchronized, and they drift
+against each other. An error of 0.1~ms is 3.4~cm of path.
+\item The two devices record the same sound in different ways. The
+channels of the phone are a mix that the system makes from several
+microphones.
+\end{itemize}
+
+An earlier version of our system solved the first two problems with
+near-ultrasonic beacons that the devices played to each other
+(Section~\ref{sec:beacon}). That works, but the beacons are audible to
+some people and animals, they cost energy, and on our devices they cannot
+run together with stereo recording. This paper asks whether the system can
+do without any signal of its own.
+
+Our idea is that the sounds of the room can calibrate the array. Each
+sound that both devices hear gives two measures: the stereo time
+difference at the phone, and the time difference between the watch and
+the phone. The second measure holds the clock difference and the place of
+the watch, projected on the direction of the sound. Sounds from several
+directions give more equations than unknown values. The system finds the
+place of the watch and the clock line that fit all sounds. With the place
+known, each new sound gets one direction and not two.
+
+The contribution is therefore not that the mirror ambiguity is removed. It
+is a method that brings a body-worn microphone with an unknown position
+and an unknown clock into a microphone array, with no signal and no setup.
+The mirror ambiguity is the use that shows that the method works. The
+contributions of this paper are:
+\begin{enumerate}
+\item A self-calibration method for a setting that earlier work does not cover: two devices, of which one gives a direction with a mirror ambiguity and the other is one microphone on a wrist that moves. Calibration from directions and time differences of ambient sound is known for fixed arrays \cite{schmal2011,plinge2016}. We bring it to this setting and find the place of the watch and the offset and drift between the clocks (Section~\ref{sec:selfcal}).
+\item An analysis of what ambient sounds can and cannot tell: the method
+needs sounds from four or more directions, it cannot tell on which side
+of the phone axis the watch is while nothing moves, and it cannot give
+the distance of a source (Sections~\ref{sec:observe} and
+\ref{sec:discussion}).
+\item A source tracker that keeps the side of each sound source across
+motions of the wrist. Each new place of the wrist adds evidence, so the
+moving wrist widens the array (Section~\ref{sec:tracks}).
+\item A clock estimate from ambient sounds that needs no beacon and no
+network time (Section~\ref{sec:measures}).
+\item An implementation on an unmodified phone and watch, with a
+simulation study and first device recordings (Sections~\ref{sec:impl} and
+\ref{sec:eval}). \authornote{The controlled experiment is not done.}
+\end{enumerate}
+
+% ---------------------------------------------------------------------
+\section{Related Work}
+\label{sec:related}
+
+\authornote{The statements about \cite{soundwatch} to \cite{cappella} were
+compared with the full text of each paper. The works added later (\cite{plinge2016} to \cite{earcase}) were also
+read in full, and so were the six works of the paragraph on work since
+2023.}
+
+\subsection{Sound Awareness for Deaf and Hard-of-Hearing Users}
+
+SoundWatch \cite{soundwatch} classifies sounds on a smartwatch, alone or
+together with a phone or a server, and shows the result to the user.
+Goodman \emph{et al.} \cite{goodman} studied sound feedback on a
+smartwatch in three public places. Their prototype showed the direction
+of a sound, but a researcher set the sounds by hand (a Wizard-of-Oz
+study), and the watch did not measure the direction. Huang \emph{et al.}
+\cite{huang} used SoundWatch in a field study of three weeks and reported
+the challenges of sound recognition in daily life. The working systems
+tell what the sound is. They do not give its direction.
+
+Systems that give a direction use added hardware. Jain \emph{et al.}
+\cite{hmd} showed the direction on a head-mounted display, with a
+microphone array that the user does not wear. VisAural \cite{visaural}
+uses four microphones on glasses and shows the side of the sound, left
+or right, with one light at each edge of the view. In a test with nine
+people with impaired hearing, the device gave no gain in accuracy, and
+the answers were slower. Liu \cite{glasses} put four microphones and a camera on
+glasses and showed the direction on a wristband. SpeechCompass
+\cite{speechcompass} is a phone case with four microphones that finds the
+direction of a speaker in the full circle. Its authors also ran their
+method on a phone with only two microphones and no added hardware. That
+gave a limited direction in a half circle. This limit is the mirror ambiguity. EarCase \cite{earcase} removes it for a phone with two microphones through a special case that changes the sound by its direction. Our system removes it with a device that the user already wears.
+
+\subsection{Self-Calibration of Microphone Arrays}
+
+The calibration of a microphone array from the sounds that it records is
+an old problem, and an overview exists \cite{plinge2016}. The overview
+sorts the methods by their measurements: distances between microphones,
+times of arrival, time differences, and directions. It reports that
+newer methods use ambient sound such as speech. It also states that
+calibration from directions needs a microphone array at each node, not
+one microphone. Our watch is one microphone. We name five lines of
+work.
+
+\emph{Time differences alone.} Thrun \cite{thrun} found the places of
+microphones and of sound events such as hand claps, with unknown times
+and unknown places of the events, under the assumption that the sources
+are far. Wendeberg \emph{et al.} \cite{wendeberg} solved the smallest
+cases for far sources and for sources at any place. They located laptop
+computers and phones from claps and other sounds of the room with a mean
+error of 0.28~m. Their receivers had clocks that a Wi-Fi network
+synchronized. Later work removed
+the need for synchronized receivers \cite{wang2016,elbadawy}. Wang
+\emph{et al.} \cite{wang2016} found unknown start times of the sources
+and of the devices, and placed 15 microphones with a mean error of about
+0.03~m from speech at 18 loudspeaker places. Their analysis reports the best accuracy with ten
+or more receivers and sources. These
+methods are passive, as ours is. They need several receivers (three or
+more in the plane), and each receiver gives no direction.
+
+\emph{Directions and time differences.} Schmalenstroeer \emph{et al.}
+\cite{schmal2011} found the places and the orientations of microphone
+arrays from the directions of a speaker at each array, with natural
+speech and no calibration signal, and added time differences to fix the
+scale. The speaker walked in the room, and the time differences came
+from arrays with approximately synchronized clocks. Later work of the same group used reverberant speech
+\cite{jacob2013} and estimated the offset of the sampling rate between
+arrays in a full meeting system \cite{gburrek2022}. This line is the
+nearest to our estimator: our model also joins a direction at one device
+with a time difference between devices. In that work each node is an
+array that gives a full direction, and the nodes stay in place.
+
+\emph{Calibration with a controlled source.} Work in robot audition
+estimates the positions, the time offsets, and the clock drift rates of
+asynchronous microphones together with the positions of the source
+\cite{su,async1,async2}. The source is a device that the method controls:
+an emitter in the hand that plays chirps \cite{su}, or a robot that plays
+a sound and reports its own motion \cite{async1,async2}.
+
+\emph{Phones as an array.} Dia \cite{dia} synchronizes the audio clocks
+of several phones (eight in its tests) with the beacons of a Wi-Fi access
+point and a server, and it then finds the direction of a speaker with
+phones at unknown distances from each other. Ellis \emph{et al.}
+\cite{ellis} showed that cross-correlation of the ambient sound in the
+recordings of body-worn microphones tells which persons are near each
+other. We use the same kind of correlation for the clock.
+
+\emph{The mirror ambiguity and motion.} Archer-Boyd \emph{et al.}
+\cite{archerboyd} removed the confusion between front and back of two
+microphones at the ears with the head rotation from an inertial sensor,
+in a test with one loudspeaker in front of or behind one person.
+Our use of a turn of the phone (Section~\ref{sec:observe}) is the same
+principle.
+
+\emph{Work since 2023.} We searched for work from 2023 to 2026 that is
+close to ours. Wang \emph{et al.} \cite{wang2024slam} calibrate many
+microphone arrays that have unknown clock offsets and clock rates, and
+they find the places of the source in the same step. They also show the
+conditions in which the unknowns have one solution. One example with no
+solution is a source that stays on one line with an array. In their test
+a robot with a loudspeaker moves and plays a chirp, and each of four
+arrays has six microphones. Wo\'zniak and Kowalczyk
+\cite{wozniak2023} use sources that the system does not control:
+directions give the geometry, and time differences give the scale and
+the start time of each recording. Their model has no clock rate. In
+their test with devices, a person walks and speaks, and each of five
+arrays has eight microphones.
+In these two works each node is an array that measures a full direction.
+Our watch is one microphone, and our phone has a mirror ambiguity.
+Kawamura and Ono \cite{kawamura2025} searched 145 minutes of home
+recordings from seven arrays of four microphones for sounds that repeat
+from one place with one waveform. They found, for example, 57 sounds of
+a door that closes at all arrays, with stable time differences between
+the arrays. Their arrays had one clock, and they give the alignment of
+devices as a possible use, not as a result. The study supports our use
+of everyday sounds.
+LEAD \cite{lead} finds smart devices with one loudspeaker and the echo
+from a wall. The loudspeaker plays a chirp from 18 to 22~kHz, and each
+device needs two or more microphones. The tests used phones and a
+microphone array. The devices find themselves, and they do not find
+other sources.
+Yu \emph{et al.} \cite{yu2023} find a direction with the two microphones
+of a phone and state the same ambiguity between the two sides. They
+propose a delay of one channel to find the side. Their tests used sounds
+from one side only, so they do not show that this finds the side.
+Matsuo \emph{et al.} \cite{matsuo2024} find a direction around the full
+circle with two microphones on glasses, for deaf and hard-of-hearing
+people. The two microphones are directional and face opposite ways, so
+the louder one gives front or back, and the time difference gives the
+angle. With a tone of 800~Hz at 0.5~m the error was about 10 degrees.
+The paper has no test with users. This solution needs added directional
+microphones.
+
+\emph{What is different here.} We found no work with this combination:
+two devices only, one with two channels and a mirror ambiguity, one with
+a single microphone on a wrist that moves many times each minute,
+uncontrolled sources, and no synchronization signal. The parts of our
+method that we believe are new are the estimator for this setting, the
+rule that a motion of the watch costs only its place while the clock
+line and the sides of the sources stay, and the tracker that joins the
+evidence from each place of the wrist. The search for work since 2023 was on 8 December 2026 in the OpenAlex
+index. We collected the works that cite ten key papers of this section
+and the results of 18 keyword searches, about 1500 records, and read
+the titles and the abstracts of the close ones. The search does not
+cover works that the index does not hold.
+
+\subsection{Acoustic Ranging and Tracking on Consumer Devices}
+
+BeepBeep \cite{beepbeep} measures the distance between two devices with
+two-way sound and with no clock synchronization, to one or two
+centimeters. SwordFight \cite{swordfight} makes this fast enough for a
+game between two phones: 12 measures each second with a median error of
+2~cm. A survey \cite{survey} covers these and many later systems.
+ReflecTrack \cite{reflectrack} tracks a speaker device, for example a
+smartwatch, with the two microphones of a phone and a reflecting surface.
+The speaker plays an inaudible signal, and the median error is 28.4~mm
+in a space of 60~cm on each side. For the clock difference between the
+two devices, the user touches the speaker to a microphone of the phone
+at the start.
+IA-Track \cite{iatrack} and FaceOri \cite{faceori} track the head of the
+user with earphones and a phone that plays a signal. All of these play a
+signal. Our earlier design did the same (Section~\ref{sec:beacon}). The
+method of this paper plays none.
+
+\subsection{Relative Positioning From Distances and Inertial Sensors}
+
+Mobile users \cite{imuuwb} and pairs of robots \cite{cossette} can find
+their relative positions from radio (UWB) distances and inertial sensors.
+Cappella \cite{cappella} does this for phones with UWB and visual-inertial
+odometry. Our devices have UWB, and it matched a ruler within 1~cm in our
+tests, but the public interface gives a distance only while the phone app
+is on the screen. We use it as an option that makes the first estimate
+faster, not as a requirement.
+
+The two devices have different UWB chips. The watch in our tests (Apple
+Watch Series~7) has the first-generation chip of Apple, and the phone
+(iPhone 16 Pro) has the second-generation chip \cite{appleuwb}. Apple
+Watch Series~9 and later models have the second-generation chip. On
+these watches, a function of the system shows the distance and the
+direction to a lost phone \cite{applewatch9}. The interface for apps
+gives less. On a watch it gives the distance to the other device only,
+and on a phone it gives the distance and the direction
+\cite{appleni}. In our recordings, with the default configuration, each device gave
+the distance to the other device, and the direction was empty on both.
+Both devices reported that they do not support the measurement of a
+direction. The phone reported that it supports help from the camera. We
+did not test this option, and we did not test a watch with the
+second-generation chip. A direction from the radio would
+give the place of the watch with no sound. Our system uses the distance
+only, with the first-generation chip in the watch, and the method works
+with no UWB distance too.
+
+Table~\ref{tab:compare} compares the systems.
+
+\begin{table*}[t]
+\caption{Comparison With Related Systems}
+\label{tab:compare}
+\centering
+\setlength{\tabcolsep}{5pt}
+\begin{tabular}{llllll}
+\toprule
+System & Devices & Finds direction of & Added hardware & Plays a signal &
+Microphone moves in use \\
+\midrule
+SoundWatch \cite{soundwatch} & Watch, phone & Nothing (sound type) & No &
+No & n/a \\
+Microphone glasses \cite{glasses} & Glasses, wristband & Sound source & Yes & No &
+No (fixed on the head) \\
+SpeechCompass \cite{speechcompass} & Phone case & Speaker & Yes & No & No \\
+BeepBeep \cite{beepbeep}, SwordFight \cite{swordfight} & Two phones &
+Nothing (distance) & No & Yes & Yes \\
+Dia \cite{dia} & Several phones & Speaker & Wi-Fi, server & No & No \\
+Array self-calibration \cite{su,async1,async2} & Microphone arrays &
+Sound source & Arrays, emitter & Yes & No \\
+This work & Phone, watch & Sound source and watch & No & No & Yes \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+% ---------------------------------------------------------------------
+\section{System Overview and Problem Statement}
+\label{sec:overview}
+
+The system finds the horizontal direction of a sound relative to a phone
+that lies on a surface, with a watch on the wrist of the user.
+Fig.~\ref{fig:pipeline} shows the pipeline. The phone records in stereo
+all the time. The watch sends a short piece of its recording to the phone
+two times each second. For each piece that the phone finds in its own
+recording, it has two time differences. The self-calibration uses the sounds of the last minutes to find the
+place of the watch and the clock line. With these, each sound gets one
+direction. A source tracker keeps the side of each source, so that a
+motion of the wrist does not bring the two directions back.
+
+\begin{figure}[t]
+\centering
+\begin{tikzpicture}[
+  box/.style={draw, rounded corners, align=center, font=\footnotesize,
+              minimum width=3.0cm, minimum height=0.9cm},
+  arr/.style={-{Latex}, thick}]
+\node[box] (stereo) at (0,0) {Phone, two channels:\\angle from the axis};
+\node[box] (cross) at (3.6,0) {Watch and phone:\\time difference};
+\node[box, minimum width=4.4cm] (cal) at (1.8,-1.7)
+  {Self-calibration:\\place of the watch, clock line};
+\node[box, minimum width=4.4cm] (trk) at (1.8,-3.4)
+  {Source tracker:\\side of each source, kept across motions};
+\node[box, very thick, minimum width=4.4cm] (dir) at (1.8,-5.1)
+  {One direction for each sound};
+\node[box, minimum width=1.6cm] (imu) at (-1.9,-2.55)
+  {Motions\\(inertial)};
+\draw[arr] (stereo.south) -- (0,-1.25);
+\draw[arr] (cross.south) -- (3.6,-1.25);
+\draw[arr] (cal) -- (trk);
+\draw[arr] (trk) -- (dir);
+\draw[arr] (imu.north) |- (cal.west);
+\draw[arr] (imu.south) |- (trk.west);
+\end{tikzpicture}
+\caption{System pipeline. Each sound of the room gives two time
+differences. Sounds from several directions give the place of the watch
+and the clock line. The source tracker joins the evidence from each place
+of the watch and keeps the side of each source, and this selects one of
+the two mirror directions.}
+\label{fig:pipeline}
+\end{figure}
+
+\subsection{Setting and Assumptions}
+
+\begin{itemize}
+\item The phone lies flat on a desk or a table. Its inertial sensors
+report when it moves.
+\item The user sits or stands within about 1~m of the phone and wears the
+watch on one wrist.
+\item Sound sources are farther from the devices than the devices are from
+each other.
+\item Over some minutes, sounds come from four or more directions.
+Section~\ref{sec:observe} shows why this is necessary.
+\item The output is a direction in the horizontal plane.
+\end{itemize}
+
+\subsection{Quantities}
+
+Let $\mathbf{a}$ be the unit vector of the stereo axis of the phone, and
+let $\mathbf{p}$ be the position of the watch microphone relative to the
+phone, both in the horizontal plane. Let $c$ be the speed of sound. A far
+sound comes from the direction of the unit vector $\mathbf{u}$. The angle
+$\theta$ between the sound and the axis has
+$\cos\theta = \mathbf{a}\cdot\mathbf{u}$. The two unit vectors with this
+cosine are $\mathbf{u}^{+}$ and $\mathbf{u}^{-}$, one on each side of the
+axis.
+
+The system has to find, with no signal of its own: (1) the place
+$\mathbf{p}$; (2) the clock difference between the devices as a line in
+time, with an offset $o$ and a drift $\delta$; and (3) for each sound,
+which of $\mathbf{u}^{+}$ and $\mathbf{u}^{-}$ is real.
+
+% ---------------------------------------------------------------------
+\section{Two Measures From Each Sound}
+\label{sec:measures}
+
+\subsection{Stereo Time Difference at the Phone}
+\label{sec:stereo}
+
+The phone records two channels at 48~kHz with the stereo mode of the
+system, set so that the channels lie along the long axis of the phone. The
+app removes the sound above 6~kHz and finds the time difference
+$\tau_s$ between the channels by cross-correlation in blocks of 0.25~s. A
+block counts only if the sound is at least 10~dB above the noise of the
+room. A result needs two blocks within 1.5~s that agree within 120\us.
+
+We model the time difference as
+\begin{equation}
+\tau_s = \tau_0 + \frac{b}{c}\cos\theta
+\label{eq:stereo}
+\end{equation}
+with a baseline $b$ and a channel offset $\tau_0$. We calibrated the
+model with loud noise from a loudspeaker. The phone was turned by hand
+between the noise parts, and its gyroscope gave the angles. Three fits
+gave $b/c = 368$, 358, and 354\us. The app uses $b = 12.6$~cm and
+$\tau_0 = -3$\us. A first fit from a voice at five turns gave 300\us{}
+and $+54$\us. That value was too small, and it cut all sounds near the
+ends of the axis to the end direction.
+
+The recordings showed three limits of \eqref{eq:stereo} on our phone
+(Section~\ref{sec:evalstereo} has the numbers).
+\begin{itemize}
+\item \emph{The offset is not one constant.} With the source on the half
+of the bottom end, the best offset was $-38$\us. On the half of the top
+end it was $+118$\us. The value at the top end also changed from test to
+test. An error of 100\us{} is about 16 degrees for a sound at the side
+of the axis. In these tests the phone was in a case and lay on a bed with
+a blanket, so the cause can be the surface and not the phone. The two
+channels are also not the signals of two microphones. The system makes
+them from several microphones.
+\item \emph{No value for some directions.} The app rejects a block if the
+peak of the cross-correlation is not clear. In one test this rule
+rejected all blocks in four of eight directions.
+\item \emph{Quiet sounds give a false value.} For quiet sounds the
+cross-correlation often gave a fixed value near $-120$\us{} for each
+direction of the phone. The value is not a property of the device: in
+other recordings it was $-260$, $-275$, and $-312$\us. We do not know
+the cause.
+\end{itemize}
+
+\emph{Background subtraction.} The first fix for the false value was a
+fixed level limit. In a quiet room that limit removed 109 of 113 sounds.
+The app now measures the background and removes it. For each sound it
+keeps the two channels from 0.7~s before the sound. The quietest tenth of
+these pieces from the last 10~minutes is the background. The app then
+uses only the frequencies in which the sound is at least two times
+stronger than the background, subtracts the background part of the
+cross-spectrum, and counts only sounds that are 6~dB or more above the
+background. The same method runs on the blocks of 0.25~s.
+
+\subsection{Time Difference Between the Watch and the Phone}
+
+Two times each second, the watch sends a piece of 0.4~s of its recording
+(mono, 16~kHz) with the time on its own clock. The phone looks for this
+piece in its own recording by cross-correlation and keeps the match if its
+score is 0.2 or more. A weak match gives a stereo value that is noise, and
+in one recording such sounds led to a place that was wrong but sure. The
+result is the cross-device time difference
+\begin{equation}
+\tau = t_w - t_p ,
+\label{eq:tau}
+\end{equation}
+where $t_w$ is the arrival time on the clock of the watch and $t_p$ is the
+arrival time on the clock of the phone.
+
+\subsection{Clock From Ambient Sounds}
+
+The phone must know the clock difference roughly before it can find the
+piece. At the start it searches a wide window around the time that the
+wireless link gives. Each match gives one value of the clock difference,
+with an error of a few milliseconds because the sound reaches the two
+devices at different times. The phone keeps the values of the last 60~s.
+When there are at least four and three quarters of them lie within 4~ms of
+their median, the median is the clock difference, and the phone searches
+only 4~ms around it. The exact offset and the drift come later from the
+self-calibration.
+
+In a recording of 181~s, the phone matched 306 sounds, about 100 each
+minute. The clock held from the fourth sound to the end. The drift from
+these sounds was 13.0~ppm, and the drift from the beacons of the earlier
+design was 13.4~ppm (one session).
+
+The quality of $\tau$ depends on the kind of sound. For steady sounds of
+the room it stayed within 0.01~ms from one sound to the next. For hand
+claps it scattered with a median error of 0.5~ms, where the largest value
+that the geometry allows was 1.46~ms. The two devices record a clap with
+different waveforms (similarity 0.25 to 0.48), and most of a piece of
+0.4~s after a clap is the sound of the room and not the direct sound.
+
+% ---------------------------------------------------------------------
+\section{Self-Calibration From Ambient Sound}
+\label{sec:selfcal}
+
+\subsection{Model}
+
+For a far sound from the direction $\mathbf{u}$ at the time $t$, the
+watch is nearer to the source than the phone by
+$\mathbf{p}\cdot\mathbf{u}$. With the clock line, \eqref{eq:tau} becomes
+\begin{equation}
+\tau = o + \delta\,t - \frac{\mathbf{p}\cdot\mathbf{u}}{c}.
+\label{eq:model}
+\end{equation}
+The stereo measure gives $\cos\theta$ and so the two candidates
+$\mathbf{u}^{+}$ and $\mathbf{u}^{-}$. The unknown values are
+$\mathbf{p}$ (two numbers), $o$, $\delta$, and one binary choice for each
+sound.
+
+\subsection{Estimator}
+
+The estimator is a grid search over $\mathbf{p}$. The grid has a step of
+1.5~cm and covers distances from 0.12 to 0.90~m. For each place on the
+grid:
+\begin{enumerate}
+\item Each sound gives two predictions of the last term of
+\eqref{eq:model}, one for $\mathbf{u}^{+}$ and one for $\mathbf{u}^{-}$.
+The error of each prediction comes from the error of the cosine (0.07)
+and is larger near the ends of the axis.
+\item The estimator fits one line $o + \delta t$ to all sounds. Each sound
+uses the candidate that fits better. The fit starts from several drift
+values up to 40~ppm, because the choice of the candidates makes the
+problem not convex.
+\item The score of the place is the likelihood of the residuals with a
+timing error of 0.2~ms and a share of 15\% of sounds that fit nothing
+(wrong matches and echoes), spread over 8~ms.
+\end{enumerate}
+The scores of all places form a belief over the grid. The answer is the
+best place, with the share of the belief that lies within 8~cm of it.
+
+\subsection{What the Sounds Can and Cannot Tell}
+\label{sec:observe}
+
+Three facts follow from \eqref{eq:model}.
+
+\emph{One direction is not enough.} Sounds from one direction give only
+the part of $\mathbf{p}$ along that direction, and that part cannot be
+told from the clock offset. Sounds from three directions can still fit
+more than one place. The estimator groups the sounds by their angle from
+the axis in groups of 20 degrees. It reports a place as sure only if at
+least four groups have sounds and the belief near the best place and its
+mirror image is 0.9 or more.
+
+\emph{The side of the axis stays open.} Mirror the whole scene across the
+axis of the phone: the watch and all sources. Both measures of each sound
+stay the same. No calculation can tell the two scenes apart while nothing
+moves. The unknown value is one bit for the whole scene, not one bit for
+each sound: the estimator knows for each sound whether it is on the same
+side as the watch.
+
+\emph{A motion gives the side.} If the phone turns, the axis turns, and the mirror image of the scene is no longer a solution. Hearing aids use the same fact with the rotation of the head \cite{archerboyd}. The
+source tracker of Section~\ref{sec:tracks} uses this fact. In principle
+a measured displacement of the watch gives the side too
+(Table~\ref{tab:side}), but the watch did not measure its displacement
+well enough (Section~\ref{sec:moves}). Until the side is measured, the
+app shows the side of the wrist that wears the watch and marks it as an
+assumption.
+
+\subsection{Motions of the Phone and of the Watch}
+\label{sec:moves}
+
+A wrist moves many times each minute. If each motion made the system
+start again, it would seldom have an answer. A motion changes only a part
+of what the system knows, and the system keeps the rest.
+
+\emph{The phone.} The phone measures each of its motions from a rest to a
+rest with its inertial sensors. The speed is zero at both ends, so a
+constant error of the acceleration can be removed, and a double
+integration gives the displacement. A rest is 0.25~s with the
+acceleration within 0.35~m/s$^2$ of its mean and a rotation rate under
+0.6~rad/s. The estimator shifts and turns the scene by the measured
+motion, and the sounds from before the motion stay in use.
+
+\emph{The watch.} An earlier version did the same for the watch and
+searched the unknown turn between the frame of the watch and the frame
+of the phone in steps of 15 degrees. That worked in simulation. On the
+devices the watch measured a motion of about 0.2~m as 0.61~m, and the
+estimator was then sure of a wrong place
+(Section~\ref{sec:evaltruth}). The app now takes each motion of the
+watch as a motion to an unknown place.
+
+\emph{What stays.} A motion of the watch changes its place. It does not
+change the clock line, and it does not change where the sources are. The
+app keeps the clock line from the last sure place, with an error of
+0.15~ms that grows with time. With a known clock line, each new sound
+gives the part of the new place along the direction of the sound at once.
+The estimator therefore starts with 3 new sounds and not with 8. When 30
+new sounds are there, it also calculates with no kept clock, and it
+changes to that answer when it is sure. The sides of the sources stay in
+the tracker (Section~\ref{sec:tracks}).
+
+If a UWB distance is available, the grid keeps only the ring of places at
+that distance (tolerance 4~cm).
+
+\subsection{From the Place to the Direction of a Sound}
+
+When the place is sure, each new sound gets its direction at once. The
+phone predicts $\tau$ for $\mathbf{u}^{+}$ and for $\mathbf{u}^{-}$ with
+\eqref{eq:model} and compares both with the measured value. If at least
+0.8 of the belief is on one candidate, the app shows that direction. The
+two predictions differ by
+$2\,|\mathbf{p}\cdot\mathbf{n}|\sin\theta/c$, where $\mathbf{n}$ is the
+unit vector across the axis. The choice is therefore easy when the watch
+is far from the line of the axis and the sound is at the side, and it is
+not possible when the watch is on that line.
+
+When the place is not sure, a wrong single direction is worse for the
+user than two directions. The app then has a middle state. If the belief
+of the place is 0.7 or more and the sounds come from two or more angle
+groups, it draws the more probable direction as a full dot and the mirror
+direction as a faint ring. Below that, it draws both in the same way.
+
+\subsection{Tracking Sources Over Time}
+\label{sec:tracks}
+
+One place of the watch cannot decide each sound. A sound source is more
+than one sound: a speaker, a door, or a machine makes sounds again and
+again from the same place. The tracker uses this.
+
+\begin{itemize}
+\item The tracker keeps each source as a pair of mirror directions in the
+frame of the room. A new sound belongs to a source if its two directions
+are within 15 degrees of the pair. A source with no sound for 15~minutes
+is removed.
+\item Each sound of a source adds the evidence of the watch for one side
+of the pair. The errors at one place of the watch are nearly the same for
+each sound, so one place counts as 3 sounds at most. Each new place of
+the watch counts again. A source that one place cannot decide is decided
+by several places. In this sense the moving wrist widens the array.
+\item When the side of a source is clear, the app draws each sound of
+that source with one direction. This holds directly after a motion of the
+watch, before the new place is known. It also holds for loud sounds that
+the phone measures alone in blocks of 0.25~s.
+\item If the phone turns by 25 degrees or more, the real direction of a
+source stays where it is in the room, and the mirror direction moves.
+This gives evidence for a side with no watch. For each of the two
+directions of a source, the tracker predicts the stereo time difference
+at the other axis with \eqref{eq:stereo} and compares it with the value
+of each source that was measured there. The comparison is in time and
+not in degrees, with an assumed error of 80\us, because a small error of
+the time is a large error of the angle near the ends of the axis. Nothing
+tells which source at the other axis is the same source. The tracker
+therefore gives each of them the same chance, and a chance of 0.06 that
+none is. Only sources with 3 or more sounds count, and only if no more
+than 120~s lie between the sounds of the two. One turn then gives
+evidence of 2.8 at most, which is a probable side, and a sure side needs
+two turns that agree. A new source can stand at the old real direction,
+so the app keeps the mirror as a faint ring after one turn.
+\item The evidence is a sum of logarithms of odds. A sum of 2.0 or more
+makes a side probable, and the app draws it full and the mirror faint. A
+sum of 5.0 or more makes the side sure, and the app draws one direction.
+The evidence from turns of the phone is limited to 6.
+\item Two sources at mirror places look like one pair to the phone. If
+both sides of a pair have clear sounds, the tracker gives no side to the
+pair, and each sound is decided alone. A sound is clear with evidence of
+1.5 or more. The rule needs 2 clear sounds on each side, and the side
+with fewer needs a share of 0.2.
+\item If the sources with a known side do not agree with the assumed side
+of the wrist, with evidence of 2.5 or more against it, the app changes
+the side of the watch.
+\end{itemize}
+
+% ---------------------------------------------------------------------
+\section{Implementation}
+\label{sec:impl}
+
+The system is one app for iOS and watchOS, written in Swift. It uses only
+public interfaces and the built-in microphones and inertial sensors. It
+plays no sound. Table~\ref{tab:impl} lists the parameters. The app also
+detects abnormal sounds and alerts the user on the watch. That part uses
+known methods and is outside the scope of this paper.
+
+\begin{table}[t]
+\caption{Implementation Parameters}
+\label{tab:impl}
+\centering
+\begin{tabularx}{\columnwidth}{lX}
+\toprule
+Item & Value \\
+\midrule
+Devices & iPhone 16 Pro (iOS 27.2.1), Apple Watch Series~7 (watchOS 26.6.1) \\
+Phone recording & Stereo mode of the system, 48~kHz, channels along the
+long axis \\
+Stereo measure & Blocks of 0.25~s, sound under 6~kHz, 10~dB above the
+room noise \\
+Stereo model & $b = 12.6$~cm, $\tau_0 = -3$\us \\
+Background & Quietest tenth of 10~minutes, frequencies 2 times above it,
+sounds 6~dB above it \\
+Watch pieces & 0.4~s of mono sound at 16~kHz, two each second \\
+Match & Score of 0.2 or more, search of 4~ms around the clock \\
+Rough clock & Median of 60~s, at least 4 values, 75\% within 4~ms \\
+Collection & 8 to 120 sounds from the last 180~s. From 3 sounds with
+a kept clock line \\
+Grid & Step 1.5~cm, 0.12 to 0.90~m \\
+Sure place & 4 angle groups of 20 degrees, belief 0.9 or more \\
+Probable place & 2 angle groups, belief 0.7 or more (faint mirror) \\
+Source tracker & Reach 15 degrees, one place counts as 3 sounds, kept
+15~minutes, 32 sources at most \\
+Tracker evidence & Probable side from 2.0, sure side from 5.0 (logarithm
+of odds). Clear sound from 1.5. Change of the wrist side from 2.5 \\
+Phone turn & 25 degrees or more. Time error 80\us, chance of no match
+0.06, sources with 3 sounds, 120~s at most between them, limit 6 \\
+Calculation & Each 5~s. 1.2~s for 8 sounds with no known distance \\
+Motions & Phone: measured from rest to rest. Watch: new place, clock
+line and source sides kept \\
+UWB distance & Optional. Distance only, no direction. The watch has the
+first-generation UWB chip, and the phone has the second-generation chip.
+Only while the phone app is on the screen \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+The estimator runs on the phone on a queue of its own. One calculation
+with two measured motions took 0.4~s (one session). The screen shows the
+number of sounds in use, the number of angle groups, the belief, the place
+of the watch, and whether the side is measured or assumed. The radar
+draws each sound on its outer ring, because the system knows the
+direction of a sound and not its distance.
+
+\authornote{To measure and report: processor load, the time from a sound
+to the display, and the battery use of both devices for each hour of use.
+The stereo mode keeps the audio hardware of the phone on, and the watch
+sends two pieces each second.}
+
+% ---------------------------------------------------------------------
+\section{Evaluation}
+\label{sec:eval}
+
+\authornote{Parts A and B hold results that exist. Part C is a plan, and
+each TBD cell needs a measurement.}
+
+\subsection{Simulation}
+
+We tested the estimator in a virtual room. In this room the stereo
+time difference follows \eqref{eq:stereo} with noise. The devices do not
+(Section~\ref{sec:evalstereo}), so the numbers of this part are an upper
+limit for the devices. The room has
+errors that the model of the estimator does not have: sources that are near, sources above
+the level of the desk, and 12\% of sounds with a wrong match between the
+devices. The watch is at a random place 0.25 to 0.60~m from the phone. The
+default case has 57 sounds in 3~minutes. Each case has 200 runs. The
+simulation uses the baseline of the app, 12.6~cm.
+Table~\ref{tab:sim} gives the results. ``Sure'' means sure of the place up
+to its mirror image across the axis.
+
+\begin{table}[t]
+\caption{Self-Calibration in Simulation (200 Runs Each)}
+\label{tab:sim}
+\centering
+\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\columnwidth}{Xccc}
+\toprule
+ & & Sure, wrong & Median \\
+Case & Sure & by $>$10~cm & error (cm) \\
+\midrule
+Sounds from 1 place & 0 & 0 & 52.7 \\
+Sounds from 3 places & 35 & 10 & 7.9 \\
+5 places around the phone & 171 & 1 & 3.0 \\
+5 places and a person who walks & 195 & 0 & 3.1 \\
+A person who walks, nothing else & 140 & 4 & 4.0 \\
+5 places, all in a quarter circle & 16 & 7 & 19.8 \\
+5 places, watch on the axis line & 182 & 2 & 5.1 \\
+Quiet room, 4 sounds & 0 & 0 & 47.4 \\
+\midrule
+5 places, 10 minutes (190 sounds) & 197 & 1 & 2.5 \\
+5 places, 1 minute, 19 sounds & 20 & 1 & 5.0 \\
+Same, with a UWB distance & 50 & 0 & 4.1 \\
+5 places, 30 s, 28 sounds, UWB & 142 & 1 & 3.0 \\
+5 places, 1 minute, 57 sounds & 171 & 1 & 3.0 \\
+Same, with a UWB distance & 181 & 0 & 2.5 \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+The results agree with Section~\ref{sec:observe}. With sounds from five
+places around the phone, the place was sure in 171 of 200 runs, and the
+median error was 3.0~cm. With one place, or with a quiet room, the
+estimator was never sure, which is the right answer. With three places, or
+with all sounds in a quarter of the circle, it was seldom sure, and too
+many of these answers were wrong (10 of 35 and 7 of 16).
+\authornote{The rule that rejects these cases is not complete.} The number
+of sounds matters more than the time: 57 sounds in one minute gave the
+same result as 57 sounds in three minutes. A known distance halves the
+number of sounds that the estimator needs. The drift error was 0.4~ppm in
+the default case.
+
+\emph{Side of the axis.} With no motion, the side was never found, as
+expected. Table~\ref{tab:side} shows the cases with a motion.
+
+\begin{table}[t]
+\caption{Finding the Side of the Axis in Simulation}
+\label{tab:side}
+\centering
+\begin{tabularx}{\columnwidth}{Xcc}
+\toprule
+Case (sounds from 5 places) & Side found & Wrong \\
+\midrule
+Nothing moves & 0 of 200 & 0 \\
+The phone turns 60 degrees & 146 of 200 & 1 \\
+The watch moves one time, compass trusted & 84 of 200 & 0 \\
+The watch moves two times, no compass & 18 of 42 & 0 \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\emph{Direction of new sounds.} In the runs with a right place, the system
+gave one direction for 72\% of new sounds, and 0 to 1\% of these were
+wrong by more than 30 degrees. With the watch on the line of the axis it
+gave one direction for only 6\%. The share grows with the distance of the watch from that line. For
+sounds not near the ends of the axis it was 3\% under 5~cm, 29\% from 5
+to 10~cm, 64\% from 10 to 15~cm, 82\% from 15 to 20~cm, and 97 to 98\%
+over 20~cm. The watch does not make the
+angle more exact: the median angle error was 1.9 degrees with the phone
+alone and 1.9 degrees with the watch for sounds at the side of the axis,
+and 4.7 and 4.8 degrees near its ends. The use of the watch is the choice
+between the two mirror directions.
+
+\emph{The limit of 0.9.} The belief limit for a sure place is a choice
+and not a derived value. Table~\ref{tab:belief} shows the trade. With
+enough sounds, a limit of 0.9 loses few answers. With few sounds or few
+directions, it removes most of the wrong answers.
+
+\begin{table}[t]
+\caption{Belief Limit in Simulation: Sure Runs of 200, and of These the
+Runs Wrong by More Than 10~cm}
+\label{tab:belief}
+\centering
+\begin{tabularx}{\columnwidth}{Xccc}
+\toprule
+Limit & 3 places & 5 places & 1 minute, 19 sounds \\
+\midrule
+0.5 & 78 (34) & 188 (3) & 79 (10) \\
+0.7 & 59 (21) & 184 (1) & 57 (4) \\
+0.8 & 50 (16) & 179 (1) & 46 (2) \\
+0.9 & 35 (10) & 171 (1) & 20 (1) \\
+0.95 & 23 (4) & 157 (0) & 5 (0) \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\emph{One direction when the place is not sure.}
+For sounds at the side
+of the axis, the share of wrong choices depends on the belief of the
+place: 1 to 5\% at 0.9 or more, 3 to 9\% from 0.7 to 0.9, and 6 to 17\%
+under 0.7. With sounds from two places only, 11 to 15\% were wrong at
+each belief of the place, also at 0.9 or more. With sounds from one
+direction only, 37 to 47\% of the choices were wrong, and the belief for each sound did not show it. This is the
+reason for the faint mirror between 0.7 and 0.9 and for two equal
+directions below.
+
+\emph{After a motion of the watch.} Table~\ref{tab:kept} shows the place
+error after a motion to an unknown place, with the kept clock line and
+with no kept clock line. With the kept clock line, three sounds give a
+first place. In a run with eight motions one after the other, the median error stayed between 4.8 and 6.1~cm after each motion.
+
+\begin{table}[t]
+\caption{Median Place Error (cm) After a Motion of the Watch to an Unknown
+Place, in Simulation}
+\label{tab:kept}
+\centering
+\begin{tabularx}{\columnwidth}{Xcccc}
+\toprule
+ & \multicolumn{2}{c}{No UWB} & \multicolumn{2}{c}{With UWB} \\
+New sounds & Kept clock & No clock & Kept clock & No clock \\
+\midrule
+3 & 10.7 & none & 6.1 & none \\
+5 & 7.4 & 19.5 & 5.2 & 10.5 \\
+12 & 5.9 & 8.2 & 3.9 & 4.7 \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\emph{Source tracking.} The watch moves between four places with 12 new
+sounds at each place, and no motion is measured. Table~\ref{tab:tracks}
+compares the system with and with no tracker. For sources that have no
+twin at the mirror place, the tracker alone gave one direction for 89 to
+93\% of the sounds, and 0 to 2\% were wrong. A twin is a second source
+within 25 degrees of the mirror place. For sources with a twin, the
+tracker alone gave one direction for 38 to 41\%, and 2 to 6\% were
+wrong. This is the cause of the lower share for all sources. With only three sources, 69
+to 76\% of the sounds got one direction, and 7\% of these were wrong at
+the first place and 12 to 15\% at the later places. With no UWB distance,
+72 to 87\% got one direction, and 2 to 5\% were wrong. With five sources
+the tracker found 63 to 83\% of the wrong wrist assumptions, and it
+changed 0 to 8\% of the right ones. With three sources it found 43 to
+61\% and changed 4 to 15\%.
+
+\begin{table}[t]
+\caption{Source Tracking in Simulation (Watch at Four Places)}
+\label{tab:tracks}
+\centering
+\begin{tabularx}{\columnwidth}{Xcc}
+\toprule
+Measure & No tracker & Tracker \\
+\midrule
+One direction before the new place is known & 0\% & 58 to 61\% \\
+\quad of these wrong & n/a & 1 to 3\% \\
+Sounds with one direction & 56 to 64\% & 83 to 88\% \\
+Wrong direction, wrist assumption wrong in 30\% of runs & 26 to 36\% &
+1\% at the first place, 5 to 8\% later \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\emph{Sensitivity to the stereo error.} The cases above use a stereo
+noise of 15\us. The devices showed larger errors
+(Section~\ref{sec:evalstereo}). Table~\ref{tab:sens} repeats the default
+case and the case with four places of the watch with more noise. It also
+has a case with an error that depends on the half of the axis, as on our
+phone: $-38$\us{} on one half and $+118$\us{} on the other. We give both
+orders of the two values, because we did not match the axis of the
+simulation to the ends of the phone.
+
+\begin{table}[t]
+\caption{Sensitivity to the Stereo Error in Simulation (200 Runs)}
+\label{tab:sens}
+\centering
+\begin{tabularx}{\columnwidth}{Xccc}
+\toprule
+Stereo error & Sure (wrong) & Median & Four places \\
+\midrule
+Noise 15\us & 171 (1) & 3.0 & 83 to 88 (1 to 8) \\
+Noise 50\us & 179 (21) & 5.0 & 76 to 87 (10 to 19) \\
+Noise 100\us & 173 (60) & 8.4 & 68 to 83 (26 to 41) \\
+Noise 150\us & 177 (98) & 11.4 & 60 to 80 (43 to 55) \\
+Halves $-38$, $+118$\us & 146 (62) & 9.4 & 88 to 93 (4 to 8) \\
+Halves $+118$, $-38$\us & 100 (78) & 14.9 & 75 to 87 (26 to 36) \\
+\bottomrule
+\end{tabularx}
+
+\vspace{2pt}
+\raggedright\footnotesize Sure (wrong): runs with a sure place, and of
+these the runs with an error over 10~cm. Median: place error of all runs
+in cm. Four places: percent of sounds with one direction, and of these
+the percent that are wrong by more than 30 degrees, with the tracker.
+\end{table}
+
+The result is clear and not good. With a noise of 50\us{} or more, the
+method fails. The number of sure places stays between 171 and 179, but the number of
+sure places that are wrong grows from 1 to 21, 60, and 98. The estimator
+does not know the size of the stereo error, and it is sure when it must
+not be. With a noise of 100\us{} or more, a part of the wrong directions
+is not a wrong side: the angle of the phone alone is then wrong by more
+than 30 degrees for many sounds. We did not count the two parts apart.
+The error by halves gives fewer sure places, and 62 of 146 or 78 of 100
+of them are wrong. With this error the tracker still gives one direction
+for most sounds. The wrong share depends on the order of the two values:
+4 to 8\% in one order and 26 to 36\% in the other. We do not know which
+order is that of our phone. The estimator needs a stereo error
+under about 50\us, or a model of the larger error, before the numbers of
+Table~\ref{tab:sim} hold on a device.
+
+\emph{Cause of the wrong sure places.} A stereo error moves the best
+place toward the phone. The median of the estimated distance minus the
+true distance was $-0.6$, $-2.5$, $-4.6$, and $-5.7$~cm at a noise of
+15, 50, 100, and 150\us. The cosine of the direction is an input of the
+fit, and an error in an input of a fit makes the fitted slope smaller.
+The belief is narrow around the moved place, so the number of sure
+places stays and the number of wrong ones grows. We tried three changes
+that use the residuals of the fit: a wider belief when the residuals
+spread, a model that knows the true error of the cosine, and an error of
+the cosine that grows with the distance. None lowered the share of sure
+places that are wrong by much. At 100\us{} the first change gave 100
+sure places and 25 wrong, and the base gave 173 and 60. The residuals of
+right runs and of wrong runs were the same, because the unknowns of the
+place and of the clock take up the error. A UWB distance helps, because
+the shift is along the distance: at 50\us, 7 of 193 sure places were
+wrong with the distance and 21 of 179 with no distance, and at 100\us,
+32 of 186 and 60 of 172. It does not remove the problem. A fourth change replaced the cosine
+of each sound by the mean of the cosines near it. It helped only at
+50\us{} (7 of 154 wrong), and at 15\us{} it lowered the sure places from
+171 to 112, because sources at near angles join. As an upper limit, we
+gave each sound the mean cosine of its true source. The shift of the
+distance at 100\us{} then fell from $-4.6$ to $-0.9$~cm, and the wrong
+sure places fell from 60 of 173 to 15 of 91. This agrees with the cause above. The
+error by halves stayed: 49 of 116 and 35 of 46 sure places were wrong.
+A mean over sounds removes a random error and not an error that depends
+on the direction. The way that remains is a calibration of the stereo
+time for each direction.
+
+\emph{The same question on the recordings.} We ran the estimator again
+on the recordings of the devices (Section~\ref{sec:evalstereo}). The
+spread of the residuals was 0.03 to 0.7 of the value that the model
+expects. The exception was the start of one recording of claps, with
+0.8 to 1.3 for the first 35 sounds. The model expects an error of 200\us{} for the time difference
+between the devices. From this we estimate that the true error was about
+10 to 130\us. This is a rough estimate (the spread times 200\us) and
+not a measurement. If it holds, the 150\us{} and the 12\% of wrong
+matches of the simulation are too large for this error. A small residual
+did not mean a right place. In the recording of a voice the fit agreed
+within about 20\us{} (a spread of 0.08 to 0.13), and the place was
+0.33~m at 118 degrees, when the true place was about 0.5~m at 90
+degrees. The belief of this place was 0.72, so the estimator was not
+sure of it. The mean of the cosines did
+not move the places: the voice recording gave 0.33~m at 115 degrees,
+and the recording of claps stayed at 0.48~m and 146 to 150 degrees
+(UWB: 0.51~m). Our reading, which we did not test, is that the stereo error
+of the phone is not a random error of each sound, and that in the voice
+recording the sounds came from one place and the stereo error made
+false groups of angles.
+
+\emph{Sensitivity to the limits of the tracker.} We changed three limits
+in the same simulation.
+\begin{itemize}
+\item \emph{Sounds that one place counts as} (1, 3, 6, no limit). With 5
+sources the share of sounds with one direction grew from 80 to 84\% to
+84 to 92\%, and the wrong share stayed at 1 to 9\%. With 3 sources it grew
+from 65 to 73\% to 75 to 82\%, and the wrong share stayed at 7 to 16\%. In
+this simulation the limit of 3 gives no gain. The limit guards against
+errors that all sounds at one place share, and the simulation has only
+one such error, the wrong side of the wrist.
+\item \emph{Evidence for a sure side} (3, 4, 5, 6, 8). The directions
+that the app shows did not change. Only the split between sure and
+probable sources changed. With 5 sources, the sure sources were wrong
+for 1 to 4\% of the sounds at each limit. With 3 sources they were wrong
+for 6 to 11\%, and for 6 to 9\% at a limit of 8. With few sources a sure
+side is less sure than its name says.
+\item \emph{Time error for a turn of the phone} (40, 80, 150, 250\us), in
+a simulation with no watch, 1 to 5 sources that sound, and turns of 30
+to 150 degrees (2000 runs). The value changes how many sounds get a side, not how many
+are wrong. After one turn, 62\% of the sounds of a room with one source
+got a probable side at 80\us, 57\% at 150\us, and 25\% at 250\us. The wrong
+share depends on the number of sources that sound: under 1\% with one
+source, about 6\% with two, 13\% with three, and 21\% with five. With a
+noise of 100\us{} it is 4\% with one source and 30\% with five. A side
+from turns alone is weak in a room with several sources.
+\end{itemize}
+
+\subsection{First Recordings on the Devices}
+
+All recordings are from one user in one room on one day. They are
+observations, not statistics. The sound source was the loudspeaker of a
+laptop or a voice. In the stereo tests the phone was in a case and lay on
+a bed with a blanket.
+
+\subsubsection{Stereo Time Difference}
+\label{sec:evalstereo}
+
+\emph{Eight directions.} A laptop played noise in parts of 8~s. Between
+the parts the user turned the phone by about 45 degrees, and the
+gyroscope gave the angle. In each direction the value was steady within
+some microseconds. Table~\ref{tab:eight} gives the values. The size of the
+cosine agrees with the other fits (354\us). The offset does not: the four
+directions on the half of the bottom end fit an offset of $-38$\us{}
+with a residual of 7\us, and the four on the half of the top end fit
+$+118$\us{} with 8\us. The value at the top end was $+473$\us{} in this
+test, $+364$\us{} in a test with four directions, and $+205$ to
+$+547$\us{} in tests with a voice. The value at the bottom end was
+$-360$ to $-385$\us{} in all tests. The app gave no value in four of the
+eight directions. \authornote{Repeat this test on a hard table, with and
+with no case, and with one small loudspeaker. A laptop has more than one
+speaker unit.}
+
+\begin{table}[t]
+\caption{Stereo Time Difference for Noise From Eight Directions (One
+Session, Phone in a Case on a Soft Surface)}
+\label{tab:eight}
+\centering
+\begin{tabularx}{\columnwidth}{Xcc}
+\toprule
+Direction of the source & Measured (\textmu s) & Value from the app \\
+\midrule
+Near the top end & $+473$ & none \\
+Right, toward the top & $+322$ & none \\
+Right side & $+58$ & $+58$ \\
+Right, toward the bottom & $-372$ & $-372$ \\
+Left, toward the bottom & $-361$ & $-361$ \\
+Left, between bottom and side & $-229$ & $-229$ \\
+Left side & $+34$ & none \\
+Left, toward the top & $+381$ & none \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\emph{Quiet sounds.} In about 700 kept sounds, the share of sounds with
+the false value near $-120$\us{} grew as the level at the phone fell:
+2\% above $-30$~dB, 11\% from $-35$ to $-30$~dB, 17\% from $-40$ to
+$-35$~dB, and about 25\% under $-40$~dB. In the voice recording of
+Table~\ref{tab:device}, 28 of the 129 sounds in the place calculation had
+this value. For the place calculation this is one false source that turns
+with the phone.
+
+To test the background subtraction, a laptop played the same speech five
+times, each time 6~dB quieter, with the phone at rest. The loud speech
+gave $+334$\us{} within 10\us, and this is the reference.
+Table~\ref{tab:quiet} gives the results. For speech 7 and 12~dB above the
+background, the plain calculation was right for 29 sounds and wrong for
+13, and the calculation with the background was right for 31 and wrong
+for 2. This is one direction, one synthetic voice, and one room.
+
+\begin{table}[t]
+\caption{Quiet Speech: Sounds With the Right Value and With a Wrong Value
+(One Session)}
+\label{tab:quiet}
+\centering
+\begin{tabularx}{\columnwidth}{Xcc}
+\toprule
+Level above the background & Plain & Background removed \\
+\midrule
+\multicolumn{3}{l}{\emph{Pieces of 0.4~s}} \\
+12~dB & 16, 5 & 19, 0 \\
+7~dB & 13, 8 & 12, 2 \\
+4~dB (the app does not count these) & 6, 15 & 8, 2 \\
+\multicolumn{3}{l}{\emph{Blocks of 0.25~s}} \\
+17~dB & 15, 5 & 16, 0 \\
+12~dB & 12, 7 & 10, 0 \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsubsection{Clock}
+
+The clock estimate works (Section~\ref{sec:measures}): 306 matched sounds
+in 181~s, and a drift of 13.0~ppm against 13.4~ppm from the beacons.
+
+\subsubsection{Place of the Watch}
+
+Table~\ref{tab:device} gives two early recordings in which neither device
+moved. The watch lay at the left side of the phone, about 0.5~m away. The
+estimator found that the watch is at the side of the phone and not at its
+ends. The distance and the angle are far from the accuracy of the
+simulation, and with a known distance the estimator was sure of a place
+that was 26~cm wrong. These recordings used the first stereo fit (300\us)
+and no background subtraction, and in the clap recording 80\% of the
+matched sounds were one quiet sound of the room from one direction.
+\authornote{Run these recordings again with the present calibration, and
+make a recording with the place of the watch measured by a ruler.}
+
+\begin{table}[t]
+\caption{Place of the Watch on the Devices With the First Stereo Fit
+(True: 90 Degrees From the Top End, About 0.5~m)}
+\label{tab:device}
+\centering
+\begin{tabularx}{\columnwidth}{Xll}
+\toprule
+Recording and method & Answer & Sure \\
+\midrule
+Voice from 5 places, sounds only & 0.26~m, 105 deg & No \\
+Voice, with the ruler distance & 0.46~m, 120 deg & Yes \\
+Claps from 5 places, sounds only & 0.19~m, 116 deg & No \\
+Claps, with the UWB distance & 0.48~m, 135 deg & Yes \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsubsection{A Recording With Known Sides}
+\label{sec:evaltruth}
+
+In this recording the sides are known, and the angles are not. The phone
+lay in front of a laptop with its long axis along the edge of the desk.
+The laptop was on one side of the axis. The user, with the watch on the
+left wrist, was on the other side. In each of three places of the wrist,
+the laptop played speech and noise, and the user then counted from one to
+ten. Place 2 was about 20~cm from place 1, and place 3 was place 1 again.
+The user set the places by eye. There was no UWB distance.
+
+\emph{Place 1.} The app put the laptop on the side of the laptop and the
+voice on the side of the user.
+
+\emph{Directly after the first motion.} Before the app had a new place,
+the tracker drew 43 of 46 laptop sounds and 5 of 5 voice sounds with one
+direction on the right side. It drew the other 3 with two directions and
+none on the wrong side. This is the first result with real sounds for the
+claim that a source keeps its side when the wrist moves.
+
+\emph{Place 3.} For the second motion the watch measured a displacement of
+0.61~m, where the real motion was about 0.2~m. The estimator used this
+value, joined the old sounds with the new ones, and was sure of a wrong
+place. Table~\ref{tab:truth} shows the laptop sounds at place 3 with this
+rule and with the present rule (a replay of the same recording).
+
+\begin{table}[t]
+\caption{Laptop Sounds at Place 3 of the Recording With Known Sides}
+\label{tab:truth}
+\centering
+\begin{tabularx}{\columnwidth}{Xccc}
+\toprule
+Rule for a motion of the watch & Right side & Wrong side & Both shown \\
+\midrule
+Use the measured displacement & 27 & 11 & 8 \\
+New place for each motion & 44 & 0 & 2 \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\emph{Limits of this recording.} The side of the watch was the assumption
+of the app, and the assumption was true. The recording shows that the
+evidence agrees. It does not show that the app finds the side of the
+watch alone. There were two sources: the two speakers of the laptop had
+nearly the same stereo time and were one direction for the app. The
+places of the wrist were not measured. The answers for the same place
+were 0.33~m at place 1 and 0.24~m at place 3, and the answer of 0.13~m at
+place 2 is doubtful. The stereo time of the same speaker changed by 30 to
+60\us{} when only the arm of the user moved, so a near body changes the
+value.
+
+\subsection{Planned Experiments}
+
+\emph{Setup.} A quiet room and a room with normal noise (level in dBA and
+reverberation time). The phone lies at the center of a paper grid with
+marks at each 10~cm and lines at each 30 degrees. A small speaker at 1.5~m
+and 3~m plays test sounds (a door knock, a name call, an alarm, speech,
+music) from 12 directions. A camera above the table records a marker on
+the watch.
+
+\emph{Experiment 1: stereo angle of the phone alone.} A turntable turns
+the phone in steps of 15 degrees, on a hard table and on a soft surface,
+with and with no case. Table~\ref{tab:exp1} gives the angle
+error for each kind of sound.
+
+\begin{table}[t]
+\caption{Stereo Angle of the Phone Alone}
+\label{tab:exp1}
+\centering
+\begin{tabularx}{\columnwidth}{Xccc}
+\toprule
+ & \multicolumn{2}{c}{Median error (deg)} & Sounds with \\
+Sound & Side of axis & Ends of axis & a result (\%) \\
+\midrule
+Speech & \tbd{} & \tbd{} & \tbd{} \\
+Alarm & \tbd{} & \tbd{} & \tbd{} \\
+Door knock & \tbd{} & \tbd{} & \tbd{} \\
+Music & \tbd{} & \tbd{} & \tbd{} \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\emph{Experiment 2: place of the watch.} The watch is at known places (8
+directions, 0.2 to 0.8~m) on a stand and then on the wrist of a
+participant who types, reads, and drinks. Table~\ref{tab:exp2} gives the
+results. The column ``sure but wrong'' is the most important one: it
+measures how often the system misleads the user.
+
+\begin{table*}[t]
+\caption{Place of the Watch}
+\label{tab:exp2}
+\centering
+\begin{tabularx}{\textwidth}{lYYYYY}
+\toprule
+Condition & Time to a sure place (s) & Median place error (cm) & Sure but
+wrong by more than 10~cm (\%) & Side found (\%) & Time with a sure place
+(\%) \\
+\midrule
+Watch on a stand, sounds only & \tbd{} & \tbd{} & \tbd{} & n/a & \tbd{} \\
+Watch on a stand, with UWB & \tbd{} & \tbd{} & \tbd{} & n/a & \tbd{} \\
+On the wrist, sounds only & \tbd{} & \tbd{} & \tbd{} & \tbd{} & \tbd{} \\
+On the wrist, with UWB & \tbd{} & \tbd{} & \tbd{} & \tbd{} & \tbd{} \\
+Earlier design with beacons & \tbd{} & \tbd{} & \tbd{} & \tbd{} & \tbd{} \\
+\bottomrule
+\end{tabularx}
+\end{table*}
+
+\emph{Experiment 3: direction of sounds.} The speaker plays from the 12
+directions while the participant works. Table~\ref{tab:exp3} gives the
+results.
+
+\begin{table*}[t]
+\caption{Sound Direction}
+\label{tab:exp3}
+\centering
+\begin{tabularx}{\textwidth}{lYYYY}
+\toprule
+Condition & Median direction error (deg) & Sounds with one direction (\%)
+& Correct side of the axis (\%) & Wrong by more than 30 deg (\%) \\
+\midrule
+Phone stereo alone & \tbd{} & 0 (two directions) & 50 (by chance) &
+\tbd{} \\
+Phone and watch, side assumed from the wrist & \tbd{} & \tbd{} & \tbd{} &
+\tbd{} \\
+Phone and watch, side measured & \tbd{} & \tbd{} & \tbd{} & \tbd{} \\
+\bottomrule
+\end{tabularx}
+\end{table*}
+
+\emph{Experiment 4: user study.} \tbd[N] participants who are deaf or hard
+of hearing sit at a desk and work. \authornote{A first study can use
+hearing participants with noise-masking headphones.} Sounds come from
+random directions. The participant points to the direction of each sound.
+The measures are the pointing error, the time to respond, the rate of
+missed sounds, and a questionnaire on trust and workload. We compare an
+alert with no direction, an alert with two directions, and an alert with
+one direction. \authornote{This experiment needs ethics approval.}
+
+% ---------------------------------------------------------------------
+\section{Discussion and Limitations}
+\label{sec:discussion}
+
+\subsection{Limits}
+
+\begin{itemize}
+\item \emph{The stereo channels of the phone.} The method rests on the
+stereo angle. On our phone the offset of the stereo time difference
+changed with the half of the axis and from test to test, and some
+directions gave no value. This is the largest gap between the simulation
+and the devices. In the simulation, a stereo error of 50\us{} or more
+gave many places that were sure and wrong (Table~\ref{tab:sens}). The
+belief of the estimator does not show this error, and small residuals
+are not evidence of a right place. Users put a phone on beds and sofas, so the method must
+work on a soft surface too.
+\item \emph{Twin sources.} Two sources at mirror places are one source
+for the phone. The tracker then gives no side.
+\item \emph{Sounds from several directions.} A quiet room, or a room with
+one source, gives no place. The system then shows two directions for a
+sound. Three directions can give a wrong place that looks sure.
+\item \emph{The side needs a turn of the phone.} Until the phone turns,
+the side is an assumption from the wrist that wears the watch. The assumption is wrong if the phone
+lies the other way round.
+\item \emph{Short sounds.} Claps and knocks give a poor time difference
+between the devices. These are sounds that matter to the user. An onset
+detector and a short window can help. \authornote{Not tested.}
+\item \emph{Motions of the watch.} Each motion of the watch needs a new
+place. The clock line and the sides of the sources stay, but a first sure
+place is necessary before there is a clock line to keep.
+\item \emph{Reflections.} A reflection is a sound from another direction.
+In principle it adds a direction. With pieces of 0.4~s it is only an
+error.
+\item \emph{Height.} The model is in the horizontal plane. A source or a
+watch above the desk adds an error.
+\item \emph{Phone in motion.} If the phone is in a pocket or a hand, the
+method needs an extension.
+\item \emph{Chosen values.} The limits of the tracker and of the
+estimator in Table~\ref{tab:impl} are choices and not derived values.
+We compared several values in the simulation for four of them only: the
+belief limit of a sure place (Table~\ref{tab:belief}), the belief limit
+of 0.8 for the direction of one sound, the evidence of 2.5 that changes
+the side of the wrist (against 1.5 and 4.0), and the evidence of 2.0 for
+a probable side (against 3.0). The chance of 0.06 for a turn of the phone
+follows from a design rule: one turn must give more evidence than a
+probable side needs and less than a sure side needs. An earlier rule made
+a side sure after one turn, and it was wrong in 9 to 28 of 100 simulated
+turns. The limit of 3 sounds for a source at another axis came from one
+recording, where sources with one sound blocked the evidence. We set the
+other values with no comparison. One example is
+the time error of 80\us{} for a turn of the phone. The offset of the
+stereo time difference changed by about 150\us{} on our phone, which is
+more. In the simulation, 80 and 150\us{} gave nearly the same result, and
+the limit of 3 sounds for one place gave no gain
+(Section~\ref{sec:eval}). A controlled test must set these values.
+\item \emph{Platform.} We tested one phone model and one watch model.
+\end{itemize}
+
+\subsection{Why the System Gives No Distance}
+
+Three microphones at known places can give the position of a source and
+not only its direction. In our setting they cannot, because the devices
+are too near to each other. Distance comes from the difference between
+the directions of the source from two points. For two points 30~cm apart
+this difference is at most 17 degrees for a source at 1~m, 9 degrees at
+2~m, and 4 degrees at 4~m. Our direction error is 5 to 10 degrees, and
+the place of the watch is known to 5 to 10~cm.
+
+Table~\ref{tab:range} gives a simulation. With the present errors the
+distance estimate covered the full search range. With a place of the
+watch known to 1~cm and one third of the timing error, a source at 1~m
+was placed between 0.7 and 2.1~m. In the same runs the direction and the
+side were right for more than 96\% of the sounds. The simulation takes
+the clock line as known, so the devices are worse. The radar therefore
+shows a direction only. A distance needs a longer baseline, for example a
+user who walks in the room with the watch.
+
+\begin{table}[t]
+\caption{Range of the Distance Estimate for a Source in Simulation}
+\label{tab:range}
+\centering
+\begin{tabularx}{\columnwidth}{Xcc}
+\toprule
+Condition & Source at 1~m & Source at 2~m \\
+\midrule
+Present errors, 1 watch place & 0.2 to 40~m & 0.2 to 40~m \\
+Present errors, 3 watch places & 0.3 to 40~m & 0.3 to 40~m \\
+Place to 1~cm, one third of the timing error, 3 places & 0.7 to 2.1~m &
+0.9 to 12~m \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{Why the Mirror Ambiguity Is Not the Contribution}
+
+A third microphone off the axis removes the mirror ambiguity. The calibration of an array from ambient sound is also not new as a principle (Section~\ref{sec:related}). Robots and hearing aids have used a third microphone for a long time, and a person who turns the
+head uses the same fact. The value of this work is in the conditions:
+the third microphone has an unknown and changing position, an unknown
+clock, and a different recording path, and the system adds no signal and
+no hardware. The same method can apply to earphones, glasses, or a second
+phone. \authornote{This is a claim only until an experiment shows it.}
+
+% ---------------------------------------------------------------------
+\section{The Earlier Design With Beacons}
+\label{sec:beacon}
+
+Before the method of this paper, the system used active ranging. The code
+is still in the app (a launch argument turns it on), and it serves as a
+baseline. This section gives a summary and the reasons for the change.
+
+\subsection{Method}
+
+The phone and the watch each played a pair of chirps, one from 19 to
+21.5~kHz and one from 21.5 to 19~kHz, 100~ms each, about one time each
+second. The two-way method of BeepBeep \cite{beepbeep} gave the distance
+with no clock synchronization, and the same arrival times gave the clock
+offset. A line fit over 10~minutes followed the drift. A particle filter
+with 1500 particles then joined the distances with the motions of the
+watch between rests to track the place of the watch. Each particle held
+the place, the height, and the turn of the frame of the watch, so the
+compass of the watch was not necessary. One alignment gesture by the user
+gave the first value of the turn.
+
+Three additions came later. (1) The two chirps of a pair shift in opposite
+directions when the distance changes (Doppler effect), so their difference
+gives the speed along the line between the devices, and their mean gives
+a distance without that error. In a test with made sound, the speed was
+right within 3\% and 1~cm/s for speeds up to 1~m/s (simulation). (2) The
+barometers of the two devices give the change of the height difference.
+They differed by a fixed 65~Pa, which is 5.5~m of height, and the noise
+at rest was 0.1 to 0.2~Pa, which is 1 to 2~cm (one session). (3) A second
+filter that integrates each sample of the acceleration, and not only
+motions between rests, kept the place in cases where the first filter lost
+it (Table~\ref{tab:flow}, simulation).
+
+\begin{table}[t]
+\caption{Tracking With Beacons in Simulation (100 Runs Each): Runs With a
+Sure Place, and of These the Runs Wrong by More Than 30 Degrees}
+\label{tab:flow}
+\centering
+\begin{tabularx}{\columnwidth}{Xcc}
+\toprule
+Case & Each sample & Rest to rest \\
+\midrule
+After 3 motions with rests & 90 (4) & 67 (5) \\
+Typing for 30~s, seen as motion & 90 (3) & 0 \\
+Typing for 30~s, seen as rest & 99 (1) & 70 (2) \\
+After 8~s of waving & 74 (8) & 0 \\
+After 6 motions with no rest & 73 (5) & 0 \\
+After a slow drift of 0.30~m & 60 (18) & 54 (16) \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{What We Learned}
+
+\begin{itemize}
+\item The tracker must be honest about what it does not know. After a
+motion that it could not measure, an early version gave a sure place at a
+wrong direction in 29 of 160 runs. Rules that widen the estimate and wait
+for agreement reduced this to 3 of 160 (simulation). The method of this
+paper keeps this principle.
+\item About 20\% of the beacons failed a clock test of 0.4~ms, most of
+them while the arm moved (one session).
+\item The phone played the beacon from two speakers. The upper speaker
+reached the microphone of the phone about 0.5~ms later than the lower
+one, and the distance from the upper speaker alone was 8 to 12~cm shorter
+at the same place (one session).
+\item Clock synchronization from ambient sound was good enough to replace
+the beacon: a first simulation on 27~minutes of recorded events gave a
+median clock error of 0.20~ms with a window of 30~s and 0.08~ms with
+120~s.
+\end{itemize}
+
+\subsection{Why We Changed}
+
+The band from 19 to 21.5~kHz is not audible to most adults, but children,
+young adults, and pets can hear it. One exchange each second costs energy
+on both devices. On our phone the beacon needs the measurement audio mode,
+and stereo recording needs another mode. In the stereo mode the noise
+floor in the beacon band rose from 7~dB to more than 26~dB, and the phone
+did not find its own beacon (one session, 309 beacons). The system could
+have the beacon or the stereo angle, not both. The method of this paper
+needs only the stereo angle.
+
+% ---------------------------------------------------------------------
+\section{Conclusion}
+\label{sec:conclusion}
+
+A phone and a watch can form a microphone array that
+calibrates itself from the sounds of the room. Each sound gives a stereo
+angle at the phone and a time difference between the devices. Sounds from
+four or more directions give the place of the watch and the clock line. A
+tracker keeps the side of each source, so a motion of the wrist costs
+only the place of the watch, and each new place adds evidence. In
+simulation the method finds the place within some centimeters and gives
+one direction for most sounds. On the devices, the clock estimate works,
+and in one recording the sources kept the right side across a motion of
+the wrist. The place of the watch and the stereo angle are not yet exact
+on the devices, and the same array cannot give the distance of a source.
+\authornote{Add the main results of the experiments.} The method needs no
+added hardware and plays no signal, so a user who is deaf or hard of
+hearing can get the direction of a sound from two devices that many people
+already own.
+
+\section*{Acknowledgment}
+
+This work started as a project in the Computer Application Design
+course of Tech University of Korea. The course uses TU-PBL (Think
+Up-Problem Based Learning), a teaching method of the university. The authors thank the
+university for this opportunity.
+
+\section*{Use of AI Tools}
+
+The authors used an AI assistant (Claude, Anthropic) in this work. The
+assistant wrote drafts of the text of this paper and edited them. It
+searched for related work, and it compared the statements about each
+cited paper with the full text of that paper. It also wrote parts of the
+software of the system and of the simulation scripts, and it processed
+the recordings. The authors set the design and the claims, did the tests
+on the devices, and checked the text, the references, the code, and the
+numbers. The authors are responsible for all content of this paper. The
+AI assistant is not an author.
+
+% ---------------------------------------------------------------------
+% The authors, titles, venues, pages, and DOIs below were compared with the
+% Crossref records and the arXiv records on 2026-12-08. The statements in
+% the text were compared with the full papers.
+\begin{thebibliography}{40}
+
+\bibitem{soundwatch}
+D. Jain, H. Ngo, P. Patel, S. Goodman, L. Findlater, and J. Froehlich,
+``SoundWatch: Exploring smartwatch-based deep learning approaches to
+support sound awareness for deaf and hard of hearing users,'' in
+\emph{Proc. 22nd Int. ACM SIGACCESS Conf. Comput. Accessibility
+(ASSETS)}, 2020, pp. 1--13, doi: 10.1145/3373625.3416991.
+
+\bibitem{goodman}
+S. Goodman, S. Kirchner, R. Guttman, D. Jain, J. Froehlich, and
+L. Findlater, ``Evaluating smartwatch-based sound feedback for deaf and
+hard-of-hearing users across contexts,'' in \emph{Proc. CHI Conf. Human
+Factors Comput. Syst.}, 2020, pp. 1--13, doi: 10.1145/3313831.3376406.
+
+\bibitem{huang}
+J. Z. Huang, H. Chhabria, and D. Jain, ``\,`Not there yet': Feasibility
+and challenges of mobile sound recognition to support deaf and
+hard-of-hearing people,'' in \emph{Proc. 25th Int. ACM SIGACCESS Conf.
+Comput. Accessibility (ASSETS)}, 2023, pp. 1--14,
+doi: 10.1145/3597638.3608431.
+
+\bibitem{hmd}
+D. Jain, L. Findlater, J. Gilkeson, B. Holland, R. Duraiswami, D. Zotkin,
+C. Vogler, and J. E. Froehlich, ``Head-mounted display visualizations to
+support sound awareness for the deaf and hard of hearing,'' in
+\emph{Proc. 33rd Annu. ACM Conf. Human Factors Comput. Syst. (CHI)},
+2015, pp. 241--250, doi: 10.1145/2702123.2702393.
+
+\bibitem{glasses}
+J. Liu, ``Developing an AI-guided assistant device for the deaf and
+hearing impaired,'' 2025, \emph{arXiv:2507.14215}.
+
+\bibitem{speechcompass}
+A. Dementyev, D. Kanevsky, S. Yang, M. Parvaix, C. Lai, and A. Olwal,
+``SpeechCompass: Enhancing mobile captioning with diarization and
+directional guidance via multi-microphone localization,'' in \emph{Proc.
+CHI Conf. Human Factors Comput. Syst.}, 2025, pp. 1--17,
+doi: 10.1145/3706598.3713631.
+
+\bibitem{visaural}
+B. M. Gorman, ``VisAural: A wearable sound-localisation device for people
+with impaired hearing,'' in \emph{Proc. 16th Int. ACM SIGACCESS Conf.
+Comput. Accessibility (ASSETS)}, 2014, pp. 337--338,
+doi: 10.1145/2661334.2661410.
+
+\bibitem{async1}
+C. Zhang, J. Wang, and H. Kong, ``Asynchronous microphone array
+calibration using hybrid TDOA information,'' in \emph{Proc. IEEE/RSJ Int.
+Conf. Intell. Robots Syst. (IROS)}, 2024, pp. 913--918,
+doi: 10.1109/IROS58592.2024.10801363.
+
+\bibitem{async2}
+C. Zhang, W. Pan, X. Han, and H. Kong, ``Calibration of multiple
+asynchronous microphone arrays using hybrid TDOA,'' in \emph{Proc. IEEE
+Int. Conf. Acoust., Speech Signal Process. (ICASSP)}, 2025, pp. 1--5,
+doi: 10.1109/ICASSP49660.2025.10889908.
+
+\bibitem{su}
+D. Su, T. Vidal-Calleja, and J. V. Miro, ``Simultaneous asynchronous
+microphone array calibration and sound source localisation,'' in
+\emph{Proc. IEEE/RSJ Int. Conf. Intell. Robots Syst. (IROS)}, 2015,
+pp. 5561--5567, doi: 10.1109/IROS.2015.7354165.
+
+\bibitem{dia}
+S. Sur, T. Wei, and X. Zhang, ``Autodirective audio capturing through a
+synchronized smartphone array,'' in \emph{Proc. 12th Annu. Int. Conf.
+Mobile Syst., Appl., Services (MobiSys)}, 2014, pp. 28--41,
+doi: 10.1145/2594368.2594380.
+
+\bibitem{beepbeep}
+C. Peng, G. Shen, Y. Zhang, Y. Li, and K. Tan, ``BeepBeep: A high accuracy
+acoustic ranging system using COTS mobile devices,'' in \emph{Proc. 5th
+Int. Conf. Embedded Netw. Sensor Syst. (SenSys)}, 2007, pp. 1--14,
+doi: 10.1145/1322263.1322265.
+
+\bibitem{swordfight}
+Z. Zhang, D. Chu, X. Chen, and T. Moscibroda, ``SwordFight: Enabling a new
+class of phone-to-phone action games on commodity phones,'' in
+\emph{Proc. 10th Int. Conf. Mobile Syst., Appl., Services (MobiSys)},
+2012, pp. 1--14, doi: 10.1145/2307636.2307638.
+
+\bibitem{survey}
+C. Cai, R. Zheng, and J. Luo, ``Ubiquitous acoustic sensing on commodity
+IoT devices: A survey,'' \emph{IEEE Commun. Surveys Tuts.}, vol. 24,
+no. 1, pp. 432--454, 2022, doi: 10.1109/COMST.2022.3145856.
+
+\bibitem{reflectrack}
+Y. Zhuang, Y. Wang, Y. Yan, X. Xu, and Y. Shi, ``ReflecTrack: Enabling 3D
+acoustic position tracking using commodity dual-microphone smartphones,''
+in \emph{Proc. 34th Annu. ACM Symp. User Interface Softw. Technol.
+(UIST)}, 2021, pp. 1050--1062, doi: 10.1145/3472749.3474805.
+
+\bibitem{iatrack}
+J. Hu, H. Jiang, D. Liu, Z. Xiao, Q. Zhang, J. Liu, and S. Dustdar,
+``Combining IMU with acoustics for head motion tracking leveraging
+wireless earphone,'' \emph{IEEE Trans. Mobile Comput.}, vol. 23, no. 6,
+pp. 6835--6847, Jun. 2024, doi: 10.1109/TMC.2023.3325826.
+
+\bibitem{faceori}
+Y. Wang, J. Ding, I. Chatterjee, F. S. Parizi, Y. Zhuang, Y. Yan,
+S. Patel, and Y. Shi, ``FaceOri: Tracking head position and orientation
+using ultrasonic ranging on earphones,'' in \emph{Proc. CHI Conf. Human
+Factors Comput. Syst.}, 2022, pp. 1--12, doi: 10.1145/3491102.3517698.
+
+\bibitem{imuuwb}
+R. Liu, C. Yuen, T.-N. Do, D. Jiao, X. Liu, and U-X. Tan, ``Cooperative
+relative positioning of mobile users by fusing IMU inertial and UWB
+ranging information,'' in \emph{Proc. IEEE Int. Conf. Robot. Autom.
+(ICRA)}, 2017, pp. 5623--5629, doi: 10.1109/ICRA.2017.7989660.
+
+\bibitem{cossette}
+C. C. Cossette, M. Shalaby, D. Saussi\'e, J. R. Forbes, and J. Le Ny,
+``Relative position estimation between two UWB devices with IMUs,''
+\emph{IEEE Robot. Autom. Lett.}, vol. 6, no. 3, pp. 4313--4320,
+Jul. 2021, doi: 10.1109/LRA.2021.3067640.
+
+\bibitem{cappella}
+J. Miller, E. Soltanaghai, R. Duvall, J. Chen, V. Bhat, N. Pereira, and
+A. Rowe, ``Cappella: Establishing multi-user augmented reality sessions
+using inertial estimates and peer-to-peer ranging,'' in \emph{Proc. 21st
+ACM/IEEE Int. Conf. Inf. Process. Sensor Netw. (IPSN)}, 2022,
+pp. 428--440, doi: 10.1109/IPSN54338.2022.00041.
+
+\bibitem{plinge2016}
+A. Plinge, F. Jacob, R. Haeb-Umbach, and G. A. Fink, ``Acoustic microphone
+geometry calibration: An overview and experimental evaluation of
+state-of-the-art algorithms,'' \emph{IEEE Signal Process. Mag.}, vol. 33,
+no. 4, pp. 14--29, Jul. 2016, doi: 10.1109/MSP.2016.2555198.
+
+\bibitem{thrun}
+S. Thrun, ``Affine structure from sound,'' in \emph{Advances in Neural
+Information Processing Systems 18 (NIPS)}, 2005, pp. 1353--1360.
+
+\bibitem{wendeberg}
+J. Wendeberg, F. H\"oflinger, C. Schindelhauer, and L. Reindl,
+``Calibration-free TDOA self-localisation,'' \emph{J. Location Based
+Services}, vol. 7, no. 2, pp. 121--144, 2013,
+doi: 10.1080/17489725.2013.796410.
+
+\bibitem{wang2016}
+L. Wang, T.-K. Hon, J. D. Reiss, and A. Cavallaro, ``Self-localization of
+ad-hoc arrays using time difference of arrivals,'' \emph{IEEE Trans.
+Signal Process.}, vol. 64, no. 4, pp. 1018--1033, Feb. 2016,
+doi: 10.1109/TSP.2015.2498130.
+
+\bibitem{elbadawy}
+D. El Badawy, V. Larsson, M. Pollefeys, and I. Dokmani\'c, ``Localizing
+unsynchronized sensors with unknown sources,'' \emph{IEEE Trans. Signal
+Process.}, vol. 71, pp. 641--654, 2023, doi: 10.1109/TSP.2023.3245284.
+
+\bibitem{schmal2011}
+J. Schmalenstroeer, F. Jacob, R. Haeb-Umbach, M. H. Hennecke, and
+G. A. Fink, ``Unsupervised geometry calibration of acoustic sensor
+networks using source correspondences,'' in \emph{Proc. Interspeech},
+2011, pp. 597--600, doi: 10.21437/Interspeech.2011-240.
+
+\bibitem{jacob2013}
+F. Jacob, J. Schmalenstroeer, and R. Haeb-Umbach, ``DOA-based microphone
+array position self-calibration using circular statistics,'' in
+\emph{Proc. IEEE Int. Conf. Acoust., Speech Signal Process. (ICASSP)},
+2013, pp. 116--120, doi: 10.1109/ICASSP.2013.6637620.
+
+\bibitem{gburrek2022}
+T. Gburrek, C. Boeddeker, T. von Neumann, T. Cord-Landwehr,
+J. Schmalenstroeer, and R. Haeb-Umbach, ``A meeting transcription system
+for an ad-hoc acoustic sensor network,'' 2022, \emph{arXiv:2205.00944}.
+
+\bibitem{ellis}
+D. P. W. Ellis, H. Satoh, and Z. Chen, ``Detecting proximity from personal
+audio recordings,'' in \emph{Proc. Interspeech}, 2014, pp. 2519--2523,
+doi: 10.21437/Interspeech.2014-540.
+
+\bibitem{archerboyd}
+A. W. Archer-Boyd, W. M. Whitmer, W. O. Brimijoin, and J. J. Soraghan,
+``Biomimetic direction of arrival estimation for resolving front-back
+confusions in hearing aids,'' \emph{J. Acoust. Soc. Amer.}, vol. 137,
+no. 5, pp. EL360--EL366, May 2015, doi: 10.1121/1.4918297.
+
+\bibitem{earcase}
+X. Li, Y. Yang, Z. Ye, Y. Wang, and Y. Chen, ``EarCase: Sound source
+localization leveraging mini acoustic structure equipped phone cases for
+hearing-challenged people,'' in \emph{Proc. 24th Int. Symp. Theory,
+Algorithmic Found., Protocol Des. Mobile Netw. Mobile Comput.
+(MobiHoc)}, 2023, pp. 240--249, doi: 10.1145/3565287.3610270.
+
+\bibitem{appleuwb}
+Apple Inc., ``Learn about Ultra Wideband availability,'' Apple Support,
+Nov. 2026. [Online]. Available: https://support.apple.com/109512
+
+\bibitem{applewatch9}
+Apple Inc., ``Apple unveils Apple Watch Ultra 2,'' Apple Newsroom,
+Sep. 2023. [Online]. Available:
+https://www.apple.com/newsroom/2023/09/apple-unveils-apple-watch-ultra-2/
+
+\bibitem{appleni}
+Apple Inc., ``Nearby Interaction,'' Apple Developer Documentation.
+[Online]. Available:
+https://developer.apple.com/documentation/nearbyinteraction
+
+\bibitem{wang2024slam}
+J. Wang, Y. He, D. Su, K. Itoyama, K. Nakadai, J. Wu, S. Huang, Y. Li,
+and H. Kong, ``SLAM-based joint calibration of multiple asynchronous
+microphone arrays and sound source localization,'' \emph{IEEE Trans.
+Robot.}, vol.~40, pp.~4024-4044, 2024, doi: 10.1109/TRO.2024.3410456.
+
+\bibitem{wozniak2023}
+S. Wo\'zniak and K. Kowalczyk, ``Reverberation-robust self-calibration
+and synchronization of distributed microphone arrays by mitigating
+heteroscedasticity and outlier occurrence in TDoA measurements,''
+\emph{Sensors}, vol.~24, no.~1, Art. no.~114, 2023,
+doi: 10.3390/s24010114.
+
+\bibitem{kawamura2025}
+T. Kawamura and N. Ono, ``Are identical sounds present in distributed
+recordings to serve as spatio-temporal anchors? A case study using the
+SINS database,'' in \emph{Proc. Asia Pacific Signal Inf. Process. Assoc.
+Annu. Summit Conf. (APSIPA ASC)}, 2025, pp.~66-71,
+doi: 10.1109/APSIPAASC65261.2025.11249301.
+
+\bibitem{lead}
+G. Cai and J. Wang, ``Locating your smart devices with a single
+speaker,'' in \emph{Proc. 22nd ACM Conf. Embedded Netw. Sensor Syst.
+(SenSys)}, 2024, pp.~28-40, doi: 10.1145/3666025.3699320.
+
+\bibitem{yu2023}
+C. Yu, C. Zhong, Z. Zhang, and Y. Zhi, ``Sound source direction
+localization scheme on smart phones with dual microphones,'' in
+\emph{Proc. Int. Conf. Comput. Sci. Autom. Technol. (CSAT)}, 2023,
+pp.~598-602, doi: 10.1109/CSAT61646.2023.00160.
+
+\bibitem{matsuo2024}
+A. Matsuo, T. Itami, and J. Yoneyama, ``360$^\circ$ sound localization
+support system for deaf and hard-of-hearing people using smartglasses
+equipped with two microphone,'' in \emph{Proc. IEEE/SICE Int. Symp.
+Syst. Integr. (SII)}, 2024, pp.~295-300,
+doi: 10.1109/SII58957.2024.10417335.
+
+\end{thebibliography}
+
+\end{document}

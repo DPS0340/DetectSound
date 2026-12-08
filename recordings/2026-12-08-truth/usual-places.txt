@@ -1,0 +1,17 @@
+# place <log> and USUAL=1 place <log> on recordings/2026-12-08-truth, scored with truth_score.py
+== as now
+
+p1 Mac  both 43
+p1 user both 6, right track 3
+p2 Mac  both 3, right track 43
+p2 user right track 5
+p3 Mac  both 2, right track 44
+p3 user right track 4
+== with the memory of sure places
+
+p1 Mac  both 43
+p1 user both 6, right track 3
+p2 Mac  both 3, right track 43
+p2 user right track 5
+p3 Mac  both 2, right place 11, right track 18, wrong place 15
+p3 user right track 4

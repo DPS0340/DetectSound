@@ -1,0 +1,148 @@
+A one place of sound
+  200 runs, 57 sounds each, 3 s for the case
+  place sure up to the mirror image: 0 of 200 (wrong by more than 10 cm: 0, by more than 20 cm: 0). place sure with the side: 0 (wrong: 0)
+  error of the place, all runs: median 51.8 cm, 90% under 97.1 cm. error of the drift: median 0.3 ppm
+B three places of sound
+  200 runs, 57 sounds each, 3 s for the case
+  place sure up to the mirror image: 49 of 200 (wrong by more than 10 cm: 15, by more than 20 cm: 9). place sure with the side: 0 (wrong: 0)
+  error of the place, all runs: median 7.8 cm, 90% under 41.3 cm. error of the drift: median 0.4 ppm
+  new sounds in the runs with a right place: one bearing for 58%, of these wrong by more than 30 degrees 1%
+  error of the bearing at the sides of the axis: iPhone alone 2.4, with the watch 2.3 degrees (90%: 6.1 and 5.9)
+  error of the bearing near the ends of the axis: iPhone alone 6.0, with the watch 4.4 degrees (90%: 13.2 and 15.8)
+C five places of sound
+  200 runs, 57 sounds each, 3 s for the case
+  place sure up to the mirror image: 175 of 200 (wrong by more than 10 cm: 4, by more than 20 cm: 0). place sure with the side: 0 (wrong: 0)
+  error of the place, all runs: median 3.0 cm, 90% under 7.8 cm. error of the drift: median 0.4 ppm
+  new sounds in the runs with a right place: one bearing for 72%, of these wrong by more than 30 degrees 0%
+  error of the bearing at the sides of the axis: iPhone alone 2.3, with the watch 2.2 degrees (90%: 6.0 and 5.8)
+  error of the bearing near the ends of the axis: iPhone alone 5.4, with the watch 5.2 degrees (90%: 14.4 and 13.4)
+D five places and one person who walks
+  200 runs, 57 sounds each, 3 s for the case
+  place sure up to the mirror image: 196 of 200 (wrong by more than 10 cm: 2, by more than 20 cm: 0). place sure with the side: 0 (wrong: 0)
+  error of the place, all runs: median 3.3 cm, 90% under 5.9 cm. error of the drift: median 0.5 ppm
+  new sounds in the runs with a right place: one bearing for 72%, of these wrong by more than 30 degrees 1%
+  error of the bearing at the sides of the axis: iPhone alone 2.2, with the watch 2.2 degrees (90%: 5.4 and 5.3)
+  error of the bearing near the ends of the axis: iPhone alone 5.4, with the watch 5.0 degrees (90%: 14.0 and 14.1)
+E five places, all in a quarter of the circle
+  200 runs, 57 sounds each, 3 s for the case
+  place sure up to the mirror image: 18 of 200 (wrong by more than 10 cm: 9, by more than 20 cm: 6). place sure with the side: 0 (wrong: 0)
+  error of the place, all runs: median 20.5 cm, 90% under 51.6 cm. error of the drift: median 0.3 ppm
+  new sounds in the runs with a right place: one bearing for 21%, of these wrong by more than 30 degrees 0%
+  error of the bearing at the sides of the axis: iPhone alone 2.4, with the watch 2.3 degrees (90%: 6.5 and 6.3)
+  error of the bearing near the ends of the axis: iPhone alone 2.9, with the watch 7.8 degrees (90%: 17.0 and 19.2)
+F five places, one minute
+  200 runs, 19 sounds each, 1 s for the case
+  place sure up to the mirror image: 18 of 200 (wrong by more than 10 cm: 1, by more than 20 cm: 0). place sure with the side: 0 (wrong: 0)
+  error of the place, all runs: median 5.2 cm, 90% under 22.3 cm. error of the drift: median 2.3 ppm
+  new sounds in the runs with a right place: one bearing for 92%, of these wrong by more than 30 degrees 0%
+  error of the bearing at the sides of the axis: iPhone alone 2.7, with the watch 2.5 degrees (90%: 6.8 and 6.8)
+  error of the bearing near the ends of the axis: iPhone alone 6.5, with the watch 4.7 degrees (90%: 16.8 and 15.9)
+G five places, ten minutes
+  200 runs, 190 sounds each, 14 s for the case
+  place sure up to the mirror image: 198 of 200 (wrong by more than 10 cm: 1, by more than 20 cm: 0). place sure with the side: 0 (wrong: 0)
+  error of the place, all runs: median 2.6 cm, 90% under 5.0 cm. error of the drift: median 0.1 ppm
+  new sounds in the runs with a right place: one bearing for 72%, of these wrong by more than 30 degrees 0%
+  error of the bearing at the sides of the axis: iPhone alone 2.4, with the watch 2.3 degrees (90%: 6.1 and 5.8)
+  error of the bearing near the ends of the axis: iPhone alone 6.0, with the watch 4.8 degrees (90%: 14.9 and 12.3)
+H five places, the watch moves one time, compass
+  200 runs, 57 sounds each, 16 s for the case
+  place sure up to the mirror image: 162 of 200 (wrong by more than 10 cm: 2, by more than 20 cm: 0). place sure with the side: 84 (wrong: 1)
+  error of the place, all runs: median 3.5 cm, 90% under 7.6 cm. error of the drift: median 0.4 ppm
+  new sounds in the runs with a right place: one bearing for 78%, of these wrong by more than 30 degrees 1%
+  error of the bearing at the sides of the axis: iPhone alone 2.3, with the watch 2.4 degrees (90%: 6.4 and 6.3)
+  error of the bearing near the ends of the axis: iPhone alone 6.2, with the watch 5.3 degrees (90%: 14.2 and 14.0)
+I five places, the watch moves two times, no compass
+  42 runs, 57 sounds each, 9 s for the case
+  place sure up to the mirror image: 29 of 42 (wrong by more than 10 cm: 1, by more than 20 cm: 0). place sure with the side: 20 (wrong: 0)
+  error of the place, all runs: median 3.6 cm, 90% under 13.4 cm. error of the drift: median 0.5 ppm
+  new sounds in the runs with a right place: one bearing for 85%, of these wrong by more than 30 degrees 0%
+  error of the bearing at the sides of the axis: iPhone alone 2.1, with the watch 2.1 degrees (90%: 5.9 and 5.9)
+  error of the bearing near the ends of the axis: iPhone alone 5.3, with the watch 4.1 degrees (90%: 16.6 and 11.6)
+J five places, the iPhone turns 60 degrees
+  200 runs, 57 sounds each, 3 s for the case
+  place sure up to the mirror image: 185 of 200 (wrong by more than 10 cm: 2, by more than 20 cm: 0). place sure with the side: 147 (wrong: 2)
+  error of the place, all runs: median 3.2 cm, 90% under 6.8 cm. error of the drift: median 0.4 ppm
+  new sounds in the runs with a right place: one bearing for 73%, of these wrong by more than 30 degrees 0%
+  error of the bearing at the sides of the axis: iPhone alone 2.3, with the watch 2.2 degrees (90%: 6.2 and 6.0)
+  error of the bearing near the ends of the axis: iPhone alone 5.8, with the watch 5.2 degrees (90%: 14.6 and 13.6)
+K quiet room, four sounds
+  200 runs, 4 sounds each, 1 s for the case
+  place sure up to the mirror image: 0 of 200 (wrong by more than 10 cm: 0, by more than 20 cm: 0). place sure with the side: 0 (wrong: 0)
+  error of the place, all runs: median 47.6 cm, 90% under 98.8 cm. error of the drift: median 3.7 ppm
+L five places, the watch on the line of the axis
+  200 runs, 57 sounds each, 3 s for the case
+  place sure up to the mirror image: 183 of 200 (wrong by more than 10 cm: 2, by more than 20 cm: 1). place sure with the side: 0 (wrong: 0)
+  error of the place, all runs: median 5.1 cm, 90% under 7.3 cm. error of the drift: median 0.3 ppm
+  new sounds in the runs with a right place: one bearing for 6%, of these wrong by more than 30 degrees 7%
+  error of the bearing at the sides of the axis: iPhone alone 2.5, with the watch 2.1 degrees (90%: 7.3 and 5.8)
+  error of the bearing near the ends of the axis: iPhone alone 6.5, with the watch 7.7 degrees (90%: 16.5 and 19.3)
+M three places, the watch moves one time, compass
+  200 runs, 57 sounds each, 17 s for the case
+  place sure up to the mirror image: 33 of 200 (wrong by more than 10 cm: 8, by more than 20 cm: 4). place sure with the side: 17 (wrong: 5)
+  error of the place, all runs: median 6.2 cm, 90% under 29.8 cm. error of the drift: median 0.6 ppm
+  new sounds in the runs with a right place: one bearing for 80%, of these wrong by more than 30 degrees 0%
+  error of the bearing at the sides of the axis: iPhone alone 2.3, with the watch 2.3 degrees (90%: 6.8 and 6.0)
+  error of the bearing near the ends of the axis: iPhone alone 5.1, with the watch 6.5 degrees (90%: 15.4 and 19.5)
+N one person who walks, nothing else
+  200 runs, 57 sounds each, 3 s for the case
+  place sure up to the mirror image: 143 of 200 (wrong by more than 10 cm: 6, by more than 20 cm: 4). place sure with the side: 0 (wrong: 0)
+  error of the place, all runs: median 4.0 cm, 90% under 14.1 cm. error of the drift: median 0.9 ppm
+  new sounds in the runs with a right place: one bearing for 75%, of these wrong by more than 30 degrees 1%
+  error of the bearing at the sides of the axis: iPhone alone 2.4, with the watch 2.3 degrees (90%: 6.2 and 6.0)
+  error of the bearing near the ends of the axis: iPhone alone 5.5, with the watch 5.0 degrees (90%: 14.6 and 13.8)
+F five places, one minute
+  200 runs, 19 sounds each, 1 s for the case
+  place sure up to the mirror image: 18 of 200 (wrong by more than 10 cm: 1, by more than 20 cm: 0). place sure with the side: 0 (wrong: 0)
+  error of the place, all runs: median 5.2 cm, 90% under 22.3 cm. error of the drift: median 2.3 ppm
+  new sounds in the runs with a right place: one bearing for 92%, of these wrong by more than 30 degrees 0%
+  error of the bearing at the sides of the axis: iPhone alone 2.7, with the watch 2.5 degrees (90%: 6.8 and 6.8)
+  error of the bearing near the ends of the axis: iPhone alone 6.5, with the watch 4.7 degrees (90%: 16.8 and 15.9)
+O five places, one minute, 19 sounds, UWB distance
+  200 runs, 19 sounds each, 0 s for the case
+  place sure up to the mirror image: 49 of 200 (wrong by more than 10 cm: 0, by more than 20 cm: 0). place sure with the side: 0 (wrong: 0)
+  error of the place, all runs: median 4.1 cm, 90% under 11.6 cm. error of the drift: median 2.3 ppm
+  new sounds in the runs with a right place: one bearing for 78%, of these wrong by more than 30 degrees 1%
+  error of the bearing at the sides of the axis: iPhone alone 2.7, with the watch 2.6 degrees (90%: 6.6 and 6.6)
+  error of the bearing near the ends of the axis: iPhone alone 6.4, with the watch 5.5 degrees (90%: 16.1 and 15.2)
+P five places, one minute, 57 sounds, no UWB
+  200 runs, 57 sounds each, 3 s for the case
+  place sure up to the mirror image: 175 of 200 (wrong by more than 10 cm: 3, by more than 20 cm: 0). place sure with the side: 0 (wrong: 0)
+  error of the place, all runs: median 3.0 cm, 90% under 7.8 cm. error of the drift: median 1.1 ppm
+  new sounds in the runs with a right place: one bearing for 71%, of these wrong by more than 30 degrees 0%
+  error of the bearing at the sides of the axis: iPhone alone 2.3, with the watch 2.2 degrees (90%: 6.0 and 5.8)
+  error of the bearing near the ends of the axis: iPhone alone 5.4, with the watch 5.2 degrees (90%: 14.3 and 13.3)
+Q five places, one minute, 57 sounds, UWB distance
+  200 runs, 57 sounds each, 0 s for the case
+  place sure up to the mirror image: 188 of 200 (wrong by more than 10 cm: 2, by more than 20 cm: 0). place sure with the side: 0 (wrong: 0)
+  error of the place, all runs: median 2.7 cm, 90% under 5.8 cm. error of the drift: median 1.0 ppm
+  new sounds in the runs with a right place: one bearing for 71%, of these wrong by more than 30 degrees 0%
+  error of the bearing at the sides of the axis: iPhone alone 2.3, with the watch 2.2 degrees (90%: 6.1 and 5.8)
+  error of the bearing near the ends of the axis: iPhone alone 5.5, with the watch 4.6 degrees (90%: 14.2 and 13.2)
+R five places, 30 seconds, 28 sounds, UWB distance
+  200 runs, 28 sounds each, 0 s for the case
+  place sure up to the mirror image: 139 of 200 (wrong by more than 10 cm: 1, by more than 20 cm: 0). place sure with the side: 0 (wrong: 0)
+  error of the place, all runs: median 3.0 cm, 90% under 6.2 cm. error of the drift: median 3.3 ppm
+  new sounds in the runs with a right place: one bearing for 68%, of these wrong by more than 30 degrees 0%
+  error of the bearing at the sides of the axis: iPhone alone 2.5, with the watch 2.5 degrees (90%: 7.1 and 6.8)
+  error of the bearing near the ends of the axis: iPhone alone 5.9, with the watch 5.5 degrees (90%: 15.7 and 15.1)
+T five places, 20 seconds, 19 sounds, UWB distance
+  200 runs, 19 sounds each, 0 s for the case
+  place sure up to the mirror image: 49 of 200 (wrong by more than 10 cm: 0, by more than 20 cm: 0). place sure with the side: 0 (wrong: 0)
+  error of the place, all runs: median 4.0 cm, 90% under 11.4 cm. error of the drift: median 7.0 ppm
+  new sounds in the runs with a right place: one bearing for 78%, of these wrong by more than 30 degrees 1%
+  error of the bearing at the sides of the axis: iPhone alone 2.7, with the watch 2.6 degrees (90%: 6.6 and 6.6)
+  error of the bearing near the ends of the axis: iPhone alone 6.5, with the watch 5.7 degrees (90%: 16.3 and 15.5)
+S three places, three minutes, UWB distance
+  200 runs, 57 sounds each, 0 s for the case
+  place sure up to the mirror image: 77 of 200 (wrong by more than 10 cm: 10, by more than 20 cm: 7). place sure with the side: 0 (wrong: 0)
+  error of the place, all runs: median 4.2 cm, 90% under 24.1 cm. error of the drift: median 0.4 ppm
+  new sounds in the runs with a right place: one bearing for 66%, of these wrong by more than 30 degrees 0%
+  error of the bearing at the sides of the axis: iPhone alone 2.1, with the watch 2.2 degrees (90%: 6.4 and 6.2)
+  error of the bearing near the ends of the axis: iPhone alone 5.3, with the watch 4.7 degrees (90%: 14.1 and 13.8)
+U two places, one minute, 57 sounds, UWB distance
+  200 runs, 57 sounds each, 0 s for the case
+  place sure up to the mirror image: 5 of 200 (wrong by more than 10 cm: 1, by more than 20 cm: 1). place sure with the side: 0 (wrong: 0)
+  error of the place, all runs: median 15.7 cm, 90% under 63.5 cm. error of the drift: median 1.1 ppm
+  new sounds in the runs with a right place: one bearing for 61%, of these wrong by more than 30 degrees 8%
+  error of the bearing at the sides of the axis: iPhone alone 2.4, with the watch 2.6 degrees (90%: 5.7 and 5.3)
+  error of the bearing near the ends of the axis: iPhone alone 5.7, with the watch 3.4 degrees (90%: 13.1 and 11.9)

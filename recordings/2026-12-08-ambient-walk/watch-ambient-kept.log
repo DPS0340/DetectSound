@@ -1,0 +1,158 @@
+Launched application with com.StudiedPeople.DetectSound.watchkitapp bundle identifier.
+Waiting for the application to terminate…
+[compass] correction 59 degrees from the calibration
+[compass] correction 59 degrees from the calibration
+[pair] activation 2 : reachable=false companionInstalled=true
+[pair] uwb: this device can measure distance=true direction=false camera assistance=false
+[pair] ping skipped: activated=true reachable=false
+[compass] system 352, motion 350 wrist left crown left, before the guard 350, field 122 uT (earth 50.4), magnet near, no good heading yet, correction +0, note of north none
+[pair] move 1: 0.09 m toward 201 in the own frame, up +0.10 m, in 1.06 s, north from the compass: not trusted
+[compass] system 338, motion 338 wrist left crown left, before the guard 338, field 65 uT (earth 50.4), magnet near, no good heading yet, correction +0, note of north none
+[pair] move 2: 0.56 m toward 144 in the own frame, up +0.21 m, in 3.45 s, north from the compass: not trusted
+[compass] system 326, motion 338 wrist left crown left, before the guard 338, field 95 uT (earth 50.4), magnet near, no good heading yet, correction +0, note of north none
+[compass] system 309, motion 310 wrist left crown left, before the guard 310, field 276 uT (earth 50.4), magnet near, no good heading yet, correction +0, note of north none
+[pair] move 3: 0.10 m toward 270 in the own frame, up -0.06 m, in 1.51 s, north from the compass: not trusted
+[compass] system 310, motion 310 wrist left crown left, before the guard 310, field 404 uT (earth 50.4), magnet near, no good heading yet, correction +0, note of north none
+[compass] system 310, motion 310 wrist left crown left, before the guard 310, field 422 uT (earth 50.4), magnet near, no good heading yet, correction +0, note of north none
+[compass] system 346, motion 70 wrist left crown left, before the guard 70, field 148 uT (earth 50.4), magnet near, no good heading yet, correction +0, note of north none
+[pair] reachability changed: reachable=true companionInstalled=true
+[pair] uwb: measurement started
+[pair] ping reply: delay 164 ms, beacon none, app state 0, keep alive off
+[pair] keep alive: session started
+[pair] keep alive: state 1 -> 2
+[pair] uwb: distance 0.57 m, direction none
+[pair] move 4: motion without a rest for 4.8 s
+[compass] system 341, motion 342 wrist left crown left, before the guard 342, field 50 uT (earth 50.4), field normal, correction +0, note of north none
+[pair] move 5: motion without a rest for 0.0 s
+[compass] system 347, motion 347 wrist left crown left, before the guard 347, field 69 uT (earth 50.4), magnet near, no good heading yet, correction +0, note of north none
+[pair] ping reply: delay 126 ms, beacon none, app state 0, keep alive on
+[pair] uwb: distance 0.45 m, direction none
+[compass] system 347, motion 347 wrist left crown left, before the guard 347, field 70 uT (earth 50.4), magnet near, no good heading yet, correction +0, note of north none
+[pair] ping reply: delay 256 ms, beacon none, app state 0, keep alive on
+[compass] system 347, motion 347 wrist left crown left, before the guard 347, field 70 uT (earth 50.4), magnet near, no good heading yet, correction +0, note of north none
+[pair] uwb: distance 0.44 m, direction none
+[compass] system 341, motion 340 wrist left crown left, before the guard 340, field 69 uT (earth 50.4), magnet near, no good heading yet, correction +0, note of north none
+[pair] ping reply: delay 113 ms, beacon none, app state 0, keep alive on
+[pair] uwb: distance 0.44 m, direction none
+[compass] system 302, motion 297 wrist left crown left, before the guard 297, field 663 uT (earth 50.4), magnet near, no good heading yet, correction +0, note of north none
+[pair] move 6: 0.11 m toward 309 in the own frame, up -0.02 m, in 1.49 s, north from the compass: not trusted
+[pair] ping reply: delay 161 ms, beacon none, app state 1, keep alive on
+[compass] system 293, motion 290 wrist left crown left, before the guard 290, field 2291 uT (earth 50.4), magnet near, no good heading yet, correction +0, note of north none
+[pair] uwb: distance 0.37 m, direction none
+[pair] move 7: 0.10 m toward 115 in the own frame, up +0.02 m, in 1.57 s, north from the compass: not trusted
+[compass] system 302, motion 298 wrist left crown left, before the guard 298, field 1566 uT (earth 50.4), magnet near, no good heading yet, correction +0, note of north none
+[pair] ping reply: delay 151 ms, beacon none, app state 1, keep alive on
+[compass] system 305, motion 302 wrist left crown left, before the guard 302, field 1356 uT (earth 50.4), magnet near, no good heading yet, correction +0, note of north none
+[pair] uwb: distance 0.45 m, direction none
+[compass] system 304, motion 301 wrist left crown left, before the guard 301, field 537 uT (earth 50.4), magnet near, no good heading yet, correction +0, note of north none
+[pair] move 8: 0.21 m toward 190 in the own frame, up -0.10 m, in 3.17 s, north from the compass: not trusted
+[pair] ping reply: delay 118 ms, beacon none, app state 1, keep alive on
+[pair] uwb: distance 0.41 m, direction none
+[pair] move 9: 0.10 m toward 137 in the own frame, up +0.02 m, in 1.95 s, north from the compass: not trusted
+[compass] system 306, motion 303 wrist left crown left, before the guard 303, field 442 uT (earth 50.4), magnet near, no good heading yet, correction +0, note of north none
+[pair] ping reply: delay 62 ms, beacon none, app state 1, keep alive on
+[compass] system 303, motion 299 wrist left crown left, before the guard 299, field 496 uT (earth 50.4), magnet near, no good heading yet, correction +0, note of north none
+[pair] uwb: distance 0.72 m, direction none
+[pair] ping reply: delay 173 ms, beacon none, app state 0, keep alive on
+[pair] move 10: 0.11 m toward 165 in the own frame, up +0.07 m, in 1.18 s, north from the compass: not trusted
+[compass] system 340, motion 341 wrist left crown left, before the guard 341, field 356 uT (earth 50.4), magnet near, no good heading yet, correction +0, note of north none
+[pair] ping reply: delay 107 ms, beacon none, app state 0, keep alive on
+[pair] uwb: distance 0.49 m, direction none
+[compass] system 343, motion 344 wrist left crown left, before the guard 344, field 179 uT (earth 50.4), magnet near, no good heading yet, correction +0, note of north none
+[compass] system 343, motion 344 wrist left crown left, before the guard 344, field 179 uT (earth 50.4), magnet near, no good heading yet, correction +0, note of north none
+[pair] ping reply: delay 130 ms, beacon none, app state 1, keep alive on
+[pair] uwb: distance 0.41 m, direction none
+[compass] system 265, motion 261 wrist left crown left, before the guard 261, field 146 uT (earth 50.4), magnet near, no good heading yet, correction +0, note of north none
+[pair] ping reply: delay 144 ms, beacon none, app state 1, keep alive on
+[pair] move 11: motion without a rest for 4.8 s
+[compass] system 324, motion 84 wrist left crown left, before the guard 84, field 71 uT (earth 50.4), magnet near, no good heading yet, correction +0, note of north none
+[pair] uwb: distance 0.23 m, direction none
+[compass] system 313, motion 298 wrist left crown left, before the guard 298, field 83 uT (earth 50.4), magnet near, no good heading yet, correction +0, note of north none
+[pair] move 12: motion without a rest for 4.0 s
+[pair] ping reply: delay 405 ms, beacon none, app state 1, keep alive on
+[pair] uwb: distance 0.32 m, direction none
+[compass] system 268, motion 265 wrist left crown left, before the guard 265, field 68 uT (earth 50.4), magnet near, no good heading yet, correction +0, note of north none
+[pair] move 13: motion without a rest for 4.0 s
+[pair] move 14: motion without a rest for 0.6 s
+[pair] ping reply: delay 75 ms, beacon none, app state 1, keep alive on
+[compass] system 301, motion 294 wrist left crown left, before the guard 294, field 1070 uT (earth 50.4), magnet near, no good heading yet, correction +0, note of north none
+[pair] uwb: distance 0.31 m, direction none
+[compass] system 301, motion 295 wrist left crown left, before the guard 295, field 1055 uT (earth 50.4), magnet near, no good heading yet, correction +0, note of north none
+[pair] ping reply: delay 50 ms, beacon none, app state 1, keep alive on
+[compass] system 301, motion 294 wrist left crown left, before the guard 294, field 1065 uT (earth 50.4), magnet near, no good heading yet, correction +0, note of north none
+[pair] uwb: distance 0.32 m, direction none
+[compass] system 301, motion 294 wrist left crown left, before the guard 294, field 1062 uT (earth 50.4), magnet near, no good heading yet, correction +0, note of north none
+[pair] ping reply: delay 76 ms, beacon none, app state 1, keep alive on
+[pair] uwb: distance 0.30 m, direction none
+[compass] system 301, motion 294 wrist left crown left, before the guard 294, field 1066 uT (earth 50.4), magnet near, no good heading yet, correction +0, note of north none
+[pair] ping reply: delay 129 ms, beacon none, app state 1, keep alive on
+[compass] system 265, motion 259 wrist left crown left, before the guard 259, field 87 uT (earth 50.4), magnet near, no good heading yet, correction +0, note of north none
+[pair] move 15: 0.11 m toward 289 in the own frame, up +0.00 m, in 1.22 s, north from the compass: not trusted
+[pair] uwb: distance 0.32 m, direction none
+[compass] system 273, motion 274 wrist left crown left, before the guard 274, field 66 uT (earth 50.4), magnet near, no good heading yet, correction +0, note of north none
+[pair] ping reply: delay 48 ms, beacon none, app state 1, keep alive on
+[compass] system 292, motion 289 wrist left crown left, before the guard 289, field 36 uT (earth 50.4), magnet near, no good heading yet, correction +0, note of north none
+[pair] uwb: distance 0.32 m, direction none
+[compass] system 31, motion 91 wrist left crown left, before the guard 91, field 76 uT (earth 50.4), magnet near, no good heading yet, correction +0, note of north none
+[pair] ping reply: delay 106 ms, beacon none, app state 1, keep alive on
+[pair] move 16: motion without a rest for 4.8 s
+[pair] uwb: suspended
+[compass] system 305, motion 280 wrist left crown left, before the guard 280, field 40 uT (earth 50.4), magnet near, no good heading yet, correction +0, note of north none
+[pair] move 17: motion without a rest for 2.5 s
+[pair] ping reply: delay 71 ms, beacon none, app state 2, keep alive on
+[compass] system 0, motion 1 wrist left crown left, before the guard 1, field 544 uT (earth 50.4), magnet near, no good heading yet, correction +0, note of north none
+[compass] system 313, motion 313 wrist left crown left, before the guard 313, field 176 uT (earth 50.4), magnet near, no good heading yet, correction +0, note of north none
+[pair] ping reply: delay 102 ms, beacon none, app state 2, keep alive on
+[compass] system 274, motion 276 wrist left crown left, before the guard 276, field 384 uT (earth 50.4), magnet near, no good heading yet, correction +0, note of north none
+[pair] ping reply: delay 71 ms, beacon none, app state 2, keep alive on
+[compass] system 274, motion 276 wrist left crown left, before the guard 276, field 383 uT (earth 50.4), magnet near, no good heading yet, correction +0, note of north none
+[compass] system 274, motion 275 wrist left crown left, before the guard 275, field 381 uT (earth 50.4), magnet near, no good heading yet, correction +0, note of north none
+[pair] ping reply: delay 62 ms, beacon none, app state 2, keep alive on
+[compass] system 274, motion 276 wrist left crown left, before the guard 276, field 380 uT (earth 50.4), magnet near, no good heading yet, correction +0, note of north none
+[compass] system 274, motion 276 wrist left crown left, before the guard 276, field 380 uT (earth 50.4), magnet near, no good heading yet, correction +0, note of north none
+[pair] ping reply: delay 156 ms, beacon none, app state 2, keep alive on
+[compass] system 274, motion 275 wrist left crown left, before the guard 275, field 379 uT (earth 50.4), magnet near, no good heading yet, correction +0, note of north none
+[pair] ping reply: delay 57 ms, beacon none, app state 2, keep alive on
+[compass] system 274, motion 275 wrist left crown left, before the guard 275, field 379 uT (earth 50.4), magnet near, no good heading yet, correction +0, note of north none
+[compass] system 274, motion 275 wrist left crown left, before the guard 275, field 378 uT (earth 50.4), magnet near, no good heading yet, correction +0, note of north none
+[pair] ping reply: delay 74 ms, beacon none, app state 2, keep alive on
+[compass] system 274, motion 275 wrist left crown left, before the guard 275, field 379 uT (earth 50.4), magnet near, no good heading yet, correction +0, note of north none
+[compass] system 274, motion 275 wrist left crown left, before the guard 275, field 376 uT (earth 50.4), magnet near, no good heading yet, correction +0, note of north none
+[pair] ping reply: delay 82 ms, beacon none, app state 2, keep alive on
+[compass] system 274, motion 275 wrist left crown left, before the guard 275, field 319 uT (earth 50.4), magnet near, no good heading yet, correction +0, note of north none
+[pair] ping reply: delay 104 ms, beacon none, app state 2, keep alive on
+[compass] system 274, motion 275 wrist left crown left, before the guard 275, field 319 uT (earth 50.4), magnet near, no good heading yet, correction +0, note of north none
+[compass] system 274, motion 275 wrist left crown left, before the guard 275, field 319 uT (earth 50.4), magnet near, no good heading yet, correction +0, note of north none
+[pair] ping reply: delay 62 ms, beacon none, app state 2, keep alive on
+[compass] system 274, motion 275 wrist left crown left, before the guard 275, field 319 uT (earth 50.4), magnet near, no good heading yet, correction +0, note of north none
+[pair] ping reply: delay 51 ms, beacon none, app state 2, keep alive on
+[compass] system 234, motion 272 wrist left crown left, before the guard 272, field 1190 uT (earth 50.4), magnet near, no good heading yet, correction +0, note of north none
+[compass] system 316, motion 320 wrist left crown left, before the guard 320, field 640 uT (earth 50.4), magnet near, no good heading yet, correction +0, note of north none
+[pair] move 18: motion without a rest for 4.8 s
+[pair] ping reply: delay 88 ms, beacon none, app state 2, keep alive on
+[compass] system 326, motion 347 wrist left crown left, before the guard 347, field 113 uT (earth 50.4), magnet near, no good heading yet, correction +0, note of north none
+[pair] move 19: motion without a rest for 3.0 s
+[compass] system 332, motion 352 wrist left crown left, before the guard 352, field 79 uT (earth 50.4), magnet near, no good heading yet, correction +0, note of north none
+[pair] ping reply: delay 112 ms, beacon none, app state 2, keep alive on
+[pair] move 20: 0.08 m toward 276 in the own frame, up -0.05 m, in 1.12 s, north from the compass: not trusted
+[compass] system 299, motion 298 wrist left crown left, before the guard 298, field 1011 uT (earth 50.4), magnet near, no good heading yet, correction +0, note of north none
+[pair] ping reply: delay 68 ms, beacon none, app state 2, keep alive on
+[compass] system 296, motion 297 wrist left crown left, before the guard 297, field 160 uT (earth 50.4), magnet near, no good heading yet, correction +0, note of north none
+[compass] system 299, motion 297 wrist left crown left, before the guard 297, field 162 uT (earth 50.4), magnet near, no good heading yet, correction +0, note of north none
+[pair] ping reply: delay 96 ms, beacon none, app state 2, keep alive on
+[pair] move 21: motion without a rest for 4.8 s
+[compass] system 323, motion 328 wrist left crown left, before the guard 328, field 453 uT (earth 50.4), magnet near, no good heading yet, correction +0, note of north none
+[pair] ping reply: delay 61 ms, beacon none, app state 2, keep alive on
+[compass] system 303, motion 284 wrist left crown left, before the guard 284, field 543 uT (earth 50.4), magnet near, no good heading yet, correction +0, note of north none
+[pair] move 22: motion without a rest for 4.0 s
+[pair] move 23: motion without a rest for 0.3 s
+[compass] system 226, motion 225 wrist left crown left, before the guard 225, field 747 uT (earth 50.4), magnet near, no good heading yet, correction +0, note of north none
+[pair] ping reply: delay 68 ms, beacon none, app state 2, keep alive on
+[compass] system 226, motion 225 wrist left crown left, before the guard 225, field 741 uT (earth 50.4), magnet near, no good heading yet, correction +0, note of north none
+[compass] system 290, motion 277 wrist left crown left, before the guard 277, field 312 uT (earth 50.4), magnet near, no good heading yet, correction +0, note of north none
+[pair] ping reply: delay 153 ms, beacon none, app state 2, keep alive on
+[compass] system 311, motion 302 wrist left crown left, before the guard 302, field 244 uT (earth 50.4), magnet near, no good heading yet, correction +0, note of north none
+[pair] move 24: motion without a rest for 4.8 s
+[pair] move 25: motion without a rest for 0.6 s
+[pair] ping reply: delay 119 ms, beacon none, app state 2, keep alive on
+[compass] system 317, motion 316 wrist left crown left, before the guard 316, field 276 uT (earth 50.4), magnet near, no good heading yet, correction +0, note of north none

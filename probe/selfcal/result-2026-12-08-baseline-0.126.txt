@@ -1,0 +1,601 @@
+Base runs of 2026-12-08 with the baseline of the app, 0.126 m. Build: swiftc -O Shared/SelfCalibration.swift Shared/SourceTracks.swift Shared/StereoBearing.swift Shared/PairMath.swift Shared/FrontBack.swift Shared/LowPass.swift Shared/StereoBackground.swift probe/selfcal/main.swift probe/selfcal/legs.swift probe/selfcal/usual.swift -o selfcal
+Cases A to X: 200 runs (I: 42), seeds from 1000. Cases L1 to L5: 200 runs, seeds 5000 to 5199.
+
+=== selfcal
+A one place of sound
+  200 runs, 57 sounds each, 3 s for the case
+  place sure up to the mirror image: 0 of 200 (wrong by more than 10 cm: 0, by more than 20 cm: 0). place sure with the side: 0 (wrong: 0)
+  error of the place, all runs: median 52.7 cm, 90% under 99.5 cm. error of the drift: median 0.3 ppm
+B three places of sound
+  200 runs, 57 sounds each, 3 s for the case
+  place sure up to the mirror image: 35 of 200 (wrong by more than 10 cm: 10, by more than 20 cm: 5). place sure with the side: 0 (wrong: 0)
+  error of the place, all runs: median 7.9 cm, 90% under 42.9 cm. error of the drift: median 0.4 ppm
+  new sounds in the runs with a right place: one bearing for 60%, of these wrong by more than 30 degrees 1%
+  error of the bearing at the sides of the axis: iPhone alone 1.9, with the watch 1.8 degrees (90%: 4.9 and 4.9)
+  error of the bearing near the ends of the axis: iPhone alone 6.3, with the watch 5.0 degrees (90%: 11.6 and 14.6)
+C five places of sound
+  200 runs, 57 sounds each, 3 s for the case
+  place sure up to the mirror image: 171 of 200 (wrong by more than 10 cm: 1, by more than 20 cm: 0). place sure with the side: 0 (wrong: 0)
+  error of the place, all runs: median 3.0 cm, 90% under 7.7 cm. error of the drift: median 0.4 ppm
+  new sounds in the runs with a right place: one bearing for 72%, of these wrong by more than 30 degrees 0%
+  error of the bearing at the sides of the axis: iPhone alone 1.9, with the watch 1.9 degrees (90%: 5.0 and 5.0)
+  error of the bearing near the ends of the axis: iPhone alone 4.7, with the watch 4.8 degrees (90%: 13.3 and 12.6)
+D five places and one person who walks
+  200 runs, 57 sounds each, 3 s for the case
+  place sure up to the mirror image: 195 of 200 (wrong by more than 10 cm: 0, by more than 20 cm: 0). place sure with the side: 0 (wrong: 0)
+  error of the place, all runs: median 3.1 cm, 90% under 5.5 cm. error of the drift: median 0.6 ppm
+  new sounds in the runs with a right place: one bearing for 72%, of these wrong by more than 30 degrees 1%
+  error of the bearing at the sides of the axis: iPhone alone 1.8, with the watch 1.8 degrees (90%: 4.5 and 4.5)
+  error of the bearing near the ends of the axis: iPhone alone 4.6, with the watch 4.6 degrees (90%: 12.7 and 13.3)
+E five places, all in a quarter of the circle
+  200 runs, 57 sounds each, 3 s for the case
+  place sure up to the mirror image: 16 of 200 (wrong by more than 10 cm: 7, by more than 20 cm: 4). place sure with the side: 0 (wrong: 0)
+  error of the place, all runs: median 19.8 cm, 90% under 50.0 cm. error of the drift: median 0.3 ppm
+  new sounds in the runs with a right place: one bearing for 29%, of these wrong by more than 30 degrees 0%
+  error of the bearing at the sides of the axis: iPhone alone 2.1, with the watch 2.2 degrees (90%: 5.9 and 4.9)
+  error of the bearing near the ends of the axis: iPhone alone 2.5, with the watch 4.0 degrees (90%: 17.0 and 9.9)
+F five places, one minute
+  200 runs, 19 sounds each, 1 s for the case
+  place sure up to the mirror image: 20 of 200 (wrong by more than 10 cm: 1, by more than 20 cm: 1). place sure with the side: 0 (wrong: 0)
+  error of the place, all runs: median 5.0 cm, 90% under 22.5 cm. error of the drift: median 2.2 ppm
+  new sounds in the runs with a right place: one bearing for 91%, of these wrong by more than 30 degrees 0%
+  error of the bearing at the sides of the axis: iPhone alone 2.3, with the watch 2.2 degrees (90%: 5.8 and 5.9)
+  error of the bearing near the ends of the axis: iPhone alone 5.3, with the watch 4.6 degrees (90%: 15.4 and 14.9)
+G five places, ten minutes
+  200 runs, 190 sounds each, 15 s for the case
+  place sure up to the mirror image: 197 of 200 (wrong by more than 10 cm: 1, by more than 20 cm: 0). place sure with the side: 0 (wrong: 0)
+  error of the place, all runs: median 2.5 cm, 90% under 5.0 cm. error of the drift: median 0.1 ppm
+  new sounds in the runs with a right place: one bearing for 72%, of these wrong by more than 30 degrees 0%
+  error of the bearing at the sides of the axis: iPhone alone 1.9, with the watch 1.9 degrees (90%: 5.0 and 4.9)
+  error of the bearing near the ends of the axis: iPhone alone 5.2, with the watch 4.5 degrees (90%: 13.6 and 12.2)
+H five places, the watch moves one time, compass
+  200 runs, 57 sounds each, 16 s for the case
+  place sure up to the mirror image: 157 of 200 (wrong by more than 10 cm: 1, by more than 20 cm: 0). place sure with the side: 84 (wrong: 0)
+  error of the place, all runs: median 3.1 cm, 90% under 7.4 cm. error of the drift: median 0.5 ppm
+  new sounds in the runs with a right place: one bearing for 77%, of these wrong by more than 30 degrees 0%
+  error of the bearing at the sides of the axis: iPhone alone 1.9, with the watch 2.0 degrees (90%: 5.3 and 5.5)
+  error of the bearing near the ends of the axis: iPhone alone 5.2, with the watch 5.1 degrees (90%: 13.2 and 13.5)
+I five places, the watch moves two times, no compass
+  42 runs, 57 sounds each, 9 s for the case
+  place sure up to the mirror image: 27 of 42 (wrong by more than 10 cm: 1, by more than 20 cm: 0). place sure with the side: 18 (wrong: 0)
+  error of the place, all runs: median 3.6 cm, 90% under 11.8 cm. error of the drift: median 0.5 ppm
+  new sounds in the runs with a right place: one bearing for 84%, of these wrong by more than 30 degrees 0%
+  error of the bearing at the sides of the axis: iPhone alone 1.8, with the watch 1.7 degrees (90%: 5.2 and 4.9)
+  error of the bearing near the ends of the axis: iPhone alone 4.9, with the watch 4.0 degrees (90%: 15.7 and 10.0)
+J five places, the iPhone turns 60 degrees
+  200 runs, 57 sounds each, 3 s for the case
+  place sure up to the mirror image: 183 of 200 (wrong by more than 10 cm: 1, by more than 20 cm: 0). place sure with the side: 146 (wrong: 1)
+  error of the place, all runs: median 3.2 cm, 90% under 6.8 cm. error of the drift: median 0.4 ppm
+  new sounds in the runs with a right place: one bearing for 73%, of these wrong by more than 30 degrees 0%
+  error of the bearing at the sides of the axis: iPhone alone 1.9, with the watch 1.9 degrees (90%: 5.3 and 5.2)
+  error of the bearing near the ends of the axis: iPhone alone 5.0, with the watch 4.9 degrees (90%: 13.1 and 13.0)
+K quiet room, four sounds
+  200 runs, 4 sounds each, 1 s for the case
+  place sure up to the mirror image: 0 of 200 (wrong by more than 10 cm: 0, by more than 20 cm: 0). place sure with the side: 0 (wrong: 0)
+  error of the place, all runs: median 47.4 cm, 90% under 104.3 cm. error of the drift: median 3.1 ppm
+L five places, the watch on the line of the axis
+  200 runs, 57 sounds each, 3 s for the case
+  place sure up to the mirror image: 182 of 200 (wrong by more than 10 cm: 2, by more than 20 cm: 1). place sure with the side: 0 (wrong: 0)
+  error of the place, all runs: median 5.1 cm, 90% under 7.3 cm. error of the drift: median 0.3 ppm
+  new sounds in the runs with a right place: one bearing for 6%, of these wrong by more than 30 degrees 6%
+  error of the bearing at the sides of the axis: iPhone alone 1.9, with the watch 1.6 degrees (90%: 5.8 and 3.8)
+  error of the bearing near the ends of the axis: iPhone alone 6.5, with the watch 7.6 degrees (90%: 15.5 and 19.3)
+M three places, the watch moves one time, compass
+  200 runs, 57 sounds each, 16 s for the case
+  place sure up to the mirror image: 20 of 200 (wrong by more than 10 cm: 6, by more than 20 cm: 3). place sure with the side: 9 (wrong: 2)
+  error of the place, all runs: median 6.3 cm, 90% under 31.6 cm. error of the drift: median 0.6 ppm
+  new sounds in the runs with a right place: one bearing for 89%, of these wrong by more than 30 degrees 0%
+  error of the bearing at the sides of the axis: iPhone alone 1.8, with the watch 2.1 degrees (90%: 5.0 and 4.5)
+  error of the bearing near the ends of the axis: iPhone alone 4.9, with the watch 6.4 degrees (90%: 13.9 and 20.6)
+N one person who walks, nothing else
+  200 runs, 57 sounds each, 3 s for the case
+  place sure up to the mirror image: 140 of 200 (wrong by more than 10 cm: 4, by more than 20 cm: 3). place sure with the side: 0 (wrong: 0)
+  error of the place, all runs: median 4.0 cm, 90% under 13.6 cm. error of the drift: median 0.9 ppm
+  new sounds in the runs with a right place: one bearing for 76%, of these wrong by more than 30 degrees 0%
+  error of the bearing at the sides of the axis: iPhone alone 1.9, with the watch 1.9 degrees (90%: 5.1 and 5.1)
+  error of the bearing near the ends of the axis: iPhone alone 5.0, with the watch 5.1 degrees (90%: 13.8 and 13.5)
+O five places, one minute, 19 sounds, UWB distance
+  200 runs, 19 sounds each, 0 s for the case
+  place sure up to the mirror image: 50 of 200 (wrong by more than 10 cm: 0, by more than 20 cm: 0). place sure with the side: 0 (wrong: 0)
+  error of the place, all runs: median 4.1 cm, 90% under 11.4 cm. error of the drift: median 2.2 ppm
+  new sounds in the runs with a right place: one bearing for 72%, of these wrong by more than 30 degrees 1%
+  error of the bearing at the sides of the axis: iPhone alone 2.2, with the watch 2.2 degrees (90%: 5.6 and 5.5)
+  error of the bearing near the ends of the axis: iPhone alone 5.9, with the watch 5.1 degrees (90%: 14.9 and 14.4)
+P five places, one minute, 57 sounds, no UWB
+  200 runs, 57 sounds each, 3 s for the case
+  place sure up to the mirror image: 171 of 200 (wrong by more than 10 cm: 1, by more than 20 cm: 0). place sure with the side: 0 (wrong: 0)
+  error of the place, all runs: median 3.0 cm, 90% under 7.7 cm. error of the drift: median 1.0 ppm
+  new sounds in the runs with a right place: one bearing for 71%, of these wrong by more than 30 degrees 0%
+  error of the bearing at the sides of the axis: iPhone alone 1.9, with the watch 1.9 degrees (90%: 5.0 and 5.0)
+  error of the bearing near the ends of the axis: iPhone alone 4.7, with the watch 4.8 degrees (90%: 13.3 and 12.6)
+Q five places, one minute, 57 sounds, UWB distance
+  200 runs, 57 sounds each, 0 s for the case
+  place sure up to the mirror image: 181 of 200 (wrong by more than 10 cm: 0, by more than 20 cm: 0). place sure with the side: 0 (wrong: 0)
+  error of the place, all runs: median 2.5 cm, 90% under 5.8 cm. error of the drift: median 1.0 ppm
+  new sounds in the runs with a right place: one bearing for 72%, of these wrong by more than 30 degrees 0%
+  error of the bearing at the sides of the axis: iPhone alone 1.8, with the watch 1.8 degrees (90%: 5.0 and 4.9)
+  error of the bearing near the ends of the axis: iPhone alone 4.9, with the watch 4.5 degrees (90%: 12.7 and 12.6)
+R five places, 30 seconds, 28 sounds, UWB distance
+  200 runs, 28 sounds each, 0 s for the case
+  place sure up to the mirror image: 142 of 200 (wrong by more than 10 cm: 1, by more than 20 cm: 0). place sure with the side: 0 (wrong: 0)
+  error of the place, all runs: median 3.0 cm, 90% under 5.6 cm. error of the drift: median 3.2 ppm
+  new sounds in the runs with a right place: one bearing for 68%, of these wrong by more than 30 degrees 0%
+  error of the bearing at the sides of the axis: iPhone alone 2.1, with the watch 2.2 degrees (90%: 5.8 and 5.8)
+  error of the bearing near the ends of the axis: iPhone alone 5.4, with the watch 5.1 degrees (90%: 14.4 and 15.1)
+S three places, three minutes, UWB distance
+  200 runs, 57 sounds each, 0 s for the case
+  place sure up to the mirror image: 59 of 200 (wrong by more than 10 cm: 5, by more than 20 cm: 4). place sure with the side: 0 (wrong: 0)
+  error of the place, all runs: median 4.2 cm, 90% under 19.4 cm. error of the drift: median 0.3 ppm
+  new sounds in the runs with a right place: one bearing for 66%, of these wrong by more than 30 degrees 0%
+  error of the bearing at the sides of the axis: iPhone alone 1.9, with the watch 2.0 degrees (90%: 5.4 and 5.7)
+  error of the bearing near the ends of the axis: iPhone alone 4.6, with the watch 4.0 degrees (90%: 13.7 and 12.8)
+T five places, 20 seconds, 19 sounds, UWB distance
+  200 runs, 19 sounds each, 0 s for the case
+  place sure up to the mirror image: 50 of 200 (wrong by more than 10 cm: 0, by more than 20 cm: 0). place sure with the side: 0 (wrong: 0)
+  error of the place, all runs: median 3.9 cm, 90% under 10.4 cm. error of the drift: median 6.5 ppm
+  new sounds in the runs with a right place: one bearing for 72%, of these wrong by more than 30 degrees 1%
+  error of the bearing at the sides of the axis: iPhone alone 2.2, with the watch 2.2 degrees (90%: 5.6 and 5.5)
+  error of the bearing near the ends of the axis: iPhone alone 5.8, with the watch 5.2 degrees (90%: 14.9 and 14.4)
+U two places, one minute, 57 sounds, UWB distance
+  200 runs, 57 sounds each, 0 s for the case
+  place sure up to the mirror image: 0 of 200 (wrong by more than 10 cm: 0, by more than 20 cm: 0). place sure with the side: 0 (wrong: 0)
+  error of the place, all runs: median 16.4 cm, 90% under 63.9 cm. error of the drift: median 1.0 ppm
+V five places, then a motion without a measure, new sounds
+  200 runs, 57 sounds each, 7 s for the case
+  place sure up to the mirror image: 171 of 200 (wrong by more than 10 cm: 1, by more than 20 cm: 0). place sure with the side: 0 (wrong: 0)
+  error of the place, all runs: median 3.0 cm, 90% under 7.7 cm. error of the drift: median 0.4 ppm
+  after the motion, in the 170 runs with a sure and right first place (groups needed: 2 with the old clock line, 4 without):
+    3 new sounds: with the old clock line: sure 0 (wrong by more than 10 cm: 0), median error of all 10.7 cm. without: sure 0 (wrong by more than 10 cm: 0), median error of all nan cm
+    5 new sounds: with the old clock line: sure 0 (wrong by more than 10 cm: 0), median error of all 7.4 cm. without: sure 0 (wrong by more than 10 cm: 0), median error of all 19.5 cm
+    8 new sounds: with the old clock line: sure 0 (wrong by more than 10 cm: 0), median error of all 6.5 cm. without: sure 0 (wrong by more than 10 cm: 0), median error of all 10.3 cm
+    12 new sounds: with the old clock line: sure 7 (wrong by more than 10 cm: 0), median error of all 5.9 cm. without: sure 0 (wrong by more than 10 cm: 0), median error of all 8.2 cm
+    20 new sounds: with the old clock line: sure 44 (wrong by more than 10 cm: 3), median error of all 4.7 cm. without: sure 18 (wrong by more than 10 cm: 4), median error of all 5.7 cm
+  new sounds in the runs with a right place: one bearing for 72%, of these wrong by more than 30 degrees 0%
+  error of the bearing at the sides of the axis: iPhone alone 1.9, with the watch 1.9 degrees (90%: 5.0 and 5.0)
+  error of the bearing near the ends of the axis: iPhone alone 4.7, with the watch 4.8 degrees (90%: 13.3 and 12.6)
+W five places with UWB, then a motion without a measure, new sounds
+  200 runs, 57 sounds each, 1 s for the case
+  place sure up to the mirror image: 182 of 200 (wrong by more than 10 cm: 0, by more than 20 cm: 0). place sure with the side: 0 (wrong: 0)
+  error of the place, all runs: median 2.5 cm, 90% under 5.7 cm. error of the drift: median 0.3 ppm
+  after the motion, in the 182 runs with a sure and right first place (groups needed: 2 with the old clock line, 4 without):
+    3 new sounds: with the old clock line: sure 0 (wrong by more than 10 cm: 0), median error of all 6.1 cm. without: sure 0 (wrong by more than 10 cm: 0), median error of all nan cm
+    5 new sounds: with the old clock line: sure 0 (wrong by more than 10 cm: 0), median error of all 5.2 cm. without: sure 0 (wrong by more than 10 cm: 0), median error of all 10.5 cm
+    8 new sounds: with the old clock line: sure 7 (wrong by more than 10 cm: 0), median error of all 4.2 cm. without: sure 0 (wrong by more than 10 cm: 0), median error of all 6.5 cm
+    12 new sounds: with the old clock line: sure 52 (wrong by more than 10 cm: 1), median error of all 3.9 cm. without: sure 0 (wrong by more than 10 cm: 0), median error of all 4.7 cm
+    20 new sounds: with the old clock line: sure 114 (wrong by more than 10 cm: 1), median error of all 3.8 cm. without: sure 33 (wrong by more than 10 cm: 1), median error of all 3.9 cm
+  new sounds in the runs with a right place: one bearing for 72%, of these wrong by more than 30 degrees 0%
+  error of the bearing at the sides of the axis: iPhone alone 1.8, with the watch 1.8 degrees (90%: 5.0 and 4.9)
+  error of the bearing near the ends of the axis: iPhone alone 4.9, with the watch 4.5 degrees (90%: 12.8 and 12.6)
+X three places with UWB, then a motion without a measure, new sounds
+  200 runs, 57 sounds each, 1 s for the case
+  place sure up to the mirror image: 59 of 200 (wrong by more than 10 cm: 5, by more than 20 cm: 4). place sure with the side: 0 (wrong: 0)
+  error of the place, all runs: median 4.2 cm, 90% under 19.4 cm. error of the drift: median 0.3 ppm
+  after the motion, in the 54 runs with a sure and right first place (groups needed: 2 with the old clock line, 4 without):
+    3 new sounds: with the old clock line: sure 0 (wrong by more than 10 cm: 0), median error of all 6.7 cm. without: sure 0 (wrong by more than 10 cm: 0), median error of all nan cm
+    5 new sounds: with the old clock line: sure 0 (wrong by more than 10 cm: 0), median error of all 5.1 cm. without: sure 0 (wrong by more than 10 cm: 0), median error of all 10.8 cm
+    8 new sounds: with the old clock line: sure 4 (wrong by more than 10 cm: 0), median error of all 4.8 cm. without: sure 0 (wrong by more than 10 cm: 0), median error of all 6.7 cm
+    12 new sounds: with the old clock line: sure 18 (wrong by more than 10 cm: 0), median error of all 4.5 cm. without: sure 0 (wrong by more than 10 cm: 0), median error of all 7.6 cm
+    20 new sounds: with the old clock line: sure 30 (wrong by more than 10 cm: 1), median error of all 4.9 cm. without: sure 3 (wrong by more than 10 cm: 0), median error of all 7.3 cm
+  new sounds in the runs with a right place: one bearing for 66%, of these wrong by more than 30 degrees 0%
+  error of the bearing at the sides of the axis: iPhone alone 1.9, with the watch 2.0 degrees (90%: 5.4 and 5.7)
+  error of the bearing near the ends of the axis: iPhone alone 4.6, with the watch 4.0 degrees (90%: 13.7 and 12.8)
+
+=== selfcal legs L1 L2 L3 L4 L5
+L1 five sources, UWB, four places of the watch
+  place 1: sure 180 (wrong by more than 10 cm: 2), likely 20, median error 2.4 cm, with the old clock 0. wrong assumed side found: -, right side turned by error: 0%
+    before the new place is known, tracks: one bearing 0%, wrong -
+    with the new place: place alone: one bearing 78%, wrong 1%. tracks: one bearing 59%, wrong 1%. app: one bearing 88%, wrong 1%
+  place 2: sure 45 (wrong by more than 10 cm: 1), likely 107, median error 4.6 cm, with the old clock 180. wrong assumed side found: 72%, right side turned by error: 4%
+    before the new place is known, tracks: one bearing 58%, wrong 1%
+    with the new place: place alone: one bearing 56%, wrong 36%. tracks: one bearing 61%, wrong 2%. app: one bearing 83%, wrong 6%
+  place 3: sure 65 (wrong by more than 10 cm: 0), likely 97, median error 3.8 cm, with the old clock 180. wrong assumed side found: 72%, right side turned by error: 1%
+    before the new place is known, tracks: one bearing 61%, wrong 3%
+    with the new place: place alone: one bearing 64%, wrong 26%. tracks: one bearing 61%, wrong 3%. app: one bearing 85%, wrong 5%
+  place 4: sure 68 (wrong by more than 10 cm: 0), likely 97, median error 4.1 cm, with the old clock 180. wrong assumed side found: 72%, right side turned by error: 3%
+    before the new place is known, tracks: one bearing 61%, wrong 3%
+    with the new place: place alone: one bearing 60%, wrong 28%. tracks: one bearing 62%, wrong 4%. app: one bearing 84%, wrong 8%
+L2 five sources, no UWB, four places of the watch
+  place 1: sure 162 (wrong by more than 10 cm: 4), likely 36, median error 2.8 cm, with the old clock 0. wrong assumed side found: -, right side turned by error: 0%
+    before the new place is known, tracks: one bearing 0%, wrong -
+    with the new place: place alone: one bearing 76%, wrong 2%. tracks: one bearing 58%, wrong 2%. app: one bearing 87%, wrong 2%
+  place 2: sure 2 (wrong by more than 10 cm: 0), likely 70, median error 5.3 cm, with the old clock 162. wrong assumed side found: 79%, right side turned by error: 0%
+    before the new place is known, tracks: one bearing 57%, wrong 2%
+    with the new place: place alone: one bearing 32%, wrong 44%. tracks: one bearing 58%, wrong 2%. app: one bearing 72%, wrong 5%
+  place 3: sure 3 (wrong by more than 10 cm: 0), likely 75, median error 5.0 cm, with the old clock 162. wrong assumed side found: 81%, right side turned by error: 2%
+    before the new place is known, tracks: one bearing 59%, wrong 2%
+    with the new place: place alone: one bearing 36%, wrong 38%. tracks: one bearing 60%, wrong 3%. app: one bearing 73%, wrong 5%
+  place 4: sure 5 (wrong by more than 10 cm: 0), likely 67, median error 5.4 cm, with the old clock 162. wrong assumed side found: 79%, right side turned by error: 0%
+    before the new place is known, tracks: one bearing 60%, wrong 3%
+    with the new place: place alone: one bearing 32%, wrong 39%. tracks: one bearing 61%, wrong 3%. app: one bearing 73%, wrong 5%
+L3 three sources, UWB, four places of the watch
+  place 1: sure 45 (wrong by more than 10 cm: 7), likely 132, median error 4.3 cm, with the old clock 0. wrong assumed side found: -, right side turned by error: 0%
+    before the new place is known, tracks: one bearing 0%, wrong -
+    with the new place: place alone: one bearing 67%, wrong 7%. tracks: one bearing 59%, wrong 8%. app: one bearing 75%, wrong 7%
+  place 2: sure 3 (wrong by more than 10 cm: 0), likely 69, median error 7.9 cm, with the old clock 45. wrong assumed side found: 61%, right side turned by error: 15%
+    before the new place is known, tracks: one bearing 59%, wrong 7%
+    with the new place: place alone: one bearing 26%, wrong 44%. tracks: one bearing 63%, wrong 10%. app: one bearing 69%, wrong 12%
+  place 3: sure 4 (wrong by more than 10 cm: 0), likely 65, median error 6.3 cm, with the old clock 45. wrong assumed side found: 43%, right side turned by error: 4%
+    before the new place is known, tracks: one bearing 63%, wrong 10%
+    with the new place: place alone: one bearing 26%, wrong 31%. tracks: one bearing 67%, wrong 11%. app: one bearing 75%, wrong 14%
+  place 4: sure 4 (wrong by more than 10 cm: 0), likely 76, median error 6.0 cm, with the old clock 45. wrong assumed side found: 50%, right side turned by error: 10%
+    before the new place is known, tracks: one bearing 66%, wrong 11%
+    with the new place: place alone: one bearing 32%, wrong 26%. tracks: one bearing 68%, wrong 11%. app: one bearing 76%, wrong 15%
+L4 five sources, UWB, eight places, 8 sounds at each later place
+  place 1: sure 180 (wrong by more than 10 cm: 2), likely 20, median error 2.4 cm, with the old clock 0. wrong assumed side found: -, right side turned by error: 0%
+    before the new place is known, tracks: one bearing 0%, wrong -
+    with the new place: place alone: one bearing 78%, wrong 1%. tracks: one bearing 59%, wrong 1%. app: one bearing 88%, wrong 1%
+  place 2: sure 16 (wrong by more than 10 cm: 1), likely 82, median error 4.8 cm, with the old clock 180. wrong assumed side found: 66%, right side turned by error: 3%
+    before the new place is known, tracks: one bearing 58%, wrong 1%
+    with the new place: place alone: one bearing 37%, wrong 38%. tracks: one bearing 60%, wrong 3%. app: one bearing 74%, wrong 7%
+  place 3: sure 23 (wrong by more than 10 cm: 0), likely 86, median error 4.8 cm, with the old clock 180. wrong assumed side found: 72%, right side turned by error: 6%
+    before the new place is known, tracks: one bearing 61%, wrong 4%
+    with the new place: place alone: one bearing 44%, wrong 26%. tracks: one bearing 61%, wrong 4%. app: one bearing 76%, wrong 6%
+  place 4: sure 14 (wrong by more than 10 cm: 0), likely 107, median error 4.8 cm, with the old clock 180. wrong assumed side found: 67%, right side turned by error: 6%
+    before the new place is known, tracks: one bearing 62%, wrong 3%
+    with the new place: place alone: one bearing 48%, wrong 18%. tracks: one bearing 61%, wrong 3%. app: one bearing 78%, wrong 6%
+  place 5: sure 15 (wrong by more than 10 cm: 1), likely 83, median error 5.3 cm, with the old clock 180. wrong assumed side found: 81%, right side turned by error: 4%
+    before the new place is known, tracks: one bearing 62%, wrong 4%
+    with the new place: place alone: one bearing 37%, wrong 27%. tracks: one bearing 63%, wrong 3%. app: one bearing 76%, wrong 5%
+  place 6: sure 20 (wrong by more than 10 cm: 0), likely 76, median error 5.5 cm, with the old clock 180. wrong assumed side found: 63%, right side turned by error: 6%
+    before the new place is known, tracks: one bearing 63%, wrong 4%
+    with the new place: place alone: one bearing 35%, wrong 29%. tracks: one bearing 63%, wrong 4%. app: one bearing 76%, wrong 7%
+  place 7: sure 18 (wrong by more than 10 cm: 0), likely 82, median error 6.1 cm, with the old clock 180. wrong assumed side found: 83%, right side turned by error: 8%
+    before the new place is known, tracks: one bearing 63%, wrong 4%
+    with the new place: place alone: one bearing 44%, wrong 24%. tracks: one bearing 62%, wrong 3%. app: one bearing 78%, wrong 6%
+  place 8: sure 25 (wrong by more than 10 cm: 1), likely 78, median error 5.0 cm, with the old clock 180. wrong assumed side found: 75%, right side turned by error: 8%
+    before the new place is known, tracks: one bearing 63%, wrong 3%
+    with the new place: place alone: one bearing 40%, wrong 29%. tracks: one bearing 63%, wrong 4%. app: one bearing 78%, wrong 7%
+L5 five sources, UWB, four places, the assumed side is always right
+  place 1: sure 180 (wrong by more than 10 cm: 2), likely 20, median error 2.4 cm, with the old clock 0. wrong assumed side found: -, right side turned by error: 0%
+    before the new place is known, tracks: one bearing 0%, wrong -
+    with the new place: place alone: one bearing 78%, wrong 1%. tracks: one bearing 59%, wrong 1%. app: one bearing 88%, wrong 1%
+  place 2: sure 45 (wrong by more than 10 cm: 1), likely 107, median error 4.6 cm, with the old clock 180. wrong assumed side found: -, right side turned by error: 3%
+    before the new place is known, tracks: one bearing 58%, wrong 1%
+    with the new place: place alone: one bearing 56%, wrong 4%. tracks: one bearing 61%, wrong 1%. app: one bearing 83%, wrong 3%
+  place 3: sure 65 (wrong by more than 10 cm: 0), likely 97, median error 3.8 cm, with the old clock 180. wrong assumed side found: -, right side turned by error: 1%
+    before the new place is known, tracks: one bearing 61%, wrong 1%
+    with the new place: place alone: one bearing 64%, wrong 3%. tracks: one bearing 62%, wrong 1%. app: one bearing 85%, wrong 2%
+  place 4: sure 68 (wrong by more than 10 cm: 0), likely 97, median error 4.1 cm, with the old clock 180. wrong assumed side found: -, right side turned by error: 3%
+    before the new place is known, tracks: one bearing 62%, wrong 1%
+    with the new place: place alone: one bearing 60%, wrong 2%. tracks: one bearing 63%, wrong 2%. app: one bearing 84%, wrong 3%
+
+=== selfcal usual
+U5 five places of sound, 200 runs, 57 s
+  the start, no clock difference from before
+    place: likely or sure / sure (of these wrong by more than 10 cm). new sounds at the sides of the axis: one bearing (of these wrong)
+     8 sounds: none 0%/0% (0/0), 0% (-). right 8%/0% (0/0), 7% (1%). near 7%/0% (1/0), 6% (0%). wrong 0%/0% (0/0), 0% (-). mixed 5%/0% (0/0), 5% (1%).
+    12 sounds: none 20%/0% (4/0), 17% (1%). right 48%/0% (1/0), 42% (1%). near 46%/0% (8/0), 41% (3%). wrong 18%/0% (6/0), 16% (3%). mixed 38%/0% (1/0), 35% (1%).
+    16 sounds: none 44%/2% (5/0), 40% (1%). right 76%/4% (2/0), 65% (1%). near 70%/4% (7/0), 62% (2%). wrong 43%/1% (7/0), 39% (1%). mixed 68%/2% (1/0), 59% (1%).
+    24 sounds: none 74%/28% (9/0), 65% (2%). right 92%/43% (2/0), 77% (1%). near 86%/38% (4/0), 76% (1%). wrong 75%/28% (12/1), 66% (2%). mixed 87%/38% (3/1), 75% (1%).
+    32 sounds: none 88%/52% (9/4), 76% (1%). right 96%/67% (3/1), 82% (1%). near 92%/67% (5/3), 78% (1%). wrong 88%/52% (10/5), 76% (1%). mixed 94%/63% (4/1), 80% (1%).
+    48 sounds: none 98%/78% (11/1), 83% (1%). right 98%/83% (3/1), 84% (1%). near 98%/82% (4/1), 84% (1%). wrong 96%/79% (10/3), 82% (1%). mixed 96%/83% (4/1), 83% (0%).
+    64 sounds: none 98%/84% (6/3), 84% (1%). right 98%/88% (3/1), 83% (0%). near 98%/88% (5/2), 84% (1%). wrong 97%/85% (6/4), 84% (1%). mixed 99%/86% (4/1), 85% (0%).
+  a new place 15 to 25 cm away, with the clock difference of the first place
+    place: likely or sure / sure (of these wrong by more than 10 cm). new sounds at the sides of the axis: one bearing (of these wrong)
+     3 sounds: none 0%/0% (0/0), 0% (-). right 0%/0% (0/0), 0% (-). near 0%/0% (0/0), 0% (-). wrong 0%/0% (0/0), 0% (-). mixed 0%/0% (0/0), 0% (-).
+     5 sounds: none 0%/0% (0/0), 0% (-). right 9%/0% (0/0), 9% (0%). near 6%/0% (4/0), 6% (1%). wrong 3%/0% (3/0), 3% (1%). mixed 6%/0% (1/0), 7% (0%).
+     8 sounds: none 16%/0% (0/0), 14% (1%). right 46%/0% (4/0), 40% (0%). near 33%/0% (6/0), 29% (2%). wrong 28%/0% (12/0), 24% (1%). mixed 38%/0% (3/0), 32% (1%).
+    12 sounds: none 53%/4% (12/0), 49% (1%). right 76%/11% (13/0), 69% (0%). near 72%/7% (26/0), 65% (2%). wrong 60%/6% (33/0), 55% (2%). mixed 67%/9% (12/0), 60% (1%).
+    20 sounds: none 83%/30% (13/2), 75% (1%). right 92%/40% (12/4), 81% (1%). near 88%/36% (14/2), 78% (1%). wrong 83%/34% (24/7), 75% (1%). mixed 90%/37% (13/2), 80% (1%).
+U3 three places of sound, 200 runs, 56 s
+  the start, no clock difference from before
+    place: likely or sure / sure (of these wrong by more than 10 cm). new sounds at the sides of the axis: one bearing (of these wrong)
+     8 sounds: none 2%/0% (3/0), 1% (18%). right 5%/0% (2/0), 3% (8%). near 2%/0% (1/0), 2% (0%). wrong 2%/0% (4/0), 1% (20%). mixed 2%/0% (1/0), 2% (0%).
+    12 sounds: none 3%/0% (6/0), 2% (23%). right 20%/0% (6/0), 15% (4%). near 13%/0% (11/0), 10% (6%). wrong 4%/0% (8/0), 3% (8%). mixed 8%/0% (3/0), 5% (12%).
+    16 sounds: none 10%/0% (15/0), 6% (21%). right 29%/0% (10/0), 21% (5%). near 24%/0% (15/0), 19% (5%). wrong 13%/0% (20/0), 8% (30%). mixed 21%/0% (15/0), 15% (10%).
+    24 sounds: none 31%/0% (31/1), 20% (11%). right 51%/1% (17/1), 39% (4%). near 44%/1% (25/1), 35% (4%). wrong 32%/0% (37/0), 21% (13%). mixed 44%/0% (21/0), 34% (6%).
+    32 sounds: none 48%/3% (43/5), 36% (6%). right 60%/4% (20/2), 48% (2%). near 55%/2% (28/2), 44% (4%). wrong 51%/3% (52/5), 38% (9%). mixed 57%/2% (29/1), 44% (5%).
+    48 sounds: none 62%/8% (53/6), 44% (5%). right 74%/12% (28/5), 57% (3%). near 72%/12% (38/5), 54% (4%). wrong 63%/9% (58/8), 43% (6%). mixed 70%/10% (37/5), 52% (5%).
+    64 sounds: none 72%/16% (59/14), 49% (6%). right 78%/18% (33/8), 58% (3%). near 79%/20% (49/10), 57% (4%). wrong 71%/17% (60/16), 49% (8%). mixed 80%/16% (47/10), 57% (4%).
+  a new place 15 to 25 cm away, with the clock difference of the first place
+    place: likely or sure / sure (of these wrong by more than 10 cm). new sounds at the sides of the axis: one bearing (of these wrong)
+     3 sounds: none 0%/0% (0/0), 0% (-). right 0%/0% (0/0), 0% (-). near 0%/0% (0/0), 0% (-). wrong 0%/0% (0/0), 0% (-). mixed 0%/0% (0/0), 0% (-).
+     5 sounds: none 0%/0% (0/0), 0% (-). right 4%/0% (0/0), 3% (0%). near 1%/0% (0/0), 1% (3%). wrong 2%/0% (2/0), 2% (10%). mixed 1%/0% (0/0), 1% (0%).
+     8 sounds: none 4%/0% (1/0), 4% (1%). right 18%/0% (2/0), 16% (1%). near 14%/0% (8/0), 11% (0%). wrong 12%/0% (14/0), 9% (2%). mixed 12%/0% (2/0), 12% (0%).
+    12 sounds: none 14%/0% (10/0), 13% (1%). right 44%/1% (9/0), 37% (1%). near 36%/0% (19/0), 30% (2%). wrong 29%/0% (25/0), 23% (3%). mixed 35%/0% (11/0), 29% (2%).
+    20 sounds: none 49%/8% (36/4), 42% (1%). right 72%/12% (21/1), 60% (2%). near 65%/10% (39/2), 55% (1%). wrong 62%/13% (51/6), 53% (2%). mixed 69%/10% (26/3), 57% (1%).
+U2 two places of sound, 200 runs, 57 s
+  the start, no clock difference from before
+    place: likely or sure / sure (of these wrong by more than 10 cm). new sounds at the sides of the axis: one bearing (of these wrong)
+     8 sounds: none 0%/0% (1/0), 0% (0%). right 0%/0% (0/0), 0% (100%). near 1%/0% (1/0), 0% (100%). wrong 0%/0% (0/0), 0% (-). mixed 0%/0% (1/0), 0% (0%).
+    12 sounds: none 1%/0% (2/0), 1% (23%). right 3%/0% (2/0), 1% (45%). near 4%/0% (5/0), 2% (33%). wrong 2%/0% (3/0), 1% (26%). mixed 2%/0% (3/0), 1% (26%).
+    16 sounds: none 4%/0% (9/0), 2% (39%). right 7%/0% (9/0), 4% (31%). near 6%/0% (8/0), 3% (33%). wrong 4%/0% (9/0), 2% (48%). mixed 5%/0% (7/0), 2% (46%).
+    24 sounds: none 14%/0% (28/0), 8% (38%). right 16%/0% (22/0), 9% (21%). near 14%/0% (23/0), 7% (28%). wrong 16%/0% (32/0), 9% (34%). mixed 14%/0% (26/0), 8% (35%).
+    32 sounds: none 19%/0% (35/0), 10% (33%). right 22%/0% (29/0), 11% (25%). near 18%/0% (28/0), 10% (28%). wrong 18%/0% (34/0), 9% (35%). mixed 22%/0% (34/0), 12% (34%).
+    48 sounds: none 28%/0% (45/0), 17% (20%). right 34%/0% (35/0), 20% (13%). near 31%/2% (37/1), 19% (16%). wrong 26%/0% (44/1), 16% (23%). mixed 31%/0% (38/0), 19% (21%).
+    64 sounds: none 30%/2% (52/2), 15% (23%). right 37%/2% (37/1), 20% (13%). near 40%/2% (51/1), 19% (14%). wrong 31%/1% (53/2), 16% (19%). mixed 34%/2% (44/1), 17% (17%).
+  a new place 15 to 25 cm away, with the clock difference of the first place
+    place: likely or sure / sure (of these wrong by more than 10 cm). new sounds at the sides of the axis: one bearing (of these wrong)
+     3 sounds: none 0%/0% (0/0), 0% (-). right 0%/0% (0/0), 0% (-). near 0%/0% (0/0), 0% (-). wrong 0%/0% (0/0), 0% (-). mixed 0%/0% (0/0), 0% (-).
+     5 sounds: none 0%/0% (0/0), 0% (-). right 0%/0% (0/0), 0% (-). near 0%/0% (0/0), 0% (-). wrong 0%/0% (1/0), 0% (0%). mixed 0%/0% (1/0), 0% (0%).
+     8 sounds: none 1%/0% (0/0), 1% (0%). right 6%/0% (1/0), 4% (1%). near 4%/0% (5/0), 4% (0%). wrong 4%/0% (7/0), 3% (2%). mixed 4%/0% (3/0), 3% (0%).
+    12 sounds: none 4%/0% (4/0), 3% (0%). right 20%/0% (9/0), 18% (0%). near 16%/0% (13/0), 14% (1%). wrong 15%/0% (21/0), 11% (2%). mixed 13%/0% (6/0), 11% (1%).
+    20 sounds: none 14%/2% (12/1), 11% (4%). right 39%/3% (13/1), 33% (1%). near 34%/4% (21/1), 27% (2%). wrong 28%/4% (27/3), 22% (1%). mixed 28%/3% (14/1), 22% (2%).
+
+=== SURE=0.5 selfcal B C F
+B three places of sound
+  200 runs, 57 sounds each, 3 s for the case
+  place sure up to the mirror image: 78 of 200 (wrong by more than 10 cm: 34, by more than 20 cm: 20). place sure with the side: 0 (wrong: 0)
+  error of the place, all runs: median 7.9 cm, 90% under 42.9 cm. error of the drift: median 0.4 ppm
+  new sounds in the runs with a right place: one bearing for 64%, of these wrong by more than 30 degrees 1%
+  error of the bearing at the sides of the axis: iPhone alone 1.9, with the watch 1.9 degrees (90%: 5.1 and 5.3)
+  error of the bearing near the ends of the axis: iPhone alone 6.2, with the watch 4.8 degrees (90%: 11.9 and 14.6)
+C five places of sound
+  200 runs, 57 sounds each, 3 s for the case
+  place sure up to the mirror image: 188 of 200 (wrong by more than 10 cm: 3, by more than 20 cm: 0). place sure with the side: 0 (wrong: 0)
+  error of the place, all runs: median 3.0 cm, 90% under 7.7 cm. error of the drift: median 0.4 ppm
+  new sounds in the runs with a right place: one bearing for 72%, of these wrong by more than 30 degrees 0%
+  error of the bearing at the sides of the axis: iPhone alone 1.9, with the watch 1.9 degrees (90%: 5.0 and 5.0)
+  error of the bearing near the ends of the axis: iPhone alone 4.7, with the watch 5.0 degrees (90%: 13.3 and 12.7)
+F five places, one minute
+  200 runs, 19 sounds each, 1 s for the case
+  place sure up to the mirror image: 79 of 200 (wrong by more than 10 cm: 10, by more than 20 cm: 6). place sure with the side: 0 (wrong: 0)
+  error of the place, all runs: median 5.0 cm, 90% under 22.5 cm. error of the drift: median 2.2 ppm
+  new sounds in the runs with a right place: one bearing for 73%, of these wrong by more than 30 degrees 2%
+  error of the bearing at the sides of the axis: iPhone alone 2.2, with the watch 2.0 degrees (90%: 5.5 and 5.5)
+  error of the bearing near the ends of the axis: iPhone alone 5.8, with the watch 5.4 degrees (90%: 15.0 and 15.7)
+
+=== SURE=0.7 selfcal B C F
+B three places of sound
+  200 runs, 57 sounds each, 3 s for the case
+  place sure up to the mirror image: 59 of 200 (wrong by more than 10 cm: 21, by more than 20 cm: 12). place sure with the side: 0 (wrong: 0)
+  error of the place, all runs: median 7.9 cm, 90% under 42.9 cm. error of the drift: median 0.4 ppm
+  new sounds in the runs with a right place: one bearing for 61%, of these wrong by more than 30 degrees 1%
+  error of the bearing at the sides of the axis: iPhone alone 1.9, with the watch 1.9 degrees (90%: 5.1 and 5.1)
+  error of the bearing near the ends of the axis: iPhone alone 6.4, with the watch 5.0 degrees (90%: 11.7 and 14.6)
+C five places of sound
+  200 runs, 57 sounds each, 3 s for the case
+  place sure up to the mirror image: 184 of 200 (wrong by more than 10 cm: 1, by more than 20 cm: 0). place sure with the side: 0 (wrong: 0)
+  error of the place, all runs: median 3.0 cm, 90% under 7.7 cm. error of the drift: median 0.4 ppm
+  new sounds in the runs with a right place: one bearing for 72%, of these wrong by more than 30 degrees 0%
+  error of the bearing at the sides of the axis: iPhone alone 1.9, with the watch 1.9 degrees (90%: 5.0 and 5.0)
+  error of the bearing near the ends of the axis: iPhone alone 4.7, with the watch 4.9 degrees (90%: 13.3 and 12.8)
+F five places, one minute
+  200 runs, 19 sounds each, 1 s for the case
+  place sure up to the mirror image: 57 of 200 (wrong by more than 10 cm: 4, by more than 20 cm: 3). place sure with the side: 0 (wrong: 0)
+  error of the place, all runs: median 5.0 cm, 90% under 22.5 cm. error of the drift: median 2.2 ppm
+  new sounds in the runs with a right place: one bearing for 79%, of these wrong by more than 30 degrees 2%
+  error of the bearing at the sides of the axis: iPhone alone 2.2, with the watch 2.0 degrees (90%: 5.5 and 5.5)
+  error of the bearing near the ends of the axis: iPhone alone 5.8, with the watch 5.2 degrees (90%: 14.5 and 15.6)
+
+=== SURE=0.8 selfcal B C F
+B three places of sound
+  200 runs, 57 sounds each, 3 s for the case
+  place sure up to the mirror image: 50 of 200 (wrong by more than 10 cm: 16, by more than 20 cm: 9). place sure with the side: 0 (wrong: 0)
+  error of the place, all runs: median 7.9 cm, 90% under 42.9 cm. error of the drift: median 0.4 ppm
+  new sounds in the runs with a right place: one bearing for 58%, of these wrong by more than 30 degrees 1%
+  error of the bearing at the sides of the axis: iPhone alone 1.9, with the watch 1.8 degrees (90%: 5.2 and 4.9)
+  error of the bearing near the ends of the axis: iPhone alone 6.4, with the watch 5.0 degrees (90%: 11.7 and 14.0)
+C five places of sound
+  200 runs, 57 sounds each, 3 s for the case
+  place sure up to the mirror image: 179 of 200 (wrong by more than 10 cm: 1, by more than 20 cm: 0). place sure with the side: 0 (wrong: 0)
+  error of the place, all runs: median 3.0 cm, 90% under 7.7 cm. error of the drift: median 0.4 ppm
+  new sounds in the runs with a right place: one bearing for 72%, of these wrong by more than 30 degrees 0%
+  error of the bearing at the sides of the axis: iPhone alone 1.9, with the watch 1.9 degrees (90%: 5.0 and 5.0)
+  error of the bearing near the ends of the axis: iPhone alone 4.7, with the watch 4.9 degrees (90%: 13.3 and 12.7)
+F five places, one minute
+  200 runs, 19 sounds each, 1 s for the case
+  place sure up to the mirror image: 46 of 200 (wrong by more than 10 cm: 2, by more than 20 cm: 2). place sure with the side: 0 (wrong: 0)
+  error of the place, all runs: median 5.0 cm, 90% under 22.5 cm. error of the drift: median 2.2 ppm
+  new sounds in the runs with a right place: one bearing for 82%, of these wrong by more than 30 degrees 1%
+  error of the bearing at the sides of the axis: iPhone alone 2.2, with the watch 2.1 degrees (90%: 5.6 and 5.5)
+  error of the bearing near the ends of the axis: iPhone alone 5.6, with the watch 4.6 degrees (90%: 15.4 and 15.6)
+
+=== SURE=0.9 selfcal B C F
+B three places of sound
+  200 runs, 57 sounds each, 3 s for the case
+  place sure up to the mirror image: 35 of 200 (wrong by more than 10 cm: 10, by more than 20 cm: 5). place sure with the side: 0 (wrong: 0)
+  error of the place, all runs: median 7.9 cm, 90% under 42.9 cm. error of the drift: median 0.4 ppm
+  new sounds in the runs with a right place: one bearing for 60%, of these wrong by more than 30 degrees 1%
+  error of the bearing at the sides of the axis: iPhone alone 1.9, with the watch 1.8 degrees (90%: 4.9 and 4.9)
+  error of the bearing near the ends of the axis: iPhone alone 6.3, with the watch 5.0 degrees (90%: 11.6 and 14.6)
+C five places of sound
+  200 runs, 57 sounds each, 3 s for the case
+  place sure up to the mirror image: 171 of 200 (wrong by more than 10 cm: 1, by more than 20 cm: 0). place sure with the side: 0 (wrong: 0)
+  error of the place, all runs: median 3.0 cm, 90% under 7.7 cm. error of the drift: median 0.4 ppm
+  new sounds in the runs with a right place: one bearing for 72%, of these wrong by more than 30 degrees 0%
+  error of the bearing at the sides of the axis: iPhone alone 1.9, with the watch 1.9 degrees (90%: 5.0 and 5.0)
+  error of the bearing near the ends of the axis: iPhone alone 4.7, with the watch 4.8 degrees (90%: 13.3 and 12.6)
+F five places, one minute
+  200 runs, 19 sounds each, 1 s for the case
+  place sure up to the mirror image: 20 of 200 (wrong by more than 10 cm: 1, by more than 20 cm: 1). place sure with the side: 0 (wrong: 0)
+  error of the place, all runs: median 5.0 cm, 90% under 22.5 cm. error of the drift: median 2.2 ppm
+  new sounds in the runs with a right place: one bearing for 91%, of these wrong by more than 30 degrees 0%
+  error of the bearing at the sides of the axis: iPhone alone 2.3, with the watch 2.2 degrees (90%: 5.8 and 5.9)
+  error of the bearing near the ends of the axis: iPhone alone 5.3, with the watch 4.6 degrees (90%: 15.4 and 14.9)
+
+=== SURE=0.95 selfcal B C F
+B three places of sound
+  200 runs, 57 sounds each, 3 s for the case
+  place sure up to the mirror image: 23 of 200 (wrong by more than 10 cm: 4, by more than 20 cm: 1). place sure with the side: 0 (wrong: 0)
+  error of the place, all runs: median 7.9 cm, 90% under 42.9 cm. error of the drift: median 0.4 ppm
+  new sounds in the runs with a right place: one bearing for 54%, of these wrong by more than 30 degrees 0%
+  error of the bearing at the sides of the axis: iPhone alone 1.9, with the watch 1.8 degrees (90%: 5.3 and 4.8)
+  error of the bearing near the ends of the axis: iPhone alone 6.9, with the watch 5.0 degrees (90%: 11.8 and 18.1)
+C five places of sound
+  200 runs, 57 sounds each, 3 s for the case
+  place sure up to the mirror image: 157 of 200 (wrong by more than 10 cm: 0, by more than 20 cm: 0). place sure with the side: 0 (wrong: 0)
+  error of the place, all runs: median 3.0 cm, 90% under 7.7 cm. error of the drift: median 0.4 ppm
+  new sounds in the runs with a right place: one bearing for 72%, of these wrong by more than 30 degrees 0%
+  error of the bearing at the sides of the axis: iPhone alone 1.9, with the watch 1.9 degrees (90%: 5.0 and 5.0)
+  error of the bearing near the ends of the axis: iPhone alone 4.7, with the watch 4.8 degrees (90%: 13.3 and 12.5)
+F five places, one minute
+  200 runs, 19 sounds each, 1 s for the case
+  place sure up to the mirror image: 5 of 200 (wrong by more than 10 cm: 0, by more than 20 cm: 0). place sure with the side: 0 (wrong: 0)
+  error of the place, all runs: median 5.0 cm, 90% under 22.5 cm. error of the drift: median 2.2 ppm
+  new sounds in the runs with a right place: one bearing for 92%, of these wrong by more than 30 degrees 0%
+  error of the bearing at the sides of the axis: iPhone alone 2.2, with the watch 1.7 degrees (90%: 5.5 and 4.8)
+  error of the bearing near the ends of the axis: iPhone alone 3.8, with the watch 4.9 degrees (90%: 18.1 and 18.1)
+
+=== selfcal A B F K U O unsure
+A one place of sound
+  200 runs, 57 sounds each, 3 s for the case
+  place sure up to the mirror image: 0 of 200 (wrong by more than 10 cm: 0, by more than 20 cm: 0). place sure with the side: 0 (wrong: 0)
+  error of the place, all runs: median 52.7 cm, 90% under 99.5 cm. error of the drift: median 0.3 ppm
+  place sure (0 runs): belief 0.0: one bearing -, wrong -. belief 0.6: one bearing -, wrong -. belief 0.8: one bearing -, wrong -. belief 0.9: one bearing -, wrong -.
+  place not sure (200 runs): belief 0.0: one bearing 100%, wrong 46%. belief 0.6: one bearing 47%, wrong 45%. belief 0.8: one bearing 36%, wrong 47%. belief 0.9: one bearing 27%, wrong 47%.
+  place not sure, belief 0.5 or more (0 runs): belief 0.0: one bearing -, wrong -. belief 0.6: one bearing -, wrong -. belief 0.8: one bearing -, wrong -. belief 0.9: one bearing -, wrong -.
+  place belief under 0.5 (200 runs): belief 0.0: one bearing 100%, wrong 46%. belief 0.6: one bearing 47%, wrong 45%. belief 0.8: one bearing 36%, wrong 47%. belief 0.9: one bearing 27%, wrong 47%.
+  not sure, belief 0.5 or more, 0 groups (0 runs): belief 0.0: one bearing -, wrong -. belief 0.6: one bearing -, wrong -. belief 0.8: one bearing -, wrong -. belief 0.9: one bearing -, wrong -.
+  not sure, belief 0.5 or more, 1 groups (0 runs): belief 0.0: one bearing -, wrong -. belief 0.6: one bearing -, wrong -. belief 0.8: one bearing -, wrong -. belief 0.9: one bearing -, wrong -.
+  not sure, belief 0.5 or more, 2 groups (0 runs): belief 0.0: one bearing -, wrong -. belief 0.6: one bearing -, wrong -. belief 0.8: one bearing -, wrong -. belief 0.9: one bearing -, wrong -.
+  not sure, belief 0.5 or more, 3 groups (0 runs): belief 0.0: one bearing -, wrong -. belief 0.6: one bearing -, wrong -. belief 0.8: one bearing -, wrong -. belief 0.9: one bearing -, wrong -.
+  not sure, belief 0.5 or more, 4 groups (0 runs): belief 0.0: one bearing -, wrong -. belief 0.6: one bearing -, wrong -. belief 0.8: one bearing -, wrong -. belief 0.9: one bearing -, wrong -.
+  2 groups or more, place belief 0.0 to 0.3 (59 runs): belief 0.0: one bearing 100%, wrong 45%. belief 0.6: one bearing 45%, wrong 42%. belief 0.8: one bearing 35%, wrong 41%. belief 0.9: one bearing 26%, wrong 39%.
+  2 groups or more, place belief 0.3 to 0.5 (2 runs): belief 0.0: one bearing 100%, wrong 45%. belief 0.6: one bearing 68%, wrong 46%. belief 0.8: one bearing 66%, wrong 48%. belief 0.9: one bearing 58%, wrong 41%.
+  2 groups or more, place belief 0.5 to 0.7 (0 runs): belief 0.0: one bearing -, wrong -. belief 0.6: one bearing -, wrong -. belief 0.8: one bearing -, wrong -. belief 0.9: one bearing -, wrong -.
+  2 groups or more, place belief 0.7 to 0.9 (0 runs): belief 0.0: one bearing -, wrong -. belief 0.6: one bearing -, wrong -. belief 0.8: one bearing -, wrong -. belief 0.9: one bearing -, wrong -.
+  2 groups or more, place belief 0.9 to 1.01 (0 runs): belief 0.0: one bearing -, wrong -. belief 0.6: one bearing -, wrong -. belief 0.8: one bearing -, wrong -. belief 0.9: one bearing -, wrong -.
+B three places of sound
+  200 runs, 57 sounds each, 3 s for the case
+  place sure up to the mirror image: 35 of 200 (wrong by more than 10 cm: 10, by more than 20 cm: 5). place sure with the side: 0 (wrong: 0)
+  error of the place, all runs: median 7.9 cm, 90% under 42.9 cm. error of the drift: median 0.4 ppm
+  place sure (35 runs): belief 0.0: one bearing 100%, wrong 12%. belief 0.6: one bearing 85%, wrong 9%. belief 0.8: one bearing 70%, wrong 5%. belief 0.9: one bearing 59%, wrong 3%.
+  place not sure (165 runs): belief 0.0: one bearing 100%, wrong 18%. belief 0.6: one bearing 85%, wrong 13%. belief 0.8: one bearing 72%, wrong 9%. belief 0.9: one bearing 63%, wrong 7%.
+  place not sure, belief 0.5 or more (150 runs): belief 0.0: one bearing 100%, wrong 16%. belief 0.6: one bearing 86%, wrong 12%. belief 0.8: one bearing 73%, wrong 9%. belief 0.9: one bearing 65%, wrong 7%.
+  place belief under 0.5 (15 runs): belief 0.0: one bearing 100%, wrong 30%. belief 0.6: one bearing 76%, wrong 24%. belief 0.8: one bearing 56%, wrong 19%. belief 0.9: one bearing 44%, wrong 18%.
+  not sure, belief 0.5 or more, 0 groups (0 runs): belief 0.0: one bearing -, wrong -. belief 0.6: one bearing -, wrong -. belief 0.8: one bearing -, wrong -. belief 0.9: one bearing -, wrong -.
+  not sure, belief 0.5 or more, 1 groups (0 runs): belief 0.0: one bearing -, wrong -. belief 0.6: one bearing -, wrong -. belief 0.8: one bearing -, wrong -. belief 0.9: one bearing -, wrong -.
+  not sure, belief 0.5 or more, 2 groups (17 runs): belief 0.0: one bearing 100%, wrong 27%. belief 0.6: one bearing 88%, wrong 23%. belief 0.8: one bearing 77%, wrong 19%. belief 0.9: one bearing 66%, wrong 15%.
+  not sure, belief 0.5 or more, 3 groups (90 runs): belief 0.0: one bearing 100%, wrong 14%. belief 0.6: one bearing 87%, wrong 10%. belief 0.8: one bearing 75%, wrong 6%. belief 0.9: one bearing 66%, wrong 5%.
+  not sure, belief 0.5 or more, 4 groups (39 runs): belief 0.0: one bearing 100%, wrong 19%. belief 0.6: one bearing 81%, wrong 13%. belief 0.8: one bearing 67%, wrong 10%. belief 0.9: one bearing 58%, wrong 8%.
+  2 groups or more, place belief 0.0 to 0.3 (1 runs): belief 0.0: one bearing 100%, wrong 35%. belief 0.6: one bearing 100%, wrong 35%. belief 0.8: one bearing 82%, wrong 36%. belief 0.9: one bearing 76%, wrong 31%.
+  2 groups or more, place belief 0.3 to 0.5 (14 runs): belief 0.0: one bearing 100%, wrong 29%. belief 0.6: one bearing 74%, wrong 22%. belief 0.8: one bearing 54%, wrong 17%. belief 0.9: one bearing 42%, wrong 16%.
+  2 groups or more, place belief 0.5 to 0.7 (53 runs): belief 0.0: one bearing 100%, wrong 20%. belief 0.6: one bearing 80%, wrong 15%. belief 0.8: one bearing 68%, wrong 12%. belief 0.9: one bearing 59%, wrong 10%.
+  2 groups or more, place belief 0.7 to 0.9 (67 runs): belief 0.0: one bearing 100%, wrong 17%. belief 0.6: one bearing 86%, wrong 12%. belief 0.8: one bearing 73%, wrong 8%. belief 0.9: one bearing 65%, wrong 6%.
+  2 groups or more, place belief 0.9 to 1.01 (65 runs): belief 0.0: one bearing 100%, wrong 11%. belief 0.6: one bearing 89%, wrong 8%. belief 0.8: one bearing 76%, wrong 5%. belief 0.9: one bearing 66%, wrong 3%.
+  new sounds in the runs with a right place: one bearing for 60%, of these wrong by more than 30 degrees 1%
+  error of the bearing at the sides of the axis: iPhone alone 1.9, with the watch 1.8 degrees (90%: 4.9 and 4.9)
+  error of the bearing near the ends of the axis: iPhone alone 6.3, with the watch 5.0 degrees (90%: 11.6 and 14.6)
+F five places, one minute
+  200 runs, 19 sounds each, 1 s for the case
+  place sure up to the mirror image: 20 of 200 (wrong by more than 10 cm: 1, by more than 20 cm: 1). place sure with the side: 0 (wrong: 0)
+  error of the place, all runs: median 5.0 cm, 90% under 22.5 cm. error of the drift: median 2.2 ppm
+  place sure (20 runs): belief 0.0: one bearing 100%, wrong 0%. belief 0.6: one bearing 99%, wrong 0%. belief 0.8: one bearing 97%, wrong 0%. belief 0.9: one bearing 95%, wrong 0%.
+  place not sure (180 runs): belief 0.0: one bearing 100%, wrong 13%. belief 0.6: one bearing 93%, wrong 10%. belief 0.8: one bearing 84%, wrong 8%. belief 0.9: one bearing 75%, wrong 6%.
+  place not sure, belief 0.5 or more (160 runs): belief 0.0: one bearing 100%, wrong 11%. belief 0.6: one bearing 94%, wrong 9%. belief 0.8: one bearing 85%, wrong 6%. belief 0.9: one bearing 77%, wrong 5%.
+  place belief under 0.5 (20 runs): belief 0.0: one bearing 100%, wrong 25%. belief 0.6: one bearing 89%, wrong 23%. belief 0.8: one bearing 76%, wrong 18%. belief 0.9: one bearing 64%, wrong 16%.
+  not sure, belief 0.5 or more, 0 groups (0 runs): belief 0.0: one bearing -, wrong -. belief 0.6: one bearing -, wrong -. belief 0.8: one bearing -, wrong -. belief 0.9: one bearing -, wrong -.
+  not sure, belief 0.5 or more, 1 groups (0 runs): belief 0.0: one bearing -, wrong -. belief 0.6: one bearing -, wrong -. belief 0.8: one bearing -, wrong -. belief 0.9: one bearing -, wrong -.
+  not sure, belief 0.5 or more, 2 groups (13 runs): belief 0.0: one bearing 100%, wrong 4%. belief 0.6: one bearing 98%, wrong 3%. belief 0.8: one bearing 90%, wrong 2%. belief 0.9: one bearing 84%, wrong 0%.
+  not sure, belief 0.5 or more, 3 groups (88 runs): belief 0.0: one bearing 100%, wrong 11%. belief 0.6: one bearing 94%, wrong 9%. belief 0.8: one bearing 85%, wrong 6%. belief 0.9: one bearing 78%, wrong 6%.
+  not sure, belief 0.5 or more, 4 groups (50 runs): belief 0.0: one bearing 100%, wrong 12%. belief 0.6: one bearing 93%, wrong 9%. belief 0.8: one bearing 85%, wrong 7%. belief 0.9: one bearing 75%, wrong 5%.
+  2 groups or more, place belief 0.0 to 0.3 (2 runs): belief 0.0: one bearing 100%, wrong 30%. belief 0.6: one bearing 88%, wrong 31%. belief 0.8: one bearing 70%, wrong 30%. belief 0.9: one bearing 61%, wrong 30%.
+  2 groups or more, place belief 0.3 to 0.5 (18 runs): belief 0.0: one bearing 100%, wrong 24%. belief 0.6: one bearing 89%, wrong 22%. belief 0.8: one bearing 76%, wrong 17%. belief 0.9: one bearing 65%, wrong 15%.
+  2 groups or more, place belief 0.5 to 0.7 (51 runs): belief 0.0: one bearing 100%, wrong 20%. belief 0.6: one bearing 92%, wrong 17%. belief 0.8: one bearing 80%, wrong 15%. belief 0.9: one bearing 69%, wrong 14%.
+  2 groups or more, place belief 0.7 to 0.9 (84 runs): belief 0.0: one bearing 100%, wrong 8%. belief 0.6: one bearing 94%, wrong 5%. belief 0.8: one bearing 86%, wrong 3%. belief 0.9: one bearing 79%, wrong 2%.
+  2 groups or more, place belief 0.9 to 1.01 (45 runs): belief 0.0: one bearing 100%, wrong 3%. belief 0.6: one bearing 97%, wrong 2%. belief 0.8: one bearing 93%, wrong 1%. belief 0.9: one bearing 88%, wrong 0%.
+  new sounds in the runs with a right place: one bearing for 91%, of these wrong by more than 30 degrees 0%
+  error of the bearing at the sides of the axis: iPhone alone 2.3, with the watch 2.2 degrees (90%: 5.8 and 5.9)
+  error of the bearing near the ends of the axis: iPhone alone 5.3, with the watch 4.6 degrees (90%: 15.4 and 14.9)
+K quiet room, four sounds
+  200 runs, 4 sounds each, 1 s for the case
+  place sure up to the mirror image: 0 of 200 (wrong by more than 10 cm: 0, by more than 20 cm: 0). place sure with the side: 0 (wrong: 0)
+  error of the place, all runs: median 47.4 cm, 90% under 104.3 cm. error of the drift: median 3.1 ppm
+  place sure (0 runs): belief 0.0: one bearing -, wrong -. belief 0.6: one bearing -, wrong -. belief 0.8: one bearing -, wrong -. belief 0.9: one bearing -, wrong -.
+  place not sure (200 runs): belief 0.0: one bearing 100%, wrong 43%. belief 0.6: one bearing 50%, wrong 38%. belief 0.8: one bearing 39%, wrong 37%. belief 0.9: one bearing 32%, wrong 36%.
+  place not sure, belief 0.5 or more (0 runs): belief 0.0: one bearing -, wrong -. belief 0.6: one bearing -, wrong -. belief 0.8: one bearing -, wrong -. belief 0.9: one bearing -, wrong -.
+  place belief under 0.5 (200 runs): belief 0.0: one bearing 100%, wrong 43%. belief 0.6: one bearing 50%, wrong 38%. belief 0.8: one bearing 39%, wrong 37%. belief 0.9: one bearing 32%, wrong 36%.
+  not sure, belief 0.5 or more, 0 groups (0 runs): belief 0.0: one bearing -, wrong -. belief 0.6: one bearing -, wrong -. belief 0.8: one bearing -, wrong -. belief 0.9: one bearing -, wrong -.
+  not sure, belief 0.5 or more, 1 groups (0 runs): belief 0.0: one bearing -, wrong -. belief 0.6: one bearing -, wrong -. belief 0.8: one bearing -, wrong -. belief 0.9: one bearing -, wrong -.
+  not sure, belief 0.5 or more, 2 groups (0 runs): belief 0.0: one bearing -, wrong -. belief 0.6: one bearing -, wrong -. belief 0.8: one bearing -, wrong -. belief 0.9: one bearing -, wrong -.
+  not sure, belief 0.5 or more, 3 groups (0 runs): belief 0.0: one bearing -, wrong -. belief 0.6: one bearing -, wrong -. belief 0.8: one bearing -, wrong -. belief 0.9: one bearing -, wrong -.
+  not sure, belief 0.5 or more, 4 groups (0 runs): belief 0.0: one bearing -, wrong -. belief 0.6: one bearing -, wrong -. belief 0.8: one bearing -, wrong -. belief 0.9: one bearing -, wrong -.
+  2 groups or more, place belief 0.0 to 0.3 (0 runs): belief 0.0: one bearing -, wrong -. belief 0.6: one bearing -, wrong -. belief 0.8: one bearing -, wrong -. belief 0.9: one bearing -, wrong -.
+  2 groups or more, place belief 0.3 to 0.5 (0 runs): belief 0.0: one bearing -, wrong -. belief 0.6: one bearing -, wrong -. belief 0.8: one bearing -, wrong -. belief 0.9: one bearing -, wrong -.
+  2 groups or more, place belief 0.5 to 0.7 (0 runs): belief 0.0: one bearing -, wrong -. belief 0.6: one bearing -, wrong -. belief 0.8: one bearing -, wrong -. belief 0.9: one bearing -, wrong -.
+  2 groups or more, place belief 0.7 to 0.9 (0 runs): belief 0.0: one bearing -, wrong -. belief 0.6: one bearing -, wrong -. belief 0.8: one bearing -, wrong -. belief 0.9: one bearing -, wrong -.
+  2 groups or more, place belief 0.9 to 1.01 (0 runs): belief 0.0: one bearing -, wrong -. belief 0.6: one bearing -, wrong -. belief 0.8: one bearing -, wrong -. belief 0.9: one bearing -, wrong -.
+U two places, one minute, 57 sounds, UWB distance
+  200 runs, 57 sounds each, 0 s for the case
+  place sure up to the mirror image: 0 of 200 (wrong by more than 10 cm: 0, by more than 20 cm: 0). place sure with the side: 0 (wrong: 0)
+  error of the place, all runs: median 16.4 cm, 90% under 63.9 cm. error of the drift: median 1.0 ppm
+  place sure (0 runs): belief 0.0: one bearing -, wrong -. belief 0.6: one bearing -, wrong -. belief 0.8: one bearing -, wrong -. belief 0.9: one bearing -, wrong -.
+  place not sure (200 runs): belief 0.0: one bearing 100%, wrong 26%. belief 0.6: one bearing 70%, wrong 18%. belief 0.8: one bearing 55%, wrong 14%. belief 0.9: one bearing 46%, wrong 13%.
+  place not sure, belief 0.5 or more (169 runs): belief 0.0: one bearing 100%, wrong 27%. belief 0.6: one bearing 70%, wrong 19%. belief 0.8: one bearing 53%, wrong 15%. belief 0.9: one bearing 44%, wrong 13%.
+  place belief under 0.5 (31 runs): belief 0.0: one bearing 100%, wrong 20%. belief 0.6: one bearing 71%, wrong 12%. belief 0.8: one bearing 61%, wrong 10%. belief 0.9: one bearing 53%, wrong 10%.
+  not sure, belief 0.5 or more, 0 groups (0 runs): belief 0.0: one bearing -, wrong -. belief 0.6: one bearing -, wrong -. belief 0.8: one bearing -, wrong -. belief 0.9: one bearing -, wrong -.
+  not sure, belief 0.5 or more, 1 groups (4 runs): belief 0.0: one bearing 100%, wrong 41%. belief 0.6: one bearing 62%, wrong 39%. belief 0.8: one bearing 36%, wrong 48%. belief 0.9: one bearing 29%, wrong 53%.
+  not sure, belief 0.5 or more, 2 groups (95 runs): belief 0.0: one bearing 100%, wrong 27%. belief 0.6: one bearing 69%, wrong 19%. belief 0.8: one bearing 53%, wrong 16%. belief 0.9: one bearing 43%, wrong 14%.
+  not sure, belief 0.5 or more, 3 groups (65 runs): belief 0.0: one bearing 100%, wrong 27%. belief 0.6: one bearing 69%, wrong 18%. belief 0.8: one bearing 54%, wrong 13%. belief 0.9: one bearing 45%, wrong 11%.
+  not sure, belief 0.5 or more, 4 groups (5 runs): belief 0.0: one bearing 100%, wrong 24%. belief 0.6: one bearing 87%, wrong 21%. belief 0.8: one bearing 70%, wrong 12%. belief 0.9: one bearing 60%, wrong 12%.
+  2 groups or more, place belief 0.0 to 0.3 (1 runs): belief 0.0: one bearing 100%, wrong 6%. belief 0.6: one bearing 94%, wrong 0%. belief 0.8: one bearing 94%, wrong 0%. belief 0.9: one bearing 94%, wrong 0%.
+  2 groups or more, place belief 0.3 to 0.5 (29 runs): belief 0.0: one bearing 100%, wrong 21%. belief 0.6: one bearing 69%, wrong 13%. belief 0.8: one bearing 59%, wrong 11%. belief 0.9: one bearing 51%, wrong 12%.
+  2 groups or more, place belief 0.5 to 0.7 (47 runs): belief 0.0: one bearing 100%, wrong 22%. belief 0.6: one bearing 76%, wrong 17%. belief 0.8: one bearing 63%, wrong 15%. belief 0.9: one bearing 54%, wrong 13%.
+  2 groups or more, place belief 0.7 to 0.9 (58 runs): belief 0.0: one bearing 100%, wrong 26%. belief 0.6: one bearing 72%, wrong 19%. belief 0.8: one bearing 59%, wrong 15%. belief 0.9: one bearing 52%, wrong 13%.
+  2 groups or more, place belief 0.9 to 1.01 (60 runs): belief 0.0: one bearing 100%, wrong 31%. belief 0.6: one bearing 62%, wrong 20%. belief 0.8: one bearing 41%, wrong 14%. belief 0.9: one bearing 28%, wrong 12%.
+O five places, one minute, 19 sounds, UWB distance
+  200 runs, 19 sounds each, 0 s for the case
+  place sure up to the mirror image: 50 of 200 (wrong by more than 10 cm: 0, by more than 20 cm: 0). place sure with the side: 0 (wrong: 0)
+  error of the place, all runs: median 4.1 cm, 90% under 11.4 cm. error of the drift: median 2.2 ppm
+  place sure (50 runs): belief 0.0: one bearing 100%, wrong 7%. belief 0.6: one bearing 96%, wrong 5%. belief 0.8: one bearing 86%, wrong 2%. belief 0.9: one bearing 79%, wrong 2%.
+  place not sure (150 runs): belief 0.0: one bearing 100%, wrong 11%. belief 0.6: one bearing 93%, wrong 9%. belief 0.8: one bearing 82%, wrong 5%. belief 0.9: one bearing 75%, wrong 4%.
+  place not sure, belief 0.5 or more (142 runs): belief 0.0: one bearing 100%, wrong 10%. belief 0.6: one bearing 94%, wrong 8%. belief 0.8: one bearing 83%, wrong 5%. belief 0.9: one bearing 77%, wrong 4%.
+  place belief under 0.5 (8 runs): belief 0.0: one bearing 100%, wrong 24%. belief 0.6: one bearing 78%, wrong 19%. belief 0.8: one bearing 60%, wrong 21%. belief 0.9: one bearing 49%, wrong 10%.
+  not sure, belief 0.5 or more, 0 groups (0 runs): belief 0.0: one bearing -, wrong -. belief 0.6: one bearing -, wrong -. belief 0.8: one bearing -, wrong -. belief 0.9: one bearing -, wrong -.
+  not sure, belief 0.5 or more, 1 groups (0 runs): belief 0.0: one bearing -, wrong -. belief 0.6: one bearing -, wrong -. belief 0.8: one bearing -, wrong -. belief 0.9: one bearing -, wrong -.
+  not sure, belief 0.5 or more, 2 groups (14 runs): belief 0.0: one bearing 100%, wrong 7%. belief 0.6: one bearing 97%, wrong 7%. belief 0.8: one bearing 87%, wrong 2%. belief 0.9: one bearing 80%, wrong 1%.
+  not sure, belief 0.5 or more, 3 groups (97 runs): belief 0.0: one bearing 100%, wrong 10%. belief 0.6: one bearing 94%, wrong 8%. belief 0.8: one bearing 83%, wrong 5%. belief 0.9: one bearing 77%, wrong 4%.
+  not sure, belief 0.5 or more, 4 groups (29 runs): belief 0.0: one bearing 100%, wrong 11%. belief 0.6: one bearing 94%, wrong 9%. belief 0.8: one bearing 86%, wrong 6%. belief 0.9: one bearing 80%, wrong 5%.
+  2 groups or more, place belief 0.0 to 0.3 (1 runs): belief 0.0: one bearing 100%, wrong 53%. belief 0.6: one bearing 76%, wrong 46%. belief 0.8: one bearing 59%, wrong 50%. belief 0.9: one bearing 35%, wrong 17%.
+  2 groups or more, place belief 0.3 to 0.5 (7 runs): belief 0.0: one bearing 100%, wrong 19%. belief 0.6: one bearing 78%, wrong 15%. belief 0.8: one bearing 60%, wrong 16%. belief 0.9: one bearing 51%, wrong 10%.
+  2 groups or more, place belief 0.5 to 0.7 (14 runs): belief 0.0: one bearing 100%, wrong 12%. belief 0.6: one bearing 86%, wrong 8%. belief 0.8: one bearing 73%, wrong 6%. belief 0.9: one bearing 67%, wrong 6%.
+  2 groups or more, place belief 0.7 to 0.9 (60 runs): belief 0.0: one bearing 100%, wrong 15%. belief 0.6: one bearing 93%, wrong 13%. belief 0.8: one bearing 81%, wrong 9%. belief 0.9: one bearing 73%, wrong 7%.
+  2 groups or more, place belief 0.9 to 1.01 (118 runs): belief 0.0: one bearing 100%, wrong 6%. belief 0.6: one bearing 96%, wrong 5%. belief 0.8: one bearing 87%, wrong 2%. belief 0.9: one bearing 80%, wrong 1%.
+  new sounds in the runs with a right place: one bearing for 72%, of these wrong by more than 30 degrees 1%
+  error of the bearing at the sides of the axis: iPhone alone 2.2, with the watch 2.2 degrees (90%: 5.6 and 5.5)
+  error of the bearing near the ends of the axis: iPhone alone 5.9, with the watch 5.1 degrees (90%: 14.9 and 14.4)
+
+=== selfcal legs L1 L5 parts
+L1 five sources, UWB, four places of the watch
+  place 1: sure 180 (wrong by more than 10 cm: 2), likely 20, median error 2.4 cm, with the old clock 0. wrong assumed side found: -, right side turned by error: 0%
+    before the new place is known, tracks: one bearing 0%, wrong -
+    with the new place: place alone: one bearing 78%, wrong 1%. tracks: one bearing 59%, wrong 1%. app: one bearing 88%, wrong 1%
+      tracks with a sure side: 697, wrong 1%. with a likely side: 80, wrong 5%. source with a twin at its mirror place: one bearing 38%, wrong 2%. without: one bearing 89%, wrong 1%
+  place 2: sure 45 (wrong by more than 10 cm: 1), likely 107, median error 4.6 cm, with the old clock 180. wrong assumed side found: 72%, right side turned by error: 4%
+    before the new place is known, tracks: one bearing 58%, wrong 1%
+    with the new place: place alone: one bearing 56%, wrong 36%. tracks: one bearing 61%, wrong 2%. app: one bearing 83%, wrong 6%
+      tracks with a sure side: 768, wrong 2%. with a likely side: 42, wrong 7%. source with a twin at its mirror place: one bearing 39%, wrong 4%. without: one bearing 92%, wrong 2%
+  place 3: sure 65 (wrong by more than 10 cm: 0), likely 97, median error 3.8 cm, with the old clock 180. wrong assumed side found: 72%, right side turned by error: 1%
+    before the new place is known, tracks: one bearing 61%, wrong 3%
+    with the new place: place alone: one bearing 64%, wrong 26%. tracks: one bearing 61%, wrong 3%. app: one bearing 85%, wrong 5%
+      tracks with a sure side: 795, wrong 3%. with a likely side: 20, wrong 10%. source with a twin at its mirror place: one bearing 39%, wrong 5%. without: one bearing 92%, wrong 2%
+  place 4: sure 68 (wrong by more than 10 cm: 0), likely 97, median error 4.1 cm, with the old clock 180. wrong assumed side found: 72%, right side turned by error: 3%
+    before the new place is known, tracks: one bearing 61%, wrong 3%
+    with the new place: place alone: one bearing 60%, wrong 28%. tracks: one bearing 62%, wrong 4%. app: one bearing 84%, wrong 8%
+      tracks with a sure side: 809, wrong 4%. with a likely side: 9, wrong 0%. source with a twin at its mirror place: one bearing 40%, wrong 6%. without: one bearing 91%, wrong 2%
+L5 five sources, UWB, four places, the assumed side is always right
+  place 1: sure 180 (wrong by more than 10 cm: 2), likely 20, median error 2.4 cm, with the old clock 0. wrong assumed side found: -, right side turned by error: 0%
+    before the new place is known, tracks: one bearing 0%, wrong -
+    with the new place: place alone: one bearing 78%, wrong 1%. tracks: one bearing 59%, wrong 1%. app: one bearing 88%, wrong 1%
+      tracks with a sure side: 697, wrong 1%. with a likely side: 80, wrong 5%. source with a twin at its mirror place: one bearing 38%, wrong 2%. without: one bearing 89%, wrong 1%
+  place 2: sure 45 (wrong by more than 10 cm: 1), likely 107, median error 4.6 cm, with the old clock 180. wrong assumed side found: -, right side turned by error: 3%
+    before the new place is known, tracks: one bearing 58%, wrong 1%
+    with the new place: place alone: one bearing 56%, wrong 4%. tracks: one bearing 61%, wrong 1%. app: one bearing 83%, wrong 3%
+      tracks with a sure side: 769, wrong 1%. with a likely side: 42, wrong 7%. source with a twin at its mirror place: one bearing 39%, wrong 2%. without: one bearing 92%, wrong 1%
+  place 3: sure 65 (wrong by more than 10 cm: 0), likely 97, median error 3.8 cm, with the old clock 180. wrong assumed side found: -, right side turned by error: 1%
+    before the new place is known, tracks: one bearing 61%, wrong 1%
+    with the new place: place alone: one bearing 64%, wrong 3%. tracks: one bearing 62%, wrong 1%. app: one bearing 85%, wrong 2%
+      tracks with a sure side: 805, wrong 1%. with a likely side: 19, wrong 11%. source with a twin at its mirror place: one bearing 39%, wrong 4%. without: one bearing 93%, wrong 0%
+  place 4: sure 68 (wrong by more than 10 cm: 0), likely 97, median error 4.1 cm, with the old clock 180. wrong assumed side found: -, right side turned by error: 3%
+    before the new place is known, tracks: one bearing 62%, wrong 1%
+    with the new place: place alone: one bearing 60%, wrong 2%. tracks: one bearing 63%, wrong 2%. app: one bearing 84%, wrong 3%
+      tracks with a sure side: 825, wrong 2%. with a likely side: 7, wrong 0%. source with a twin at its mirror place: one bearing 41%, wrong 5%. without: one bearing 93%, wrong 0%
+
+=== selfcal C across
+C five places of sound
+  200 runs, 57 sounds each, 3 s for the case
+  place sure up to the mirror image: 171 of 200 (wrong by more than 10 cm: 1, by more than 20 cm: 0). place sure with the side: 0 (wrong: 0)
+  error of the place, all runs: median 3.0 cm, 90% under 7.7 cm. error of the drift: median 0.4 ppm
+  distance of the best place minus the true distance: 10% -4.4 cm, median -0.6 cm, 90% +2.6 cm
+  spread of the sounds: all runs 10% 0.59, median 0.80, 90% 1.03. runs with a right place: median 0.80 (195 runs). runs with a wrong place: median 0.89 (5 runs)
+  spread of the groups: all runs 10% 0.31, median 0.57, 90% 1.05. runs with a right place: median 0.57, 90% 1.02 (195 runs). runs with a wrong place: 10% 0.28, median 0.42 (5 runs)
+  watch 0 to 5 cm from the line of the axis: one bearing for 3% of the sounds not near the ends, wrong 8% (347 sounds)
+  watch 5 to 10 cm from the line of the axis: one bearing for 29% of the sounds not near the ends, wrong 0% (228 sounds)
+  watch 10 to 15 cm from the line of the axis: one bearing for 64% of the sounds not near the ends, wrong 1% (144 sounds)
+  watch 15 to 20 cm from the line of the axis: one bearing for 82% of the sounds not near the ends, wrong 0% (224 sounds)
+  watch 20 to 30 cm from the line of the axis: one bearing for 97% of the sounds not near the ends, wrong 0% (521 sounds)
+  watch 30 to 70 cm from the line of the axis: one bearing for 98% of the sounds not near the ends, wrong 0% (1233 sounds)
+  new sounds in the runs with a right place: one bearing for 72%, of these wrong by more than 30 degrees 0%
+  error of the bearing at the sides of the axis: iPhone alone 1.9, with the watch 1.9 degrees (90%: 5.0 and 5.0)
+  error of the bearing near the ends of the axis: iPhone alone 4.7, with the watch 4.8 degrees (90%: 13.3 and 12.6)

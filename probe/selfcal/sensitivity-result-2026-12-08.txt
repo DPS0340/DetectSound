@@ -1,0 +1,423 @@
+Sensitivity runs of 2026-12-08. Build: swiftc -O Shared/SelfCalibration.swift Shared/SourceTracks.swift Shared/StereoBearing.swift Shared/PairMath.swift Shared/FrontBack.swift Shared/LowPass.swift Shared/StereoBackground.swift probe/selfcal/main.swift probe/selfcal/legs.swift probe/selfcal/usual.swift -o selfcal
+Case C: 200 runs, seeds 1000 to 1199. Cases L1 and L3: 200 runs, seeds 5000 to 5199. The baseline of these runs is the old value 0.103 m ("BASELINE=0.103" gives them again). The runs with the app value 0.126 m are in sensitivity-result-2026-12-08-baseline-0.126.txt.
+
+=== STEREO=15 selfcal C
+C five places of sound
+  200 runs, 57 sounds each, 3 s for the case
+  place sure up to the mirror image: 175 of 200 (wrong by more than 10 cm: 4, by more than 20 cm: 0). place sure with the side: 0 (wrong: 0)
+  error of the place, all runs: median 3.0 cm, 90% under 7.8 cm. error of the drift: median 0.4 ppm
+  new sounds in the runs with a right place: one bearing for 72%, of these wrong by more than 30 degrees 0%
+  error of the bearing at the sides of the axis: iPhone alone 2.3, with the watch 2.2 degrees (90%: 6.0 and 5.8)
+  error of the bearing near the ends of the axis: iPhone alone 5.4, with the watch 5.2 degrees (90%: 14.4 and 13.4)
+
+=== STEREO=50 selfcal C
+C five places of sound
+  200 runs, 57 sounds each, 3 s for the case
+  place sure up to the mirror image: 180 of 200 (wrong by more than 10 cm: 28, by more than 20 cm: 3). place sure with the side: 0 (wrong: 0)
+  error of the place, all runs: median 5.7 cm, 90% under 12.9 cm. error of the drift: median 0.6 ppm
+  new sounds in the runs with a right place: one bearing for 71%, of these wrong by more than 30 degrees 5%
+  error of the bearing at the sides of the axis: iPhone alone 7.3, with the watch 6.7 degrees (90%: 18.2 and 17.2)
+  error of the bearing near the ends of the axis: iPhone alone 11.6, with the watch 7.8 degrees (90%: 25.8 and 18.5)
+
+=== STEREO=100 selfcal C
+C five places of sound
+  200 runs, 57 sounds each, 3 s for the case
+  place sure up to the mirror image: 179 of 200 (wrong by more than 10 cm: 84, by more than 20 cm: 23). place sure with the side: 0 (wrong: 0)
+  error of the place, all runs: median 9.8 cm, 90% under 22.2 cm. error of the drift: median 0.7 ppm
+  new sounds in the runs with a right place: one bearing for 74%, of these wrong by more than 30 degrees 16%
+  error of the bearing at the sides of the axis: iPhone alone 11.6, with the watch 10.9 degrees (90%: 24.8 and 24.1)
+  error of the bearing near the ends of the axis: iPhone alone 15.5, with the watch 9.7 degrees (90%: 31.8 and 21.8)
+
+=== STEREO=150 selfcal C
+C five places of sound
+  200 runs, 57 sounds each, 3 s for the case
+  place sure up to the mirror image: 170 of 200 (wrong by more than 10 cm: 107, by more than 20 cm: 44). place sure with the side: 0 (wrong: 0)
+  error of the place, all runs: median 13.0 cm, 90% under 27.4 cm. error of the drift: median 0.9 ppm
+  new sounds in the runs with a right place: one bearing for 76%, of these wrong by more than 30 degrees 25%
+  error of the bearing at the sides of the axis: iPhone alone 13.3, with the watch 13.1 degrees (90%: 24.7 and 24.1)
+  error of the bearing near the ends of the axis: iPhone alone 16.3, with the watch 9.4 degrees (90%: 36.9 and 23.7)
+
+=== OFFSETS=-38,118 selfcal C
+C five places of sound
+  200 runs, 57 sounds each, 3 s for the case
+  place sure up to the mirror image: 136 of 200 (wrong by more than 10 cm: 73, by more than 20 cm: 13). place sure with the side: 0 (wrong: 0)
+  error of the place, all runs: median 11.0 cm, 90% under 22.3 cm. error of the drift: median 0.5 ppm
+  new sounds in the runs with a right place: one bearing for 73%, of these wrong by more than 30 degrees 9%
+  error of the bearing at the sides of the axis: iPhone alone 9.8, with the watch 9.8 degrees (90%: 26.1 and 25.6)
+  error of the bearing near the ends of the axis: iPhone alone 15.8, with the watch 10.6 degrees (90%: 35.3 and 23.9)
+
+=== OFFSETS=118,-38 selfcal C
+C five places of sound
+  200 runs, 57 sounds each, 3 s for the case
+  place sure up to the mirror image: 97 of 200 (wrong by more than 10 cm: 85, by more than 20 cm: 41). place sure with the side: 0 (wrong: 0)
+  error of the place, all runs: median 18.5 cm, 90% under 34.3 cm. error of the drift: median 0.5 ppm
+  new sounds in the runs with a right place: one bearing for 72%, of these wrong by more than 30 degrees 23%
+  error of the bearing at the sides of the axis: iPhone alone 13.2, with the watch 12.8 degrees (90%: 26.9 and 26.5)
+  error of the bearing near the ends of the axis: iPhone alone 9.4, with the watch 9.5 degrees (90%: 12.5 and 13.2)
+
+=== STEREO=15 selfcal legs L1
+L1 five sources, UWB, four places of the watch
+  place 1: sure 189 (wrong by more than 10 cm: 2), likely 11, median error 2.5 cm, with the old clock 0. wrong assumed side found: -, right side turned by error: 0%
+    before the new place is known, tracks: one bearing 0%, wrong -
+    with the new place: place alone: one bearing 79%, wrong 2%. tracks: one bearing 60%, wrong 2%. app: one bearing 88%, wrong 2%
+  place 2: sure 49 (wrong by more than 10 cm: 2), likely 105, median error 4.9 cm, with the old clock 189. wrong assumed side found: 69%, right side turned by error: 3%
+    before the new place is known, tracks: one bearing 59%, wrong 2%
+    with the new place: place alone: one bearing 56%, wrong 34%. tracks: one bearing 62%, wrong 3%. app: one bearing 84%, wrong 7%
+  place 3: sure 70 (wrong by more than 10 cm: 0), likely 90, median error 3.9 cm, with the old clock 189. wrong assumed side found: 67%, right side turned by error: 1%
+    before the new place is known, tracks: one bearing 62%, wrong 3%
+    with the new place: place alone: one bearing 63%, wrong 27%. tracks: one bearing 62%, wrong 3%. app: one bearing 85%, wrong 7%
+  place 4: sure 73 (wrong by more than 10 cm: 0), likely 93, median error 4.2 cm, with the old clock 189. wrong assumed side found: 77%, right side turned by error: 5%
+    before the new place is known, tracks: one bearing 62%, wrong 3%
+    with the new place: place alone: one bearing 61%, wrong 29%. tracks: one bearing 64%, wrong 4%. app: one bearing 85%, wrong 10%
+
+=== STEREO=50 selfcal legs L1
+L1 five sources, UWB, four places of the watch
+  place 1: sure 188 (wrong by more than 10 cm: 10), likely 9, median error 4.2 cm, with the old clock 0. wrong assumed side found: -, right side turned by error: 0%
+    before the new place is known, tracks: one bearing 0%, wrong -
+    with the new place: place alone: one bearing 79%, wrong 8%. tracks: one bearing 50%, wrong 21%. app: one bearing 89%, wrong 13%
+  place 2: sure 49 (wrong by more than 10 cm: 5), likely 94, median error 6.0 cm, with the old clock 188. wrong assumed side found: 64%, right side turned by error: 10%
+    before the new place is known, tracks: one bearing 50%, wrong 22%
+    with the new place: place alone: one bearing 52%, wrong 39%. tracks: one bearing 47%, wrong 20%. app: one bearing 74%, wrong 26%
+  place 3: sure 73 (wrong by more than 10 cm: 5), likely 86, median error 5.6 cm, with the old clock 188. wrong assumed side found: 58%, right side turned by error: 11%
+    before the new place is known, tracks: one bearing 48%, wrong 21%
+    with the new place: place alone: one bearing 61%, wrong 26%. tracks: one bearing 46%, wrong 19%. app: one bearing 78%, wrong 21%
+  place 4: sure 54 (wrong by more than 10 cm: 4), likely 96, median error 5.8 cm, with the old clock 188. wrong assumed side found: 47%, right side turned by error: 12%
+    before the new place is known, tracks: one bearing 47%, wrong 21%
+    with the new place: place alone: one bearing 55%, wrong 34%. tracks: one bearing 44%, wrong 23%. app: one bearing 75%, wrong 29%
+
+=== STEREO=100 selfcal legs L1
+L1 five sources, UWB, four places of the watch
+  place 1: sure 172 (wrong by more than 10 cm: 57), likely 20, median error 7.8 cm, with the old clock 0. wrong assumed side found: -, right side turned by error: 0%
+    before the new place is known, tracks: one bearing 0%, wrong -
+    with the new place: place alone: one bearing 72%, wrong 29%. tracks: one bearing 40%, wrong 48%. app: one bearing 82%, wrong 37%
+  place 2: sure 42 (wrong by more than 10 cm: 11), likely 93, median error 8.3 cm, with the old clock 172. wrong assumed side found: 48%, right side turned by error: 17%
+    before the new place is known, tracks: one bearing 44%, wrong 48%
+    with the new place: place alone: one bearing 46%, wrong 54%. tracks: one bearing 38%, wrong 47%. app: one bearing 67%, wrong 47%
+  place 3: sure 41 (wrong by more than 10 cm: 10), likely 102, median error 8.3 cm, with the old clock 172. wrong assumed side found: 21%, right side turned by error: 18%
+    before the new place is known, tracks: one bearing 38%, wrong 46%
+    with the new place: place alone: one bearing 53%, wrong 39%. tracks: one bearing 37%, wrong 47%. app: one bearing 71%, wrong 47%
+  place 4: sure 35 (wrong by more than 10 cm: 8), likely 90, median error 9.3 cm, with the old clock 172. wrong assumed side found: 35%, right side turned by error: 30%
+    before the new place is known, tracks: one bearing 37%, wrong 48%
+    with the new place: place alone: one bearing 45%, wrong 47%. tracks: one bearing 34%, wrong 46%. app: one bearing 64%, wrong 49%
+
+=== STEREO=150 selfcal legs L1
+L1 five sources, UWB, four places of the watch
+  place 1: sure 153 (wrong by more than 10 cm: 75), likely 34, median error 10.4 cm, with the old clock 0. wrong assumed side found: -, right side turned by error: 0%
+    before the new place is known, tracks: one bearing 0%, wrong -
+    with the new place: place alone: one bearing 64%, wrong 45%. tracks: one bearing 41%, wrong 61%. app: one bearing 78%, wrong 52%
+  place 2: sure 27 (wrong by more than 10 cm: 11), likely 95, median error 10.5 cm, with the old clock 153. wrong assumed side found: 32%, right side turned by error: 17%
+    before the new place is known, tracks: one bearing 38%, wrong 63%
+    with the new place: place alone: one bearing 41%, wrong 63%. tracks: one bearing 36%, wrong 67%. app: one bearing 63%, wrong 64%
+  place 3: sure 30 (wrong by more than 10 cm: 12), likely 96, median error 11.7 cm, with the old clock 153. wrong assumed side found: 20%, right side turned by error: 17%
+    before the new place is known, tracks: one bearing 34%, wrong 65%
+    with the new place: place alone: one bearing 43%, wrong 51%. tracks: one bearing 31%, wrong 62%. app: one bearing 62%, wrong 61%
+  place 4: sure 20 (wrong by more than 10 cm: 16), likely 98, median error 13.5 cm, with the old clock 153. wrong assumed side found: 23%, right side turned by error: 28%
+    before the new place is known, tracks: one bearing 31%, wrong 64%
+    with the new place: place alone: one bearing 40%, wrong 59%. tracks: one bearing 30%, wrong 66%. app: one bearing 60%, wrong 66%
+
+=== OFFSETS=-38,118 selfcal legs L1
+L1 five sources, UWB, four places of the watch
+  place 1: sure 154 (wrong by more than 10 cm: 58), likely 42, median error 8.8 cm, with the old clock 0. wrong assumed side found: -, right side turned by error: 0%
+    before the new place is known, tracks: one bearing 0%, wrong -
+    with the new place: place alone: one bearing 82%, wrong 11%. tracks: one bearing 73%, wrong 12%. app: one bearing 93%, wrong 11%
+  place 2: sure 29 (wrong by more than 10 cm: 16), likely 98, median error 9.0 cm, with the old clock 154. wrong assumed side found: 73%, right side turned by error: 8%
+    before the new place is known, tracks: one bearing 74%, wrong 11%
+    with the new place: place alone: one bearing 53%, wrong 41%. tracks: one bearing 75%, wrong 10%. app: one bearing 88%, wrong 12%
+  place 3: sure 36 (wrong by more than 10 cm: 12), likely 115, median error 8.0 cm, with the old clock 154. wrong assumed side found: 66%, right side turned by error: 9%
+    before the new place is known, tracks: one bearing 75%, wrong 11%
+    with the new place: place alone: one bearing 64%, wrong 28%. tracks: one bearing 75%, wrong 9%. app: one bearing 92%, wrong 13%
+  place 4: sure 31 (wrong by more than 10 cm: 10), likely 100, median error 9.2 cm, with the old clock 154. wrong assumed side found: 78%, right side turned by error: 11%
+    before the new place is known, tracks: one bearing 76%, wrong 10%
+    with the new place: place alone: one bearing 54%, wrong 34%. tracks: one bearing 76%, wrong 11%. app: one bearing 90%, wrong 14%
+
+=== PARTSOUNDS=1 selfcal legs L1 L3
+L1 five sources, UWB, four places of the watch
+  place 1: sure 189 (wrong by more than 10 cm: 2), likely 11, median error 2.5 cm, with the old clock 0. wrong assumed side found: -, right side turned by error: 0%
+    before the new place is known, tracks: one bearing 0%, wrong -
+    with the new place: place alone: one bearing 79%, wrong 2%. tracks: one bearing 52%, wrong 2%. app: one bearing 85%, wrong 2%
+  place 2: sure 49 (wrong by more than 10 cm: 2), likely 105, median error 4.9 cm, with the old clock 189. wrong assumed side found: 63%, right side turned by error: 2%
+    before the new place is known, tracks: one bearing 51%, wrong 2%
+    with the new place: place alone: one bearing 56%, wrong 34%. tracks: one bearing 57%, wrong 2%. app: one bearing 81%, wrong 7%
+  place 3: sure 70 (wrong by more than 10 cm: 0), likely 90, median error 3.9 cm, with the old clock 189. wrong assumed side found: 60%, right side turned by error: 3%
+    before the new place is known, tracks: one bearing 58%, wrong 3%
+    with the new place: place alone: one bearing 63%, wrong 27%. tracks: one bearing 59%, wrong 3%. app: one bearing 84%, wrong 9%
+  place 4: sure 73 (wrong by more than 10 cm: 0), likely 93, median error 4.2 cm, with the old clock 189. wrong assumed side found: 72%, right side turned by error: 2%
+    before the new place is known, tracks: one bearing 59%, wrong 3%
+    with the new place: place alone: one bearing 61%, wrong 29%. tracks: one bearing 61%, wrong 4%. app: one bearing 84%, wrong 9%
+L3 three sources, UWB, four places of the watch
+  place 1: sure 63 (wrong by more than 10 cm: 9), likely 116, median error 4.0 cm, with the old clock 0. wrong assumed side found: -, right side turned by error: 0%
+    before the new place is known, tracks: one bearing 0%, wrong -
+    with the new place: place alone: one bearing 67%, wrong 7%. tracks: one bearing 54%, wrong 7%. app: one bearing 74%, wrong 7%
+  place 2: sure 6 (wrong by more than 10 cm: 0), likely 72, median error 7.7 cm, with the old clock 63. wrong assumed side found: 47%, right side turned by error: 7%
+    before the new place is known, tracks: one bearing 55%, wrong 7%
+    with the new place: place alone: one bearing 28%, wrong 44%. tracks: one bearing 58%, wrong 12%. app: one bearing 66%, wrong 15%
+  place 3: sure 7 (wrong by more than 10 cm: 0), likely 68, median error 6.1 cm, with the old clock 63. wrong assumed side found: 30%, right side turned by error: 10%
+    before the new place is known, tracks: one bearing 58%, wrong 11%
+    with the new place: place alone: one bearing 29%, wrong 35%. tracks: one bearing 62%, wrong 12%. app: one bearing 73%, wrong 18%
+  place 4: sure 9 (wrong by more than 10 cm: 0), likely 79, median error 6.0 cm, with the old clock 63. wrong assumed side found: 52%, right side turned by error: 10%
+    before the new place is known, tracks: one bearing 62%, wrong 12%
+    with the new place: place alone: one bearing 36%, wrong 28%. tracks: one bearing 63%, wrong 12%. app: one bearing 74%, wrong 16%
+
+=== PARTSOUNDS=3 selfcal legs L1 L3
+L1 five sources, UWB, four places of the watch
+  place 1: sure 189 (wrong by more than 10 cm: 2), likely 11, median error 2.5 cm, with the old clock 0. wrong assumed side found: -, right side turned by error: 0%
+    before the new place is known, tracks: one bearing 0%, wrong -
+    with the new place: place alone: one bearing 79%, wrong 2%. tracks: one bearing 60%, wrong 2%. app: one bearing 88%, wrong 2%
+  place 2: sure 49 (wrong by more than 10 cm: 2), likely 105, median error 4.9 cm, with the old clock 189. wrong assumed side found: 69%, right side turned by error: 3%
+    before the new place is known, tracks: one bearing 59%, wrong 2%
+    with the new place: place alone: one bearing 56%, wrong 34%. tracks: one bearing 62%, wrong 3%. app: one bearing 84%, wrong 7%
+  place 3: sure 70 (wrong by more than 10 cm: 0), likely 90, median error 3.9 cm, with the old clock 189. wrong assumed side found: 67%, right side turned by error: 1%
+    before the new place is known, tracks: one bearing 62%, wrong 3%
+    with the new place: place alone: one bearing 63%, wrong 27%. tracks: one bearing 62%, wrong 3%. app: one bearing 85%, wrong 7%
+  place 4: sure 73 (wrong by more than 10 cm: 0), likely 93, median error 4.2 cm, with the old clock 189. wrong assumed side found: 77%, right side turned by error: 5%
+    before the new place is known, tracks: one bearing 62%, wrong 3%
+    with the new place: place alone: one bearing 61%, wrong 29%. tracks: one bearing 64%, wrong 4%. app: one bearing 85%, wrong 10%
+L3 three sources, UWB, four places of the watch
+  place 1: sure 63 (wrong by more than 10 cm: 9), likely 116, median error 4.0 cm, with the old clock 0. wrong assumed side found: -, right side turned by error: 0%
+    before the new place is known, tracks: one bearing 0%, wrong -
+    with the new place: place alone: one bearing 67%, wrong 7%. tracks: one bearing 60%, wrong 8%. app: one bearing 76%, wrong 6%
+  place 2: sure 6 (wrong by more than 10 cm: 0), likely 72, median error 7.7 cm, with the old clock 63. wrong assumed side found: 62%, right side turned by error: 11%
+    before the new place is known, tracks: one bearing 60%, wrong 7%
+    with the new place: place alone: one bearing 28%, wrong 44%. tracks: one bearing 63%, wrong 11%. app: one bearing 70%, wrong 12%
+  place 3: sure 7 (wrong by more than 10 cm: 0), likely 68, median error 6.1 cm, with the old clock 63. wrong assumed side found: 39%, right side turned by error: 12%
+    before the new place is known, tracks: one bearing 64%, wrong 10%
+    with the new place: place alone: one bearing 29%, wrong 35%. tracks: one bearing 68%, wrong 13%. app: one bearing 77%, wrong 17%
+  place 4: sure 9 (wrong by more than 10 cm: 0), likely 79, median error 6.0 cm, with the old clock 63. wrong assumed side found: 52%, right side turned by error: 10%
+    before the new place is known, tracks: one bearing 68%, wrong 13%
+    with the new place: place alone: one bearing 36%, wrong 28%. tracks: one bearing 70%, wrong 13%. app: one bearing 78%, wrong 16%
+
+=== PARTSOUNDS=6 selfcal legs L1 L3
+L1 five sources, UWB, four places of the watch
+  place 1: sure 189 (wrong by more than 10 cm: 2), likely 11, median error 2.5 cm, with the old clock 0. wrong assumed side found: -, right side turned by error: 0%
+    before the new place is known, tracks: one bearing 0%, wrong -
+    with the new place: place alone: one bearing 79%, wrong 2%. tracks: one bearing 62%, wrong 3%. app: one bearing 90%, wrong 2%
+  place 2: sure 49 (wrong by more than 10 cm: 2), likely 105, median error 4.9 cm, with the old clock 189. wrong assumed side found: 69%, right side turned by error: 3%
+    before the new place is known, tracks: one bearing 61%, wrong 3%
+    with the new place: place alone: one bearing 56%, wrong 34%. tracks: one bearing 62%, wrong 3%. app: one bearing 85%, wrong 7%
+  place 3: sure 70 (wrong by more than 10 cm: 0), likely 90, median error 3.9 cm, with the old clock 189. wrong assumed side found: 71%, right side turned by error: 1%
+    before the new place is known, tracks: one bearing 63%, wrong 3%
+    with the new place: place alone: one bearing 63%, wrong 27%. tracks: one bearing 63%, wrong 3%. app: one bearing 86%, wrong 7%
+  place 4: sure 73 (wrong by more than 10 cm: 0), likely 93, median error 4.2 cm, with the old clock 189. wrong assumed side found: 77%, right side turned by error: 5%
+    before the new place is known, tracks: one bearing 63%, wrong 3%
+    with the new place: place alone: one bearing 61%, wrong 29%. tracks: one bearing 64%, wrong 4%. app: one bearing 86%, wrong 10%
+L3 three sources, UWB, four places of the watch
+  place 1: sure 63 (wrong by more than 10 cm: 9), likely 116, median error 4.0 cm, with the old clock 0. wrong assumed side found: -, right side turned by error: 0%
+    before the new place is known, tracks: one bearing 0%, wrong -
+    with the new place: place alone: one bearing 67%, wrong 7%. tracks: one bearing 62%, wrong 8%. app: one bearing 77%, wrong 6%
+  place 2: sure 6 (wrong by more than 10 cm: 0), likely 72, median error 7.7 cm, with the old clock 63. wrong assumed side found: 66%, right side turned by error: 15%
+    before the new place is known, tracks: one bearing 62%, wrong 7%
+    with the new place: place alone: one bearing 28%, wrong 44%. tracks: one bearing 65%, wrong 11%. app: one bearing 71%, wrong 12%
+  place 3: sure 7 (wrong by more than 10 cm: 0), likely 68, median error 6.1 cm, with the old clock 63. wrong assumed side found: 39%, right side turned by error: 10%
+    before the new place is known, tracks: one bearing 66%, wrong 10%
+    with the new place: place alone: one bearing 29%, wrong 35%. tracks: one bearing 70%, wrong 13%. app: one bearing 79%, wrong 17%
+  place 4: sure 9 (wrong by more than 10 cm: 0), likely 79, median error 6.0 cm, with the old clock 63. wrong assumed side found: 52%, right side turned by error: 10%
+    before the new place is known, tracks: one bearing 70%, wrong 13%
+    with the new place: place alone: one bearing 36%, wrong 28%. tracks: one bearing 71%, wrong 13%. app: one bearing 79%, wrong 15%
+
+=== PARTSOUNDS=inf selfcal legs L1 L3
+L1 five sources, UWB, four places of the watch
+  place 1: sure 189 (wrong by more than 10 cm: 2), likely 11, median error 2.5 cm, with the old clock 0. wrong assumed side found: -, right side turned by error: 0%
+    before the new place is known, tracks: one bearing 0%, wrong -
+    with the new place: place alone: one bearing 79%, wrong 2%. tracks: one bearing 64%, wrong 4%. app: one bearing 92%, wrong 3%
+  place 2: sure 49 (wrong by more than 10 cm: 2), likely 105, median error 4.9 cm, with the old clock 189. wrong assumed side found: 69%, right side turned by error: 4%
+    before the new place is known, tracks: one bearing 63%, wrong 4%
+    with the new place: place alone: one bearing 56%, wrong 34%. tracks: one bearing 63%, wrong 4%. app: one bearing 85%, wrong 8%
+  place 3: sure 70 (wrong by more than 10 cm: 0), likely 90, median error 3.9 cm, with the old clock 189. wrong assumed side found: 74%, right side turned by error: 1%
+    before the new place is known, tracks: one bearing 64%, wrong 4%
+    with the new place: place alone: one bearing 63%, wrong 27%. tracks: one bearing 63%, wrong 3%. app: one bearing 86%, wrong 6%
+  place 4: sure 73 (wrong by more than 10 cm: 0), likely 93, median error 4.2 cm, with the old clock 189. wrong assumed side found: 79%, right side turned by error: 6%
+    before the new place is known, tracks: one bearing 63%, wrong 3%
+    with the new place: place alone: one bearing 61%, wrong 29%. tracks: one bearing 64%, wrong 4%. app: one bearing 86%, wrong 10%
+L3 three sources, UWB, four places of the watch
+  place 1: sure 63 (wrong by more than 10 cm: 9), likely 116, median error 4.0 cm, with the old clock 0. wrong assumed side found: -, right side turned by error: 0%
+    before the new place is known, tracks: one bearing 0%, wrong -
+    with the new place: place alone: one bearing 67%, wrong 7%. tracks: one bearing 67%, wrong 9%. app: one bearing 82%, wrong 7%
+  place 2: sure 6 (wrong by more than 10 cm: 0), likely 72, median error 7.7 cm, with the old clock 63. wrong assumed side found: 75%, right side turned by error: 15%
+    before the new place is known, tracks: one bearing 67%, wrong 8%
+    with the new place: place alone: one bearing 28%, wrong 44%. tracks: one bearing 69%, wrong 11%. app: one bearing 75%, wrong 12%
+  place 3: sure 7 (wrong by more than 10 cm: 0), likely 68, median error 6.1 cm, with the old clock 63. wrong assumed side found: 48%, right side turned by error: 13%
+    before the new place is known, tracks: one bearing 70%, wrong 10%
+    with the new place: place alone: one bearing 29%, wrong 35%. tracks: one bearing 74%, wrong 13%. app: one bearing 82%, wrong 15%
+  place 4: sure 9 (wrong by more than 10 cm: 0), likely 79, median error 6.0 cm, with the old clock 63. wrong assumed side found: 56%, right side turned by error: 10%
+    before the new place is known, tracks: one bearing 74%, wrong 12%
+    with the new place: place alone: one bearing 36%, wrong 28%. tracks: one bearing 74%, wrong 11%. app: one bearing 81%, wrong 14%
+
+=== SURESCORE=3 selfcal legs L1 L3 parts
+L1 five sources, UWB, four places of the watch
+  place 1: sure 189 (wrong by more than 10 cm: 2), likely 11, median error 2.5 cm, with the old clock 0. wrong assumed side found: -, right side turned by error: 0%
+    before the new place is known, tracks: one bearing 0%, wrong -
+    with the new place: place alone: one bearing 79%, wrong 2%. tracks: one bearing 60%, wrong 2%. app: one bearing 88%, wrong 2%
+      tracks with a sure side: 763, wrong 2%. with a likely side: 34, wrong 9%. source with a twin at its mirror place: one bearing 40%, wrong 5%. without: one bearing 88%, wrong 1%
+  place 2: sure 49 (wrong by more than 10 cm: 2), likely 105, median error 4.9 cm, with the old clock 189. wrong assumed side found: 69%, right side turned by error: 3%
+    before the new place is known, tracks: one bearing 59%, wrong 2%
+    with the new place: place alone: one bearing 56%, wrong 34%. tracks: one bearing 62%, wrong 3%. app: one bearing 84%, wrong 7%
+      tracks with a sure side: 802, wrong 2%. with a likely side: 21, wrong 14%. source with a twin at its mirror place: one bearing 41%, wrong 5%. without: one bearing 91%, wrong 1%
+  place 3: sure 70 (wrong by more than 10 cm: 0), likely 90, median error 3.9 cm, with the old clock 189. wrong assumed side found: 67%, right side turned by error: 1%
+    before the new place is known, tracks: one bearing 62%, wrong 3%
+    with the new place: place alone: one bearing 63%, wrong 27%. tracks: one bearing 62%, wrong 3%. app: one bearing 85%, wrong 7%
+      tracks with a sure side: 831, wrong 3%. with a likely side: 3, wrong 0%. source with a twin at its mirror place: one bearing 41%, wrong 5%. without: one bearing 92%, wrong 2%
+  place 4: sure 73 (wrong by more than 10 cm: 0), likely 93, median error 4.2 cm, with the old clock 189. wrong assumed side found: 77%, right side turned by error: 5%
+    before the new place is known, tracks: one bearing 62%, wrong 3%
+    with the new place: place alone: one bearing 61%, wrong 29%. tracks: one bearing 64%, wrong 4%. app: one bearing 85%, wrong 10%
+      tracks with a sure side: 848, wrong 4%. with a likely side: 4, wrong 0%. source with a twin at its mirror place: one bearing 44%, wrong 7%. without: one bearing 91%, wrong 3%
+L3 three sources, UWB, four places of the watch
+  place 1: sure 63 (wrong by more than 10 cm: 9), likely 116, median error 4.0 cm, with the old clock 0. wrong assumed side found: -, right side turned by error: 0%
+    before the new place is known, tracks: one bearing 0%, wrong -
+    with the new place: place alone: one bearing 67%, wrong 7%. tracks: one bearing 60%, wrong 8%. app: one bearing 76%, wrong 6%
+      tracks with a sure side: 472, wrong 8%. with a likely side: 11, wrong 18%. source with a twin at its mirror place: one bearing 36%, wrong 5%. without: one bearing 72%, wrong 9%
+  place 2: sure 6 (wrong by more than 10 cm: 0), likely 72, median error 7.7 cm, with the old clock 63. wrong assumed side found: 62%, right side turned by error: 11%
+    before the new place is known, tracks: one bearing 60%, wrong 7%
+    with the new place: place alone: one bearing 28%, wrong 44%. tracks: one bearing 63%, wrong 11%. app: one bearing 70%, wrong 12%
+      tracks with a sure side: 497, wrong 11%. with a likely side: 8, wrong 25%. source with a twin at its mirror place: one bearing 41%, wrong 12%. without: one bearing 75%, wrong 11%
+  place 3: sure 7 (wrong by more than 10 cm: 0), likely 68, median error 6.1 cm, with the old clock 63. wrong assumed side found: 39%, right side turned by error: 12%
+    before the new place is known, tracks: one bearing 64%, wrong 10%
+    with the new place: place alone: one bearing 29%, wrong 35%. tracks: one bearing 68%, wrong 13%. app: one bearing 77%, wrong 17%
+      tracks with a sure side: 532, wrong 12%. with a likely side: 8, wrong 50%. source with a twin at its mirror place: one bearing 45%, wrong 11%. without: one bearing 81%, wrong 13%
+  place 4: sure 9 (wrong by more than 10 cm: 0), likely 79, median error 6.0 cm, with the old clock 63. wrong assumed side found: 52%, right side turned by error: 10%
+    before the new place is known, tracks: one bearing 68%, wrong 13%
+    with the new place: place alone: one bearing 36%, wrong 28%. tracks: one bearing 70%, wrong 13%. app: one bearing 78%, wrong 16%
+      tracks with a sure side: 547, wrong 12%. with a likely side: 8, wrong 50%. source with a twin at its mirror place: one bearing 47%, wrong 13%. without: one bearing 82%, wrong 13%
+
+=== SURESCORE=4 selfcal legs L1 L3 parts
+L1 five sources, UWB, four places of the watch
+  place 1: sure 189 (wrong by more than 10 cm: 2), likely 11, median error 2.5 cm, with the old clock 0. wrong assumed side found: -, right side turned by error: 0%
+    before the new place is known, tracks: one bearing 0%, wrong -
+    with the new place: place alone: one bearing 79%, wrong 2%. tracks: one bearing 60%, wrong 2%. app: one bearing 88%, wrong 2%
+      tracks with a sure side: 720, wrong 2%. with a likely side: 77, wrong 6%. source with a twin at its mirror place: one bearing 40%, wrong 5%. without: one bearing 88%, wrong 1%
+  place 2: sure 49 (wrong by more than 10 cm: 2), likely 105, median error 4.9 cm, with the old clock 189. wrong assumed side found: 69%, right side turned by error: 3%
+    before the new place is known, tracks: one bearing 59%, wrong 2%
+    with the new place: place alone: one bearing 56%, wrong 34%. tracks: one bearing 62%, wrong 3%. app: one bearing 84%, wrong 7%
+      tracks with a sure side: 779, wrong 2%. with a likely side: 44, wrong 11%. source with a twin at its mirror place: one bearing 41%, wrong 5%. without: one bearing 91%, wrong 1%
+  place 3: sure 70 (wrong by more than 10 cm: 0), likely 90, median error 3.9 cm, with the old clock 189. wrong assumed side found: 67%, right side turned by error: 1%
+    before the new place is known, tracks: one bearing 62%, wrong 3%
+    with the new place: place alone: one bearing 63%, wrong 27%. tracks: one bearing 62%, wrong 3%. app: one bearing 85%, wrong 7%
+      tracks with a sure side: 817, wrong 3%. with a likely side: 17, wrong 29%. source with a twin at its mirror place: one bearing 41%, wrong 5%. without: one bearing 92%, wrong 2%
+  place 4: sure 73 (wrong by more than 10 cm: 0), likely 93, median error 4.2 cm, with the old clock 189. wrong assumed side found: 77%, right side turned by error: 5%
+    before the new place is known, tracks: one bearing 62%, wrong 3%
+    with the new place: place alone: one bearing 61%, wrong 29%. tracks: one bearing 64%, wrong 4%. app: one bearing 85%, wrong 10%
+      tracks with a sure side: 840, wrong 4%. with a likely side: 12, wrong 25%. source with a twin at its mirror place: one bearing 44%, wrong 7%. without: one bearing 91%, wrong 3%
+L3 three sources, UWB, four places of the watch
+  place 1: sure 63 (wrong by more than 10 cm: 9), likely 116, median error 4.0 cm, with the old clock 0. wrong assumed side found: -, right side turned by error: 0%
+    before the new place is known, tracks: one bearing 0%, wrong -
+    with the new place: place alone: one bearing 67%, wrong 7%. tracks: one bearing 60%, wrong 8%. app: one bearing 76%, wrong 6%
+      tracks with a sure side: 459, wrong 7%. with a likely side: 24, wrong 17%. source with a twin at its mirror place: one bearing 36%, wrong 5%. without: one bearing 72%, wrong 9%
+  place 2: sure 6 (wrong by more than 10 cm: 0), likely 72, median error 7.7 cm, with the old clock 63. wrong assumed side found: 62%, right side turned by error: 11%
+    before the new place is known, tracks: one bearing 60%, wrong 7%
+    with the new place: place alone: one bearing 28%, wrong 44%. tracks: one bearing 63%, wrong 11%. app: one bearing 70%, wrong 12%
+      tracks with a sure side: 485, wrong 11%. with a likely side: 20, wrong 20%. source with a twin at its mirror place: one bearing 41%, wrong 12%. without: one bearing 75%, wrong 11%
+  place 3: sure 7 (wrong by more than 10 cm: 0), likely 68, median error 6.1 cm, with the old clock 63. wrong assumed side found: 39%, right side turned by error: 12%
+    before the new place is known, tracks: one bearing 64%, wrong 10%
+    with the new place: place alone: one bearing 29%, wrong 35%. tracks: one bearing 68%, wrong 13%. app: one bearing 77%, wrong 17%
+      tracks with a sure side: 517, wrong 12%. with a likely side: 23, wrong 39%. source with a twin at its mirror place: one bearing 45%, wrong 11%. without: one bearing 81%, wrong 13%
+  place 4: sure 9 (wrong by more than 10 cm: 0), likely 79, median error 6.0 cm, with the old clock 63. wrong assumed side found: 52%, right side turned by error: 10%
+    before the new place is known, tracks: one bearing 68%, wrong 13%
+    with the new place: place alone: one bearing 36%, wrong 28%. tracks: one bearing 70%, wrong 13%. app: one bearing 78%, wrong 16%
+      tracks with a sure side: 532, wrong 11%. with a likely side: 23, wrong 43%. source with a twin at its mirror place: one bearing 47%, wrong 13%. without: one bearing 82%, wrong 13%
+
+=== SURESCORE=5 selfcal legs L1 L3 parts
+L1 five sources, UWB, four places of the watch
+  place 1: sure 189 (wrong by more than 10 cm: 2), likely 11, median error 2.5 cm, with the old clock 0. wrong assumed side found: -, right side turned by error: 0%
+    before the new place is known, tracks: one bearing 0%, wrong -
+    with the new place: place alone: one bearing 79%, wrong 2%. tracks: one bearing 60%, wrong 2%. app: one bearing 88%, wrong 2%
+      tracks with a sure side: 698, wrong 2%. with a likely side: 99, wrong 6%. source with a twin at its mirror place: one bearing 40%, wrong 5%. without: one bearing 88%, wrong 1%
+  place 2: sure 49 (wrong by more than 10 cm: 2), likely 105, median error 4.9 cm, with the old clock 189. wrong assumed side found: 69%, right side turned by error: 3%
+    before the new place is known, tracks: one bearing 59%, wrong 2%
+    with the new place: place alone: one bearing 56%, wrong 34%. tracks: one bearing 62%, wrong 3%. app: one bearing 84%, wrong 7%
+      tracks with a sure side: 765, wrong 2%. with a likely side: 58, wrong 10%. source with a twin at its mirror place: one bearing 41%, wrong 5%. without: one bearing 91%, wrong 1%
+  place 3: sure 70 (wrong by more than 10 cm: 0), likely 90, median error 3.9 cm, with the old clock 189. wrong assumed side found: 67%, right side turned by error: 1%
+    before the new place is known, tracks: one bearing 62%, wrong 3%
+    with the new place: place alone: one bearing 63%, wrong 27%. tracks: one bearing 62%, wrong 3%. app: one bearing 85%, wrong 7%
+      tracks with a sure side: 803, wrong 2%. with a likely side: 31, wrong 26%. source with a twin at its mirror place: one bearing 41%, wrong 5%. without: one bearing 92%, wrong 2%
+  place 4: sure 73 (wrong by more than 10 cm: 0), likely 93, median error 4.2 cm, with the old clock 189. wrong assumed side found: 77%, right side turned by error: 5%
+    before the new place is known, tracks: one bearing 62%, wrong 3%
+    with the new place: place alone: one bearing 61%, wrong 29%. tracks: one bearing 64%, wrong 4%. app: one bearing 85%, wrong 10%
+      tracks with a sure side: 828, wrong 4%. with a likely side: 24, wrong 21%. source with a twin at its mirror place: one bearing 44%, wrong 7%. without: one bearing 91%, wrong 3%
+L3 three sources, UWB, four places of the watch
+  place 1: sure 63 (wrong by more than 10 cm: 9), likely 116, median error 4.0 cm, with the old clock 0. wrong assumed side found: -, right side turned by error: 0%
+    before the new place is known, tracks: one bearing 0%, wrong -
+    with the new place: place alone: one bearing 67%, wrong 7%. tracks: one bearing 60%, wrong 8%. app: one bearing 76%, wrong 6%
+      tracks with a sure side: 446, wrong 7%. with a likely side: 37, wrong 19%. source with a twin at its mirror place: one bearing 36%, wrong 5%. without: one bearing 72%, wrong 9%
+  place 2: sure 6 (wrong by more than 10 cm: 0), likely 72, median error 7.7 cm, with the old clock 63. wrong assumed side found: 62%, right side turned by error: 11%
+    before the new place is known, tracks: one bearing 60%, wrong 7%
+    with the new place: place alone: one bearing 28%, wrong 44%. tracks: one bearing 63%, wrong 11%. app: one bearing 70%, wrong 12%
+      tracks with a sure side: 475, wrong 10%. with a likely side: 30, wrong 27%. source with a twin at its mirror place: one bearing 41%, wrong 12%. without: one bearing 75%, wrong 11%
+  place 3: sure 7 (wrong by more than 10 cm: 0), likely 68, median error 6.1 cm, with the old clock 63. wrong assumed side found: 39%, right side turned by error: 12%
+    before the new place is known, tracks: one bearing 64%, wrong 10%
+    with the new place: place alone: one bearing 29%, wrong 35%. tracks: one bearing 68%, wrong 13%. app: one bearing 77%, wrong 17%
+      tracks with a sure side: 503, wrong 11%. with a likely side: 37, wrong 41%. source with a twin at its mirror place: one bearing 45%, wrong 11%. without: one bearing 81%, wrong 13%
+  place 4: sure 9 (wrong by more than 10 cm: 0), likely 79, median error 6.0 cm, with the old clock 63. wrong assumed side found: 52%, right side turned by error: 10%
+    before the new place is known, tracks: one bearing 68%, wrong 13%
+    with the new place: place alone: one bearing 36%, wrong 28%. tracks: one bearing 70%, wrong 13%. app: one bearing 78%, wrong 16%
+      tracks with a sure side: 520, wrong 11%. with a likely side: 35, wrong 34%. source with a twin at its mirror place: one bearing 47%, wrong 13%. without: one bearing 82%, wrong 13%
+
+=== SURESCORE=6 selfcal legs L1 L3 parts
+L1 five sources, UWB, four places of the watch
+  place 1: sure 189 (wrong by more than 10 cm: 2), likely 11, median error 2.5 cm, with the old clock 0. wrong assumed side found: -, right side turned by error: 0%
+    before the new place is known, tracks: one bearing 0%, wrong -
+    with the new place: place alone: one bearing 79%, wrong 2%. tracks: one bearing 60%, wrong 2%. app: one bearing 88%, wrong 2%
+      tracks with a sure side: 677, wrong 2%. with a likely side: 120, wrong 5%. source with a twin at its mirror place: one bearing 40%, wrong 5%. without: one bearing 88%, wrong 1%
+  place 2: sure 49 (wrong by more than 10 cm: 2), likely 105, median error 4.9 cm, with the old clock 189. wrong assumed side found: 69%, right side turned by error: 3%
+    before the new place is known, tracks: one bearing 59%, wrong 2%
+    with the new place: place alone: one bearing 56%, wrong 34%. tracks: one bearing 62%, wrong 3%. app: one bearing 84%, wrong 7%
+      tracks with a sure side: 757, wrong 2%. with a likely side: 66, wrong 9%. source with a twin at its mirror place: one bearing 41%, wrong 5%. without: one bearing 91%, wrong 1%
+  place 3: sure 70 (wrong by more than 10 cm: 0), likely 90, median error 3.9 cm, with the old clock 189. wrong assumed side found: 67%, right side turned by error: 1%
+    before the new place is known, tracks: one bearing 62%, wrong 3%
+    with the new place: place alone: one bearing 63%, wrong 27%. tracks: one bearing 62%, wrong 3%. app: one bearing 85%, wrong 7%
+      tracks with a sure side: 798, wrong 2%. with a likely side: 36, wrong 22%. source with a twin at its mirror place: one bearing 41%, wrong 5%. without: one bearing 92%, wrong 2%
+  place 4: sure 73 (wrong by more than 10 cm: 0), likely 93, median error 4.2 cm, with the old clock 189. wrong assumed side found: 77%, right side turned by error: 5%
+    before the new place is known, tracks: one bearing 62%, wrong 3%
+    with the new place: place alone: one bearing 61%, wrong 29%. tracks: one bearing 64%, wrong 4%. app: one bearing 85%, wrong 10%
+      tracks with a sure side: 820, wrong 4%. with a likely side: 32, wrong 16%. source with a twin at its mirror place: one bearing 44%, wrong 7%. without: one bearing 91%, wrong 3%
+L3 three sources, UWB, four places of the watch
+  place 1: sure 63 (wrong by more than 10 cm: 9), likely 116, median error 4.0 cm, with the old clock 0. wrong assumed side found: -, right side turned by error: 0%
+    before the new place is known, tracks: one bearing 0%, wrong -
+    with the new place: place alone: one bearing 67%, wrong 7%. tracks: one bearing 60%, wrong 8%. app: one bearing 76%, wrong 6%
+      tracks with a sure side: 435, wrong 7%. with a likely side: 48, wrong 15%. source with a twin at its mirror place: one bearing 36%, wrong 5%. without: one bearing 72%, wrong 9%
+  place 2: sure 6 (wrong by more than 10 cm: 0), likely 72, median error 7.7 cm, with the old clock 63. wrong assumed side found: 62%, right side turned by error: 11%
+    before the new place is known, tracks: one bearing 60%, wrong 7%
+    with the new place: place alone: one bearing 28%, wrong 44%. tracks: one bearing 63%, wrong 11%. app: one bearing 70%, wrong 12%
+      tracks with a sure side: 463, wrong 10%. with a likely side: 42, wrong 21%. source with a twin at its mirror place: one bearing 41%, wrong 12%. without: one bearing 75%, wrong 11%
+  place 3: sure 7 (wrong by more than 10 cm: 0), likely 68, median error 6.1 cm, with the old clock 63. wrong assumed side found: 39%, right side turned by error: 12%
+    before the new place is known, tracks: one bearing 64%, wrong 10%
+    with the new place: place alone: one bearing 29%, wrong 35%. tracks: one bearing 68%, wrong 13%. app: one bearing 77%, wrong 17%
+      tracks with a sure side: 495, wrong 10%. with a likely side: 45, wrong 42%. source with a twin at its mirror place: one bearing 45%, wrong 11%. without: one bearing 81%, wrong 13%
+  place 4: sure 9 (wrong by more than 10 cm: 0), likely 79, median error 6.0 cm, with the old clock 63. wrong assumed side found: 52%, right side turned by error: 10%
+    before the new place is known, tracks: one bearing 68%, wrong 13%
+    with the new place: place alone: one bearing 36%, wrong 28%. tracks: one bearing 70%, wrong 13%. app: one bearing 78%, wrong 16%
+      tracks with a sure side: 509, wrong 11%. with a likely side: 46, wrong 35%. source with a twin at its mirror place: one bearing 47%, wrong 13%. without: one bearing 82%, wrong 13%
+
+=== SURESCORE=8 selfcal legs L1 L3 parts
+L1 five sources, UWB, four places of the watch
+  place 1: sure 189 (wrong by more than 10 cm: 2), likely 11, median error 2.5 cm, with the old clock 0. wrong assumed side found: -, right side turned by error: 0%
+    before the new place is known, tracks: one bearing 0%, wrong -
+    with the new place: place alone: one bearing 79%, wrong 2%. tracks: one bearing 60%, wrong 2%. app: one bearing 88%, wrong 2%
+      tracks with a sure side: 611, wrong 2%. with a likely side: 186, wrong 4%. source with a twin at its mirror place: one bearing 40%, wrong 5%. without: one bearing 88%, wrong 1%
+  place 2: sure 49 (wrong by more than 10 cm: 2), likely 105, median error 4.9 cm, with the old clock 189. wrong assumed side found: 69%, right side turned by error: 3%
+    before the new place is known, tracks: one bearing 59%, wrong 2%
+    with the new place: place alone: one bearing 56%, wrong 34%. tracks: one bearing 62%, wrong 3%. app: one bearing 84%, wrong 7%
+      tracks with a sure side: 711, wrong 2%. with a likely side: 112, wrong 5%. source with a twin at its mirror place: one bearing 41%, wrong 5%. without: one bearing 91%, wrong 1%
+  place 3: sure 70 (wrong by more than 10 cm: 0), likely 90, median error 3.9 cm, with the old clock 189. wrong assumed side found: 67%, right side turned by error: 1%
+    before the new place is known, tracks: one bearing 62%, wrong 3%
+    with the new place: place alone: one bearing 63%, wrong 27%. tracks: one bearing 62%, wrong 3%. app: one bearing 85%, wrong 7%
+      tracks with a sure side: 761, wrong 2%. with a likely side: 73, wrong 18%. source with a twin at its mirror place: one bearing 41%, wrong 5%. without: one bearing 92%, wrong 2%
+  place 4: sure 73 (wrong by more than 10 cm: 0), likely 93, median error 4.2 cm, with the old clock 189. wrong assumed side found: 77%, right side turned by error: 5%
+    before the new place is known, tracks: one bearing 62%, wrong 3%
+    with the new place: place alone: one bearing 61%, wrong 29%. tracks: one bearing 64%, wrong 4%. app: one bearing 85%, wrong 10%
+      tracks with a sure side: 810, wrong 4%. with a likely side: 42, wrong 19%. source with a twin at its mirror place: one bearing 44%, wrong 7%. without: one bearing 91%, wrong 3%
+L3 three sources, UWB, four places of the watch
+  place 1: sure 63 (wrong by more than 10 cm: 9), likely 116, median error 4.0 cm, with the old clock 0. wrong assumed side found: -, right side turned by error: 0%
+    before the new place is known, tracks: one bearing 0%, wrong -
+    with the new place: place alone: one bearing 67%, wrong 7%. tracks: one bearing 60%, wrong 8%. app: one bearing 76%, wrong 6%
+      tracks with a sure side: 397, wrong 6%. with a likely side: 86, wrong 16%. source with a twin at its mirror place: one bearing 36%, wrong 5%. without: one bearing 72%, wrong 9%
+  place 2: sure 6 (wrong by more than 10 cm: 0), likely 72, median error 7.7 cm, with the old clock 63. wrong assumed side found: 62%, right side turned by error: 11%
+    before the new place is known, tracks: one bearing 60%, wrong 7%
+    with the new place: place alone: one bearing 28%, wrong 44%. tracks: one bearing 63%, wrong 11%. app: one bearing 70%, wrong 12%
+      tracks with a sure side: 420, wrong 7%. with a likely side: 85, wrong 31%. source with a twin at its mirror place: one bearing 41%, wrong 12%. without: one bearing 75%, wrong 11%
+  place 3: sure 7 (wrong by more than 10 cm: 0), likely 68, median error 6.1 cm, with the old clock 63. wrong assumed side found: 39%, right side turned by error: 12%
+    before the new place is known, tracks: one bearing 64%, wrong 10%
+    with the new place: place alone: one bearing 29%, wrong 35%. tracks: one bearing 68%, wrong 13%. app: one bearing 77%, wrong 17%
+      tracks with a sure side: 456, wrong 7%. with a likely side: 84, wrong 46%. source with a twin at its mirror place: one bearing 45%, wrong 11%. without: one bearing 81%, wrong 13%
+  place 4: sure 9 (wrong by more than 10 cm: 0), likely 79, median error 6.0 cm, with the old clock 63. wrong assumed side found: 52%, right side turned by error: 10%
+    before the new place is known, tracks: one bearing 68%, wrong 13%
+    with the new place: place alone: one bearing 36%, wrong 28%. tracks: one bearing 70%, wrong 13%. app: one bearing 78%, wrong 16%
+      tracks with a sure side: 471, wrong 9%. with a likely side: 84, wrong 33%. source with a twin at its mirror place: one bearing 47%, wrong 13%. without: one bearing 82%, wrong 13%

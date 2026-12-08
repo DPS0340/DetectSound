@@ -1,0 +1,37 @@
+# macOS
+.DS_Store
+
+# Xcode: files of one user and build output
+xcuserdata/
+*.xcuserstate
+DerivedData/
+build/
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# Swift Package Manager
+.build/
+.swiftpm/
+
+# Raw audio of the recordings. These files are large and hold room sound.
+# The logs, the csv files, and the txt files of each recording stay in git.
+recordings/**/*.bin
+
+# Compiled simulation programs
+probe/selfcal/selfcal
+probe/turn/sim
+*.o
+
+# LaTeX build files (the pdf of the paper stays in git)
+*.aux
+*.out
+*.toc
+*.bbl
+*.blg
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+
+# Claude Code files of one user
+.claude/settings.local.json

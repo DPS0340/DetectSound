@@ -1,0 +1,416 @@
+Launched application with com.StudiedPeople.DetectSound bundle identifier.
+Waiting for the application to terminate…
+[compass] correction 0 degrees
+[dump] test on: the sound of each paired sound goes to ambient.bin, open
+[pair] activation 2 : reachable=true paired=true watchAppInstalled=true
+[compass] correction 0 degrees
+[stereo] microphone Bottom: patterns ["Omnidirectional"]
+[stereo] microphone Front: patterns ["Omnidirectional", "Cardioid", "Cardioid", "Stereo"]
+[stereo] microphone Back: patterns ["Omnidirectional", "Subcardioid", "Stereo"]
+[stereo] asked for stereo from Front, input channels now 2
+[direction] without beacons: input 2 channels, 48000 Hz, mode AVAudioSessionModeDefault
+[pair] uwb: this device can measure distance=true direction=false camera assistance=true
+[pair] clock: drift from the last run 13.4 ppm
+[pair] ambient: no clear place for the sound of the watch (search, level 31 dB)
+[compass] system 339, motion 339, field 217 uT, accuracy of the system compass 30 degrees
+[pair] uwb: measurement started
+[direction] block: time +12 us, level 57 dB (room 0), top end at 339, level of the axis 0.98
+[direction] block: time +16 us, level 57 dB (room 0), top end at 339, level of the axis 0.98
+[direction] sound: time +16 us (2 blocks, range 4 us), 97 degrees from the top end, bearing 77 or 242, 10 us of error is 1.9 degrees
+[pair] ambient: no clear place for the sound of the watch (search, level 26 dB)
+[direction] block: time +18 us, level 58 dB (room 0), top end at 339, level of the axis 0.98
+[direction] block: time +11 us, level 60 dB (room 0), top end at 339, level of the axis 0.98
+[direction] sound: time +16 us (4 blocks, range 6 us), 97 degrees from the top end, bearing 77 or 242, 10 us of error is 1.9 degrees
+[pair] ambient: watch=7553.193057 tau=-31863.999443 stereo=+14.4 top=339.3 flat=0.98 score=0.20 contrast=4.01 level=33 clock=search uwb=none phoneMoves=0 phoneMoving=0 watchMoves=10 watchMoving=0
+[direction] block: time +10 us, level 61 dB (room 0), top end at 339, level of the axis 0.98
+[direction] block: time +16 us, level 61 dB (room 0), top end at 339, level of the axis 0.98
+[direction] sound: time +16 us (6 blocks, range 7 us), 97 degrees from the top end, bearing 77 or 242, 10 us of error is 1.9 degrees
+[pair] ambient: watch=7553.706296 tau=-31863.999454 stereo=+10.8 top=339.4 flat=0.98 score=0.18 contrast=2.46 level=31 clock=search uwb=none phoneMoves=0 phoneMoving=0 watchMoves=10 watchMoving=0
+[direction] block: time +10 us, level 60 dB (room 0), top end at 339, level of the axis 0.98
+[direction] block: time +9 us, level 59 dB (room 0), top end at 340, level of the axis 0.98
+[pair] ambient: watch=7554.312158 tau=-31863.999447 stereo=+10.8 top=339.6 flat=0.98 score=0.22 contrast=4.94 level=28 clock=search uwb=none phoneMoves=0 phoneMoving=0 watchMoves=10 watchMoving=0
+[direction] block: time +7 us, level 59 dB (room 0), top end at 340, level of the axis 0.98
+[direction] sound: time +10 us (7 blocks, range 11 us), 98 degrees from the top end, bearing 78 or 241, 10 us of error is 1.9 degrees
+[direction] block: time +10 us, level 58 dB (room 0), top end at 340, level of the axis 0.98
+[direction] block: time +10 us, level 59 dB (room 0), top end at 340, level of the axis 0.98
+[direction] sound: time +10 us (7 blocks, range 10 us), 98 degrees from the top end, bearing 78 or 241, 10 us of error is 1.9 degrees
+[pair] ambient: watch=7554.896208 tau=-31863.999461 stereo=+8.1 top=339.5 flat=0.98 score=0.22 contrast=6.18 level=29 clock=search uwb=none phoneMoves=0 phoneMoving=0 watchMoves=10 watchMoving=0
+[direction] block: time +2 us, level 59 dB (room 0), top end at 340, level of the axis 0.98
+[compass] system 339, motion 340, field 219 uT, accuracy of the system compass 30 degrees
+[direction] block: time +4 us, level 59 dB (room 0), top end at 340, level of the axis 0.98
+[direction] sound: time +9 us (7 blocks, range 8 us), 99 degrees from the top end, bearing 78 or 241, 10 us of error is 1.9 degrees
+[pair] ambient: watch=7555.409759 tau=-31863.999458 stereo=+5.6 top=339.5 flat=0.98 score=0.28 contrast=5.56 level=29 clock=known uwb=none phoneMoves=0 phoneMoving=0 watchMoves=10 watchMoving=0
+[direction] block: time +5 us, level 58 dB (room 0), top end at 340, level of the axis 0.98
+[direction] block: time +3 us, level 58 dB (room 0), top end at 340, level of the axis 0.98
+[direction] sound: time +5 us (6 blocks, range 8 us), 99 degrees from the top end, bearing 79 or 240, 10 us of error is 1.9 degrees
+[pair] ambient: watch=7555.992809 tau=-31863.999460 stereo=+1.8 top=339.6 flat=0.98 score=0.30 contrast=7.95 level=28 clock=known uwb=none phoneMoves=0 phoneMoving=0 watchMoves=10 watchMoving=0
+[direction] block: time +5 us, level 58 dB (room 0), top end at 340, level of the axis 0.98
+[direction] block: time +4 us, level 58 dB (room 0), top end at 340, level of the axis 0.98
+[pair] ambient: watch=7556.506235 tau=-31863.999460 stereo=+3.7 top=339.6 flat=0.98 score=0.29 contrast=6.95 level=27 clock=known uwb=none phoneMoves=0 phoneMoving=0 watchMoves=10 watchMoving=0
+[direction] block: time +3 us, level 57 dB (room 0), top end at 340, level of the axis 0.98
+[direction] sound: time +4 us (7 blocks, range 3 us), 100 degrees from the top end, bearing 79 or 240, 10 us of error is 1.9 degrees
+[direction] block: time +3 us, level 58 dB (room 0), top end at 340, level of the axis 0.98
+[pair] ambient: watch=7557.113410 tau=-31863.999474 stereo=+3.1 top=339.6 flat=0.98 score=0.27 contrast=5.53 level=31 clock=known uwb=none phoneMoves=0 phoneMoving=0 watchMoves=10 watchMoving=0
+[pair] ambient: watch=7557.696522 tau=-31863.999482 stereo=+0.9 top=339.5 flat=0.99 score=0.25 contrast=5.47 level=28 clock=known uwb=none phoneMoves=0 phoneMoving=0 watchMoves=10 watchMoving=0
+[pair] place: sounds=8 weak=1 groups=1 belief=0.02 reach=0.64 fromTop=88 side=none uwb=none drift=-11.6 sure=0 cost=0.08 moves=0 restarts=0
+[compass] system 342, motion 343, field 490 uT, accuracy of the system compass 30 degrees
+[pair] ambient: watch=7558.209511 tau=-31863.999488 stereo=+9.8 top=343.2 flat=0.98 score=0.24 contrast=5.00 level=28 clock=known uwb=none phoneMoves=0 phoneMoving=0 watchMoves=10 watchMoving=0
+[pair] ambient: watch=7558.792123 tau=-31863.999439 stereo=+19.5 top=351.6 flat=0.98 score=0.25 contrast=6.02 level=28 clock=known uwb=none phoneMoves=0 phoneMoving=1 watchMoves=10 watchMoving=0
+[pair] ambient: watch=7559.306049 tau=-31863.999399 stereo=+29.8 top=350.3 flat=0.95 score=0.15 contrast=2.78 level=28 clock=known uwb=none phoneMoves=0 phoneMoving=1 watchMoves=10 watchMoving=0
+[pair] ambient: watch=7559.913286 tau=-31863.999372 stereo=+37.1 top=342.1 flat=0.98 score=0.19 contrast=3.93 level=27 clock=known uwb=none phoneMoves=0 phoneMoving=1 watchMoves=10 watchMoving=0
+[pair] ambient: watch=7560.496086 tau=-31863.999380 stereo=+33.7 top=336.8 flat=1.00 score=0.18 contrast=3.72 level=26 clock=known uwb=none phoneMoves=0 phoneMoving=1 watchMoves=10 watchMoving=0
+[pair] ambient: watch=7561.009700 tau=-31863.999522 stereo=+10.1 top=339.2 flat=0.99 score=0.14 contrast=3.87 level=27 clock=known uwb=none phoneMoves=0 phoneMoving=1 watchMoves=10 watchMoving=0
+[compass] system 339, motion 340, field 273 uT, accuracy of the system compass 30 degrees
+[pair] tracker: the iPhone moved 0.76 m toward 300, up -0.31 m, in 2.91 s, started 3.1 s ago
+[pair] ambient: watch=7561.779935 tau=-31863.999595 stereo=-57.0 top=340.0 flat=0.99 score=0.13 contrast=2.84 level=28 clock=known uwb=none phoneMoves=1 phoneMoving=0 watchMoves=10 watchMoving=0
+[pair] ambient: watch=7562.292734 tau=-31864.001476 stereo=+320.6 top=340.1 flat=0.99 score=0.09 contrast=2.03 level=27 clock=known uwb=none phoneMoves=1 phoneMoving=0 watchMoves=10 watchMoving=0
+[pair] ambient: watch=7562.806723 tau=-31864.001311 stereo=+307.0 top=340.2 flat=0.99 score=0.08 contrast=1.87 level=27 clock=known uwb=none phoneMoves=1 phoneMoving=0 watchMoves=10 watchMoving=0
+[pair] ambient: watch=7563.412710 tau=-31864.001524 stereo=+330.2 top=340.3 flat=0.99 score=0.09 contrast=1.82 level=22 clock=known uwb=none phoneMoves=1 phoneMoving=0 watchMoves=10 watchMoving=0
+[pair] ambient: no clear place for the sound of the watch (known, level 36 dB)
+[compass] system 340, motion 340, field 254 uT, accuracy of the system compass 30 degrees
+[pair] ambient: watch=7564.509562 tau=-31863.999611 stereo=-32.3 top=340.4 flat=0.99 score=0.32 contrast=5.21 level=29 clock=known uwb=none phoneMoves=1 phoneMoving=0 watchMoves=10 watchMoving=0
+[pair] place: sounds=10 weak=5 groups=1 belief=0.05 reach=0.70 fromTop=157 side=none uwb=none drift=-3.7 sure=0 cost=0.10 moves=1 restarts=0
+[pair] ambient: watch=7565.092923 tau=-31863.999637 stereo=-58.3 top=340.5 flat=1.00 score=0.12 contrast=2.78 level=23 clock=known uwb=none phoneMoves=1 phoneMoving=0 watchMoves=10 watchMoving=0
+[pair] ambient: no clear place for the sound of the watch (known, level 24 dB)
+[pair] ambient: watch=7566.219900 tau=-31863.999658 stereo=-271.1 top=340.4 flat=1.00 score=0.08 contrast=1.89 level=26 clock=known uwb=none phoneMoves=1 phoneMoving=0 watchMoves=10 watchMoving=0
+[pair] ambient: watch=7566.796012 tau=-31864.001379 stereo=+321.6 top=340.4 flat=1.00 score=0.10 contrast=2.05 level=24 clock=known uwb=none phoneMoves=1 phoneMoving=0 watchMoves=10 watchMoving=0
+[compass] system 340, motion 340, field 251 uT, accuracy of the system compass 30 degrees
+[pair] ambient: watch=7567.317626 tau=-31863.999302 stereo=+326.4 top=340.5 flat=1.00 score=0.12 contrast=3.03 level=25 clock=known uwb=none phoneMoves=1 phoneMoving=0 watchMoves=10 watchMoving=0
+[pair] ambient: watch=7567.892738 tau=-31863.999316 stereo=-100.0 top=340.5 flat=1.00 score=0.11 contrast=1.90 level=24 clock=known uwb=none phoneMoves=1 phoneMoving=0 watchMoves=10 watchMoving=0
+[pair] ambient: watch=7568.412727 tau=-31863.999677 stereo=+18.7 top=340.6 flat=1.00 score=0.08 contrast=2.11 level=28 clock=known uwb=none phoneMoves=1 phoneMoving=0 watchMoves=10 watchMoving=0
+[pair] ambient: watch=7569.014839 tau=-31864.001290 stereo=+19.6 top=340.7 flat=1.00 score=0.08 contrast=1.81 level=22 clock=known uwb=none phoneMoves=1 phoneMoving=0 watchMoves=10 watchMoving=0
+[pair] ambient: no clear place for the sound of the watch (known, level 26 dB)
+[pair] ambient: watch=7570.112377 tau=-31864.001578 stereo=-95.3 top=340.7 flat=1.00 score=0.08 contrast=1.92 level=26 clock=known uwb=none phoneMoves=1 phoneMoving=0 watchMoves=10 watchMoving=0
+[compass] system 340, motion 341, field 260 uT, accuracy of the system compass 30 degrees
+[pair] ambient: watch=7570.692677 tau=-31864.001626 stereo=-91.1 top=340.6 flat=1.00 score=0.09 contrast=1.91 level=24 clock=known uwb=none phoneMoves=1 phoneMoving=0 watchMoves=10 watchMoving=0
+[pair] ambient: watch=7571.205978 tau=-31864.001462 stereo=+347.8 top=340.6 flat=1.00 score=0.09 contrast=2.23 level=24 clock=known uwb=none phoneMoves=1 phoneMoving=0 watchMoves=10 watchMoving=0
+[pair] ambient: watch=7571.706343 tau=-31863.999498 stereo=-101.2 top=340.7 flat=1.00 score=0.10 contrast=2.16 level=24 clock=known uwb=none phoneMoves=1 phoneMoving=0 watchMoves=10 watchMoving=0
+[pair] ambient: no clear place for the sound of the watch (known, level 26 dB)
+[pair] ambient: watch=7572.801693 tau=-31863.999406 stereo=-105.1 top=340.7 flat=1.00 score=0.10 contrast=1.91 level=23 clock=known uwb=none phoneMoves=1 phoneMoving=0 watchMoves=10 watchMoving=0
+[compass] system 339, motion 338, field 147 uT, accuracy of the system compass 30 degrees
+[pair] ambient: watch=7573.306495 tau=-31863.999756 stereo=-99.0 top=338.1 flat=0.99 score=0.11 contrast=2.22 level=23 clock=known uwb=none phoneMoves=1 phoneMoving=1 watchMoves=10 watchMoving=0
+[pair] ambient: watch=7573.912357 tau=-31864.001526 stereo=-279.5 top=345.3 flat=0.98 score=0.08 contrast=1.87 level=24 clock=known uwb=none phoneMoves=1 phoneMoving=1 watchMoves=10 watchMoving=0
+[direction] block: time -111 us, level 72 dB (room 52), top end at 331, level of the axis 0.99
+[pair] ambient: no clear place for the sound of the watch (known, level 30 dB)
+[direction] block: time +157 us, level 65 dB (room 52), top end at 338, level of the axis 1.00
+[pair] ambient: no clear place for the sound of the watch (known, level 24 dB)
+[pair] tracker: the iPhone moved 0.13 m toward 199, up -0.03 m, in 2.27 s, started 2.4 s ago
+[pair] ambient: watch=7575.592133 tau=-31863.999546 stereo=none top=336.9 flat=1.00 score=0.15 contrast=3.07 level=27 clock=known uwb=none phoneMoves=2 phoneMoving=0 watchMoves=10 watchMoving=0
+[compass] system 337, motion 337, field 54 uT, accuracy of the system compass 12 degrees
+[pair] ambient: watch=7576.105497 tau=-31863.999582 stereo=+32.5 top=336.8 flat=1.00 score=0.14 contrast=3.40 level=24 clock=known uwb=none phoneMoves=2 phoneMoving=0 watchMoves=10 watchMoving=0
+[pair] ambient: watch=7576.712297 tau=-31863.999584 stereo=+31.4 top=336.8 flat=1.00 score=0.11 contrast=1.84 level=23 clock=known uwb=none phoneMoves=2 phoneMoving=0 watchMoves=10 watchMoving=0
+[pair] ambient: watch=7577.296346 tau=-31863.999572 stereo=+30.4 top=336.7 flat=1.00 score=0.15 contrast=2.93 level=24 clock=known uwb=none phoneMoves=2 phoneMoving=0 watchMoves=10 watchMoving=0
+[pair] ambient: watch=7577.809460 tau=-31863.999556 stereo=+23.6 top=336.7 flat=1.00 score=0.12 contrast=2.19 level=26 clock=known uwb=none phoneMoves=2 phoneMoving=0 watchMoves=10 watchMoving=0
+[pair] ambient: watch=7578.393073 tau=-31863.999591 stereo=+27.9 top=336.6 flat=1.00 score=0.14 contrast=3.33 level=24 clock=known uwb=none phoneMoves=2 phoneMoving=0 watchMoves=10 watchMoving=0
+[pair] ambient: watch=7578.906062 tau=-31863.999632 stereo=+40.5 top=336.5 flat=1.00 score=0.17 contrast=2.21 level=23 clock=known uwb=none phoneMoves=2 phoneMoving=0 watchMoves=10 watchMoving=0
+[compass] system 336, motion 337, field 58 uT, accuracy of the system compass 17 degrees
+[pair] ambient: watch=7579.512924 tau=-31863.999595 stereo=+14.4 top=336.4 flat=1.00 score=0.19 contrast=3.73 level=23 clock=known uwb=none phoneMoves=2 phoneMoving=0 watchMoves=10 watchMoving=0
+[pair] ambient: watch=7580.096223 tau=-31863.999604 stereo=+34.4 top=336.5 flat=1.00 score=0.15 contrast=2.98 level=26 clock=known uwb=none phoneMoves=2 phoneMoving=0 watchMoves=10 watchMoving=0
+[pair] ambient: watch=7580.609588 tau=-31863.999607 stereo=+42.6 top=336.5 flat=1.00 score=0.13 contrast=2.57 level=24 clock=known uwb=none phoneMoves=2 phoneMoving=0 watchMoves=10 watchMoving=0
+[pair] ambient: no clear place for the sound of the watch (known, level 25 dB)
+[pair] ambient: watch=7581.705001 tau=-31863.999641 stereo=+38.2 top=336.5 flat=1.00 score=0.16 contrast=3.70 level=26 clock=known uwb=none phoneMoves=2 phoneMoving=0 watchMoves=10 watchMoving=0
+[compass] system 336, motion 336, field 59 uT, accuracy of the system compass 17 degrees
+[pair] ambient: watch=7582.311676 tau=-31863.999712 stereo=+35.8 top=336.5 flat=1.00 score=0.19 contrast=3.67 level=24 clock=known uwb=none phoneMoves=2 phoneMoving=0 watchMoves=10 watchMoving=0
+[pair] ambient: watch=7582.895413 tau=-31863.999653 stereo=+37.9 top=336.5 flat=1.00 score=0.14 contrast=2.36 level=26 clock=known uwb=none phoneMoves=2 phoneMoving=0 watchMoves=10 watchMoving=0
+[pair] ambient: watch=7583.409777 tau=-31863.999623 stereo=+39.0 top=336.5 flat=1.00 score=0.22 contrast=4.93 level=26 clock=known uwb=none phoneMoves=2 phoneMoving=0 watchMoves=10 watchMoving=0
+[pair] place: sounds=11 weak=29 groups=1 belief=0.05 reach=0.41 fromTop=100 side=none uwb=none drift=-22.2 sure=0 cost=0.10 moves=2 restarts=0
+[pair] ambient: no clear place for the sound of the watch (known, level 23 dB)
+[pair] ambient: watch=7584.505316 tau=-31864.001789 stereo=+37.2 top=336.5 flat=1.00 score=0.11 contrast=2.05 level=26 clock=known uwb=none phoneMoves=2 phoneMoving=0 watchMoves=10 watchMoving=0
+[pair] ambient: watch=7585.113053 tau=-31863.999660 stereo=+46.1 top=336.6 flat=1.00 score=0.17 contrast=4.52 level=24 clock=known uwb=none phoneMoves=2 phoneMoving=0 watchMoves=10 watchMoving=0
+[compass] system 336, motion 337, field 59 uT, accuracy of the system compass 17 degrees
+[pair] ambient: no clear place for the sound of the watch (known, level 24 dB)
+[pair] ambient: watch=7586.208967 tau=-31863.999721 stereo=-121.0 top=336.5 flat=1.00 score=0.18 contrast=3.34 level=23 clock=known uwb=none phoneMoves=2 phoneMoving=0 watchMoves=10 watchMoving=0
+[pair] ambient: watch=7586.792829 tau=-31863.999670 stereo=+28.1 top=336.5 flat=1.00 score=0.16 contrast=4.69 level=24 clock=known uwb=none phoneMoves=2 phoneMoving=0 watchMoves=10 watchMoving=0
+[pair] ambient: watch=7587.305193 tau=-31863.999717 stereo=+35.0 top=336.6 flat=1.00 score=0.12 contrast=2.47 level=23 clock=known uwb=none phoneMoves=2 phoneMoving=0 watchMoves=10 watchMoving=0
+[pair] ambient: watch=7587.912493 tau=-31863.999707 stereo=+37.3 top=336.5 flat=1.00 score=0.14 contrast=2.78 level=23 clock=known uwb=none phoneMoves=2 phoneMoving=0 watchMoves=10 watchMoving=0
+[compass] system 336, motion 337, field 57 uT, accuracy of the system compass 17 degrees
+[pair] ambient: watch=7588.495542 tau=-31863.999669 stereo=+34.5 top=336.5 flat=1.00 score=0.11 contrast=2.35 level=28 clock=known uwb=none phoneMoves=2 phoneMoving=0 watchMoves=10 watchMoving=0
+[pair] ambient: watch=7589.008844 tau=-31863.999697 stereo=+38.9 top=336.5 flat=1.00 score=0.16 contrast=3.54 level=24 clock=known uwb=none phoneMoves=2 phoneMoving=0 watchMoves=10 watchMoving=0
+[pair] ambient: watch=7589.592206 tau=-31863.999819 stereo=-110.4 top=336.5 flat=1.00 score=0.12 contrast=3.00 level=25 clock=known uwb=none phoneMoves=2 phoneMoving=0 watchMoves=10 watchMoving=0
+[pair] ambient: watch=7590.106070 tau=-31863.999832 stereo=+36.2 top=336.5 flat=1.00 score=0.13 contrast=2.92 level=25 clock=known uwb=none phoneMoves=2 phoneMoving=0 watchMoves=10 watchMoving=0
+[pair] ambient: watch=7590.712370 tau=-31863.999845 stereo=-130.0 top=336.5 flat=1.00 score=0.19 contrast=4.70 level=25 clock=known uwb=none phoneMoves=2 phoneMoving=0 watchMoves=10 watchMoving=0
+[compass] system 336, motion 336, field 58 uT, accuracy of the system compass 17 degrees
+[pair] ambient: watch=7591.295419 tau=-31863.999809 stereo=-129.0 top=336.4 flat=1.00 score=0.20 contrast=3.52 level=24 clock=known uwb=none phoneMoves=2 phoneMoving=0 watchMoves=10 watchMoving=0
+[pair] ambient: watch=7591.808346 tau=-31863.999840 stereo=-126.1 top=336.5 flat=1.00 score=0.12 contrast=2.02 level=27 clock=known uwb=none phoneMoves=2 phoneMoving=0 watchMoves=10 watchMoving=0
+[pair] ambient: watch=7592.392020 tau=-31863.999701 stereo=-112.1 top=336.5 flat=1.00 score=0.12 contrast=2.59 level=26 clock=known uwb=none phoneMoves=2 phoneMoving=0 watchMoves=10 watchMoving=0
+[pair] ambient: watch=7592.906072 tau=-31864.002040 stereo=-120.1 top=336.4 flat=1.00 score=0.12 contrast=2.28 level=23 clock=known uwb=none phoneMoves=2 phoneMoving=0 watchMoves=10 watchMoving=0
+[pair] ambient: watch=7593.512184 tau=-31863.999736 stereo=+27.9 top=336.4 flat=1.00 score=0.14 contrast=3.17 level=23 clock=known uwb=none phoneMoves=2 phoneMoving=0 watchMoves=10 watchMoving=0
+[pair] ambient: watch=7594.096171 tau=-31863.999734 stereo=+30.0 top=336.4 flat=1.00 score=0.19 contrast=3.76 level=24 clock=known uwb=none phoneMoves=2 phoneMoving=0 watchMoves=10 watchMoving=0
+[compass] system 336, motion 336, field 58 uT, accuracy of the system compass 17 degrees
+[pair] ambient: watch=7594.608848 tau=-31863.999752 stereo=+35.1 top=336.4 flat=1.00 score=0.21 contrast=3.84 level=27 clock=known uwb=none phoneMoves=2 phoneMoving=0 watchMoves=10 watchMoving=0
+[pair] place: sounds=12 weak=46 groups=1 belief=0.05 reach=0.51 fromTop=150 side=none uwb=none drift=-10.8 sure=0 cost=0.11 moves=2 restarts=0
+[pair] ambient: watch=7595.192210 tau=-31863.999749 stereo=+26.4 top=336.4 flat=1.00 score=0.16 contrast=2.99 level=28 clock=known uwb=none phoneMoves=2 phoneMoving=0 watchMoves=10 watchMoving=0
+[pair] ambient: watch=7595.705324 tau=-31863.999873 stereo=+194.2 top=336.4 flat=1.00 score=0.22 contrast=4.38 level=26 clock=known uwb=none phoneMoves=2 phoneMoving=0 watchMoves=10 watchMoving=0
+[pair] ambient: watch=7596.311748 tau=-31863.999890 stereo=-125.9 top=336.4 flat=1.00 score=0.25 contrast=4.08 level=27 clock=known uwb=none phoneMoves=2 phoneMoving=0 watchMoves=10 watchMoving=0
+[pair] ambient: watch=7596.895985 tau=-31863.999887 stereo=-126.5 top=336.4 flat=1.00 score=0.26 contrast=4.07 level=25 clock=known uwb=none phoneMoves=2 phoneMoving=0 watchMoves=10 watchMoving=0
+[compass] system 336, motion 336, field 58 uT, accuracy of the system compass 17 degrees
+[pair] ambient: watch=7597.408662 tau=-31863.999888 stereo=+43.2 top=336.4 flat=1.00 score=0.14 contrast=3.14 level=24 clock=known uwb=none phoneMoves=2 phoneMoving=0 watchMoves=10 watchMoving=0
+[pair] ambient: watch=7597.991961 tau=-31863.999769 stereo=+34.1 top=336.4 flat=1.00 score=0.11 contrast=2.22 level=23 clock=known uwb=none phoneMoves=2 phoneMoving=0 watchMoves=10 watchMoving=0
+[pair] ambient: watch=7598.505388 tau=-31863.999783 stereo=+28.3 top=336.5 flat=1.00 score=0.14 contrast=3.32 level=24 clock=known uwb=none phoneMoves=2 phoneMoving=0 watchMoves=10 watchMoving=0
+[pair] ambient: watch=7599.116000 tau=-31863.999802 stereo=+32.7 top=336.5 flat=1.00 score=0.17 contrast=2.84 level=24 clock=known uwb=none phoneMoves=2 phoneMoving=0 watchMoves=10 watchMoving=0
+[pair] ambient: watch=7599.695237 tau=-31863.999794 stereo=+17.7 top=336.5 flat=1.00 score=0.12 contrast=1.60 level=24 clock=known uwb=none phoneMoves=2 phoneMoving=0 watchMoves=10 watchMoving=0
+[pair] ambient: watch=7600.210851 tau=-31863.999810 stereo=+27.3 top=336.5 flat=1.00 score=0.20 contrast=4.45 level=25 clock=known uwb=none phoneMoves=2 phoneMoving=0 watchMoves=10 watchMoving=0
+[pair] place: sounds=16 weak=52 groups=2 belief=0.31 reach=0.43 fromTop=76 side=none uwb=none drift=-15.2 sure=0 cost=0.14 moves=2 restarts=0
+[compass] system 336, motion 336, field 58 uT, accuracy of the system compass 17 degrees
+[pair] ambient: watch=7600.791463 tau=-31863.999836 stereo=+31.2 top=336.5 flat=1.00 score=0.21 contrast=3.68 level=23 clock=known uwb=none phoneMoves=2 phoneMoving=0 watchMoves=10 watchMoving=0
+[pair] ambient: watch=7601.307078 tau=-31863.999842 stereo=+37.4 top=336.5 flat=1.00 score=0.24 contrast=4.13 level=28 clock=known uwb=none phoneMoves=2 phoneMoving=0 watchMoves=10 watchMoving=0
+[direction] block: time +30 us, level 63 dB (room 53), top end at 336, level of the axis 1.00
+[pair] ambient: watch=7601.912065 tau=-31863.999869 stereo=+31.9 top=336.4 flat=1.00 score=0.23 contrast=5.95 level=30 clock=known uwb=none phoneMoves=2 phoneMoving=0 watchMoves=10 watchMoving=0
+[pair] ambient: watch=7602.503364 tau=-31863.999836 stereo=+31.4 top=336.5 flat=1.00 score=0.21 contrast=5.29 level=24 clock=known uwb=none phoneMoves=2 phoneMoving=0 watchMoves=10 watchMoving=0
+[pair] ambient: watch=7603.008666 tau=-31863.999927 stereo=+45.7 top=336.4 flat=1.00 score=0.17 contrast=2.92 level=27 clock=known uwb=none phoneMoves=2 phoneMoving=0 watchMoves=10 watchMoving=0
+[compass] system 336, motion 336, field 57 uT, accuracy of the system compass 17 degrees
+[pair] ambient: watch=7603.600153 tau=-31863.999859 stereo=+33.5 top=336.5 flat=1.00 score=0.19 contrast=3.27 level=22 clock=known uwb=none phoneMoves=2 phoneMoving=0 watchMoves=10 watchMoving=0
+[pair] ambient: watch=7604.105392 tau=-31863.999857 stereo=+23.3 top=336.4 flat=1.00 score=0.18 contrast=4.90 level=23 clock=known uwb=none phoneMoves=2 phoneMoving=0 watchMoves=10 watchMoving=0
+[pair] ambient: watch=7604.711941 tau=-31863.999855 stereo=+36.4 top=336.4 flat=1.00 score=0.12 contrast=1.93 level=27 clock=known uwb=none phoneMoves=2 phoneMoving=0 watchMoves=10 watchMoving=0
+[pair] ambient: watch=7605.294866 tau=-31863.999854 stereo=+35.9 top=336.5 flat=1.00 score=0.18 contrast=5.16 level=24 clock=known uwb=none phoneMoves=2 phoneMoving=0 watchMoves=10 watchMoving=0
+[pair] ambient: watch=7605.808667 tau=-31863.999872 stereo=+33.5 top=336.5 flat=1.00 score=0.14 contrast=2.99 level=24 clock=known uwb=none phoneMoves=2 phoneMoving=0 watchMoves=10 watchMoving=0
+[pair] ambient: watch=7606.392529 tau=-31863.999865 stereo=+31.4 top=336.5 flat=1.00 score=0.18 contrast=3.88 level=23 clock=known uwb=none phoneMoves=2 phoneMoving=0 watchMoves=10 watchMoving=0
+[compass] system 336, motion 336, field 58 uT, accuracy of the system compass 17 degrees
+[pair] ambient: watch=7606.905206 tau=-31863.999898 stereo=-131.7 top=336.5 flat=1.00 score=0.27 contrast=5.07 level=21 clock=known uwb=none phoneMoves=2 phoneMoving=0 watchMoves=10 watchMoving=0
+[pair] place: sounds=21 weak=59 groups=3 belief=0.37 reach=0.42 fromTop=73 side=none uwb=none drift=-12.9 sure=0 cost=0.16 moves=2 restarts=0
+[pair] ambient: watch=7607.512381 tau=-31863.999927 stereo=+42.0 top=336.5 flat=1.00 score=0.14 contrast=2.70 level=23 clock=known uwb=none phoneMoves=2 phoneMoving=0 watchMoves=10 watchMoving=0
+[pair] ambient: watch=7608.094743 tau=-31863.999897 stereo=+40.1 top=336.5 flat=1.00 score=0.13 contrast=2.73 level=24 clock=known uwb=none phoneMoves=2 phoneMoving=0 watchMoves=10 watchMoving=0
+[pair] ambient: watch=7608.608544 tau=-31863.999926 stereo=+35.3 top=336.5 flat=1.00 score=0.20 contrast=4.09 level=21 clock=known uwb=none phoneMoves=2 phoneMoving=0 watchMoves=10 watchMoving=0
+[pair] ambient: watch=7609.191906 tau=-31863.999880 stereo=+39.6 top=336.5 flat=1.00 score=0.16 contrast=3.44 level=23 clock=known uwb=none phoneMoves=2 phoneMoving=0 watchMoves=10 watchMoving=0
+[compass] system 336, motion 336, field 58 uT, accuracy of the system compass 17 degrees
+[pair] ambient: watch=7609.704958 tau=-31864.000020 stereo=none top=336.5 flat=1.00 score=0.32 contrast=6.70 level=28 clock=known uwb=none phoneMoves=2 phoneMoving=0 watchMoves=10 watchMoving=0
+[pair] ambient: watch=7610.312257 tau=-31863.999935 stereo=+36.2 top=336.5 flat=1.00 score=0.20 contrast=4.92 level=25 clock=known uwb=none phoneMoves=2 phoneMoving=0 watchMoves=10 watchMoving=0
+[pair] ambient: watch=7610.895619 tau=-31863.999970 stereo=+36.0 top=336.5 flat=1.00 score=0.23 contrast=6.83 level=24 clock=known uwb=none phoneMoves=2 phoneMoving=0 watchMoves=10 watchMoving=0
+[pair] ambient: watch=7611.408358 tau=-31864.000013 stereo=none top=336.6 flat=1.00 score=0.25 contrast=5.69 level=23 clock=known uwb=none phoneMoves=2 phoneMoving=0 watchMoves=10 watchMoving=0
+[pair] ambient: watch=7611.991845 tau=-31863.999891 stereo=+40.0 top=336.6 flat=1.00 score=0.09 contrast=2.20 level=27 clock=known uwb=none phoneMoves=2 phoneMoving=0 watchMoves=10 watchMoving=0
+[compass] system 336, motion 337, field 58 uT, accuracy of the system compass 17 degrees
+[pair] ambient: watch=7612.505522 tau=-31863.999943 stereo=+29.8 top=336.6 flat=1.00 score=0.12 contrast=2.40 level=22 clock=known uwb=none phoneMoves=2 phoneMoving=0 watchMoves=10 watchMoving=0
+[pair] ambient: watch=7613.111947 tau=-31863.999934 stereo=+32.2 top=336.6 flat=1.00 score=0.11 contrast=2.61 level=23 clock=known uwb=none phoneMoves=2 phoneMoving=0 watchMoves=10 watchMoving=0
+[pair] ambient: no clear place for the sound of the watch (known, level 25 dB)
+[pair] ambient: watch=7614.208298 tau=-31863.999991 stereo=+38.9 top=336.5 flat=1.00 score=0.12 contrast=2.54 level=26 clock=known uwb=none phoneMoves=2 phoneMoving=0 watchMoves=10 watchMoving=0
+[pair] ambient: watch=7614.791535 tau=-31864.000960 stereo=+41.4 top=336.6 flat=1.00 score=0.09 contrast=1.82 level=26 clock=known uwb=none phoneMoves=2 phoneMoving=0 watchMoves=10 watchMoving=0
+[pair] ambient: watch=7615.305024 tau=-31864.000302 stereo=none top=336.6 flat=1.00 score=0.14 contrast=3.04 level=23 clock=known uwb=none phoneMoves=2 phoneMoving=0 watchMoves=10 watchMoving=0
+[compass] system 336, motion 337, field 58 uT, accuracy of the system compass 17 degrees
+[pair] ambient: watch=7615.911636 tau=-31864.000310 stereo=+47.5 top=336.7 flat=1.00 score=0.14 contrast=2.08 level=21 clock=known uwb=none phoneMoves=2 phoneMoving=0 watchMoves=10 watchMoving=0
+[pair] ambient: watch=7616.494935 tau=-31864.002213 stereo=-118.2 top=336.7 flat=1.00 score=0.08 contrast=2.08 level=21 clock=known uwb=none phoneMoves=2 phoneMoving=0 watchMoves=10 watchMoving=0
+[pair] ambient: watch=7617.008174 tau=-31864.000005 stereo=+30.2 top=336.7 flat=1.00 score=0.08 contrast=2.01 level=22 clock=known uwb=none phoneMoves=2 phoneMoving=0 watchMoves=10 watchMoving=0
+[pair] ambient: watch=7617.591536 tau=-31864.000003 stereo=-141.9 top=336.7 flat=1.00 score=0.21 contrast=5.43 level=23 clock=known uwb=none phoneMoves=2 phoneMoving=0 watchMoves=10 watchMoving=0
+[pair] place: sounds=25 weak=70 groups=3 belief=0.39 reach=0.43 fromTop=69 side=none uwb=none drift=-12.4 sure=0 cost=0.18 moves=2 restarts=0
+[pair] ambient: watch=7618.105026 tau=-31863.999990 stereo=+28.7 top=336.6 flat=1.00 score=0.09 contrast=2.10 level=27 clock=known uwb=none phoneMoves=2 phoneMoving=0 watchMoves=10 watchMoving=0
+[compass] system 336, motion 337, field 58 uT, accuracy of the system compass 17 degrees
+[pair] ambient: no clear place for the sound of the watch (known, level 23 dB)
+[pair] ambient: no clear place for the sound of the watch (known, level 21 dB)
+[pair] ambient: watch=7619.808114 tau=-31864.000009 stereo=-117.7 top=336.7 flat=1.00 score=0.12 contrast=2.20 level=23 clock=known uwb=none phoneMoves=2 phoneMoving=0 watchMoves=10 watchMoving=0
+[pair] ambient: no clear place for the sound of the watch (known, level 24 dB)
+[pair] ambient: watch=7620.904777 tau=-31864.000078 stereo=+34.9 top=336.6 flat=1.00 score=0.10 contrast=2.33 level=25 clock=known uwb=none phoneMoves=2 phoneMoving=0 watchMoves=10 watchMoving=0
+[compass] system 336, motion 337, field 58 uT, accuracy of the system compass 17 degrees
+[pair] ambient: watch=7621.511452 tau=-31864.000380 stereo=+36.5 top=336.6 flat=1.00 score=0.12 contrast=2.11 level=25 clock=known uwb=none phoneMoves=2 phoneMoving=0 watchMoves=10 watchMoving=0
+[pair] ambient: watch=7622.094939 tau=-31864.002027 stereo=-114.3 top=336.6 flat=1.00 score=0.10 contrast=2.33 level=24 clock=known uwb=none phoneMoves=2 phoneMoving=0 watchMoves=10 watchMoving=0
+[pair] ambient: watch=7622.608053 tau=-31864.000428 stereo=-117.5 top=336.6 flat=1.00 score=0.18 contrast=3.29 level=24 clock=known uwb=none phoneMoves=2 phoneMoving=0 watchMoves=10 watchMoving=0
+[pair] ambient: watch=7623.191290 tau=-31864.000352 stereo=+208.1 top=336.6 flat=1.00 score=0.41 contrast=9.85 level=26 clock=known uwb=none phoneMoves=2 phoneMoving=0 watchMoves=10 watchMoving=0
+[pair] place: sounds=26 weak=76 groups=3 belief=0.57 reach=0.43 fromTop=69 side=none uwb=none drift=-12.4 sure=0 cost=0.20 moves=2 restarts=0
+[pair] ambient: watch=7623.704592 tau=-31864.000356 stereo=+207.2 top=336.6 flat=1.00 score=0.36 contrast=8.42 level=26 clock=known uwb=none phoneMoves=2 phoneMoving=0 watchMoves=10 watchMoving=0
+[pair] ambient: watch=7624.311329 tau=-31864.000363 stereo=+205.3 top=336.6 flat=1.00 score=0.38 contrast=7.96 level=25 clock=known uwb=none phoneMoves=2 phoneMoving=0 watchMoves=10 watchMoving=0
+[compass] system 336, motion 337, field 58 uT, accuracy of the system compass 17 degrees
+[pair] ambient: watch=7624.895066 tau=-31864.000374 stereo=+204.9 top=336.6 flat=1.00 score=0.40 contrast=10.32 level=27 clock=known uwb=none phoneMoves=2 phoneMoving=0 watchMoves=10 watchMoving=0
+[pair] ambient: watch=7625.407992 tau=-31864.000379 stereo=+212.2 top=336.6 flat=1.00 score=0.31 contrast=5.38 level=27 clock=known uwb=none phoneMoves=2 phoneMoving=0 watchMoves=10 watchMoving=0
+[pair] ambient: watch=7625.991542 tau=-31864.000389 stereo=+200.8 top=336.7 flat=1.00 score=0.34 contrast=6.89 level=26 clock=known uwb=none phoneMoves=2 phoneMoving=0 watchMoves=10 watchMoving=0
+[pair] ambient: watch=7626.504593 tau=-31864.000391 stereo=+202.6 top=337.1 flat=1.00 score=0.40 contrast=8.45 level=26 clock=known uwb=none phoneMoves=2 phoneMoving=0 watchMoves=10 watchMoving=0
+[pair] ambient: watch=7627.111706 tau=-31864.000386 stereo=+288.7 top=335.9 flat=1.00 score=0.30 contrast=6.24 level=25 clock=known uwb=none phoneMoves=2 phoneMoving=1 watchMoves=10 watchMoving=0
+[compass] system 341, motion 340, field 69 uT, accuracy of the system compass 13 degrees
+[pair] ambient: watch=7627.694755 tau=-31864.000470 stereo=+328.4 top=344.9 flat=0.84 score=0.23 contrast=5.02 level=26 clock=known uwb=none phoneMoves=2 phoneMoving=1 watchMoves=10 watchMoving=0
+[pair] ambient: no clear place for the sound of the watch (known, level 26 dB)
+[pair] ambient: watch=7628.791419 tau=-31864.001227 stereo=none top=47.0 flat=0.97 score=0.14 contrast=1.71 level=24 clock=known uwb=none phoneMoves=2 phoneMoving=1 watchMoves=10 watchMoving=0
+[pair] ambient: watch=7629.304408 tau=-31864.001286 stereo=+568.2 top=62.2 flat=0.99 score=0.28 contrast=5.08 level=27 clock=known uwb=none phoneMoves=2 phoneMoving=1 watchMoves=10 watchMoving=0
+[pair] tracker: the iPhone moved 0.49 m toward 313, up +0.29 m, in 2.59 s, started 2.7 s ago
+[pair] ambient: watch=7629.915894 tau=-31864.001461 stereo=+255.9 top=71.7 flat=1.00 score=0.19 contrast=3.59 level=26 clock=known uwb=none phoneMoves=3 phoneMoving=0 watchMoves=10 watchMoving=0
+[pair] ambient: watch=7630.495132 tau=-31864.000473 stereo=+289.1 top=55.3 flat=0.96 score=0.26 contrast=6.42 level=27 clock=known uwb=none phoneMoves=3 phoneMoving=1 watchMoves=10 watchMoving=0
+[compass] system 47, motion 51, field 62 uT, accuracy of the system compass 10 degrees
+[pair] ambient: watch=7631.010058 tau=-31864.001249 stereo=-98.8 top=35.9 flat=0.96 score=0.29 contrast=5.25 level=29 clock=known uwb=none phoneMoves=3 phoneMoving=1 watchMoves=10 watchMoving=0
+[pair] tracker: the iPhone moved 0.15 m toward 256, up +0.05 m, in 1.16 s, started 1.3 s ago
+[pair] ambient: watch=7631.591170 tau=-31864.001656 stereo=+157.7 top=23.5 flat=0.97 score=0.29 contrast=5.49 level=32 clock=known uwb=none phoneMoves=4 phoneMoving=1 watchMoves=10 watchMoving=0
+[pair] ambient: watch=7632.108972 tau=-31864.001635 stereo=+84.3 top=7.4 flat=0.98 score=0.26 contrast=4.28 level=32 clock=known uwb=none phoneMoves=4 phoneMoving=1 watchMoves=10 watchMoving=0
+[pair] ambient: watch=7632.711271 tau=-31864.001647 stereo=+208.5 top=0.5 flat=1.00 score=0.31 contrast=2.53 level=31 clock=known uwb=none phoneMoves=4 phoneMoving=1 watchMoves=10 watchMoving=0
+[pair] tracker: the iPhone moved 0.09 m toward 102, up +0.13 m, in 2.03 s, started 2.2 s ago
+[pair] ambient: watch=7633.303633 tau=-31864.001576 stereo=+300.0 top=358.7 flat=1.00 score=0.35 contrast=3.17 level=32 clock=known uwb=none phoneMoves=5 phoneMoving=0 watchMoves=10 watchMoving=0
+[compass] system 360, motion 0, field 65 uT, accuracy of the system compass 10 degrees
+[pair] place: sounds=33 weak=77 groups=4 belief=0.77 reach=0.71 fromTop=93 side=none uwb=none drift=-10.0 sure=0 cost=0.24 moves=5 restarts=0
+[pair] ambient: watch=7633.808060 tau=-31864.001565 stereo=+223.4 top=5.0 flat=1.00 score=0.29 contrast=2.84 level=32 clock=known uwb=none phoneMoves=5 phoneMoving=1 watchMoves=10 watchMoving=0
+[pair] ambient: watch=7634.397797 tau=-31864.001618 stereo=+57.7 top=25.3 flat=0.99 score=0.28 contrast=2.50 level=32 clock=known uwb=none phoneMoves=5 phoneMoving=1 watchMoves=10 watchMoving=0
+[pair] ambient: watch=7634.904598 tau=-31864.001654 stereo=+95.0 top=45.0 flat=0.99 score=0.31 contrast=5.40 level=34 clock=known uwb=none phoneMoves=5 phoneMoving=1 watchMoves=10 watchMoving=0
+[pair] ambient: watch=7635.511273 tau=-31864.001560 stereo=+67.0 top=74.1 flat=1.00 score=0.19 contrast=3.17 level=34 clock=known uwb=none phoneMoves=5 phoneMoving=1 watchMoves=10 watchMoving=0
+[pair] ambient: watch=7636.095260 tau=-31864.001161 stereo=-101.0 top=97.4 flat=1.00 score=0.23 contrast=5.41 level=33 clock=known uwb=none phoneMoves=5 phoneMoving=1 watchMoves=10 watchMoving=0
+[compass] system 113, motion 111, field 58 uT, accuracy of the system compass 10 degrees
+[pair] ambient: watch=7636.607937 tau=-31864.001282 stereo=-111.5 top=111.5 flat=0.99 score=0.31 contrast=4.40 level=32 clock=known uwb=none phoneMoves=5 phoneMoving=1 watchMoves=10 watchMoving=0
+[pair] tracker: the iPhone moved 0.49 m toward 130, up -0.00 m, in 2.91 s, started 3.1 s ago
+[pair] ambient: watch=7637.191236 tau=-31864.001728 stereo=+221.9 top=130.7 flat=0.98 score=0.36 contrast=6.35 level=32 clock=known uwb=none phoneMoves=6 phoneMoving=1 watchMoves=10 watchMoving=0
+[pair] ambient: watch=7637.704538 tau=-31864.001775 stereo=+295.1 top=142.1 flat=0.96 score=0.37 contrast=7.32 level=33 clock=known uwb=none phoneMoves=6 phoneMoving=1 watchMoves=10 watchMoving=0
+[pair] ambient: watch=7638.310712 tau=-31864.000950 stereo=-552.8 top=157.0 flat=0.95 score=0.26 contrast=4.85 level=32 clock=known uwb=none phoneMoves=6 phoneMoving=1 watchMoves=10 watchMoving=0
+[pair] ambient: watch=7638.894887 tau=-31864.000038 stereo=+190.0 top=165.6 flat=0.98 score=0.22 contrast=3.30 level=32 clock=known uwb=none phoneMoves=6 phoneMoving=1 watchMoves=10 watchMoving=0
+[pair] ambient: watch=7639.407626 tau=-31864.000892 stereo=+71.5 top=166.3 flat=1.00 score=0.30 contrast=4.11 level=32 clock=known uwb=none phoneMoves=6 phoneMoving=1 watchMoves=10 watchMoving=0
+[compass] system 166, motion 166, field 52 uT, accuracy of the system compass 10 degrees
+[pair] ambient: watch=7639.991300 tau=-31864.002200 stereo=-606.7 top=168.7 flat=1.00 score=0.20 contrast=3.16 level=32 clock=known uwb=none phoneMoves=6 phoneMoving=1 watchMoves=10 watchMoving=0
+[pair] ambient: watch=7640.504352 tau=-31864.001298 stereo=-410.4 top=171.8 flat=0.99 score=0.24 contrast=2.50 level=31 clock=known uwb=none phoneMoves=6 phoneMoving=1 watchMoves=10 watchMoving=0
+[direction] block: time -444 us, level 63 dB (room 52), top end at 170, level of the axis 0.99
+[pair] ambient: watch=7641.111339 tau=-31864.001501 stereo=-459.8 top=170.1 flat=0.99 score=0.29 contrast=2.35 level=32 clock=known uwb=none phoneMoves=6 phoneMoving=1 watchMoves=10 watchMoving=0
+[pair] tracker: the iPhone moved 0.37 m toward 358, up +0.01 m, in 2.65 s, started 2.8 s ago
+[pair] ambient: watch=7641.694388 tau=-31864.001557 stereo=-320.6 top=164.1 flat=1.00 score=0.40 contrast=4.67 level=33 clock=known uwb=none phoneMoves=7 phoneMoving=0 watchMoves=10 watchMoving=0
+[direction] block: time -437 us, level 66 dB (room 52), top end at 157, level of the axis 1.00
+[pair] place: sounds=34 weak=77 groups=4 belief=0.77 reach=0.35 fromTop=63 side=none uwb=none drift=-9.9 sure=0 cost=0.28 moves=7 restarts=0
+[direction] block: time -400 us, level 64 dB (room 52), top end at 150, level of the axis 1.00
+[pair] ambient: watch=7642.207878 tau=-31864.001709 stereo=-419.9 top=147.4 flat=1.00 score=0.22 contrast=3.70 level=31 clock=known uwb=none phoneMoves=7 phoneMoving=0 watchMoves=10 watchMoving=0
+[compass] system 139, motion 139, field 65 uT, accuracy of the system compass 10 degrees
+[pair] ambient: watch=7642.790740 tau=-31864.001417 stereo=-453.0 top=136.1 flat=1.00 score=0.38 contrast=5.32 level=32 clock=known uwb=none phoneMoves=7 phoneMoving=0 watchMoves=10 watchMoving=0
+[pair] ambient: watch=7643.304479 tau=-31864.001706 stereo=-352.6 top=130.7 flat=1.00 score=0.16 contrast=3.14 level=33 clock=known uwb=none phoneMoves=7 phoneMoving=0 watchMoves=10 watchMoving=0
+[pair] ambient: watch=7643.911153 tau=-31864.001521 stereo=+64.3 top=127.2 flat=1.00 score=0.21 contrast=3.00 level=33 clock=known uwb=none phoneMoves=7 phoneMoving=0 watchMoves=10 watchMoving=0
+[pair] ambient: watch=7644.494203 tau=-31864.001488 stereo=+191.5 top=124.5 flat=1.00 score=0.28 contrast=4.79 level=32 clock=known uwb=none phoneMoves=7 phoneMoving=0 watchMoves=10 watchMoving=0
+[pair] ambient: watch=7645.007755 tau=-31864.000650 stereo=+182.8 top=123.9 flat=0.99 score=0.29 contrast=5.37 level=32 clock=known uwb=none phoneMoves=7 phoneMoving=0 watchMoves=10 watchMoving=0
+[direction] block: time +271 us, level 64 dB (room 52), top end at 124, level of the axis 0.99
+[direction] block: time +319 us, level 64 dB (room 52), top end at 124, level of the axis 0.99
+[direction] sound: time +319 us (2 blocks, range 48 us), 28 degrees from the top end, bearing 152 or 96, 10 us of error is 4.1 degrees
+[compass] system 125, motion 124, field 53 uT, accuracy of the system compass 10 degrees
+[direction] block: time +375 us, level 65 dB (room 52), top end at 124, level of the axis 0.99
+[pair] ambient: watch=7645.590867 tau=-31864.000550 stereo=+308.6 top=124.5 flat=0.99 score=0.44 contrast=9.82 level=33 clock=known uwb=none phoneMoves=7 phoneMoving=0 watchMoves=10 watchMoving=0
+[direction] block: time +425 us, level 66 dB (room 52), top end at 124, level of the axis 0.99
+[direction] block: time +455 us, level 65 dB (room 52), top end at 124, level of the axis 0.99
+[pair] ambient: watch=7646.104605 tau=-31864.000490 stereo=+413.5 top=124.3 flat=0.99 score=0.45 contrast=10.55 level=31 clock=known uwb=none phoneMoves=7 phoneMoving=0 watchMoves=10 watchMoving=0
+[direction] block: time +461 us, level 66 dB (room 52), top end at 124, level of the axis 0.99
+[direction] block: time +462 us, level 67 dB (room 52), top end at 124, level of the axis 0.99
+[pair] ambient: watch=7646.710842 tau=-31864.000492 stereo=+461.3 top=124.0 flat=0.99 score=0.53 contrast=10.99 level=33 clock=known uwb=none phoneMoves=7 phoneMoving=0 watchMoves=10 watchMoving=0
+[direction] block: time +440 us, level 66 dB (room 52), top end at 124, level of the axis 0.99
+[direction] block: time +389 us, level 65 dB (room 52), top end at 125, level of the axis 0.99
+[direction] sound: time +440 us (7 blocks, range 87 us), 0 degrees from the top end, bearing 125 or 125, 10 us of error is 42.7 degrees
+[pair] place: sounds=42 weak=78 groups=4 belief=0.96 reach=0.24 fromTop=47 side=left uwb=none drift=-1.4 sure=1 cost=0.31 moves=7 restarts=0
+[pair] ambient: watch=7647.293767 tau=-31864.000495 stereo=+416.3 top=126.5 flat=0.99 score=0.50 contrast=7.83 level=32 clock=known uwb=none phoneMoves=7 phoneMoving=0 watchMoves=10 watchMoving=0
+[direction] block: time +315 us, level 65 dB (room 52), top end at 127, level of the axis 0.99
+[direction] block: time +226 us, level 64 dB (room 52), top end at 129, level of the axis 1.00
+[pair] ambient: watch=7647.807881 tau=-31864.000522 stereo=+264.6 top=130.6 flat=1.00 score=0.36 contrast=8.84 level=34 clock=known uwb=none phoneMoves=7 phoneMoving=0 watchMoves=10 watchMoving=0
+[direction] block: time -577 us, level 64 dB (room 52), top end at 132, level of the axis 1.00
+[direction] block: time -625 us, level 63 dB (room 52), top end at 134, level of the axis 1.00
+[direction] block: time -293 us, level 63 dB (room 52), top end at 136, level of the axis 1.00
+[pair] ambient: watch=7648.390806 tau=-31864.001298 stereo=-625.0 top=136.3 flat=1.00 score=0.22 contrast=3.36 level=33 clock=known uwb=none phoneMoves=7 phoneMoving=0 watchMoves=10 watchMoving=0
+[compass] system 136, motion 137, field 68 uT, accuracy of the system compass 10 degrees
+[pair] ambient: watch=7648.904545 tau=-31864.001184 stereo=-473.0 top=128.4 flat=1.00 score=0.29 contrast=3.98 level=32 clock=known uwb=none phoneMoves=7 phoneMoving=1 watchMoves=10 watchMoving=0
+[direction] block: time -276 us, level 65 dB (room 52), top end at 111, level of the axis 1.00
+[direction] block: time -144 us, level 66 dB (room 52), top end at 109, level of the axis 0.97
+[pair] ambient: watch=7649.510845 tau=-31864.001034 stereo=-383.6 top=108.6 flat=0.97 score=0.25 contrast=4.63 level=31 clock=known uwb=none phoneMoves=7 phoneMoving=1 watchMoves=10 watchMoving=0
+[direction] block: time -117 us, level 70 dB (room 52), top end at 109, level of the axis 0.95
+[direction] block: time -124 us, level 68 dB (room 52), top end at 110, level of the axis 0.95
+[pair] ambient: watch=7650.094644 tau=-31864.000819 stereo=-124.2 top=110.3 flat=0.95 score=0.37 contrast=6.62 level=33 clock=known uwb=none phoneMoves=7 phoneMoving=1 watchMoves=10 watchMoving=0
+[direction] block: time -123 us, level 67 dB (room 52), top end at 110, level of the axis 0.95
+[pair] tracker: the iPhone moved 0.10 m toward 234, up -0.11 m, in 1.65 s, started 1.8 s ago
+[direction] block: time -118 us, level 67 dB (room 52), top end at 110, level of the axis 0.95
+[pair] ambient: watch=7650.607446 tau=-31864.000823 stereo=-123.2 top=110.3 flat=0.95 score=0.26 contrast=5.68 level=31 clock=known uwb=none phoneMoves=8 phoneMoving=0 watchMoves=10 watchMoving=0
+[direction] block: time -625 us, level 67 dB (room 52), top end at 110, level of the axis 0.95
+[direction] block: time -625 us, level 68 dB (room 52), top end at 110, level of the axis 0.95
+[pair] ambient: watch=7651.190870 tau=-31864.001350 stereo=-625.0 top=110.3 flat=0.95 score=0.33 contrast=7.02 level=32 clock=known uwb=none phoneMoves=8 phoneMoving=0 watchMoves=10 watchMoving=0
+[direction] block: time -607 us, level 68 dB (room 52), top end at 110, level of the axis 0.95
+[direction] block: time -625 us, level 69 dB (room 52), top end at 110, level of the axis 0.95
+[compass] system 108, motion 110, field 85 uT, accuracy of the system compass 16 degrees
+[pair] ambient: watch=7651.704172 tau=-31864.001339 stereo=-608.2 top=110.3 flat=0.94 score=0.33 contrast=6.81 level=32 clock=known uwb=none phoneMoves=8 phoneMoving=0 watchMoves=10 watchMoving=0
+[direction] block: time -625 us, level 69 dB (room 52), top end at 110, level of the axis 0.94
+[direction] block: time -625 us, level 69 dB (room 52), top end at 110, level of the axis 0.94
+[pair] ambient: watch=7652.310784 tau=-31864.001339 stereo=-625.0 top=110.3 flat=0.94 score=0.38 contrast=8.13 level=32 clock=known uwb=none phoneMoves=8 phoneMoving=0 watchMoves=10 watchMoving=0
+[direction] block: time -606 us, level 69 dB (room 52), top end at 110, level of the axis 0.94
+[direction] block: time -625 us, level 69 dB (room 52), top end at 110, level of the axis 0.94
+[pair] place: sounds=49 weak=78 groups=5 belief=0.91 reach=0.33 fromTop=45 side=left uwb=none drift=-1.3 sure=1 cost=0.34 moves=8 restarts=0
+[direction] block: time -107 us, level 68 dB (room 52), top end at 110, level of the axis 0.94
+[pair] ambient: watch=7652.894083 tau=-31864.000838 stereo=-625.0 top=110.3 flat=0.94 score=0.46 contrast=5.58 level=31 clock=known uwb=none phoneMoves=8 phoneMoving=0 watchMoves=10 watchMoving=0
+[direction] block: time -107 us, level 68 dB (room 52), top end at 110, level of the axis 0.94
+[direction] block: time -111 us, level 69 dB (room 52), top end at 110, level of the axis 0.94
+[pair] ambient: watch=7653.407322 tau=-31864.000818 stereo=-107.1 top=110.4 flat=0.94 score=0.40 contrast=5.96 level=30 clock=known uwb=none phoneMoves=8 phoneMoving=0 watchMoves=10 watchMoving=0
+[direction] block: time -112 us, level 68 dB (room 52), top end at 110, level of the axis 0.94
+[direction] block: time -118 us, level 68 dB (room 52), top end at 110, level of the axis 0.95
+[pair] ambient: watch=7653.990747 tau=-31864.000834 stereo=-115.5 top=110.5 flat=0.95 score=0.46 contrast=8.66 level=32 clock=known uwb=none phoneMoves=8 phoneMoving=0 watchMoves=10 watchMoving=0
+[direction] block: time -130 us, level 68 dB (room 52), top end at 110, level of the axis 0.95
+[direction] block: time -121 us, level 67 dB (room 52), top end at 110, level of the axis 0.95
+[direction] sound: time -112 us (7 blocks, range 24 us), 124 degrees from the top end, bearing 234 or 347, 10 us of error is 2.3 degrees
+[pair] ambient: watch=7654.504048 tau=-31864.001360 stereo=-128.2 top=110.5 flat=0.95 score=0.19 contrast=4.99 level=32 clock=known uwb=none phoneMoves=8 phoneMoving=0 watchMoves=10 watchMoving=0
+[direction] block: time -120 us, level 66 dB (room 52), top end at 110, level of the axis 0.95
+[compass] system 108, motion 111, field 85 uT, accuracy of the system compass 16 degrees
+[direction] block: time -125 us, level 67 dB (room 52), top end at 110, level of the axis 0.94
+[direction] sound: time -120 us (7 blocks, range 20 us), 125 degrees from the top end, bearing 236 or 345, 10 us of error is 2.3 degrees
+[direction] block: time -123 us, level 66 dB (room 52), top end at 111, level of the axis 0.94
+[pair] ambient: watch=7655.110973 tau=-31864.000856 stereo=-124.5 top=110.9 flat=0.94 score=0.38 contrast=6.03 level=31 clock=known uwb=none phoneMoves=8 phoneMoving=0 watchMoves=10 watchMoving=0
+[direction] block: time -125 us, level 67 dB (room 52), top end at 114, level of the axis 0.91
+[direction] sound: time -123 us (7 blocks, range 12 us), 126 degrees from the top end, bearing 240 or 347, 10 us of error is 2.4 degrees
+[direction] block: time -194 us, level 67 dB (room 52), top end at 116, level of the axis 0.83
+[pair] ambient: watch=7655.694210 tau=-31864.000878 stereo=-128.6 top=104.7 flat=0.75 score=0.34 contrast=6.10 level=33 clock=known uwb=none phoneMoves=8 phoneMoving=1 watchMoves=10 watchMoving=0
+[direction] block: time +159 us, level 71 dB (room 52), top end at 103, level of the axis 0.76
+[direction] block: time -224 us, level 66 dB (room 52), top end at 100, level of the axis 0.72
+[pair] ambient: watch=7656.207324 tau=-31864.000868 stereo=+154.7 top=97.4 flat=0.84 score=0.20 contrast=4.57 level=31 clock=known uwb=none phoneMoves=8 phoneMoving=1 watchMoves=10 watchMoving=0
+[direction] block: time -472 us, level 66 dB (room 52), top end at 96, level of the axis 0.91
+[direction] block: time +65 us, level 65 dB (room 52), top end at 100, level of the axis 0.96
+[pair] ambient: watch=7656.790811 tau=-31864.001019 stereo=+146.7 top=124.7 flat=0.99 score=0.20 contrast=4.35 level=30 clock=known uwb=none phoneMoves=8 phoneMoving=1 watchMoves=10 watchMoving=0
+[direction] block: time -421 us, level 63 dB (room 52), top end at 140, level of the axis 0.99
+[direction] block: time +40 us, level 62 dB (room 52), top end at 161, level of the axis 0.99
+[pair] ambient: watch=7657.304175 tau=-31864.000783 stereo=-409.7 top=149.2 flat=0.98 score=0.12 contrast=2.91 level=33 clock=known uwb=none phoneMoves=8 phoneMoving=1 watchMoves=10 watchMoving=0
+[direction] block: time +315 us, level 68 dB (room 52), top end at 129, level of the axis 0.99
+[compass] system 124, motion 121, field 62 uT, accuracy of the system compass 13 degrees
+[pair] ambient: watch=7657.910725 tau=-31864.001643 stereo=+320.8 top=124.9 flat=1.00 score=0.26 contrast=6.05 level=33 clock=known uwb=none phoneMoves=8 phoneMoving=1 watchMoves=10 watchMoving=0
+[pair] ambient: watch=7658.494149 tau=-31864.002279 stereo=+336.0 top=158.6 flat=1.00 score=0.26 contrast=6.71 level=32 clock=known uwb=none phoneMoves=8 phoneMoving=1 watchMoves=10 watchMoving=0
+[pair] ambient: watch=7659.007701 tau=-31864.001280 stereo=+319.1 top=158.0 flat=1.00 score=0.19 contrast=4.03 level=33 clock=known uwb=none phoneMoves=8 phoneMoving=1 watchMoves=10 watchMoving=0
+[direction] block: time -469 us, level 66 dB (room 52), top end at 119, level of the axis 0.97
+[pair] ambient: watch=7659.591000 tau=-31864.001772 stereo=none top=119.5 flat=0.97 score=0.15 contrast=2.76 level=32 clock=known uwb=none phoneMoves=8 phoneMoving=1 watchMoves=10 watchMoving=0
+[pair] tracker: the iPhone moved for 4.8 s without a rest
+[direction] block: time -405 us, level 66 dB (room 52), top end at 97, level of the axis 0.95
+[direction] block: time -267 us, level 67 dB (room 52), top end at 85, level of the axis 0.96
+[pair] ambient: watch=7660.104052 tau=-31864.001177 stereo=-437.1 top=84.7 flat=0.96 score=0.29 contrast=7.40 level=33 clock=known uwb=none phoneMoves=9 phoneMoving=1 watchMoves=10 watchMoving=0
+[direction] block: time -408 us, level 66 dB (room 52), top end at 72, level of the axis 0.96
+[direction] block: time -304 us, level 67 dB (room 52), top end at 72, level of the axis 0.95
+[compass] system 72, motion 74, field 2830 uT, accuracy of the system compass 30 degrees
+[pair] ambient: watch=7660.712977 tau=-31864.001105 stereo=-410.6 top=75.5 flat=0.95 score=0.42 contrast=9.51 level=33 clock=known uwb=none phoneMoves=9 phoneMoving=1 watchMoves=10 watchMoving=0
+[direction] block: time -251 us, level 65 dB (room 52), top end at 78, level of the axis 0.95
+[direction] block: time -511 us, level 64 dB (room 52), top end at 86, level of the axis 0.95
+[pair] ambient: watch=7661.293839 tau=-31864.000916 stereo=-240.7 top=93.3 flat=0.96 score=0.26 contrast=5.88 level=32 clock=known uwb=none phoneMoves=9 phoneMoving=1 watchMoves=10 watchMoving=0
+[direction] block: time +76 us, level 63 dB (room 52), top end at 96, level of the axis 0.96
+[pair] ambient: watch=7661.809890 tau=-31864.003151 stereo=+319.5 top=109.1 flat=0.99 score=0.18 contrast=4.50 level=32 clock=known uwb=none phoneMoves=9 phoneMoving=1 watchMoves=10 watchMoving=0
+[direction] block: time +324 us, level 63 dB (room 52), top end at 113, level of the axis 0.99
+[pair] ambient: watch=7662.390502 tau=-31864.001184 stereo=+331.7 top=135.9 flat=0.99 score=0.21 contrast=4.80 level=27 clock=known uwb=none phoneMoves=9 phoneMoving=1 watchMoves=10 watchMoving=0
+[pair] ambient: no clear place for the sound of the watch (known, level 23 dB)
+[pair] ambient: no clear place for the sound of the watch (known, level 23 dB)
+[compass] system 126, motion 124, field 63 uT, accuracy of the system compass 13 degrees
+[pair] tracker: the iPhone moved for 4.0 s without a rest
+[pair] ambient: no clear place for the sound of the watch (known, level 22 dB)
+[pair] ambient: watch=7664.607392 tau=-31864.000552 stereo=-280.5 top=96.6 flat=0.99 score=0.08 contrast=2.07 level=23 clock=known uwb=none phoneMoves=10 phoneMoving=1 watchMoves=10 watchMoving=0
+[pair] ambient: watch=7665.199004 tau=-31864.000289 stereo=-288.5 top=97.6 flat=1.00 score=0.24 contrast=5.29 level=26 clock=known uwb=none phoneMoves=10 phoneMoving=1 watchMoves=10 watchMoving=0
+[pair] tracker: the iPhone moved for 1.4 s without a rest
+[pair] ambient: watch=7665.704368 tau=-31864.000662 stereo=-280.2 top=96.8 flat=1.00 score=0.14 contrast=3.41 level=23 clock=known uwb=none phoneMoves=11 phoneMoving=0 watchMoves=10 watchMoving=0
+[pair] ambient: watch=7666.310730 tau=-31864.000357 stereo=-123.2 top=97.5 flat=1.00 score=0.17 contrast=3.23 level=23 clock=known uwb=none phoneMoves=11 phoneMoving=0 watchMoves=10 watchMoving=0
+[compass] system 97, motion 97, field 48 uT, accuracy of the system compass 15 degrees
+[pair] ambient: watch=7666.893404 tau=-31864.000856 stereo=-117.8 top=97.3 flat=1.00 score=0.19 contrast=4.30 level=26 clock=known uwb=none phoneMoves=11 phoneMoving=0 watchMoves=10 watchMoving=0
+[pair] ambient: watch=7667.407331 tau=-31864.000753 stereo=-274.2 top=97.8 flat=1.00 score=0.14 contrast=2.99 level=22 clock=known uwb=none phoneMoves=11 phoneMoving=0 watchMoves=10 watchMoving=0
+[direction] block: time -109 us, level 65 dB (room 52), top end at 98, level of the axis 1.00
+[pair] ambient: watch=7667.990818 tau=-31864.001441 stereo=-110.1 top=97.7 flat=1.00 score=0.12 contrast=2.62 level=29 clock=known uwb=none phoneMoves=11 phoneMoving=0 watchMoves=10 watchMoving=1
+[pair] ambient: watch=7668.503870 tau=-31864.001172 stereo=-115.5 top=97.7 flat=1.00 score=0.24 contrast=5.72 level=29 clock=known uwb=none phoneMoves=11 phoneMoving=0 watchMoves=10 watchMoving=1
+[pair] ambient: watch=7669.110607 tau=-31864.001213 stereo=-119.3 top=97.6 flat=1.00 score=0.19 contrast=4.24 level=27 clock=known uwb=none phoneMoves=11 phoneMoving=0 watchMoves=10 watchMoving=1
+[compass] system 97, motion 98, field 52 uT, accuracy of the system compass 15 degrees
+[pair] ambient: watch=7669.697656 tau=-31864.001519 stereo=-120.3 top=97.8 flat=1.00 score=0.10 contrast=2.42 level=54 clock=known uwb=none phoneMoves=11 phoneMoving=0 watchMoves=10 watchMoving=1
+[pair] ambient: watch=7670.207395 tau=-31864.001902 stereo=-127.6 top=98.1 flat=1.00 score=0.28 contrast=1.81 level=27 clock=known uwb=none phoneMoves=11 phoneMoving=0 watchMoves=10 watchMoving=1
+[direction] block: time -578 us, level 64 dB (room 52), top end at 98, level of the axis 1.00
+[pair] ambient: watch=7670.790757 tau=-31864.000833 stereo=-283.6 top=98.0 flat=1.00 score=0.12 contrast=2.15 level=35 clock=known uwb=none phoneMoves=11 phoneMoving=0 watchMoves=10 watchMoving=1
+[pair] ambient: watch=7671.302871 tau=-31864.001089 stereo=+421.2 top=98.0 flat=1.00 score=0.27 contrast=3.63 level=43 clock=known uwb=none phoneMoves=11 phoneMoving=0 watchMoves=10 watchMoving=1
+[pair] ambient: no clear place for the sound of the watch (known, level 28 dB)
+[pair] tracker: the watch moved for 4.8 s without a rest
+[pair] ambient: watch=7672.494158 tau=-31864.002146 stereo=-121.3 top=98.1 flat=1.00 score=0.11 contrast=2.08 level=50 clock=known uwb=none phoneMoves=11 phoneMoving=0 watchMoves=11 watchMoving=1
+[compass] system 97, motion 98, field 52 uT, accuracy of the system compass 15 degrees
+[pair] ambient: no clear place for the sound of the watch (known, level 48 dB)
+[pair] ambient: no clear place for the sound of the watch (known, level 36 dB)
+[pair] ambient: watch=7674.104060 tau=-31864.002183 stereo=-112.6 top=98.1 flat=1.00 score=0.16 contrast=2.57 level=30 clock=known uwb=none phoneMoves=11 phoneMoving=0 watchMoves=11 watchMoving=1
+[pair] ambient: watch=7674.711297 tau=-31864.001913 stereo=+344.9 top=98.1 flat=1.00 score=0.20 contrast=2.72 level=33 clock=known uwb=none phoneMoves=11 phoneMoving=0 watchMoves=11 watchMoving=1
+[pair] ambient: watch=7675.293847 tau=-31864.002122 stereo=+341.1 top=98.0 flat=1.00 score=0.17 contrast=2.25 level=29 clock=known uwb=none phoneMoves=11 phoneMoving=0 watchMoves=11 watchMoving=1
+[compass] system 97, motion 98, field 52 uT, accuracy of the system compass 15 degrees
+[pair] ambient: watch=7675.806961 tau=-31864.002060 stereo=+347.4 top=98.0 flat=1.00 score=0.15 contrast=2.64 level=27 clock=known uwb=none phoneMoves=11 phoneMoving=0 watchMoves=11 watchMoving=1
+[pair] tracker: the watch moved for 4.0 s without a rest
+[pair] ambient: watch=7676.390385 tau=-31864.002050 stereo=none top=98.0 flat=1.00 score=0.34 contrast=4.35 level=46 clock=known uwb=none phoneMoves=11 phoneMoving=0 watchMoves=12 watchMoving=1
+[pair] ambient: watch=7676.903187 tau=-31864.002043 stereo=none top=98.0 flat=1.00 score=0.16 contrast=2.08 level=32 clock=known uwb=none phoneMoves=11 phoneMoving=0 watchMoves=12 watchMoving=1
+[pair] ambient: watch=7677.510424 tau=-31864.002108 stereo=+412.5 top=98.0 flat=1.00 score=0.26 contrast=2.98 level=21 clock=known uwb=none phoneMoves=11 phoneMoving=0 watchMoves=12 watchMoving=1
+[pair] ambient: no clear place for the sound of the watch (known, level 26 dB)
+[pair] ambient: no clear place for the sound of the watch (known, level 26 dB)
+[compass] system 97, motion 98, field 51 uT, accuracy of the system compass 15 degrees
+[pair] ambient: no clear place for the sound of the watch (known, level 30 dB)
+[pair] ambient: no clear place for the sound of the watch (known, level 29 dB)
+[pair] tracker: the watch moved for 4.0 s without a rest
+[pair] ambient: watch=7680.313613 tau=-31864.001063 stereo=-113.2 top=58.9 flat=0.87 score=0.09 contrast=2.06 level=24 clock=known uwb=none phoneMoves=11 phoneMoving=1 watchMoves=12 watchMoving=1
+[pair] ambient: watch=7680.892599 tau=-31864.000928 stereo=-128.9 top=94.9 flat=0.35 score=0.11 contrast=2.25 level=23 clock=known uwb=none phoneMoves=11 phoneMoving=1 watchMoves=13 watchMoving=1
+[pair] ambient: no clear place for the sound of the watch (known, level 25 dB)
+[compass] system 16, motion 142, field 57 uT, accuracy of the system compass 10 degrees
+[pair] ambient: no clear place for the sound of the watch (known, level 26 dB)
+[pair] ambient: watch=7682.502814 tau=-31864.000979 stereo=+53.5 top=321.1 flat=0.13 score=0.14 contrast=2.91 level=29 clock=known uwb=none phoneMoves=11 phoneMoving=1 watchMoves=13 watchMoving=1
+[direction] block: time -295 us, level 64 dB (room 52), top end at 330, level of the axis 0.19
+[pair] ambient: watch=7683.109364 tau=-31864.001149 stereo=-426.2 top=339.0 flat=0.44 score=0.34 contrast=5.10 level=22 clock=known uwb=none phoneMoves=11 phoneMoving=1 watchMoves=13 watchMoving=1

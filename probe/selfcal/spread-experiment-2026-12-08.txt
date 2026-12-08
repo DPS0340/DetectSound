@@ -1,0 +1,650 @@
+Experiment of 2026-12-08: can the estimator sense an error of the stereo time? Result: no.
+Case C, 200 runs, seeds 1000 to 1199, baseline 0.126 m. Build as in result-2026-12-08-baseline-0.126.txt.
+All switches are off in the app. Three trials:
+  SPREAD=<limit>: the belief gets wider when the sounds lie farther from the line of the clocks than the limit (SelfCalibration.usesSpread).
+  SIGMACOS=<error of the cosine>, PLACEVAR=1: the model knows the true error, and the error grows with the distance of the place (usesPlaceVariance).
+  spread of the groups: the same measure for the mean of each group of angles (Solution.groupSpread).
+
+=== STEREO=15 selfcal C
+C five places of sound
+  place sure up to the mirror image: 171 of 200 (wrong by more than 10 cm: 1, by more than 20 cm: 0)
+  error of the place, all runs: median 3.0 cm, 90% under 7.7 cm
+  distance of the best place minus the true distance: 10% -4.4 cm, median -0.6 cm, 90% +2.6 cm
+  spread of the sounds: all runs 10% 0.59, median 0.80, 90% 1.03. runs with a right place: median 0.80 (195 runs). runs with a wrong place: median 0.89 (5 runs)
+  spread of the groups: all runs 10% 0.31, median 0.57, 90% 1.05. runs with a right place: median 0.57, 90% 1.02 (195 runs). runs with a wrong place: 10% 0.28, median 0.42 (5 runs)
+
+=== STEREO=50 selfcal C
+C five places of sound
+  place sure up to the mirror image: 179 of 200 (wrong by more than 10 cm: 21, by more than 20 cm: 1)
+  error of the place, all runs: median 5.0 cm, 90% under 11.0 cm
+  distance of the best place minus the true distance: 10% -8.8 cm, median -2.5 cm, 90% +2.7 cm
+  spread of the sounds: all runs 10% 0.73, median 0.99, 90% 1.34. runs with a right place: median 0.97 (171 runs). runs with a wrong place: median 1.21 (29 runs)
+  spread of the groups: all runs 10% 0.52, median 0.96, 90% 1.60. runs with a right place: median 0.92, 90% 1.57 (171 runs). runs with a wrong place: 10% 0.62, median 1.21 (29 runs)
+
+=== STEREO=100 selfcal C
+C five places of sound
+  place sure up to the mirror image: 173 of 200 (wrong by more than 10 cm: 60, by more than 20 cm: 14)
+  error of the place, all runs: median 8.4 cm, 90% under 20.4 cm
+  distance of the best place minus the true distance: 10% -14.2 cm, median -4.6 cm, 90% +1.6 cm
+  spread of the sounds: all runs 10% 0.78, median 1.28, 90% 1.63. runs with a right place: median 1.24 (121 runs). runs with a wrong place: median 1.31 (79 runs)
+  spread of the groups: all runs 10% 0.65, median 1.08, 90% 1.71. runs with a right place: median 1.06, 90% 1.64 (121 runs). runs with a wrong place: 10% 0.65, median 1.15 (79 runs)
+
+=== STEREO=150 selfcal C
+C five places of sound
+  place sure up to the mirror image: 177 of 200 (wrong by more than 10 cm: 98, by more than 20 cm: 28)
+  error of the place, all runs: median 11.4 cm, 90% under 25.3 cm
+  distance of the best place minus the true distance: 10% -16.9 cm, median -5.7 cm, 90% -0.1 cm
+  spread of the sounds: all runs 10% 0.96, median 1.41, 90% 1.89. runs with a right place: median 1.37 (86 runs). runs with a wrong place: median 1.47 (114 runs)
+  spread of the groups: all runs 10% 0.66, median 1.21, 90% 1.88. runs with a right place: median 1.19, 90% 1.96 (86 runs). runs with a wrong place: 10% 0.66, median 1.22 (114 runs)
+
+=== OFFSETS=-38,118 selfcal C
+C five places of sound
+  place sure up to the mirror image: 146 of 200 (wrong by more than 10 cm: 62, by more than 20 cm: 8)
+  error of the place, all runs: median 9.4 cm, 90% under 19.7 cm
+  distance of the best place minus the true distance: 10% -8.7 cm, median -0.1 cm, 90% +11.2 cm
+  spread of the sounds: all runs 10% 0.60, median 0.95, 90% 1.33. runs with a right place: median 0.93 (112 runs). runs with a wrong place: median 0.96 (88 runs)
+  spread of the groups: all runs 10% 0.36, median 0.96, 90% 2.02. runs with a right place: median 0.98, 90% 1.90 (112 runs). runs with a wrong place: 10% 0.38, median 0.96 (88 runs)
+
+=== OFFSETS=118,-38 selfcal C
+C five places of sound
+  place sure up to the mirror image: 100 of 200 (wrong by more than 10 cm: 78, by more than 20 cm: 32)
+  error of the place, all runs: median 14.9 cm, 90% under 32.1 cm
+  distance of the best place minus the true distance: 10% -8.4 cm, median +6.4 cm, 90% +25.7 cm
+  spread of the sounds: all runs 10% 0.68, median 1.01, 90% 1.41. runs with a right place: median 0.96 (50 runs). runs with a wrong place: median 1.02 (150 runs)
+  spread of the groups: all runs 10% 0.41, median 0.93, 90% 2.04. runs with a right place: median 0.77, 90% 1.68 (50 runs). runs with a wrong place: 10% 0.42, median 0.99 (150 runs)
+
+=== SPREAD=1.0 STEREO=15 selfcal C
+C five places of sound
+  place sure up to the mirror image: 170 of 200 (wrong by more than 10 cm: 1, by more than 20 cm: 0)
+
+=== SPREAD=1.0 STEREO=50 selfcal C
+C five places of sound
+  place sure up to the mirror image: 167 of 200 (wrong by more than 10 cm: 17, by more than 20 cm: 0)
+
+=== SPREAD=1.0 STEREO=100 selfcal C
+C five places of sound
+  place sure up to the mirror image: 121 of 200 (wrong by more than 10 cm: 32, by more than 20 cm: 4)
+
+=== SPREAD=1.0 STEREO=150 selfcal C
+C five places of sound
+  place sure up to the mirror image: 93 of 200 (wrong by more than 10 cm: 48, by more than 20 cm: 9)
+
+=== SPREAD=1.0 OFFSETS=-38,118 selfcal C
+C five places of sound
+  place sure up to the mirror image: 135 of 200 (wrong by more than 10 cm: 54, by more than 20 cm: 8)
+
+=== SPREAD=1.0 OFFSETS=118,-38 selfcal C
+C five places of sound
+  place sure up to the mirror image: 89 of 200 (wrong by more than 10 cm: 70, by more than 20 cm: 27)
+
+=== SPREAD=0.9 STEREO=15 selfcal C
+C five places of sound
+  place sure up to the mirror image: 169 of 200 (wrong by more than 10 cm: 1, by more than 20 cm: 0)
+
+=== SPREAD=0.9 STEREO=50 selfcal C
+C five places of sound
+  place sure up to the mirror image: 157 of 200 (wrong by more than 10 cm: 15, by more than 20 cm: 0)
+
+=== SPREAD=0.9 STEREO=100 selfcal C
+C five places of sound
+  place sure up to the mirror image: 100 of 200 (wrong by more than 10 cm: 25, by more than 20 cm: 4)
+
+=== SPREAD=0.9 STEREO=150 selfcal C
+C five places of sound
+  place sure up to the mirror image: 67 of 200 (wrong by more than 10 cm: 35, by more than 20 cm: 4)
+
+=== SPREAD=0.9 OFFSETS=-38,118 selfcal C
+C five places of sound
+  place sure up to the mirror image: 123 of 200 (wrong by more than 10 cm: 47, by more than 20 cm: 5)
+
+=== SPREAD=0.9 OFFSETS=118,-38 selfcal C
+C five places of sound
+  place sure up to the mirror image: 83 of 200 (wrong by more than 10 cm: 65, by more than 20 cm: 26)
+
+=== SPREAD=0.8 STEREO=15 selfcal C
+C five places of sound
+  place sure up to the mirror image: 166 of 200 (wrong by more than 10 cm: 1, by more than 20 cm: 0)
+
+=== SPREAD=0.8 STEREO=50 selfcal C
+C five places of sound
+  place sure up to the mirror image: 137 of 200 (wrong by more than 10 cm: 12, by more than 20 cm: 0)
+
+=== SPREAD=0.8 STEREO=100 selfcal C
+C five places of sound
+  place sure up to the mirror image: 74 of 200 (wrong by more than 10 cm: 17, by more than 20 cm: 2)
+
+=== SPREAD=0.8 STEREO=150 selfcal C
+C five places of sound
+  place sure up to the mirror image: 51 of 200 (wrong by more than 10 cm: 27, by more than 20 cm: 3)
+
+=== SPREAD=0.8 OFFSETS=-38,118 selfcal C
+C five places of sound
+  place sure up to the mirror image: 108 of 200 (wrong by more than 10 cm: 41, by more than 20 cm: 3)
+
+=== SPREAD=0.8 OFFSETS=118,-38 selfcal C
+C five places of sound
+  place sure up to the mirror image: 64 of 200 (wrong by more than 10 cm: 48, by more than 20 cm: 15)
+
+=== SPREAD=0.7 STEREO=15 selfcal C
+C five places of sound
+  place sure up to the mirror image: 149 of 200 (wrong by more than 10 cm: 0, by more than 20 cm: 0)
+
+=== SPREAD=0.7 STEREO=50 selfcal C
+C five places of sound
+  place sure up to the mirror image: 116 of 200 (wrong by more than 10 cm: 5, by more than 20 cm: 0)
+
+=== SPREAD=0.7 STEREO=100 selfcal C
+C five places of sound
+  place sure up to the mirror image: 54 of 200 (wrong by more than 10 cm: 10, by more than 20 cm: 0)
+
+=== SPREAD=0.7 STEREO=150 selfcal C
+C five places of sound
+  place sure up to the mirror image: 32 of 200 (wrong by more than 10 cm: 16, by more than 20 cm: 2)
+
+=== SPREAD=0.7 OFFSETS=-38,118 selfcal C
+C five places of sound
+  place sure up to the mirror image: 89 of 200 (wrong by more than 10 cm: 31, by more than 20 cm: 2)
+
+=== SPREAD=0.7 OFFSETS=118,-38 selfcal C
+C five places of sound
+  place sure up to the mirror image: 50 of 200 (wrong by more than 10 cm: 37, by more than 20 cm: 10)
+
+=== STEREO=50 SIGMACOS=0.136 selfcal C
+C five places of sound
+  place sure up to the mirror image: 151 of 200 (wrong by more than 10 cm: 17, by more than 20 cm: 2)
+  error of the place, all runs: median 5.4 cm, 90% under 11.8 cm
+  distance of the best place minus the true distance: 10% -9.0 cm, median -2.6 cm, 90% +3.2 cm
+  spread of the sounds: all runs 10% 0.58, median 0.79, 90% 1.08. runs with a right place: median 0.77 (168 runs). runs with a wrong place: median 0.90 (32 runs)
+  spread of the groups: all runs 10% 0.44, median 0.79, 90% 1.37. runs with a right place: median 0.78, 90% 1.34 (168 runs). runs with a wrong place: 10% 0.46, median 0.94 (32 runs)
+
+=== STEREO=50 SIGMACOS=0.136 PLACEVAR=1 selfcal C
+C five places of sound
+  place sure up to the mirror image: 160 of 200 (wrong by more than 10 cm: 26, by more than 20 cm: 2)
+  error of the place, all runs: median 6.5 cm, 90% under 12.2 cm
+  distance of the best place minus the true distance: 10% -10.4 cm, median -4.4 cm, 90% -0.6 cm
+  spread of the sounds: all runs 10% 0.62, median 0.84, 90% 1.08. runs with a right place: median 0.82 (158 runs). runs with a wrong place: median 0.93 (42 runs)
+  spread of the groups: all runs 10% 0.53, median 0.85, 90% 1.44. runs with a right place: median 0.83, 90% 1.31 (158 runs). runs with a wrong place: 10% 0.53, median 0.99 (42 runs)
+
+=== STEREO=100 SIGMACOS=0.272 selfcal C
+C five places of sound
+  place sure up to the mirror image: 49 of 200 (wrong by more than 10 cm: 17, by more than 20 cm: 5)
+  error of the place, all runs: median 10.4 cm, 90% under 24.0 cm
+  distance of the best place minus the true distance: 10% -13.9 cm, median -5.2 cm, 90% +3.5 cm
+  spread of the sounds: all runs 10% 0.46, median 0.67, 90% 0.93. runs with a right place: median 0.62 (93 runs). runs with a wrong place: median 0.73 (107 runs)
+  spread of the groups: all runs 10% 0.43, median 0.71, 90% 1.14. runs with a right place: median 0.66, 90% 1.12 (93 runs). runs with a wrong place: 10% 0.48, median 0.73 (107 runs)
+
+=== STEREO=100 SIGMACOS=0.272 PLACEVAR=1 selfcal C
+C five places of sound
+  place sure up to the mirror image: 134 of 200 (wrong by more than 10 cm: 90, by more than 20 cm: 22)
+  error of the place, all runs: median 13.7 cm, 90% under 26.8 cm
+  distance of the best place minus the true distance: 10% -18.4 cm, median -9.8 cm, 90% -4.8 cm
+  spread of the sounds: all runs 10% 0.63, median 0.83, 90% 1.06. runs with a right place: median 0.76 (59 runs). runs with a wrong place: median 0.86 (141 runs)
+  spread of the groups: all runs 10% 0.61, median 0.89, 90% 1.24. runs with a right place: median 0.81, 90% 1.10 (59 runs). runs with a wrong place: 10% 0.65, median 0.92 (141 runs)
+
+=== STEREO=150 SIGMACOS=0.408 selfcal C
+C five places of sound
+  place sure up to the mirror image: 0 of 200 (wrong by more than 10 cm: 0, by more than 20 cm: 0)
+  error of the place, all runs: median 15.0 cm, 90% under 35.1 cm
+  distance of the best place minus the true distance: 10% -15.8 cm, median -6.7 cm, 90% +0.2 cm
+  spread of the sounds: all runs 10% 0.37, median 0.56, 90% 0.78. runs with a right place: median 0.47 (57 runs). runs with a wrong place: median 0.58 (143 runs)
+  spread of the groups: all runs 10% 0.37, median 0.62, 90% 0.97. runs with a right place: median 0.53, 90% 0.85 (57 runs). runs with a wrong place: 10% 0.38, median 0.66 (143 runs)
+
+=== STEREO=150 SIGMACOS=0.408 PLACEVAR=1 selfcal C
+C five places of sound
+  place sure up to the mirror image: 105 of 200 (wrong by more than 10 cm: 93, by more than 20 cm: 48)
+  error of the place, all runs: median 20.0 cm, 90% under 32.0 cm
+  distance of the best place minus the true distance: 10% -23.2 cm, median -14.1 cm, 90% -7.3 cm
+  spread of the sounds: all runs 10% 0.64, median 0.80, 90% 1.01. runs with a right place: median 0.71 (19 runs). runs with a wrong place: median 0.81 (181 runs)
+  spread of the groups: all runs 10% 0.59, median 0.86, 90% 1.19. runs with a right place: median 0.62, 90% 1.04 (19 runs). runs with a wrong place: 10% 0.63, median 0.87 (181 runs)
+
+=== STEREO=15 selfcal P
+P five places, one minute, 57 sounds, no UWB
+  place sure up to the mirror image: 171 of 200 (wrong by more than 10 cm: 1, by more than 20 cm: 0)
+  error of the place, all runs: median 3.0 cm, 90% under 7.7 cm
+  distance of the best place minus the true distance: 10% -4.4 cm, median -0.6 cm, 90% +2.6 cm
+  spread of the sounds: all runs 10% 0.59, median 0.81, 90% 1.02. runs with a right place: median 0.80 (196 runs). runs with a wrong place: median 0.88 (4 runs)
+  spread of the groups: all runs 10% 0.31, median 0.57, 90% 1.05. runs with a right place: median 0.57, 90% 1.03 (196 runs). runs with a wrong place: 10% 0.28, median 0.62 (4 runs)
+
+=== STEREO=50 selfcal P
+P five places, one minute, 57 sounds, no UWB
+  place sure up to the mirror image: 179 of 200 (wrong by more than 10 cm: 21, by more than 20 cm: 1)
+  error of the place, all runs: median 5.0 cm, 90% under 11.0 cm
+  distance of the best place minus the true distance: 10% -8.8 cm, median -2.5 cm, 90% +2.7 cm
+  spread of the sounds: all runs 10% 0.74, median 0.99, 90% 1.34. runs with a right place: median 0.96 (171 runs). runs with a wrong place: median 1.22 (29 runs)
+  spread of the groups: all runs 10% 0.51, median 0.95, 90% 1.60. runs with a right place: median 0.92, 90% 1.57 (171 runs). runs with a wrong place: 10% 0.62, median 1.21 (29 runs)
+
+=== STEREO=100 selfcal P
+P five places, one minute, 57 sounds, no UWB
+  place sure up to the mirror image: 172 of 200 (wrong by more than 10 cm: 60, by more than 20 cm: 14)
+  error of the place, all runs: median 8.3 cm, 90% under 20.4 cm
+  distance of the best place minus the true distance: 10% -14.2 cm, median -4.6 cm, 90% +1.6 cm
+  spread of the sounds: all runs 10% 0.78, median 1.28, 90% 1.63. runs with a right place: median 1.25 (121 runs). runs with a wrong place: median 1.32 (79 runs)
+  spread of the groups: all runs 10% 0.64, median 1.08, 90% 1.71. runs with a right place: median 1.06, 90% 1.64 (121 runs). runs with a wrong place: 10% 0.63, median 1.15 (79 runs)
+
+=== STEREO=150 selfcal P
+P five places, one minute, 57 sounds, no UWB
+  place sure up to the mirror image: 177 of 200 (wrong by more than 10 cm: 98, by more than 20 cm: 28)
+  error of the place, all runs: median 11.2 cm, 90% under 25.3 cm
+  distance of the best place minus the true distance: 10% -16.9 cm, median -5.7 cm, 90% -0.1 cm
+  spread of the sounds: all runs 10% 0.96, median 1.39, 90% 1.89. runs with a right place: median 1.36 (88 runs). runs with a wrong place: median 1.46 (112 runs)
+  spread of the groups: all runs 10% 0.66, median 1.21, 90% 1.88. runs with a right place: median 1.20, 90% 1.96 (88 runs). runs with a wrong place: 10% 0.67, median 1.23 (112 runs)
+
+=== OFFSETS=-38,118 selfcal P
+P five places, one minute, 57 sounds, no UWB
+  place sure up to the mirror image: 146 of 200 (wrong by more than 10 cm: 63, by more than 20 cm: 8)
+  error of the place, all runs: median 9.4 cm, 90% under 19.7 cm
+  distance of the best place minus the true distance: 10% -8.7 cm, median -0.1 cm, 90% +11.2 cm
+  spread of the sounds: all runs 10% 0.60, median 0.95, 90% 1.33. runs with a right place: median 0.92 (111 runs). runs with a wrong place: median 0.96 (89 runs)
+  spread of the groups: all runs 10% 0.36, median 0.97, 90% 2.02. runs with a right place: median 0.98, 90% 1.90 (111 runs). runs with a wrong place: 10% 0.38, median 0.96 (89 runs)
+
+=== OFFSETS=118,-38 selfcal P
+P five places, one minute, 57 sounds, no UWB
+  place sure up to the mirror image: 100 of 200 (wrong by more than 10 cm: 78, by more than 20 cm: 32)
+  error of the place, all runs: median 14.9 cm, 90% under 32.1 cm
+  distance of the best place minus the true distance: 10% -8.4 cm, median +6.1 cm, 90% +25.7 cm
+  spread of the sounds: all runs 10% 0.69, median 1.01, 90% 1.41. runs with a right place: median 0.95 (52 runs). runs with a wrong place: median 1.02 (148 runs)
+  spread of the groups: all runs 10% 0.41, median 0.92, 90% 2.04. runs with a right place: median 0.76, 90% 1.63 (52 runs). runs with a wrong place: 10% 0.42, median 1.00 (148 runs)
+
+=== STEREO=15 selfcal Q
+Q five places, one minute, 57 sounds, UWB distance
+  place sure up to the mirror image: 181 of 200 (wrong by more than 10 cm: 0, by more than 20 cm: 0)
+  error of the place, all runs: median 2.5 cm, 90% under 5.8 cm
+  distance of the best place minus the true distance: 10% -3.1 cm, median -0.5 cm, 90% +2.2 cm
+  spread of the sounds: all runs 10% 0.60, median 0.80, 90% 1.02. runs with a right place: median 0.80 (199 runs). runs with a wrong place: median 1.02 (1 runs)
+  spread of the groups: all runs 10% 0.31, median 0.58, 90% 1.05. runs with a right place: median 0.58, 90% 1.05 (199 runs). runs with a wrong place: 10% 1.29, median 1.29 (1 runs)
+
+=== STEREO=50 selfcal Q
+Q five places, one minute, 57 sounds, UWB distance
+  place sure up to the mirror image: 193 of 200 (wrong by more than 10 cm: 7, by more than 20 cm: 0)
+  error of the place, all runs: median 3.9 cm, 90% under 7.9 cm
+  distance of the best place minus the true distance: 10% -3.9 cm, median -1.5 cm, 90% +2.0 cm
+  spread of the sounds: all runs 10% 0.73, median 1.00, 90% 1.39. runs with a right place: median 1.00 (191 runs). runs with a wrong place: median 1.02 (9 runs)
+  spread of the groups: all runs 10% 0.52, median 0.99, 90% 1.66. runs with a right place: median 0.98, 90% 1.64 (191 runs). runs with a wrong place: 10% 0.62, median 1.05 (9 runs)
+
+=== STEREO=100 selfcal Q
+Q five places, one minute, 57 sounds, UWB distance
+  place sure up to the mirror image: 186 of 200 (wrong by more than 10 cm: 32, by more than 20 cm: 3)
+  error of the place, all runs: median 5.2 cm, 90% under 12.9 cm
+  distance of the best place minus the true distance: 10% -4.3 cm, median -2.5 cm, 90% +1.4 cm
+  spread of the sounds: all runs 10% 0.82, median 1.29, 90% 1.78. runs with a right place: median 1.28 (165 runs). runs with a wrong place: median 1.38 (35 runs)
+  spread of the groups: all runs 10% 0.67, median 1.12, 90% 1.86. runs with a right place: median 1.11, 90% 1.86 (165 runs). runs with a wrong place: 10% 0.72, median 1.17 (35 runs)
+
+=== STEREO=150 selfcal Q
+Q five places, one minute, 57 sounds, UWB distance
+  place sure up to the mirror image: 174 of 200 (wrong by more than 10 cm: 56, by more than 20 cm: 9)
+  error of the place, all runs: median 8.1 cm, 90% under 18.4 cm
+  distance of the best place minus the true distance: 10% -4.4 cm, median -2.7 cm, 90% -0.1 cm
+  spread of the sounds: all runs 10% 1.00, median 1.46, 90% 1.95. runs with a right place: median 1.45 (130 runs). runs with a wrong place: median 1.50 (70 runs)
+  spread of the groups: all runs 10% 0.68, median 1.32, 90% 2.02. runs with a right place: median 1.33, 90% 2.02 (130 runs). runs with a wrong place: 10% 0.66, median 1.30 (70 runs)
+
+=== OFFSETS=-38,118 selfcal Q
+Q five places, one minute, 57 sounds, UWB distance
+  place sure up to the mirror image: 166 of 200 (wrong by more than 10 cm: 53, by more than 20 cm: 6)
+  error of the place, all runs: median 7.2 cm, 90% under 14.4 cm
+  distance of the best place minus the true distance: 10% -3.9 cm, median -0.1 cm, 90% +4.1 cm
+  spread of the sounds: all runs 10% 0.63, median 0.98, 90% 1.41. runs with a right place: median 1.00 (144 runs). runs with a wrong place: median 0.95 (56 runs)
+  spread of the groups: all runs 10% 0.40, median 1.14, 90% 2.32. runs with a right place: median 1.20, 90% 2.31 (144 runs). runs with a wrong place: 10% 0.42, median 1.14 (56 runs)
+
+=== OFFSETS=118,-38 selfcal Q
+Q five places, one minute, 57 sounds, UWB distance
+  place sure up to the mirror image: 126 of 200 (wrong by more than 10 cm: 58, by more than 20 cm: 16)
+  error of the place, all runs: median 8.9 cm, 90% under 21.0 cm
+  distance of the best place minus the true distance: 10% -3.9 cm, median +1.6 cm, 90% +4.8 cm
+  spread of the sounds: all runs 10% 0.78, median 1.08, 90% 1.59. runs with a right place: median 1.03 (109 runs). runs with a wrong place: median 1.16 (91 runs)
+  spread of the groups: all runs 10% 0.51, median 1.28, 90% 2.40. runs with a right place: median 1.07, 90% 2.01 (109 runs). runs with a wrong place: 10% 0.66, median 1.40 (91 runs)
+
+=== real records: place <log> (spread, spread of the groups at each calculation)
+--- voice
+   55 s: sounds 8, moves 0, groups 1, belief 0.02, spread 1.00, of groups 0.00, place 0.79 m at 160 degrees from the top end (side not known), UWB none, not sure
+   61 s: sounds 12, moves 0, groups 1, belief 0.04, spread 0.02, of groups 0.00, place 0.36 m at 111 degrees from the top end (side not known), UWB none, not sure
+   67 s: sounds 20, moves 0, groups 2, belief 0.01, spread 0.06, of groups 0.06, place 0.32 m at 179 degrees from the top end (side not known), UWB none, not sure
+   75 s: sounds 27, moves 0, groups 2, belief 0.01, spread 0.06, of groups 0.05, place 0.32 m at 179 degrees from the top end (side not known), UWB none, not sure
+   80 s: sounds 33, moves 0, groups 3, belief 0.21, spread 0.03, of groups 0.03, place 0.41 m at 125 degrees from the top end (side not known), UWB none, not sure
+   87 s: sounds 40, moves 0, groups 3, belief 0.24, spread 0.04, of groups 0.04, place 0.41 m at 125 degrees from the top end (side not known), UWB none, not sure
+   92 s: sounds 46, moves 0, groups 3, belief 0.25, spread 0.04, of groups 0.04, place 0.41 m at 125 degrees from the top end (side not known), UWB none, not sure
+   97 s: sounds 48, moves 0, groups 3, belief 0.42, spread 0.10, of groups 0.15, place 0.35 m at 118 degrees from the top end (side not known), UWB none, not sure
+  102 s: sounds 57, moves 0, groups 4, belief 0.52, spread 0.09, of groups 0.13, place 0.33 m at 118 degrees from the top end (side not known), UWB none, not sure
+  108 s: sounds 65, moves 0, groups 4, belief 0.56, spread 0.08, of groups 0.13, place 0.33 m at 118 degrees from the top end (side not known), UWB none, not sure
+  114 s: sounds 69, moves 0, groups 4, belief 0.58, spread 0.08, of groups 0.14, place 0.33 m at 119 degrees from the top end (side not known), UWB none, not sure
+  119 s: sounds 75, moves 0, groups 5, belief 0.70, spread 0.10, of groups 0.25, place 0.33 m at 119 degrees from the top end (side not known), UWB none, likely
+  124 s: sounds 82, moves 0, groups 6, belief 0.72, spread 0.13, of groups 0.24, place 0.34 m at 118 degrees from the top end (side not known), UWB none, likely
+--- truth
+   40 s: sounds 8, moves 0, groups 1, belief 0.01, spread 1.00, of groups 0.00, place 0.50 m at 179 degrees from the top end (side not known), UWB none, not sure
+   46 s: sounds 17, moves 0, groups 1, belief 0.01, spread 0.05, of groups 0.00, place 0.61 m at 180 degrees from the top end (side not known), UWB none, not sure
+   51 s: sounds 21, moves 0, groups 2, belief 0.12, spread 0.10, of groups 0.00, place 0.78 m at 160 degrees from the top end (side not known), UWB none, not sure
+   56 s: sounds 30, moves 0, groups 2, belief 0.14, spread 0.08, of groups 0.00, place 0.56 m at 153 degrees from the top end (side not known), UWB none, not sure
+   61 s: sounds 35, moves 0, groups 3, belief 0.15, spread 0.10, of groups 0.10, place 0.70 m at 157 degrees from the top end (side not known), UWB none, not sure
+   67 s: sounds 43, moves 0, groups 3, belief 0.15, spread 0.08, of groups 0.09, place 0.68 m at 156 degrees from the top end (side not known), UWB none, not sure
+   75 s: sounds 49, moves 0, groups 3, belief 0.32, spread 0.14, of groups 0.08, place 0.24 m at 77 degrees from the top end (side not known), UWB none, not sure
+   79 s: sounds 57, moves 0, groups 4, belief 0.72, spread 0.11, of groups 0.22, place 0.32 m at 46 degrees from the top end (side not known), UWB none, likely
+   90 s: sounds 64, moves 0, groups 4, belief 0.82, spread 0.14, of groups 0.23, place 0.34 m at 43 degrees from the top end (side not known), UWB none, likely
+  105 s: sounds 8, moves 0, groups 1, belief 0.02, spread 1.00, of groups 0.00, place 0.33 m at 22 degrees from the top end (side not known), UWB none, not sure
+  111 s: sounds 18, moves 0, groups 2, belief 0.17, spread 0.25, of groups 0.00, place 0.30 m at 159 degrees from the top end (side not known), UWB none, not sure
+  117 s: sounds 24, moves 0, groups 2, belief 0.27, spread 0.32, of groups 0.00, place 0.31 m at 158 degrees from the top end (side not known), UWB none, not sure
+  125 s: sounds 33, moves 0, groups 2, belief 0.22, spread 0.36, of groups 0.00, place 0.33 m at 156 degrees from the top end (side not known), UWB none, not sure
+  128 s: sounds 39, moves 0, groups 3, belief 0.16, spread 0.46, of groups 0.56, place 0.28 m at 152 degrees from the top end (side not known), UWB none, not sure
+  134 s: sounds 45, moves 0, groups 3, belief 0.10, spread 0.39, of groups 0.62, place 0.14 m at 111 degrees from the top end (side not known), UWB none, not sure
+  140 s: sounds 51, moves 0, groups 4, belief 0.39, spread 0.42, of groups 0.90, place 0.12 m at 114 degrees from the top end (side not known), UWB none, not sure
+  153 s: sounds 61, moves 0, groups 5, belief 0.86, spread 0.26, of groups 0.61, place 0.13 m at 50 degrees from the top end (side not known), UWB none, likely
+  155 s: sounds 64, moves 0, groups 5, belief 0.91, spread 0.22, of groups 0.60, place 0.14 m at 45 degrees from the top end (side not known), UWB none, SURE
+  165 s: sounds 3, moves 0, groups 0, belief 0.17, spread 1.00, of groups 0.00, place 0.29 m at 64 degrees from the top end (side not known), UWB none, not sure, with the old clock
+  170 s: sounds 8, moves 0, groups 1, belief 0.19, spread 1.00, of groups 0.00, place 0.31 m at 65 degrees from the top end (side not known), UWB none, not sure, with the old clock
+  175 s: sounds 18, moves 0, groups 2, belief 0.18, spread 0.11, of groups 0.00, place 0.72 m at 27 degrees from the top end (side not known), UWB none, not sure, with the old clock
+  181 s: sounds 23, moves 0, groups 2, belief 0.63, spread 0.04, of groups 0.00, place 0.22 m at 60 degrees from the top end (side not known), UWB none, not sure, with the old clock
+  187 s: sounds 32, moves 0, groups 2, belief 0.62, spread 0.06, of groups 0.00, place 0.23 m at 58 degrees from the top end (side not known), UWB none, not sure, with the old clock
+  192 s: sounds 38, moves 0, groups 3, belief 0.63, spread 0.05, of groups 0.18, place 0.23 m at 58 degrees from the top end (side not known), UWB none, not sure, with the old clock
+  198 s: sounds 44, moves 0, groups 3, belief 0.62, spread 0.07, of groups 0.17, place 0.23 m at 58 degrees from the top end (side not known), UWB none, not sure, with the old clock
+  204 s: sounds 50, moves 0, groups 3, belief 0.62, spread 0.09, of groups 0.20, place 0.23 m at 58 degrees from the top end (side not known), UWB none, not sure, with the old clock
+  218 s: sounds 59, moves 0, groups 4, belief 0.97, spread 0.10, of groups 0.26, place 0.24 m at 56 degrees from the top end (side not known), UWB none, SURE
+  229 s: sounds 62, moves 1, groups 5, belief 0.97, spread 0.08, of groups 0.18, place 0.24 m at 82 degrees from the top end (side not known), UWB none, SURE
+  232 s: sounds 64, moves 1, groups 5, belief 0.95, spread 0.12, of groups 0.21, place 0.24 m at 81 degrees from the top end (side not known), UWB none, SURE
+--- clap
+    4 s: sounds 8, moves 0, groups 1, belief 0.12, spread 1.00, of groups 0.00, place 0.48 m at 45 degrees from the top end (side not known), UWB 0.44, not sure
+   13 s: sounds 8, moves 0, groups 1, belief 0.35, spread 1.00, of groups 0.00, place 0.54 m at 35 degrees from the top end (side not known), UWB 0.50, not sure
+   19 s: sounds 16, moves 0, groups 2, belief 0.85, spread 1.28, of groups 0.00, place 0.54 m at 29 degrees from the top end (side not known), UWB 0.50, likely
+   24 s: sounds 25, moves 0, groups 2, belief 0.85, spread 0.98, of groups 0.52, place 0.54 m at 29 degrees from the top end (side not known), UWB 0.51, likely
+   29 s: sounds 35, moves 0, groups 2, belief 0.86, spread 0.78, of groups 0.58, place 0.54 m at 31 degrees from the top end (side not known), UWB 0.51, likely
+   35 s: sounds 45, moves 0, groups 3, belief 0.78, spread 0.66, of groups 0.78, place 0.48 m at 36 degrees from the top end (side not known), UWB 0.51, likely
+   40 s: sounds 55, moves 0, groups 3, belief 0.71, spread 0.56, of groups 0.80, place 0.48 m at 37 degrees from the top end (side not known), UWB 0.51, likely
+   45 s: sounds 64, moves 0, groups 4, belief 0.99, spread 0.40, of groups 0.71, place 0.48 m at 149 degrees from the top end (side not known), UWB 0.51, SURE
+   50 s: sounds 71, moves 0, groups 4, belief 1.00, spread 0.47, of groups 0.66, place 0.48 m at 148 degrees from the top end (side not known), UWB 0.51, SURE
+   55 s: sounds 74, moves 0, groups 4, belief 1.00, spread 0.47, of groups 0.62, place 0.48 m at 146 degrees from the top end (side not known), UWB 0.51, SURE
+   61 s: sounds 79, moves 0, groups 5, belief 1.00, spread 0.53, of groups 0.67, place 0.53 m at 149 degrees from the top end (side not known), UWB 0.51, SURE
+   66 s: sounds 88, moves 0, groups 5, belief 1.00, spread 0.42, of groups 0.52, place 0.48 m at 146 degrees from the top end (side not known), UWB 0.51, SURE
+   71 s: sounds 97, moves 0, groups 5, belief 1.00, spread 0.36, of groups 0.50, place 0.48 m at 146 degrees from the top end (side not known), UWB 0.51, SURE
+--- sides
+   27 s: sounds 8, moves 0, groups 1, belief 0.08, spread 1.00, of groups 0.00, place 0.22 m at 88 degrees from the top end (side not known), UWB none, not sure
+   33 s: sounds 10, moves 2, groups 1, belief 0.15, spread 1.00, of groups 0.00, place 0.24 m at 44 degrees from the top end (side not known), UWB none, not sure
+   40 s: sounds 16, moves 3, groups 1, belief 0.58, spread 0.23, of groups 0.00, place 0.20 m at 67 degrees from the top end (side not known), UWB none, not sure
+   45 s: sounds 24, moves 3, groups 2, belief 0.82, spread 0.17, of groups 0.00, place 0.21 m at 55 degrees from the top end (side not known), UWB none, likely
+   51 s: sounds 29, moves 3, groups 3, belief 0.51, spread 0.44, of groups 0.82, place 0.13 m at 33 degrees from the top end (side not known), UWB none, not sure
+   56 s: sounds 38, moves 3, groups 3, belief 0.61, spread 0.34, of groups 0.38, place 0.13 m at 81 degrees from the top end (side not known), UWB none, not sure
+   62 s: sounds 48, moves 3, groups 5, belief 0.71, spread 0.38, of groups 0.43, place 0.13 m at 80 degrees from the top end (side not known), UWB none, likely
+   68 s: sounds 54, moves 4, groups 6, belief 0.67, spread 0.35, of groups 0.36, place 0.13 m at 74 degrees from the top end (side not known), UWB none, not sure
+   76 s: sounds 60, moves 5, groups 6, belief 0.74, spread 0.29, of groups 0.45, place 0.15 m at 72 degrees from the top end (side not known), UWB none, likely
+   86 s: sounds 66, moves 6, groups 7, belief 0.47, spread 0.38, of groups 0.41, place 0.13 m at 77 degrees from the top end (side not known), UWB none, not sure
+   93 s: sounds 69, moves 7, groups 7, belief 0.49, spread 0.56, of groups 0.66, place 0.13 m at 68 degrees from the top end (side not known), UWB none, not sure
+  100 s: sounds 73, moves 8, groups 7, belief 0.90, spread 0.52, of groups 0.86, place 0.13 m at 151 degrees from the top end (side not known), UWB none, likely
+  105 s: sounds 78, moves 9, groups 8, belief 0.64, spread 0.64, of groups 0.79, place 0.18 m at 49 degrees from the top end (side not known), UWB none, not sure
+  110 s: sounds 87, moves 9, groups 8, belief 0.92, spread 0.43, of groups 0.64, place 0.20 m at 49 degrees from the top end (left), UWB none, SURE
+  116 s: sounds 92, moves 9, groups 8, belief 0.94, spread 0.36, of groups 0.48, place 0.19 m at 48 degrees from the top end (left), UWB none, SURE
+
+Fourth trial, same day: the mean of the cosines of one source before the fit.
+  MEANS=<window>: each cosine moves to the mean of the cosines within the window (SelfCalibration.cosineWindow).
+  ORACLE=1: each sound gets the mean cosine of its true source. The most that such a mean can give.
+
+=== MEANS=0.08 STEREO=15 selfcal C
+C five places of sound
+  place sure up to the mirror image: 129 of 200 (wrong by more than 10 cm: 1, by more than 20 cm: 1)
+  error of the place, all runs: median 3.4 cm, 90% under 6.4 cm
+  distance of the best place minus the true distance: 10% -3.8 cm, median -0.2 cm, 90% +3.6 cm
+  new sounds in the runs with a right place: one bearing for 69%, of these wrong by more than 30 degrees 0%
+
+=== MEANS=0.08 STEREO=50 selfcal C
+C five places of sound
+  place sure up to the mirror image: 178 of 200 (wrong by more than 10 cm: 17, by more than 20 cm: 1)
+  error of the place, all runs: median 5.0 cm, 90% under 10.7 cm
+  distance of the best place minus the true distance: 10% -8.3 cm, median -2.2 cm, 90% +2.3 cm
+  new sounds in the runs with a right place: one bearing for 71%, of these wrong by more than 30 degrees 2%
+
+=== MEANS=0.08 STEREO=100 selfcal C
+C five places of sound
+  place sure up to the mirror image: 170 of 200 (wrong by more than 10 cm: 62, by more than 20 cm: 15)
+  error of the place, all runs: median 8.3 cm, 90% under 20.7 cm
+  distance of the best place minus the true distance: 10% -14.2 cm, median -4.6 cm, 90% +1.7 cm
+  new sounds in the runs with a right place: one bearing for 73%, of these wrong by more than 30 degrees 12%
+
+=== MEANS=0.08 STEREO=150 selfcal C
+C five places of sound
+  place sure up to the mirror image: 172 of 200 (wrong by more than 10 cm: 103, by more than 20 cm: 30)
+  error of the place, all runs: median 11.5 cm, 90% under 26.5 cm
+  distance of the best place minus the true distance: 10% -17.0 cm, median -5.7 cm, 90% -0.1 cm
+  new sounds in the runs with a right place: one bearing for 75%, of these wrong by more than 30 degrees 20%
+
+=== MEANS=0.08 OFFSETS=-38,118 selfcal C
+C five places of sound
+  place sure up to the mirror image: 112 of 200 (wrong by more than 10 cm: 48, by more than 20 cm: 5)
+  error of the place, all runs: median 9.8 cm, 90% under 21.9 cm
+  distance of the best place minus the true distance: 10% -7.8 cm, median +0.7 cm, 90% +12.2 cm
+  new sounds in the runs with a right place: one bearing for 76%, of these wrong by more than 30 degrees 4%
+
+=== MEANS=0.08 OFFSETS=118,-38 selfcal C
+C five places of sound
+  place sure up to the mirror image: 52 of 200 (wrong by more than 10 cm: 40, by more than 20 cm: 20)
+  error of the place, all runs: median 16.5 cm, 90% under 36.3 cm
+  distance of the best place minus the true distance: 10% -7.4 cm, median +6.8 cm, 90% +30.7 cm
+  new sounds in the runs with a right place: one bearing for 67%, of these wrong by more than 30 degrees 15%
+
+=== MEANS=0.15 STEREO=15 selfcal C
+C five places of sound
+  place sure up to the mirror image: 112 of 200 (wrong by more than 10 cm: 1, by more than 20 cm: 1)
+  error of the place, all runs: median 3.6 cm, 90% under 8.2 cm
+  distance of the best place minus the true distance: 10% -4.4 cm, median -0.2 cm, 90% +4.3 cm
+  new sounds in the runs with a right place: one bearing for 69%, of these wrong by more than 30 degrees 0%
+
+=== MEANS=0.15 STEREO=50 selfcal C
+C five places of sound
+  place sure up to the mirror image: 154 of 200 (wrong by more than 10 cm: 7, by more than 20 cm: 1)
+  error of the place, all runs: median 4.3 cm, 90% under 9.3 cm
+  distance of the best place minus the true distance: 10% -6.6 cm, median -1.8 cm, 90% +3.6 cm
+  new sounds in the runs with a right place: one bearing for 70%, of these wrong by more than 30 degrees 2%
+
+=== MEANS=0.15 STEREO=100 selfcal C
+C five places of sound
+  place sure up to the mirror image: 174 of 200 (wrong by more than 10 cm: 62, by more than 20 cm: 11)
+  error of the place, all runs: median 8.4 cm, 90% under 19.1 cm
+  distance of the best place minus the true distance: 10% -12.0 cm, median -4.0 cm, 90% +1.7 cm
+  new sounds in the runs with a right place: one bearing for 74%, of these wrong by more than 30 degrees 11%
+
+=== MEANS=0.15 STEREO=150 selfcal C
+C five places of sound
+  place sure up to the mirror image: 179 of 200 (wrong by more than 10 cm: 103, by more than 20 cm: 28)
+  error of the place, all runs: median 11.7 cm, 90% under 25.5 cm
+  distance of the best place minus the true distance: 10% -15.6 cm, median -5.5 cm, 90% +0.2 cm
+  new sounds in the runs with a right place: one bearing for 74%, of these wrong by more than 30 degrees 21%
+
+=== MEANS=0.15 OFFSETS=-38,118 selfcal C
+C five places of sound
+  place sure up to the mirror image: 88 of 200 (wrong by more than 10 cm: 42, by more than 20 cm: 5)
+  error of the place, all runs: median 10.1 cm, 90% under 21.9 cm
+  distance of the best place minus the true distance: 10% -8.8 cm, median +0.3 cm, 90% +10.8 cm
+  new sounds in the runs with a right place: one bearing for 77%, of these wrong by more than 30 degrees 4%
+
+=== MEANS=0.15 OFFSETS=118,-38 selfcal C
+C five places of sound
+  place sure up to the mirror image: 40 of 200 (wrong by more than 10 cm: 34, by more than 20 cm: 16)
+  error of the place, all runs: median 15.6 cm, 90% under 35.1 cm
+  distance of the best place minus the true distance: 10% -7.9 cm, median +7.0 cm, 90% +30.3 cm
+  new sounds in the runs with a right place: one bearing for 79%, of these wrong by more than 30 degrees 20%
+
+=== MEANS=0.25 STEREO=15 selfcal C
+C five places of sound
+  place sure up to the mirror image: 79 of 200 (wrong by more than 10 cm: 2, by more than 20 cm: 0)
+  error of the place, all runs: median 4.3 cm, 90% under 9.7 cm
+  distance of the best place minus the true distance: 10% -4.9 cm, median -0.8 cm, 90% +3.7 cm
+  new sounds in the runs with a right place: one bearing for 69%, of these wrong by more than 30 degrees 0%
+
+=== MEANS=0.25 STEREO=50 selfcal C
+C five places of sound
+  place sure up to the mirror image: 79 of 200 (wrong by more than 10 cm: 11, by more than 20 cm: 1)
+  error of the place, all runs: median 5.0 cm, 90% under 12.1 cm
+  distance of the best place minus the true distance: 10% -6.1 cm, median -2.0 cm, 90% +4.1 cm
+  new sounds in the runs with a right place: one bearing for 67%, of these wrong by more than 30 degrees 2%
+
+=== MEANS=0.25 STEREO=100 selfcal C
+C five places of sound
+  place sure up to the mirror image: 165 of 200 (wrong by more than 10 cm: 50, by more than 20 cm: 10)
+  error of the place, all runs: median 7.9 cm, 90% under 18.3 cm
+  distance of the best place minus the true distance: 10% -10.5 cm, median -3.6 cm, 90% +3.6 cm
+  new sounds in the runs with a right place: one bearing for 73%, of these wrong by more than 30 degrees 11%
+
+=== MEANS=0.25 STEREO=150 selfcal C
+C five places of sound
+  place sure up to the mirror image: 166 of 200 (wrong by more than 10 cm: 93, by more than 20 cm: 26)
+  error of the place, all runs: median 11.2 cm, 90% under 24.6 cm
+  distance of the best place minus the true distance: 10% -14.6 cm, median -4.9 cm, 90% +1.9 cm
+  new sounds in the runs with a right place: one bearing for 75%, of these wrong by more than 30 degrees 20%
+
+=== MEANS=0.25 OFFSETS=-38,118 selfcal C
+C five places of sound
+  place sure up to the mirror image: 58 of 200 (wrong by more than 10 cm: 26, by more than 20 cm: 1)
+  error of the place, all runs: median 10.5 cm, 90% under 21.9 cm
+  distance of the best place minus the true distance: 10% -8.2 cm, median +0.5 cm, 90% +11.9 cm
+  new sounds in the runs with a right place: one bearing for 82%, of these wrong by more than 30 degrees 4%
+
+=== MEANS=0.25 OFFSETS=118,-38 selfcal C
+C five places of sound
+  place sure up to the mirror image: 26 of 200 (wrong by more than 10 cm: 22, by more than 20 cm: 8)
+  error of the place, all runs: median 14.9 cm, 90% under 36.0 cm
+  distance of the best place minus the true distance: 10% -8.7 cm, median +5.4 cm, 90% +27.6 cm
+  new sounds in the runs with a right place: one bearing for 76%, of these wrong by more than 30 degrees 22%
+
+=== MEANS=0.4 STEREO=15 selfcal C
+C five places of sound
+  place sure up to the mirror image: 23 of 200 (wrong by more than 10 cm: 3, by more than 20 cm: 1)
+  error of the place, all runs: median 6.2 cm, 90% under 16.9 cm
+  distance of the best place minus the true distance: 10% -7.8 cm, median -1.8 cm, 90% +7.4 cm
+  new sounds in the runs with a right place: one bearing for 55%, of these wrong by more than 30 degrees 0%
+
+=== MEANS=0.4 STEREO=50 selfcal C
+C five places of sound
+  place sure up to the mirror image: 33 of 200 (wrong by more than 10 cm: 12, by more than 20 cm: 2)
+  error of the place, all runs: median 7.3 cm, 90% under 20.1 cm
+  distance of the best place minus the true distance: 10% -9.1 cm, median -2.1 cm, 90% +8.0 cm
+  new sounds in the runs with a right place: one bearing for 76%, of these wrong by more than 30 degrees 2%
+
+=== MEANS=0.4 STEREO=100 selfcal C
+C five places of sound
+  place sure up to the mirror image: 97 of 200 (wrong by more than 10 cm: 38, by more than 20 cm: 14)
+  error of the place, all runs: median 8.6 cm, 90% under 21.7 cm
+  distance of the best place minus the true distance: 10% -10.4 cm, median -3.4 cm, 90% +4.1 cm
+  new sounds in the runs with a right place: one bearing for 73%, of these wrong by more than 30 degrees 12%
+
+=== MEANS=0.4 STEREO=150 selfcal C
+C five places of sound
+  place sure up to the mirror image: 141 of 200 (wrong by more than 10 cm: 83, by more than 20 cm: 27)
+  error of the place, all runs: median 11.8 cm, 90% under 26.8 cm
+  distance of the best place minus the true distance: 10% -13.6 cm, median -4.2 cm, 90% +2.0 cm
+  new sounds in the runs with a right place: one bearing for 74%, of these wrong by more than 30 degrees 21%
+
+=== MEANS=0.4 OFFSETS=-38,118 selfcal C
+C five places of sound
+  place sure up to the mirror image: 16 of 200 (wrong by more than 10 cm: 5, by more than 20 cm: 2)
+  error of the place, all runs: median 11.4 cm, 90% under 29.3 cm
+  distance of the best place minus the true distance: 10% -9.8 cm, median +0.1 cm, 90% +11.0 cm
+  new sounds in the runs with a right place: one bearing for 83%, of these wrong by more than 30 degrees 4%
+
+=== MEANS=0.4 OFFSETS=118,-38 selfcal C
+C five places of sound
+  place sure up to the mirror image: 1 of 200 (wrong by more than 10 cm: 1, by more than 20 cm: 1)
+  error of the place, all runs: median 17.7 cm, 90% under 39.9 cm
+  distance of the best place minus the true distance: 10% -11.7 cm, median +7.7 cm, 90% +33.9 cm
+
+=== ORACLE=1 STEREO=15 selfcal C
+C five places of sound
+  place sure up to the mirror image: 126 of 200 (wrong by more than 10 cm: 1, by more than 20 cm: 1)
+  error of the place, all runs: median 3.1 cm, 90% under 6.5 cm
+  distance of the best place minus the true distance: 10% -3.9 cm, median -0.1 cm, 90% +4.2 cm
+  new sounds in the runs with a right place: one bearing for 69%, of these wrong by more than 30 degrees 0%
+
+=== ORACLE=1 STEREO=50 selfcal C
+C five places of sound
+  place sure up to the mirror image: 113 of 200 (wrong by more than 10 cm: 5, by more than 20 cm: 1)
+  error of the place, all runs: median 3.9 cm, 90% under 8.5 cm
+  distance of the best place minus the true distance: 10% -5.3 cm, median -0.7 cm, 90% +4.5 cm
+  new sounds in the runs with a right place: one bearing for 69%, of these wrong by more than 30 degrees 1%
+
+=== ORACLE=1 STEREO=100 selfcal C
+C five places of sound
+  place sure up to the mirror image: 91 of 200 (wrong by more than 10 cm: 15, by more than 20 cm: 0)
+  error of the place, all runs: median 5.5 cm, 90% under 14.0 cm
+  distance of the best place minus the true distance: 10% -6.8 cm, median -0.9 cm, 90% +8.0 cm
+  new sounds in the runs with a right place: one bearing for 68%, of these wrong by more than 30 degrees 9%
+
+=== ORACLE=1 STEREO=150 selfcal C
+C five places of sound
+  place sure up to the mirror image: 70 of 200 (wrong by more than 10 cm: 21, by more than 20 cm: 6)
+  error of the place, all runs: median 7.9 cm, 90% under 23.2 cm
+  distance of the best place minus the true distance: 10% -8.1 cm, median -0.8 cm, 90% +14.4 cm
+  new sounds in the runs with a right place: one bearing for 61%, of these wrong by more than 30 degrees 21%
+
+=== ORACLE=1 OFFSETS=-38,118 selfcal C
+C five places of sound
+  place sure up to the mirror image: 116 of 200 (wrong by more than 10 cm: 49, by more than 20 cm: 7)
+  error of the place, all runs: median 9.7 cm, 90% under 21.4 cm
+  distance of the best place minus the true distance: 10% -8.7 cm, median +0.2 cm, 90% +12.5 cm
+  new sounds in the runs with a right place: one bearing for 76%, of these wrong by more than 30 degrees 4%
+
+=== ORACLE=1 OFFSETS=118,-38 selfcal C
+C five places of sound
+  place sure up to the mirror image: 46 of 200 (wrong by more than 10 cm: 35, by more than 20 cm: 16)
+  error of the place, all runs: median 17.1 cm, 90% under 37.7 cm
+  distance of the best place minus the true distance: 10% -7.4 cm, median +8.4 cm, 90% +31.4 cm
+  new sounds in the runs with a right place: one bearing for 69%, of these wrong by more than 30 degrees 19%
+
+=== real records: MEANS=<window> place <log> (lines with a likely or sure place)
+--- voice MEANS=0
+  119 s: sounds 75, moves 0, groups 5, belief 0.70, spread 0.10, of groups 0.25, place 0.33 m at 119 degrees from the top end (side not known), UWB none, likely
+  124 s: sounds 82, moves 0, groups 6, belief 0.72, spread 0.13, of groups 0.24, place 0.34 m at 118 degrees from the top end (side not known), UWB none, likely
+one bearing, as second:degrees from the top end (minus is left, ? is only likely, t is from a track): 
+--- voice MEANS=0.15
+  124 s: sounds 82, moves 0, groups 6, belief 0.73, spread 0.12, of groups 0.22, place 0.33 m at 115 degrees from the top end (side not known), UWB none, likely
+one bearing, as second:degrees from the top end (minus is left, ? is only likely, t is from a track): 
+--- voice MEANS=0.3
+  124 s: sounds 82, moves 0, groups 6, belief 0.73, spread 0.12, of groups 0.22, place 0.33 m at 115 degrees from the top end (side not known), UWB none, likely
+one bearing, as second:degrees from the top end (minus is left, ? is only likely, t is from a track): 
+--- clap MEANS=0
+   19 s: sounds 16, moves 0, groups 2, belief 0.85, spread 1.28, of groups 0.00, place 0.54 m at 29 degrees from the top end (side not known), UWB 0.50, likely
+   24 s: sounds 25, moves 0, groups 2, belief 0.85, spread 0.98, of groups 0.52, place 0.54 m at 29 degrees from the top end (side not known), UWB 0.51, likely
+   29 s: sounds 35, moves 0, groups 2, belief 0.86, spread 0.78, of groups 0.58, place 0.54 m at 31 degrees from the top end (side not known), UWB 0.51, likely
+   35 s: sounds 45, moves 0, groups 3, belief 0.78, spread 0.66, of groups 0.78, place 0.48 m at 36 degrees from the top end (side not known), UWB 0.51, likely
+   41 s: sounds 55, moves 0, groups 3, belief 0.71, spread 0.56, of groups 0.80, place 0.48 m at 37 degrees from the top end (side not known), UWB 0.51, likely
+   45 s: sounds 64, moves 0, groups 4, belief 0.99, spread 0.40, of groups 0.71, place 0.48 m at 149 degrees from the top end (side not known), UWB 0.51, SURE
+   50 s: sounds 71, moves 0, groups 4, belief 1.00, spread 0.47, of groups 0.66, place 0.48 m at 148 degrees from the top end (side not known), UWB 0.51, SURE
+   55 s: sounds 74, moves 0, groups 4, belief 1.00, spread 0.47, of groups 0.62, place 0.48 m at 146 degrees from the top end (side not known), UWB 0.51, SURE
+   61 s: sounds 79, moves 0, groups 5, belief 1.00, spread 0.53, of groups 0.67, place 0.53 m at 149 degrees from the top end (side not known), UWB 0.51, SURE
+   66 s: sounds 88, moves 0, groups 5, belief 1.00, spread 0.42, of groups 0.52, place 0.48 m at 146 degrees from the top end (side not known), UWB 0.51, SURE
+   71 s: sounds 97, moves 0, groups 5, belief 1.00, spread 0.36, of groups 0.50, place 0.48 m at 146 degrees from the top end (side not known), UWB 0.51, SURE
+one bearing, as second:degrees from the top end (minus is left, ? is only likely, t is from a track): 32:+150t 35:+150t 37:+150t 38:+150t 40:+151t 41:-136?t 42:+141?t 43:+139?t 43:+116?t 44:+111t 44:+110t 45:+110t 45:+108t 46:-109 46:-108 47:-111 48:-122 48:-143 49:-143 50:-137 54:-85 55:-87t 56:-106 58:-138 59:-100 60:-88t 61:-88t 61:-87t 62:+153t 63:+148t 63:+148t 64:+146t 65:+147t 66:+148t 67:+148t 67:+147t 68:+151t 69:+151t 71:+148t 72:+148t
+--- clap MEANS=0.15
+   35 s: sounds 45, moves 0, groups 2, belief 0.71, spread 0.33, of groups 0.00, place 0.55 m at 35 degrees from the top end (side not known), UWB 0.51, likely
+   45 s: sounds 64, moves 0, groups 3, belief 0.99, spread 0.32, of groups 0.79, place 0.47 m at 150 degrees from the top end (side not known), UWB 0.51, likely
+   50 s: sounds 71, moves 0, groups 3, belief 1.00, spread 0.30, of groups 0.77, place 0.48 m at 148 degrees from the top end (side not known), UWB 0.51, likely
+   55 s: sounds 74, moves 0, groups 3, belief 1.00, spread 0.33, of groups 0.71, place 0.48 m at 148 degrees from the top end (side not known), UWB 0.51, likely
+   61 s: sounds 79, moves 0, groups 4, belief 1.00, spread 0.34, of groups 0.90, place 0.51 m at 150 degrees from the top end (side not known), UWB 0.51, SURE
+   66 s: sounds 88, moves 0, groups 4, belief 1.00, spread 0.39, of groups 0.91, place 0.48 m at 148 degrees from the top end (side not known), UWB 0.51, SURE
+   71 s: sounds 97, moves 0, groups 4, belief 1.00, spread 0.26, of groups 1.23, place 0.48 m at 148 degrees from the top end (side not known), UWB 0.51, SURE
+one bearing, as second:degrees from the top end (minus is left, ? is only likely, t is from a track): 37:+150?t 38:+150t 40:+151t 46:-109?t 46:-108t 47:-110t 48:-122t 48:-142?t 49:-143t 50:-137t 54:-84?t 55:-87t 55:-110t 56:-106t 58:-137t 59:-102t 60:-88t 61:-88t 61:-87t 62:+153t 63:+148t 63:+148t 64:+146t 65:+147t 66:+148t 67:+148t 67:+147t 68:+151t 69:+151t 71:-121t 71:+148t 72:+148t
+--- clap MEANS=0.3
+   40 s: sounds 55, moves 0, groups 2, belief 0.75, spread 0.23, of groups 0.86, place 0.54 m at 32 degrees from the top end (side not known), UWB 0.51, likely
+   45 s: sounds 64, moves 0, groups 3, belief 0.98, spread 0.45, of groups 0.91, place 0.47 m at 150 degrees from the top end (side not known), UWB 0.51, likely
+   50 s: sounds 71, moves 0, groups 3, belief 0.99, spread 0.40, of groups 0.76, place 0.47 m at 150 degrees from the top end (side not known), UWB 0.51, likely
+   55 s: sounds 74, moves 0, groups 3, belief 1.00, spread 0.48, of groups 0.70, place 0.47 m at 150 degrees from the top end (side not known), UWB 0.51, likely
+   61 s: sounds 79, moves 0, groups 4, belief 1.00, spread 0.44, of groups 0.88, place 0.51 m at 152 degrees from the top end (side not known), UWB 0.51, SURE
+   66 s: sounds 88, moves 0, groups 4, belief 1.00, spread 0.46, of groups 1.09, place 0.49 m at 149 degrees from the top end (side not known), UWB 0.51, SURE
+   71 s: sounds 97, moves 0, groups 4, belief 1.00, spread 0.46, of groups 1.13, place 0.48 m at 148 degrees from the top end (side not known), UWB 0.51, SURE
+one bearing, as second:degrees from the top end (minus is left, ? is only likely, t is from a track): 41:-136?t 41:+139? 42:+141?t 43:+139?t 43:+116?t 44:+111t 44:+110t 45:+110t 45:+108t 46:+109t 46:-108? 47:-111? 48:-123? 48:-143? 49:-143? 50:-137? 54:-84?t 55:-87t 56:-107? 58:-138? 59:-101? 60:-88t 61:-88t 61:-87t 62:+148 63:+148t 63:+148t 64:+146t 65:+147t 66:+148t 67:+148t 67:+147t 68:+151t 69:+151t 71:+148t 72:+148t
+--- truth MEANS=0
+   79 s: sounds 57, moves 0, groups 4, belief 0.72, spread 0.11, of groups 0.22, place 0.32 m at 46 degrees from the top end (side not known), UWB none, likely
+   91 s: sounds 64, moves 0, groups 4, belief 0.82, spread 0.14, of groups 0.23, place 0.34 m at 43 degrees from the top end (side not known), UWB none, likely
+  153 s: sounds 61, moves 0, groups 5, belief 0.86, spread 0.26, of groups 0.61, place 0.13 m at 50 degrees from the top end (side not known), UWB none, likely
+  155 s: sounds 64, moves 0, groups 5, belief 0.91, spread 0.22, of groups 0.60, place 0.14 m at 45 degrees from the top end (side not known), UWB none, SURE
+  218 s: sounds 59, moves 0, groups 4, belief 0.97, spread 0.10, of groups 0.26, place 0.24 m at 56 degrees from the top end (side not known), UWB none, SURE
+  229 s: sounds 62, moves 1, groups 5, belief 0.97, spread 0.08, of groups 0.18, place 0.24 m at 82 degrees from the top end (side not known), UWB none, SURE
+  232 s: sounds 64, moves 1, groups 5, belief 0.95, spread 0.12, of groups 0.21, place 0.24 m at 81 degrees from the top end (side not known), UWB none, SURE
+one bearing, as second:degrees from the top end (minus is left, ? is only likely, t is from a track): 172:+73t 173:+73t 174:+73t 174:+74t 175:+73t 176:+74t 180:+68t 180:+68t 181:+66t 181:+67t 182:+66t 183:+66t 184:+65t 184:+67t 185:+66t 186:+65t 186:+66t 189:+74t 190:+74t 190:+74t 191:+74t 191:+74t 192:+74t 192:+74t 196:+66t 196:+66t 197:+66t 198:+66t 198:+66t 199:+66t 199:+66t 202:+75t 203:+74t 203:+74t 204:+74t 205:-108t 205:-108t 206:-108t 207:-108t 218:+73t
+--- truth MEANS=0.15
+   90 s: sounds 64, moves 0, groups 4, belief 0.78, spread 0.08, of groups 0.35, place 0.35 m at 41 degrees from the top end (side not known), UWB none, likely
+  153 s: sounds 61, moves 0, groups 5, belief 0.85, spread 0.28, of groups 0.62, place 0.14 m at 45 degrees from the top end (side not known), UWB none, likely
+  155 s: sounds 64, moves 0, groups 5, belief 0.89, spread 0.27, of groups 0.60, place 0.14 m at 45 degrees from the top end (side not known), UWB none, likely
+  225 s: sounds 59, moves 0, groups 4, belief 0.97, spread 0.04, of groups 0.23, place 0.24 m at 56 degrees from the top end (side not known), UWB none, SURE
+  230 s: sounds 63, moves 1, groups 5, belief 0.97, spread 0.09, of groups 0.36, place 0.24 m at 86 degrees from the top end (left), UWB none, SURE
+one bearing, as second:degrees from the top end (minus is left, ? is only likely, t is from a track): 170:+73?t 170:+74?t 171:+73?t 172:+73?t 172:+73?t 173:+73?t 174:+73?t 174:+74?t 175:+73?t 176:+74?t 180:+68?t 180:+68?t 181:+66?t 181:+67?t 182:+66?t 183:+66?t 184:+65?t 184:+67?t 185:+66?t 186:+65?t 186:+66?t 189:+74?t 190:+74?t 190:+74?t 191:+74?t 191:+74?t 192:+74?t 192:+74?t 196:+66?t 196:+66?t 197:+66?t 198:+66?t 198:+66?t 199:+66?t 199:+66?t 202:+75?t 203:+74?t 203:+74?t 204:+74?t 218:+73?t
+--- truth MEANS=0.3
+   90 s: sounds 64, moves 0, groups 4, belief 0.78, spread 0.20, of groups 0.11, place 0.34 m at 43 degrees from the top end (side not known), UWB none, likely
+  154 s: sounds 61, moves 0, groups 5, belief 0.85, spread 0.28, of groups 0.62, place 0.14 m at 45 degrees from the top end (side not known), UWB none, likely
+  156 s: sounds 65, moves 0, groups 5, belief 0.90, spread 0.27, of groups 0.60, place 0.14 m at 42 degrees from the top end (side not known), UWB none, SURE
+  218 s: sounds 59, moves 0, groups 4, belief 0.97, spread 0.04, of groups 0.23, place 0.24 m at 56 degrees from the top end (side not known), UWB none, SURE
+  229 s: sounds 62, moves 1, groups 5, belief 0.97, spread 0.09, of groups 0.36, place 0.24 m at 87 degrees from the top end (side not known), UWB none, SURE
+  232 s: sounds 64, moves 1, groups 5, belief 0.97, spread 0.14, of groups 0.24, place 0.24 m at 78 degrees from the top end (left), UWB none, SURE, with the old clock
+one bearing, as second:degrees from the top end (minus is left, ? is only likely, t is from a track): 170:+73t 170:+74t 171:+73t 172:+73t 172:+73t 173:+73t 174:+73t 174:+74t 175:+73t 176:+74t 180:+68t 180:+68t 181:+66t 181:+67t 182:+66t 183:+66t 184:+65t 184:+67t 185:+66t 186:+65t 186:+66t 189:+74t 190:+74t 190:+74t 191:+74t 191:+74t 192:+74t 192:+74t 196:+66t 196:+66t 197:+66t 198:+66t 198:+66t 199:+66t 199:+66t 202:+75t 203:+74t 203:+74t 204:+74t 218:+73t

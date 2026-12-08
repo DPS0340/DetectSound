@@ -1,0 +1,86 @@
+Sensitivity runs of 2026-12-08. Build: swiftc -O Shared/SourceTracks.swift Shared/StereoBearing.swift Shared/PairMath.swift Shared/FrontBack.swift Shared/LowPass.swift Shared/StereoBackground.swift probe/turn/main.swift probe/turn/sim.swift -o turn
+The shares are shares of the sounds that are not near the ends of the axis. The baseline of this simulation is 0.126 m.
+
+=== ERROR=40 NOISE=15 TABLE=1 turn sim
+turnError 40 us, error of each sound 15 us, fixed error 40 us, 4 of 10 sources sound in one or two phases only, 12 sounds in each phase, 2000 runs, seeds 7000 to 8999
+  1 sources: before a turn: likely 0.0% (wrong -), sure 0.0% (wrong -), all 0.0% (wrong -). after one turn: likely 46.0% (wrong 0.2%), sure 0.0% (wrong -), all 46.0% (wrong 0.2%). after two turns: likely 48.5% (wrong 0.3%), sure 12.3% (wrong 0.0%), all 60.8% (wrong 0.2%).
+  2 sources: before a turn: likely 0.0% (wrong -), sure 0.0% (wrong -), all 0.0% (wrong -). after one turn: likely 29.6% (wrong 5.5%), sure 0.0% (wrong -), all 29.6% (wrong 5.5%). after two turns: likely 41.6% (wrong 4.1%), sure 3.3% (wrong 7.2%), all 45.0% (wrong 4.4%).
+  3 sources: before a turn: likely 0.0% (wrong -), sure 0.0% (wrong -), all 0.0% (wrong -). after one turn: likely 21.7% (wrong 12.7%), sure 0.0% (wrong -), all 21.7% (wrong 12.7%). after two turns: likely 34.2% (wrong 9.2%), sure 0.6% (wrong 7.0%), all 34.9% (wrong 9.1%).
+  5 sources: before a turn: likely 0.0% (wrong -), sure 0.0% (wrong -), all 0.0% (wrong -). after one turn: likely 13.3% (wrong 21.1%), sure 0.0% (wrong -), all 13.3% (wrong 21.1%). after two turns: likely 22.8% (wrong 17.7%), sure 0.2% (wrong 15.4%), all 23.0% (wrong 17.7%).
+
+=== ERROR=80 NOISE=15 TABLE=1 turn sim
+turnError 80 us, error of each sound 15 us, fixed error 40 us, 4 of 10 sources sound in one or two phases only, 12 sounds in each phase, 2000 runs, seeds 7000 to 8999
+  1 sources: before a turn: likely 0.0% (wrong -), sure 0.0% (wrong -), all 0.0% (wrong -). after one turn: likely 62.2% (wrong 0.2%), sure 0.0% (wrong -), all 62.2% (wrong 0.2%). after two turns: likely 43.7% (wrong 0.5%), sure 25.9% (wrong 0.0%), all 69.6% (wrong 0.3%).
+  2 sources: before a turn: likely 0.0% (wrong -), sure 0.0% (wrong -), all 0.0% (wrong -). after one turn: likely 38.6% (wrong 5.8%), sure 0.0% (wrong -), all 38.6% (wrong 5.8%). after two turns: likely 45.7% (wrong 4.9%), sure 7.0% (wrong 3.3%), all 52.7% (wrong 4.7%).
+  3 sources: before a turn: likely 0.0% (wrong -), sure 0.0% (wrong -), all 0.0% (wrong -). after one turn: likely 28.8% (wrong 12.9%), sure 0.0% (wrong -), all 28.8% (wrong 12.9%). after two turns: likely 39.1% (wrong 9.2%), sure 2.3% (wrong 3.7%), all 41.4% (wrong 8.9%).
+  5 sources: before a turn: likely 0.0% (wrong -), sure 0.0% (wrong -), all 0.0% (wrong -). after one turn: likely 18.4% (wrong 20.7%), sure 0.0% (wrong -), all 18.4% (wrong 20.7%). after two turns: likely 27.1% (wrong 19.3%), sure 0.7% (wrong 8.7%), all 27.8% (wrong 19.0%).
+
+=== ERROR=150 NOISE=15 TABLE=1 turn sim
+turnError 150 us, error of each sound 15 us, fixed error 40 us, 4 of 10 sources sound in one or two phases only, 12 sounds in each phase, 2000 runs, seeds 7000 to 8999
+  1 sources: before a turn: likely 0.0% (wrong -), sure 0.0% (wrong -), all 0.0% (wrong -). after one turn: likely 57.2% (wrong 0.1%), sure 0.0% (wrong -), all 57.2% (wrong 0.1%). after two turns: likely 49.0% (wrong 0.2%), sure 19.0% (wrong 0.0%), all 67.9% (wrong 0.1%).
+  2 sources: before a turn: likely 0.0% (wrong -), sure 0.0% (wrong -), all 0.0% (wrong -). after one turn: likely 33.5% (wrong 7.1%), sure 0.0% (wrong -), all 33.5% (wrong 7.1%). after two turns: likely 43.0% (wrong 5.9%), sure 6.0% (wrong 4.1%), all 49.1% (wrong 5.7%).
+  3 sources: before a turn: likely 0.0% (wrong -), sure 0.0% (wrong -), all 0.0% (wrong -). after one turn: likely 25.5% (wrong 13.9%), sure 0.0% (wrong -), all 25.5% (wrong 13.9%). after two turns: likely 35.2% (wrong 10.1%), sure 1.9% (wrong 4.1%), all 37.1% (wrong 9.8%).
+  5 sources: before a turn: likely 0.0% (wrong -), sure 0.0% (wrong -), all 0.0% (wrong -). after one turn: likely 16.0% (wrong 22.1%), sure 0.0% (wrong -), all 16.0% (wrong 22.1%). after two turns: likely 24.4% (wrong 19.7%), sure 0.8% (wrong 11.8%), all 25.2% (wrong 19.5%).
+
+=== ERROR=250 NOISE=15 TABLE=1 turn sim
+turnError 250 us, error of each sound 15 us, fixed error 40 us, 4 of 10 sources sound in one or two phases only, 12 sounds in each phase, 2000 runs, seeds 7000 to 8999
+  1 sources: before a turn: likely 0.0% (wrong -), sure 0.0% (wrong -), all 0.0% (wrong -). after one turn: likely 25.4% (wrong 0.0%), sure 0.0% (wrong -), all 25.4% (wrong 0.0%). after two turns: likely 45.1% (wrong 0.1%), sure 0.6% (wrong 0.0%), all 45.7% (wrong 0.1%).
+  2 sources: before a turn: likely 0.0% (wrong -), sure 0.0% (wrong -), all 0.0% (wrong -). after one turn: likely 12.5% (wrong 7.7%), sure 0.0% (wrong -), all 12.5% (wrong 7.7%). after two turns: likely 25.8% (wrong 5.9%), sure 0.1% (wrong 60.0%), all 25.8% (wrong 6.0%).
+  3 sources: before a turn: likely 0.0% (wrong -), sure 0.0% (wrong -), all 0.0% (wrong -). after one turn: likely 8.3% (wrong 13.1%), sure 0.0% (wrong -), all 8.3% (wrong 13.1%). after two turns: likely 17.6% (wrong 9.9%), sure 0.0% (wrong -), all 17.6% (wrong 9.9%).
+  5 sources: before a turn: likely 0.0% (wrong -), sure 0.0% (wrong -), all 0.0% (wrong -). after one turn: likely 4.4% (wrong 16.6%), sure 0.0% (wrong -), all 4.4% (wrong 16.6%). after two turns: likely 11.2% (wrong 18.8%), sure 0.0% (wrong -), all 11.2% (wrong 18.8%).
+
+=== ERROR=40 NOISE=100 TABLE=1 turn sim
+turnError 40 us, error of each sound 100 us, fixed error 40 us, 4 of 10 sources sound in one or two phases only, 12 sounds in each phase, 2000 runs, seeds 7000 to 8999
+  1 sources: before a turn: likely 0.0% (wrong -), sure 0.0% (wrong -), all 0.0% (wrong -). after one turn: likely 18.7% (wrong 3.4%), sure 0.0% (wrong -), all 18.7% (wrong 3.4%). after two turns: likely 32.4% (wrong 3.5%), sure 0.6% (wrong 0.0%), all 33.0% (wrong 3.4%).
+  2 sources: before a turn: likely 0.0% (wrong -), sure 0.0% (wrong -), all 0.0% (wrong -). after one turn: likely 13.4% (wrong 15.9%), sure 0.0% (wrong -), all 13.4% (wrong 15.9%). after two turns: likely 22.7% (wrong 14.2%), sure 0.2% (wrong 2.8%), all 23.0% (wrong 14.1%).
+  3 sources: before a turn: likely 0.0% (wrong -), sure 0.0% (wrong -), all 0.0% (wrong -). after one turn: likely 10.5% (wrong 23.1%), sure 0.0% (wrong -), all 10.5% (wrong 23.1%). after two turns: likely 18.1% (wrong 21.1%), sure 0.2% (wrong 8.0%), all 18.3% (wrong 21.0%).
+  5 sources: before a turn: likely 0.0% (wrong -), sure 0.0% (wrong -), all 0.0% (wrong -). after one turn: likely 8.2% (wrong 29.5%), sure 0.0% (wrong -), all 8.2% (wrong 29.5%). after two turns: likely 14.4% (wrong 30.6%), sure 0.1% (wrong 19.0%), all 14.5% (wrong 30.4%).
+
+=== ERROR=80 NOISE=100 TABLE=1 turn sim
+turnError 80 us, error of each sound 100 us, fixed error 40 us, 4 of 10 sources sound in one or two phases only, 12 sounds in each phase, 2000 runs, seeds 7000 to 8999
+  1 sources: before a turn: likely 0.0% (wrong -), sure 0.0% (wrong -), all 0.0% (wrong -). after one turn: likely 27.4% (wrong 3.5%), sure 0.0% (wrong -), all 27.4% (wrong 3.5%). after two turns: likely 35.0% (wrong 4.1%), sure 4.6% (wrong 1.1%), all 39.6% (wrong 3.8%).
+  2 sources: before a turn: likely 0.0% (wrong -), sure 0.0% (wrong -), all 0.0% (wrong -). after one turn: likely 19.8% (wrong 15.4%), sure 0.0% (wrong -), all 19.8% (wrong 15.4%). after two turns: likely 27.1% (wrong 14.9%), sure 2.4% (wrong 12.1%), all 29.5% (wrong 14.7%).
+  3 sources: before a turn: likely 0.0% (wrong -), sure 0.0% (wrong -), all 0.0% (wrong -). after one turn: likely 15.9% (wrong 22.7%), sure 0.0% (wrong -), all 15.9% (wrong 22.7%). after two turns: likely 23.1% (wrong 21.7%), sure 1.1% (wrong 18.3%), all 24.2% (wrong 21.5%).
+  5 sources: before a turn: likely 0.0% (wrong -), sure 0.0% (wrong -), all 0.0% (wrong -). after one turn: likely 12.7% (wrong 30.4%), sure 0.0% (wrong -), all 12.7% (wrong 30.4%). after two turns: likely 19.1% (wrong 31.1%), sure 0.6% (wrong 22.8%), all 19.7% (wrong 30.9%).
+
+=== ERROR=150 NOISE=100 TABLE=1 turn sim
+turnError 150 us, error of each sound 100 us, fixed error 40 us, 4 of 10 sources sound in one or two phases only, 12 sounds in each phase, 2000 runs, seeds 7000 to 8999
+  1 sources: before a turn: likely 0.0% (wrong -), sure 0.0% (wrong -), all 0.0% (wrong -). after one turn: likely 25.8% (wrong 3.7%), sure 0.0% (wrong -), all 25.8% (wrong 3.7%). after two turns: likely 33.4% (wrong 4.0%), sure 4.8% (wrong 1.7%), all 38.1% (wrong 3.7%).
+  2 sources: before a turn: likely 0.0% (wrong -), sure 0.0% (wrong -), all 0.0% (wrong -). after one turn: likely 18.9% (wrong 18.6%), sure 0.0% (wrong -), all 18.9% (wrong 18.6%). after two turns: likely 26.4% (wrong 16.3%), sure 2.2% (wrong 12.6%), all 28.6% (wrong 16.0%).
+  3 sources: before a turn: likely 0.0% (wrong -), sure 0.0% (wrong -), all 0.0% (wrong -). after one turn: likely 15.6% (wrong 24.7%), sure 0.0% (wrong -), all 15.6% (wrong 24.7%). after two turns: likely 21.8% (wrong 22.7%), sure 1.6% (wrong 20.8%), all 23.4% (wrong 22.5%).
+  5 sources: before a turn: likely 0.0% (wrong -), sure 0.0% (wrong -), all 0.0% (wrong -). after one turn: likely 13.3% (wrong 31.5%), sure 0.0% (wrong -), all 13.3% (wrong 31.5%). after two turns: likely 18.7% (wrong 32.2%), sure 0.7% (wrong 17.5%), all 19.4% (wrong 31.7%).
+
+=== ERROR=250 NOISE=100 TABLE=1 turn sim
+turnError 250 us, error of each sound 100 us, fixed error 40 us, 4 of 10 sources sound in one or two phases only, 12 sounds in each phase, 2000 runs, seeds 7000 to 8999
+  1 sources: before a turn: likely 0.0% (wrong -), sure 0.0% (wrong -), all 0.0% (wrong -). after one turn: likely 9.9% (wrong 3.9%), sure 0.0% (wrong -), all 9.9% (wrong 3.9%). after two turns: likely 22.3% (wrong 3.6%), sure 0.1% (wrong 0.0%), all 22.3% (wrong 3.6%).
+  2 sources: before a turn: likely 0.0% (wrong -), sure 0.0% (wrong -), all 0.0% (wrong -). after one turn: likely 6.9% (wrong 18.8%), sure 0.0% (wrong -), all 6.9% (wrong 18.8%). after two turns: likely 15.1% (wrong 13.8%), sure 0.0% (wrong 0.0%), all 15.2% (wrong 13.8%).
+  3 sources: before a turn: likely 0.0% (wrong -), sure 0.0% (wrong -), all 0.0% (wrong -). after one turn: likely 5.6% (wrong 23.9%), sure 0.0% (wrong -), all 5.6% (wrong 23.9%). after two turns: likely 12.3% (wrong 22.9%), sure 0.1% (wrong 41.7%), all 12.3% (wrong 23.0%).
+  5 sources: before a turn: likely 0.0% (wrong -), sure 0.0% (wrong -), all 0.0% (wrong -). after one turn: likely 4.1% (wrong 32.0%), sure 0.0% (wrong -), all 4.1% (wrong 32.0%). after two turns: likely 8.8% (wrong 29.7%), sure 0.0% (wrong -), all 8.8% (wrong 29.7%).
+
+=== ERROR=40 NOISE=15 FIXED=100 TABLE=1 turn sim
+turnError 40 us, error of each sound 15 us, fixed error 100 us, 4 of 10 sources sound in one or two phases only, 12 sounds in each phase, 2000 runs, seeds 7000 to 8999
+  1 sources: before a turn: likely 0.0% (wrong -), sure 0.0% (wrong -), all 0.0% (wrong -). after one turn: likely 26.2% (wrong 8.4%), sure 0.0% (wrong -), all 26.2% (wrong 8.4%). after two turns: likely 34.9% (wrong 6.5%), sure 4.1% (wrong 1.0%), all 39.1% (wrong 6.0%).
+  2 sources: before a turn: likely 0.0% (wrong -), sure 0.0% (wrong -), all 0.0% (wrong -). after one turn: likely 20.8% (wrong 18.8%), sure 0.0% (wrong -), all 20.8% (wrong 18.8%). after two turns: likely 29.5% (wrong 15.1%), sure 1.2% (wrong 11.8%), all 30.7% (wrong 14.9%).
+  3 sources: before a turn: likely 0.0% (wrong -), sure 0.0% (wrong -), all 0.0% (wrong -). after one turn: likely 16.3% (wrong 23.6%), sure 0.0% (wrong -), all 16.3% (wrong 23.6%). after two turns: likely 25.0% (wrong 20.2%), sure 0.3% (wrong 18.8%), all 25.3% (wrong 20.2%).
+  5 sources: before a turn: likely 0.0% (wrong -), sure 0.0% (wrong -), all 0.0% (wrong -). after one turn: likely 10.9% (wrong 32.2%), sure 0.0% (wrong -), all 10.9% (wrong 32.2%). after two turns: likely 18.4% (wrong 30.8%), sure 0.1% (wrong 6.7%), all 18.5% (wrong 30.7%).
+
+=== ERROR=80 NOISE=15 FIXED=100 TABLE=1 turn sim
+turnError 80 us, error of each sound 15 us, fixed error 100 us, 4 of 10 sources sound in one or two phases only, 12 sounds in each phase, 2000 runs, seeds 7000 to 8999
+  1 sources: before a turn: likely 0.0% (wrong -), sure 0.0% (wrong -), all 0.0% (wrong -). after one turn: likely 41.2% (wrong 8.4%), sure 0.0% (wrong -), all 41.2% (wrong 8.4%). after two turns: likely 42.5% (wrong 7.3%), sure 10.5% (wrong 1.3%), all 53.0% (wrong 6.1%).
+  2 sources: before a turn: likely 0.0% (wrong -), sure 0.0% (wrong -), all 0.0% (wrong -). after one turn: likely 28.4% (wrong 15.6%), sure 0.0% (wrong -), all 28.4% (wrong 15.6%). after two turns: likely 36.5% (wrong 15.3%), sure 3.7% (wrong 8.6%), all 40.2% (wrong 14.6%).
+  3 sources: before a turn: likely 0.0% (wrong -), sure 0.0% (wrong -), all 0.0% (wrong -). after one turn: likely 21.9% (wrong 22.2%), sure 0.0% (wrong -), all 21.9% (wrong 22.2%). after two turns: likely 30.2% (wrong 19.6%), sure 1.3% (wrong 11.9%), all 31.4% (wrong 19.3%).
+  5 sources: before a turn: likely 0.0% (wrong -), sure 0.0% (wrong -), all 0.0% (wrong -). after one turn: likely 15.2% (wrong 30.2%), sure 0.0% (wrong -), all 15.2% (wrong 30.2%). after two turns: likely 22.9% (wrong 30.4%), sure 0.5% (wrong 24.7%), all 23.4% (wrong 30.3%).
+
+=== ERROR=150 NOISE=15 FIXED=100 TABLE=1 turn sim
+turnError 150 us, error of each sound 15 us, fixed error 100 us, 4 of 10 sources sound in one or two phases only, 12 sounds in each phase, 2000 runs, seeds 7000 to 8999
+  1 sources: before a turn: likely 0.0% (wrong -), sure 0.0% (wrong -), all 0.0% (wrong -). after one turn: likely 43.7% (wrong 8.4%), sure 0.0% (wrong -), all 43.7% (wrong 8.4%). after two turns: likely 43.7% (wrong 7.4%), sure 11.7% (wrong 3.0%), all 55.4% (wrong 6.4%).
+  2 sources: before a turn: likely 0.0% (wrong -), sure 0.0% (wrong -), all 0.0% (wrong -). after one turn: likely 28.5% (wrong 17.1%), sure 0.0% (wrong -), all 28.5% (wrong 17.1%). after two turns: likely 35.6% (wrong 15.9%), sure 4.3% (wrong 12.1%), all 39.8% (wrong 15.5%).
+  3 sources: before a turn: likely 0.0% (wrong -), sure 0.0% (wrong -), all 0.0% (wrong -). after one turn: likely 21.9% (wrong 22.1%), sure 0.0% (wrong -), all 21.9% (wrong 22.1%). after two turns: likely 27.9% (wrong 20.9%), sure 1.6% (wrong 9.5%), all 29.6% (wrong 20.3%).
+  5 sources: before a turn: likely 0.0% (wrong -), sure 0.0% (wrong -), all 0.0% (wrong -). after one turn: likely 14.1% (wrong 29.3%), sure 0.0% (wrong -), all 14.1% (wrong 29.3%). after two turns: likely 21.5% (wrong 30.6%), sure 0.5% (wrong 17.4%), all 21.9% (wrong 30.3%).
+
+=== ERROR=250 NOISE=15 FIXED=100 TABLE=1 turn sim
+turnError 250 us, error of each sound 15 us, fixed error 100 us, 4 of 10 sources sound in one or two phases only, 12 sounds in each phase, 2000 runs, seeds 7000 to 8999
+  1 sources: before a turn: likely 0.0% (wrong -), sure 0.0% (wrong -), all 0.0% (wrong -). after one turn: likely 20.7% (wrong 11.1%), sure 0.0% (wrong -), all 20.7% (wrong 11.1%). after two turns: likely 36.2% (wrong 6.9%), sure 0.4% (wrong 0.0%), all 36.6% (wrong 6.8%).
+  2 sources: before a turn: likely 0.0% (wrong -), sure 0.0% (wrong -), all 0.0% (wrong -). after one turn: likely 11.2% (wrong 18.3%), sure 0.0% (wrong -), all 11.2% (wrong 18.3%). after two turns: likely 20.6% (wrong 15.4%), sure 0.0% (wrong 0.0%), all 20.6% (wrong 15.4%).
+  3 sources: before a turn: likely 0.0% (wrong -), sure 0.0% (wrong -), all 0.0% (wrong -). after one turn: likely 7.5% (wrong 22.7%), sure 0.0% (wrong -), all 7.5% (wrong 22.7%). after two turns: likely 14.5% (wrong 20.1%), sure 0.0% (wrong -), all 14.5% (wrong 20.1%).
+  5 sources: before a turn: likely 0.0% (wrong -), sure 0.0% (wrong -), all 0.0% (wrong -). after one turn: likely 4.2% (wrong 23.9%), sure 0.0% (wrong -), all 4.2% (wrong 23.9%). after two turns: likely 9.5% (wrong 27.1%), sure 0.0% (wrong -), all 9.5% (wrong 27.1%).
