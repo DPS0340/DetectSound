@@ -83,7 +83,7 @@ Claude, an AI model of Anthropic, wrote parts of the software, the simulation pr
 
 ## Citation
 
-If you use this code or the paper, cite the preprint. The entry is also in [`CITATION.bib`](CITATION.bib). This file is for a citation of this work. It is not the same as `paper/references.bib`, which holds the works that the paper cites. The list of authors is not final.
+If you use this code or the paper, cite the preprint. The same data is in [`CITATION.cff`](CITATION.cff), which GitHub reads for the "Cite this repository" button. This file is for a citation of this work. It is not the same as `paper/references.bib`, which holds the works that the paper cites. The list of authors is not final.
 
 ```bibtex
 @misc{lee2026detectsound,

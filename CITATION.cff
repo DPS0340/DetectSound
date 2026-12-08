@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this software or the paper, cite the preprint."
+title: "DetectSound"
+type: software
+authors:
+  - family-names: Lee
+    given-names: Jiho
+    affiliation: "Tech University of Korea"
+  - family-names: Jeon
+    given-names: Gwangil
+    affiliation: "Tech University of Korea"
+repository-code: "https://github.com/DPS0340/DetectSound"
+url: "https://github.com/DPS0340/DetectSound"
+license: MIT
+preferred-citation:
+  type: unpublished
+  title: "A Self-Calibrating Phone and Watch Microphone Array From Ambient Sound for Sound Direction Awareness"
+  authors:
+    - family-names: Lee
+      given-names: Jiho
+    - family-names: Jeon
+      given-names: Gwangil
+  year: 2026
+  month: 12
+  notes: "Preprint, not peer reviewed"
+  url: "https://github.com/DPS0340/DetectSound"

@@ -83,7 +83,7 @@ Anthropic의 AI 모델 Claude가 소프트웨어의 일부, 모의실험 프로�
 
 ## 인용
 
-이 코드나 논문을 사용하면 프리프린트를 인용해 주십시오. 같은 항목이 [`CITATION.bib`](CITATION.bib)에도 있습니다. 이 파일은 이 연구를 인용할 때 쓰는 것입니다. 논문이 인용한 문헌을 담은 `paper/references.bib`와는 다른 파일입니다. 저자 목록은 아직 확정되지 않았습니다.
+이 코드나 논문을 사용하면 프리프린트를 인용해 주십시오. 같은 정보가 [`CITATION.cff`](CITATION.cff)에도 있습니다. GitHub의 "Cite this repository" 버튼이 이 파일을 읽습니다. 이 파일은 이 연구를 인용할 때 쓰는 것입니다. 논문이 인용한 문헌을 담은 `paper/references.bib`와는 다른 파일입니다. 저자 목록은 아직 확정되지 않았습니다.
 
 ```bibtex
 @misc{lee2026detectsound,
