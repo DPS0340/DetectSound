@@ -37,3 +37,6 @@ probe/turn/sim
 
 # Claude Code files of one user
 .claude/settings.local.json
+
+# Noise files of the hard table test. probe/testsound/make_noise.py makes them.
+probe/testsound/*.wav
