@@ -1,0 +1,55 @@
+Place of the watch on the voice and clap recordings of 2026-12-08, run again on 2026-12-09.
+True place in both recordings: the watch lay at the left side of the iPhone, about 90 degrees from the top end, about 0.5 m away (not measured with a ruler to the centimeter).
+Present stereo calibration: baseline 0.126 m, channel offset -3 us. First calibration: baseline 0.103 m, channel offset +54 us.
+Program: probe/replay/main.swift with Shared/SelfCalibration.swift. REACH=0.5 gives the ruler distance to the estimator.
+The line 'with the UWB distance' uses the ruler distance when REACH is set.
+
+=== voice, present calibration: replay recordings/2026-12-08-voice/phone-voice-kept.log
+86 sounds, 1 during a move, 1 still parts
+part 1: 85 sounds, second 0 to 77, top end at 339, UWB none
+  sounds alone: 0.33 m, 124 degrees right of the top end or 124 degrees left of the top end. belief 0.73, groups of angles 6, drift -11.4 ppm: not sure
+
+=== voice, present calibration, REACH=0.5
+86 sounds, 1 during a move, 1 still parts
+part 1: 85 sounds, second 0 to 77, top end at 339, UWB 0.50 m
+  sounds alone: 0.33 m, 124 degrees right of the top end or 124 degrees left of the top end. belief 0.73, groups of angles 6, drift -11.4 ppm: not sure
+  with the UWB distance: 0.46 m, 120 degrees right of the top end or 120 degrees left of the top end. belief 0.99, groups of angles 6, drift -0.1 ppm: SURE
+
+=== voice, first calibration (constants changed in a copy of the program)
+86 sounds, 1 during a move, 1 still parts
+part 1: 85 sounds, second 0 to 77, top end at 339, UWB none
+  sounds alone: 0.26 m, 105 degrees left of the top end or 105 degrees right of the top end. belief 0.88, groups of angles 6, drift -20.6 ppm: not sure
+
+=== voice, first calibration, REACH=0.5
+86 sounds, 1 during a move, 1 still parts
+part 1: 85 sounds, second 0 to 77, top end at 339, UWB 0.50 m
+  sounds alone: 0.26 m, 105 degrees left of the top end or 105 degrees right of the top end. belief 0.88, groups of angles 6, drift -20.6 ppm: not sure
+  with the UWB distance: 0.46 m, 120 degrees right of the top end or 120 degrees left of the top end. belief 0.97, groups of angles 6, drift -7.5 ppm: SURE
+
+=== clap, present calibration: replay recordings/2026-12-08-clap/phone-clap-kept.log
+117 sounds, 3 during a move, 2 still parts
+part 1: 14 sounds, second 0 to 8, top end at 313, UWB 0.45 m
+  sounds alone: 0.46 m, 3 degrees left of the top end or 3 degrees right of the top end. belief 0.01, groups of angles 1, drift -7.8 ppm: not sure
+  with the UWB distance: 0.46 m, 3 degrees left of the top end or 3 degrees right of the top end. belief 0.08, groups of angles 1, drift -7.8 ppm: not sure
+part 2: 100 sounds, second 10 to 72, top end at 313, UWB 0.51 m
+  sounds alone: 0.25 m, 125 degrees right of the top end or 125 degrees left of the top end. belief 0.95, groups of angles 5, drift -13.1 ppm: SURE
+  with the UWB distance: 0.48 m, 147 degrees left of the top end or 147 degrees right of the top end. belief 1.00, groups of angles 5, drift -12.5 ppm: SURE
+
+=== clap, first calibration (constants changed in a copy of the program)
+117 sounds, 3 during a move, 2 still parts
+part 1: 14 sounds, second 0 to 8, top end at 313, UWB 0.45 m
+  sounds alone: 0.90 m, 112 degrees right of the top end or 112 degrees left of the top end. belief 0.01, groups of angles 1, drift -7.9 ppm: not sure
+  with the UWB distance: 0.48 m, 102 degrees right of the top end or 102 degrees left of the top end. belief 0.09, groups of angles 1, drift -7.7 ppm: not sure
+part 2: 100 sounds, second 10 to 72, top end at 313, UWB 0.51 m
+  sounds alone: 0.19 m, 101 degrees right of the top end or 101 degrees left of the top end. belief 0.82, groups of angles 6, drift -14.3 ppm: not sure
+  with the UWB distance: 0.48 m, 135 degrees right of the top end or 135 degrees left of the top end. belief 0.88, groups of angles 6, drift -10.9 ppm: not sure
+
+=== The same recordings through the estimator as the app runs it (probe/place/main.swift with Shared/WatchPlace.swift), present calibration, last three calculations
+voice:
+  114 s: sounds 69, weak 28, moves 0, groups 4, belief 0.58, spread 0.08, of groups 0.14, place 0.33 m at 119 degrees from the top end (side not known), UWB none, drift -12.9 ppm, not sure, 0.15 s
+  118 s: sounds 75, weak 30, moves 0, groups 5, belief 0.70, spread 0.10, of groups 0.25, place 0.33 m at 119 degrees from the top end (side not known), UWB none, drift -13.2 ppm, likely, 0.16 s
+  124 s: sounds 82, weak 32, moves 0, groups 6, belief 0.72, spread 0.13, of groups 0.24, place 0.34 m at 118 degrees from the top end (side not known), UWB none, drift -11.4 ppm, likely, 0.19 s
+clap:
+   61 s: sounds 79, weak 13, moves 0, groups 5, belief 1.00, spread 0.53, of groups 0.67, place 0.53 m at 149 degrees from the top end (side not known), UWB 0.51, drift -16.3 ppm, SURE, 0.03 s
+   66 s: sounds 88, weak 13, moves 0, groups 5, belief 1.00, spread 0.42, of groups 0.52, place 0.48 m at 146 degrees from the top end (side not known), UWB 0.51, drift -13.8 ppm, SURE, 0.03 s
+   71 s: sounds 97, weak 13, moves 0, groups 5, belief 1.00, spread 0.36, of groups 0.50, place 0.48 m at 146 degrees from the top end (side not known), UWB 0.51, drift -12.7 ppm, SURE, 0.03 s
