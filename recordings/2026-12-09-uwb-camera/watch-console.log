@@ -1,0 +1,17 @@
+1796825621.047 Launched application with com.StudiedPeople.DetectSound.watchkitapp bundle identifier.
+1796825621.050 Waiting for the application to terminate…
+1796825621.165 [compass] correction -27 degrees from the calibration
+1796825621.268 [pair] activation 2 : reachable=false companionInstalled=true
+1796825621.273 [cost] start,1796825621.212,watch
+1796825621.273 [cost] minute,1796825621.214,0.20,0.0,55,unplugged,nominal,0,0.0,6,active
+1796825621.273 [compass] correction -27 degrees from the calibration
+1796825622.011 [pair] uwb: this device can measure distance=true direction=false camera assistance=false
+1796825622.093 [pair] ping skipped: activated=true reachable=false
+1796825622.146 [pair] reachability changed: reachable=true companionInstalled=true
+1796825622.151 [compass] system 273, motion 272 wrist left crown left, before the guard 272, field 54 uT (earth 50.6), magnet near, no good heading yet, correction +0, note of north none
+1796825622.462 [pair] uwb: measurement started
+1796825622.462 [pair] ping reply: delay 283 ms, beacon none, app state 0, keep alive off
+1796825622.478 [pair] keep alive: session started
+1796825622.621 [pair] keep alive: state 1 -> 2
+1796825623.791 [pair] uwb: distance 0.42 m, direction none
+1796825624.947 App terminated due to signal 9.

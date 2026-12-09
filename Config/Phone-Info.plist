@@ -2,6 +2,8 @@
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 <plist version="1.0">
 <dict>
+	<key>NSCameraUsageDescription</key>
+	<string>시험 모드에서 워치의 방향을 재기 위해 카메라를 사용합니다. 사진이나 영상은 저장하지 않습니다.</string>
 	<key>NSNearbyInteractionUsageDescription</key>
 	<string>iPhone과 워치 사이의 거리를 재서 소리의 방위를 더 정확하게 구합니다.</string>
 	<key>UIBackgroundModes</key>

@@ -1,0 +1,43 @@
+UWB direction with camera assistance, 2026-12-09 (late evening)
+
+Purpose: find whether the iPhone gets a direction to the Apple Watch from
+UWB when the session uses camera assistance (isCameraAssistanceEnabled).
+
+Devices: iPhone 16 Pro (case on) and Apple Watch. The iPhone app ran with
+-uwbCamera YES -costTest YES. The watch app ran with -costTest YES.
+The iPhone reports: distance=true direction=false camera assistance=true.
+The watch reports: distance=true direction=false camera assistance=false.
+
+Place: a room at home with the usual light of the evening. The light level
+was not measured.
+
+The watch was on the left wrist of the user during the two parts. The user
+held the iPhone upright in the right hand, with the back camera toward the
+watch. The distance from UWB was 0.2 to 0.3 m in the pose test (the plan
+said 1 m, which a person cannot do with a watch on the own wrist).
+
+Part 1, first check (marks.txt, "first check"): slow moves of the iPhone to
+the left and right and up and down, about 30 s, no fixed places.
+
+Part 2, pose test (marks.txt, "pose test"): moves first, then stops of
+about 10 s. The user said after the test that the order was: toward the
+watch, about 45 right, about 90 right, toward the watch, about 45 left,
+about 90 left, toward the watch, back to the watch. The angles of the turns
+were not measured. The compass of the iPhone is the only reference, one
+value each 3 s, and it is not a firm one: the iPhone was upright, the
+system gave its accuracy as 10 to 30 degrees, and the two heading values in
+the record (system and motion) differ by more than 100 degrees in some
+parts.
+
+Files: phone-console.log (lines "uwb camera:" two times per second),
+watch-console.log (the first start, the system stopped the watch app after
+4 s, cause not known), watch-console-2.log, phone-cost.csv, watch-cost.csv,
+marks.txt, result.txt.
+
+Later runs of the same night (result-accuracy.txt): from the third run the
+app gave its own camera tracking to the UWB session and wrote the lines
+"uwb pose:". Logs: phone-console-2.log (no link between the devices, no
+values), phone-console-3.log with watch-console-4.log (third run),
+phone-console-4.log with watch-console-5.log (fourth run, with the roll
+axes), phone-console-6.log with watch-console-6.log (fifth run).
+watch-console-3.log is a start of the watch app without a link.

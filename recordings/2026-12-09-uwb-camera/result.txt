@@ -1,0 +1,70 @@
+Result of the test of UWB direction with camera assistance, 2026-12-09
+
+1. The session runs. An iPhone 16 Pro runs NINearbyPeerConfiguration with
+   camera assistance when the other device is an Apple Watch. The distance
+   comes as before.
+
+2. The direction vector (NINearbyObject.direction) never came: 0 of all
+   lines in the two parts.
+
+3. The horizontal angle (NINearbyObject.horizontalAngle) came while the
+   user moved the iPhone. First check: 57 of 197 lines of the 100 s before
+   the user said that the moves were done. Pose test: 116 of 277 lines.
+   The vertical estimate was "same" for each line with an angle.
+
+4. Time to the first angle and to convergence. The states start anew
+   with an empty reason, and then go through insufficientMovement,
+   insufficientHorizontalSweep and insufficientVerticalSweep.
+   First check: a new start of the states, the first angle 13 s later,
+   "converged" 39 s later. An earlier time gave angles for 2.5 s only.
+   2 s after "converged" the state was insufficientLighting and the angle
+   stopped (the iPhone probably lay down then, not confirmed).
+   Pose test: a new start of the states 33 s after the start of the part,
+   the first angle 44 s after that (at the change to
+   insufficientVerticalSweep), "converged" 98 s after it. So the angles
+   of the stops below came before the state "converged".
+
+5. Steady parts of the angle in the pose test (angle within 8 degrees for
+   2 s or longer). "Compass" is the system heading of the iPhone in the
+   part. "Expected" uses the heading 347 of the still time before the turns
+   as the line to the watch, and a positive angle as "the watch is to the
+   right of the line of the back camera".
+
+   time s        angle   distance  compass     expected       agree
+    78 to  81     -18    0.30 m    54, 61      about -70      no (52 off)
+    83 to  85    -157    0.28 m    135, 156    -148 to -169   yes
+    86 to  89    -172    0.28 m    156, 149    -162 to -169   yes
+    91 to  95      -7    0.24 m    352, 333    -5 to +14      yes
+    97 to  99     +53    0.30 m    333, 301    +14 to +46     near (7 off)
+   100 to 106    -145    0.31 m    236, 194    +111 to +153   no
+   107 to 118     +19    0.23 m    329         +18            yes
+   124 to 131     -51    0.25 m    236, 199    +111 to +148   no
+
+   Five of eight parts agree with the compass within about 15 degrees.
+   Three do not, two of them by more than 100 degrees. The record also
+   has one jump of 180 degrees between two lines (-17 to +163).
+   The sign of the angle agrees with "positive is to the right".
+
+6. This test gives no accuracy value. The reference is the compass of an
+   upright iPhone, the distance was only 0.2 to 0.3 m (a move of the hand
+   by 10 cm changes the true direction by 20 degrees or more), and the
+   turns were not measured.
+
+7. Without the view of the camera there is no angle: when the iPhone lay
+   down, the state went to insufficientLighting and the angle stopped,
+   while the distance continued.
+
+8. Load of the iPhone with camera assistance: 54 to 76 percent of one core
+   (seven minutes), memory 217 to 263 MB. Without it, on the screen, the
+   app used 11 to 14 percent and 45 to 48 MB. The battery level of the
+   iPhone went from 50 to 45 percent in these minutes (the level reads in
+   steps of 5). The watch used 27 to 28 percent of one core, as before.
+
+9. UWB distance with the watch on the wrist: 81 distance lines in 7
+   minutes (one line each 5 s), no "suspended" line. With the watch on the
+   table off the wrist (place test of the same day) the session was
+   suspended.
+
+Not done: watch at measured places (0.5 m and 1.0 m by a ruler) with the
+watch off the wrist, the iPhone flat on a table from the start, the camera
+covered after convergence, a bright room against a dark room.

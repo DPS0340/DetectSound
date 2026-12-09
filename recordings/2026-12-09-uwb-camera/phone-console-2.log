@@ -1,0 +1,133 @@
+1796826292.081 Launched application with com.StudiedPeople.DetectSound bundle identifier.
+1796826292.082 Waiting for the application to terminate…
+1796826292.146 [compass] correction 0 degrees
+1796826292.150 [pair] activation 2 : reachable=false paired=true watchAppInstalled=true
+1796826292.166 [cost] start,1796826292.168,phone
+1796826292.172 [cost] minute,1796826292.168,0.12,0.0,45,unplugged,nominal,0,0.0,13,inactive
+1796826292.172 [compass] correction 0 degrees
+1796826292.227 [stereo] microphone Bottom: patterns ["Omnidirectional"]
+1796826292.227 [stereo] microphone Front: patterns ["Omnidirectional", "Cardioid", "Cardioid", "Stereo"]
+1796826292.227 [stereo] microphone Back: patterns ["Omnidirectional", "Subcardioid", "Stereo"]
+1796826292.274 [stereo] asked for stereo from Front, input channels now 2
+1796826292.280 [direction] without beacons: input 2 channels, 48000 Hz, mode AVAudioSessionModeDefault
+1796826292.466 [pair] clock: drift from the last run 13.4 ppm
+1796826292.473 [pair] uwb: this device can measure distance=true direction=false camera assistance=true
+1796826292.574 [compass] system 343, motion 343, field 204 uT, accuracy of the system compass 30 degrees
+1796826292.766 [direction] block: time -297 us (plain same), level 59 dB (room 0), top end at 343, level of the axis 1.00
+1796826292.954 [direction] block: time -294 us (plain same), level 59 dB (room 0), top end at 343, level of the axis 1.00
+1796826292.954 [direction] sound: time -294 us (2 blocks, range 3 us), 132 degrees from the top end, bearing 115 or 211, 10 us of error is 1.8 degrees
+1796826293.247 [direction] block: time -294 us (plain same), level 62 dB (room 0), top end at 343, level of the axis 1.00
+1796826293.464 [direction] block: time -301 us (plain same), level 57 dB (room 0), top end at 343, level of the axis 1.00
+1796826293.464 [direction] sound: time -294 us (4 blocks, range 7 us), 132 degrees from the top end, bearing 115 or 211, 10 us of error is 1.8 degrees
+1796826293.760 [direction] block: time -298 us (plain same), level 59 dB (room 0), top end at 343, level of the axis 1.00
+1796826293.968 [direction] block: time -299 us (plain same), level 61 dB (room 0), top end at 343, level of the axis 1.00
+1796826294.265 [direction] block: time -284 us (plain same), level 61 dB (room 0), top end at 343, level of the axis 1.00
+1796826294.265 [direction] sound: time -297 us (7 blocks, range 17 us), 133 degrees from the top end, bearing 116 or 211, 10 us of error is 1.8 degrees
+1796826294.443 [direction] block: time -301 us (plain same), level 58 dB (room 0), top end at 343, level of the axis 1.00
+1796826294.742 [direction] block: time -299 us (plain same), level 59 dB (room 0), top end at 343, level of the axis 1.00
+1796826294.955 [direction] block: time -300 us (plain same), level 61 dB (room 0), top end at 343, level of the axis 1.00
+1796826294.955 [direction] sound: time -299 us (7 blocks, range 17 us), 133 degrees from the top end, bearing 116 or 210, 10 us of error is 1.8 degrees
+1796826295.254 [direction] block: time -298 us (plain same), level 60 dB (room 0), top end at 343, level of the axis 1.00
+1796826295.462 [direction] block: time -301 us (plain same), level 59 dB (room 0), top end at 343, level of the axis 1.00
+1796826295.462 [direction] sound: time -299 us (6 blocks, range 17 us), 133 degrees from the top end, bearing 116 or 210, 10 us of error is 1.8 degrees
+1796826295.587 [compass] system 343, motion 343, field 205 uT, accuracy of the system compass 30 degrees
+1796826295.760 [direction] block: time -298 us (plain same), level 62 dB (room 0), top end at 343, level of the axis 1.00
+1796826295.961 [direction] block: time -295 us (plain same), level 59 dB (room 0), top end at 343, level of the axis 1.00
+1796826296.260 [direction] block: time -295 us (plain same), level 58 dB (room 0), top end at 343, level of the axis 1.00
+1796826296.260 [direction] sound: time -298 us (6 blocks, range 6 us), 133 degrees from the top end, bearing 116 or 210, 10 us of error is 1.8 degrees
+1796826296.451 [direction] block: time -305 us (plain same), level 59 dB (room 0), top end at 343, level of the axis 1.00
+1796826296.743 [direction] block: time -304 us (plain same), level 60 dB (room 0), top end at 343, level of the axis 1.00
+1796826296.949 [direction] block: time -304 us (plain same), level 60 dB (room 0), top end at 343, level of the axis 1.00
+1796826296.949 [direction] sound: time -301 us (7 blocks, range 10 us), 133 degrees from the top end, bearing 116 or 210, 10 us of error is 1.8 degrees
+1796826297.249 [direction] block: time -299 us (plain same), level 60 dB (room 0), top end at 343, level of the axis 1.00
+1796826298.600 [compass] system 343, motion 343, field 205 uT, accuracy of the system compass 30 degrees
+1796826301.613 [compass] system 343, motion 343, field 204 uT, accuracy of the system compass 30 degrees
+1796826304.627 [compass] system 343, motion 343, field 205 uT, accuracy of the system compass 30 degrees
+1796826307.644 [compass] system 343, motion 343, field 204 uT, accuracy of the system compass 30 degrees
+1796826308.375 [pair] tracker: the watch moved 0.13 m toward 202 in its own frame, compass not trusted, tracker has no north yet, up -0.29 m, in 3.33 s, started 3.8 s ago
+1796826310.653 [compass] system 343, motion 343, field 204 uT, accuracy of the system compass 30 degrees
+1796826312.122 [pair] tracker: the watch moved 0.60 m toward 16 in its own frame, compass not trusted, tracker has no north yet, up -0.51 m, in 2.29 s, started 2.8 s ago
+1796826313.667 [compass] system 343, motion 343, field 204 uT, accuracy of the system compass 30 degrees
+1796826316.680 [compass] system 343, motion 343, field 204 uT, accuracy of the system compass 30 degrees
+1796826319.693 [compass] system 343, motion 343, field 204 uT, accuracy of the system compass 30 degrees
+1796826322.707 [compass] system 343, motion 343, field 205 uT, accuracy of the system compass 30 degrees
+1796826325.723 [compass] system 343, motion 343, field 204 uT, accuracy of the system compass 30 degrees
+1796826328.736 [compass] system 343, motion 343, field 204 uT, accuracy of the system compass 30 degrees
+1796826329.759 [direction] block: time -286 us (plain -289), level 67 dB (room 53), top end at 343, level of the axis 1.00
+1796826331.747 [compass] system 343, motion 343, field 203 uT, accuracy of the system compass 30 degrees
+1796826333.088 [pair] tracker: the watch moved for 4.8 s without a rest
+1796826333.362 [pair] tracker: the watch moved for 0.0 s without a rest
+1796826334.762 [compass] system 343, motion 343, field 205 uT, accuracy of the system compass 30 degrees
+1796826335.251 [direction] block: time -333 us (plain -331), level 63 dB (room 52), top end at 343, level of the axis 1.00
+1796826336.356 [pair] tracker: the watch moved 0.14 m toward 179 in its own frame, compass not trusted, tracker has no north yet, up +0.01 m, in 2.07 s, started 2.6 s ago
+1796826337.251 [direction] block: time -317 us (plain -317), level 61 dB (room 50), top end at 343, level of the axis 1.00
+1796826337.460 [direction] block: time -316 us (plain -317), level 62 dB (room 52), top end at 343, level of the axis 1.00
+1796826337.460 [direction] sound: time -316 us (2 blocks, range 1 us), 136 degrees from the top end, bearing 119 or 207, 10 us of error is 1.9 degrees
+1796826337.772 [compass] system 343, motion 343, field 205 uT, accuracy of the system compass 30 degrees
+1796826338.265 [direction] block: time -316 us (plain -317), level 63 dB (room 52), top end at 343, level of the axis 1.00
+1796826338.265 [direction] sound: time -316 us (3 blocks, range 1 us), 136 degrees from the top end, bearing 119 or 207, 10 us of error is 1.9 degrees
+1796826340.785 [compass] system 343, motion 343, field 205 uT, accuracy of the system compass 30 degrees
+1796826342.754 [direction] block: time -317 us (plain -318), level 63 dB (room 52), top end at 343, level of the axis 1.00
+1796826343.465 [direction] block: time -323 us (plain -320), level 64 dB (room 52), top end at 343, level of the axis 1.00
+1796826343.468 [pair] alone: sources 1:117|209 +0.0 n=10
+1796826343.472 [direction] sound: time -317 us (2 blocks, range 6 us), 136 degrees from the top end, bearing 119 or 207, 10 us of error is 1.9 degrees
+1796826343.803 [compass] system 343, motion 343, field 205 uT, accuracy of the system compass 30 degrees
+1796826344.269 [direction] block: time -323 us (plain -321), level 64 dB (room 52), top end at 343, level of the axis 1.00
+1796826344.269 [direction] sound: time -323 us (2 blocks, range 0 us), 137 degrees from the top end, bearing 120 or 206, 10 us of error is 1.9 degrees
+1796826344.960 [direction] block: time -321 us (plain -319), level 63 dB (room 52), top end at 343, level of the axis 1.00
+1796826344.960 [direction] sound: time -323 us (3 blocks, range 2 us), 137 degrees from the top end, bearing 120 or 206, 10 us of error is 1.9 degrees
+1796826346.815 [compass] system 343, motion 343, field 204 uT, accuracy of the system compass 30 degrees
+1796826349.825 [compass] system 343, motion 343, field 205 uT, accuracy of the system compass 30 degrees
+1796826352.385 [cost] minute,1796826352.386,7.24,11.8,45,unplugged,nominal,0,59.9,45,active
+1796826352.841 [compass] system 343, motion 343, field 205 uT, accuracy of the system compass 30 degrees
+1796826355.855 [compass] system 343, motion 343, field 205 uT, accuracy of the system compass 30 degrees
+1796826358.868 [compass] system 343, motion 343, field 205 uT, accuracy of the system compass 30 degrees
+1796826361.881 [compass] system 343, motion 343, field 205 uT, accuracy of the system compass 30 degrees
+1796826364.893 [compass] system 343, motion 343, field 205 uT, accuracy of the system compass 30 degrees
+1796826367.907 [compass] system 343, motion 343, field 202 uT, accuracy of the system compass 30 degrees
+1796826370.917 [compass] system 343, motion 343, field 203 uT, accuracy of the system compass 30 degrees
+1796826372.949 [direction] block: time -271 us (plain -281), level 70 dB (room 53), top end at 343, level of the axis 1.00
+1796826373.273 [direction] block: time -286 us (plain -293), level 67 dB (room 53), top end at 343, level of the axis 1.00
+1796826373.273 [direction] sound: time -271 us (2 blocks, range 15 us), 128 degrees from the top end, bearing 111 or 214, 10 us of error is 1.7 degrees
+1796826373.453 [direction] block: time -280 us (plain -290), level 73 dB (room 53), top end at 343, level of the axis 1.00
+1796826373.755 [direction] block: time -301 us (plain -303), level 64 dB (room 53), top end at 343, level of the axis 1.00
+1796826373.930 [compass] system 343, motion 343, field 201 uT, accuracy of the system compass 30 degrees
+1796826376.943 [compass] system 343, motion 343, field 201 uT, accuracy of the system compass 30 degrees
+1796826379.965 [compass] system 343, motion 343, field 201 uT, accuracy of the system compass 30 degrees
+1796826382.973 [compass] system 343, motion 343, field 202 uT, accuracy of the system compass 30 degrees
+1796826385.463 [direction] block: time -297 us (plain -296), level 64 dB (room 54), top end at 343, level of the axis 1.00
+1796826385.969 [direction] block: time -294 us (plain -295), level 64 dB (room 54), top end at 343, level of the axis 1.00
+1796826385.969 [direction] sound: time -294 us (2 blocks, range 3 us), 132 degrees from the top end, bearing 115 or 211, 10 us of error is 1.8 degrees
+1796826385.979 [compass] system 343, motion 343, field 201 uT, accuracy of the system compass 30 degrees
+1796826386.452 [direction] block: time -304 us (plain -300), level 64 dB (room 54), top end at 343, level of the axis 1.00
+1796826388.996 [compass] system 343, motion 343, field 202 uT, accuracy of the system compass 30 degrees
+1796826392.010 [compass] system 343, motion 343, field 202 uT, accuracy of the system compass 30 degrees
+1796826395.026 [compass] system 343, motion 343, field 201 uT, accuracy of the system compass 30 degrees
+1796826398.039 [compass] system 343, motion 343, field 202 uT, accuracy of the system compass 30 degrees
+1796826401.052 [compass] system 343, motion 343, field 202 uT, accuracy of the system compass 30 degrees
+1796826402.456 [direction] block: time -278 us (plain -283), level 67 dB (room 54), top end at 343, level of the axis 1.00
+1796826403.469 [direction] block: time -215 us (plain -232), level 72 dB (room 54), top end at 343, level of the axis 1.00
+1796826403.469 [direction] sound: time -215 us (2 blocks, range 63 us), 119 degrees from the top end, bearing 102 or 224, 10 us of error is 1.5 degrees
+1796826403.771 [direction] block: time -116 us (plain -115), level 74 dB (room 54), top end at 343, level of the axis 1.00
+1796826404.066 [compass] system 343, motion 344, field 212 uT, accuracy of the system compass 30 degrees
+1796826405.929 [pair] tracker: the watch moved for 4.8 s without a rest
+1796826407.074 [compass] system 19, motion 21, field 70 uT, accuracy of the system compass 10 degrees
+1796826407.374 [pair] tracker: the watch moved for 1.2 s without a rest
+1796826407.800 [pair] tracker: the iPhone moved 0.04 m toward 346, up +0.26 m, in 3.60 s, started 3.7 s ago
+1796826410.086 [compass] system 348, motion 346, field 67 uT, accuracy of the system compass 10 degrees
+1796826412.477 [cost] minute,1796826412.473,14.78,12.5,45,unplugged,nominal,0,60.1,45,active
+1796826413.100 [compass] system 347, motion 346, field 67 uT, accuracy of the system compass 10 degrees
+1796826416.113 [compass] system 348, motion 347, field 67 uT, accuracy of the system compass 10 degrees
+1796826419.129 [compass] system 351, motion 349, field 67 uT, accuracy of the system compass 10 degrees
+1796826419.270 [direction] block: time +33 us (plain +30), level 64 dB (room 54), top end at 349, level of the axis 0.89
+1796826422.146 [compass] system 349, motion 348, field 68 uT, accuracy of the system compass 10 degrees
+1796826425.157 [compass] system 360, motion 1, field 62 uT, accuracy of the system compass 10 degrees
+1796826425.657 [pair] tracker: the iPhone moved 0.24 m toward 13, up -0.15 m, in 2.15 s, started 2.3 s ago
+1796826427.483 [pair] tracker: the iPhone moved 0.19 m toward 26, up -0.06 m, in 1.77 s, started 1.9 s ago
+1796826428.165 [compass] system 357, motion 358, field 63 uT, accuracy of the system compass 10 degrees
+1796826431.178 [compass] system 2, motion 1, field 63 uT, accuracy of the system compass 10 degrees
+1796826434.191 [compass] system 1, motion 360, field 64 uT, accuracy of the system compass 10 degrees
+1796826437.207 [compass] system 360, motion 359, field 64 uT, accuracy of the system compass 10 degrees
+1796826440.221 [compass] system 359, motion 358, field 63 uT, accuracy of the system compass 10 degrees
+1796826443.235 [compass] system 359, motion 357, field 63 uT, accuracy of the system compass 10 degrees
+1796826445.034 App terminated due to signal 9.

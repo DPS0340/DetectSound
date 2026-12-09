@@ -1,0 +1,14 @@
+first check asked at 1796825636: the iPhone upright in the hand, back camera toward the watch, slow sweeps to the left and right
+first check done at 1796825773
+the user said after the first check: the watch was at the left, worn on the left arm
+pose test asked at 1796825828: watch on the left wrist, the arm at rest on the table, the iPhone upright about 1 m from the watch; sweep 30 s, then poses of 10 s: at the watch, 45 left, 90 left, at the watch, 45 right, 90 right, at the watch, back to the watch (180)
+pose test done at 1796825972
+the user said after the pose test: the order was reversed, first to the right (about 45, then about 90), then to the left (about 45, then about 90)
+accuracy test with the camera tracking: apps started, waiting for the link at 1796826384
+accuracy test asked at 1796826492 (log phone-console-3.log, watch-console-4.log): watch on the left wrist, the arm at rest on the table and still; the iPhone upright in the right hand; sweeps, then slow moves to many places and turns with stops of some seconds; the reference is the camera tracking in the lines 'uwb pose'
+accuracy test: the user said done at 1796826619
+fourth run asked at 1796826890 (log phone-console-4.log, watch-console-5.log): part 1 sweeps; part 2 the iPhone upright and level about 50 cm from the watch, turns left and right with stops; part 3 the same with the iPhone tilted to the side and down; part 4 the watch arm moved along a ruler by about 30 cm, sweeps at the new place
+fourth run: the user said done at 1796826980, and that it was done without a ruler
+fifth run asked at 1796827183 (log phone-console-6.log, watch-console-6.log; phone-console-5.log had no link and was removed): part 1 wide moves of the iPhone from place to place for about 90 s; part 2 upright and level, about 50 cm from the watch, left, center, right with stops; part 3 the same with the iPhone tilted; part 4 the watch arm moved by the long side of an A4 sheet (29.7 cm), wide moves again
+fifth run: the user said done at 1796827316
+fifth run: the user said after the run that the watch arm was moved by a rough amount, not by the A4 sheet

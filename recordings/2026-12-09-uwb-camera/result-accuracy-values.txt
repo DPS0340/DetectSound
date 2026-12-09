@@ -1,0 +1,82 @@
+lines 458, with normal camera tracking 393, with a UWB angle 187, with the place from the session 151
+the iPhone moved over 1.10 m (x), 0.85 m (up), 1.07 m (z); UWB distance 0.10 to 0.99 m
+place from the distances: -0.044 -0.067 0.190, no constant, rms of the distances 4.3 cm (362 of 393 lines kept)
+place from the distances and one constant: -0.030 -0.221 0.301, constant +15.9 cm, rms of the distances 5.0 cm (360 of 393 lines kept)
+place from the session (middle of 151): -0.099 -0.035 0.148, 7.7 cm from the place from the distances; it moved over 7.8, 5.7, 2.2 cm
+
+error of the UWB angle against the angle from the tracking and the place from the distances (degrees)
+all lines with an angle                        187 lines, middle error +22.3, middle size  30.6, 90 percent under  71.4, over 30 degrees: 94
+camera line within 30 degrees of level          46 lines, middle error +67.4, middle size  67.4, 90 percent under  72.7, over 30 degrees: 32
+camera line more than 30 degrees from level    141 lines, middle error +14.0, middle size  28.8, 90 percent under  61.4, over 30 degrees: 62
+state converged                                 34 lines, middle error +67.8, middle size  67.8, 90 percent under  73.6, over 30 degrees: 32
+state not converged                             12 lines, middle error +11.5, middle size  11.5, 90 percent under  14.8, over 30 degrees: 0
+true angle 0 to 30 from the camera line        no lines
+true angle 30 to 60 from the camera line        36 lines, middle error +67.8, middle size  67.8, 90 percent under  72.7, over 30 degrees: 27
+true angle 60 to 100 from the camera line        5 lines, middle error +15.7, middle size  15.7, 90 percent under  81.4, over 30 degrees: 1
+true angle 100 to 181 from the camera line       5 lines, middle error +62.6, middle size  62.6, 90 percent under  65.6, over 30 degrees: 4
+distance 0.00 to 0.20 m                          1 lines, middle error +81.4, middle size  81.4, 90 percent under  81.4, over 30 degrees: 1
+distance 0.20 to 0.35 m                         31 lines, middle error +67.8, middle size  67.8, 90 percent under  72.7, over 30 degrees: 31
+distance 0.35 to 9.00 m                         14 lines, middle error +11.6, middle size  11.6, 90 percent under  16.0, over 30 degrees: 0
+UWB angle against the place of the session, all: 151 lines, middle size 31.3, 90 percent under 75.3
+UWB angle against the place of the session, camera near level: 34 lines, middle size 72.6, 90 percent under 76.3
+
+by the level distance from the iPhone to the place (a place error of 5 cm turns the reference by atan(5 cm / distance))
+level distance 0.00 to 0.15 m                   56 lines, middle error +20.1, middle size  29.2, 90 percent under  54.6, over 30 degrees: 27
+   of these, camera near level                   1 lines, middle error +60.5, middle size  60.5, 90 percent under  60.5, over 30 degrees: 1
+level distance 0.15 to 0.30 m                   95 lines, middle error +46.4, middle size  46.4, 90 percent under  72.7, over 30 degrees: 64
+   of these, camera near level                  30 lines, middle error +67.9, middle size  67.9, 90 percent under  74.1, over 30 degrees: 30
+level distance 0.30 to 0.50 m                   27 lines, middle error +14.3, middle size  14.3, 90 percent under  72.3, over 30 degrees: 3
+   of these, camera near level                  15 lines, middle error +11.6, middle size  11.6, 90 percent under  16.9, over 30 degrees: 1
+level distance 0.50 to 9.00 m                    9 lines, middle error  +1.9, middle size   7.2, 90 percent under  14.0, over 30 degrees: 0
+   of these, camera near level                 no lines
+
+lines without a UWB angle (camera near level): 23; their true angle from the camera line, middle size 48 degrees
+
+time s, state, distance m, UWB angle, angle from the tracking, error (each fourth line with an angle)
+  51.8 not converged 0.53   -40.3   -51.5  +11.2  level distance 0.37 m, camera -29 degrees from level
+  52.8 not converged 0.60   -40.6   -51.2  +10.6  level distance 0.45 m, camera -21 degrees from level
+  53.8 not converged 0.53   -46.0   -56.4  +10.4  level distance 0.39 m, camera -27 degrees from level
+  54.8 not converged 0.22    +5.2   +44.9  -39.7  level distance 0.05 m, camera -52 degrees from level
+  55.9 not converged 0.35   +91.0   +68.5  +22.5  level distance 0.26 m, camera -53 degrees from level
+  56.9 not converged 0.22   -55.0   -75.3  +20.3  level distance 0.11 m, camera -62 degrees from level
+  57.9 not converged 0.67   -84.3   -92.7   +8.4  level distance 0.59 m, camera -44 degrees from level
+  59.0 not converged 0.79   -97.2   -88.3   -8.9  level distance 0.73 m, camera -43 degrees from level
+  60.0 not converged 0.62   -70.4   -84.4  +14.0  level distance 0.51 m, camera -31 degrees from level
+  61.1 converged     0.68   -82.9   -98.6  +15.7  level distance 0.39 m, camera -28 degrees from level
+  62.1 converged     0.76  -102.0  -114.8  +12.8  level distance 0.33 m, camera -36 degrees from level
+  63.1 converged     0.67   -94.3  -119.1  +24.8  level distance 0.31 m, camera -46 degrees from level
+  64.1 converged     0.60   -79.9  -147.5  +67.6  level distance 0.22 m, camera -31 degrees from level
+  65.2 converged     0.60   -92.2  -103.4  +11.2  level distance 0.27 m, camera -46 degrees from level
+  66.2 converged     0.61  -101.0   -85.0  -16.0  level distance 0.30 m, camera -47 degrees from level
+  67.3 converged     0.59  -103.1   -72.0  -31.1  level distance 0.27 m, camera -40 degrees from level
+  68.3 converged     0.59  -102.0   -72.3  -29.7  level distance 0.26 m, camera -39 degrees from level
+  69.3 converged     0.59  -109.0  -123.4  +14.4  level distance 0.30 m, camera -38 degrees from level
+  70.4 converged     0.34   -69.6   -94.4  +24.8  level distance 0.23 m, camera -45 degrees from level
+  71.4 converged     0.29   -52.8  -114.1  +61.3  level distance 0.19 m, camera -33 degrees from level
+  72.4 converged     0.24   -52.8   -36.8  -16.0  level distance 0.14 m, camera -50 degrees from level
+  73.4 converged     0.23   -32.6    +6.0  -38.6  level distance 0.11 m, camera -41 degrees from level
+  74.5 converged     0.19   -47.3   -39.8   -7.5  level distance 0.11 m, camera -69 degrees from level
+  75.5 converged     0.21   -49.4   -71.7  +22.3  level distance 0.12 m, camera -56 degrees from level
+  76.6 converged     0.27   -60.9  -125.1  +64.2  level distance 0.15 m, camera -26 degrees from level
+  77.7 converged     0.26   -60.3  -108.5  +48.2  level distance 0.15 m, camera -36 degrees from level
+  78.7 converged     0.26   -58.6  -106.4  +47.8  level distance 0.14 m, camera -36 degrees from level
+  79.7 converged     0.26   -58.7  -105.2  +46.5  level distance 0.15 m, camera -37 degrees from level
+  80.8 converged     0.25   -52.8   -61.2   +8.4  level distance 0.13 m, camera -49 degrees from level
+  81.8 converged     0.25   -40.8   -12.9  -27.9  level distance 0.12 m, camera -40 degrees from level
+  82.8 converged     0.25   -45.6   -37.3   -8.3  level distance 0.12 m, camera -47 degrees from level
+  83.9 converged     0.28   -67.4  -104.4  +37.0  level distance 0.16 m, camera -43 degrees from level
+  84.9 converged     0.28   -74.2  -106.5  +32.3  level distance 0.18 m, camera -48 degrees from level
+  86.0 converged     0.25   -63.0   -93.6  +30.6  level distance 0.14 m, camera -54 degrees from level
+  87.0 converged     0.19   -72.9  -122.6  +49.7  level distance 0.11 m, camera -68 degrees from level
+  88.0 converged     0.15  +169.3   +81.3  +88.0  level distance 0.20 m, camera -41 degrees from level
+  89.1 converged     0.29  +107.0   +34.7  +72.3  level distance 0.30 m, camera -13 degrees from level
+  90.1 converged     0.29  +109.7   +39.0  +70.7  level distance 0.30 m, camera -15 degrees from level
+  91.1 converged     0.29  +109.0   +41.0  +68.0  level distance 0.29 m, camera -18 degrees from level
+  92.2 converged     0.30  +110.5   +42.7  +67.8  level distance 0.29 m, camera -18 degrees from level
+  93.2 converged     0.30  +111.2   +43.4  +67.8  level distance 0.29 m, camera -18 degrees from level
+  94.3 converged     0.30  +111.1   +46.1  +65.0  level distance 0.28 m, camera -21 degrees from level
+  95.3 converged     0.30  +113.7   +51.8  +61.9  level distance 0.28 m, camera -29 degrees from level
+  96.3 converged     0.22  +165.2   +93.2  +72.0  level distance 0.23 m, camera -66 degrees from level
+  97.4 converged     0.30  +163.0   +75.0  +88.0  level distance 0.30 m, camera -45 degrees from level
+  98.4 converged     0.31  +163.5  -167.2  -29.3  level distance 0.29 m, camera -90 degrees from level
+  99.5 converged     0.31  +163.9  -164.4  -31.7  level distance 0.29 m, camera -90 degrees from level

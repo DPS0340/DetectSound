@@ -1,0 +1,109 @@
+Accuracy test of UWB with camera assistance, 2026-12-09 (third run)
+
+Record: phone-console-3.log, lines "uwb pose:" (four per second) between
+the two marks "accuracy test asked" and "the user said done" in marks.txt.
+Values per line and the comparison: result-accuracy-values.txt, made with
+probe/uwb/camera_angle.py.
+
+Conditions: as in conditions.txt, but the app gave its own camera tracking
+(ARKit) to the UWB session, so each line also has the place of the iPhone
+and the line that the back camera looks along. The watch was on the left
+wrist, the arm at rest on the table. The user moved the iPhone by hand over
+about 1.1 m by 0.85 m by 1.1 m. No ruler was used.
+
+1. Lines: 458. Camera tracking normal: 393. With a UWB angle: 187. With a
+   place of the watch from the session (NISession.worldTransform): 151.
+   The state was "converged" 61 s after the start of the moves of this
+   part (101 s after the start of the session), and it stayed for 39 s.
+
+2. The place of the watch from the session is steady and agrees with the
+   distances. Its 151 values lie within 7.8, 5.7 and 2.2 cm on the three
+   axes. A least squares fit of one fixed place to all UWB distances and
+   iPhone places (no angle used) gives a place 7.7 cm from it, with an rms
+   of 4.3 cm in the distances. This is not a test against a ruler: the two
+   places use the same UWB distances.
+
+3. The horizontal angle does not agree with the angle that I computed from
+   the tracking: the angle in the level plane from the line of the back
+   camera to the place of the watch. Middle size of the difference 31
+   degrees (187 lines), and the same against the session's own place
+   (151 lines). So the cause is not the reference place.
+   With the iPhone 0.3 m or more from the watch in the level plane the
+   difference is smaller: middle 14 degrees (27 lines), and 7 degrees
+   at 0.5 m or more (9 lines).
+
+4. Probable cause, not confirmed: the angle is not measured from the line
+   of the back camera when the iPhone is tilted or rolled. In this run the
+   camera line pointed 24 to 90 degrees down for most lines (the watch lay
+   on the table below the iPhone), and the record does not hold the roll
+   of the iPhone. The app now writes the two other axes of the camera in
+   each line, so that a next run can test this.
+
+5. What the record supports: the session finds a place for the watch that
+   stays within some centimeters while the iPhone moves. What it does not
+   support: a number for the error of the horizontal angle, and a number
+   for the error of the place against a measured truth.
+
+Load in this run: 67 to 75 percent of one core, 248 MB.
+
+Fourth run (phone-console-4.log, the record also has the roll axes)
+
+The session gave no angle and no place in this run: 0 of 430 lines. The
+state stayed insufficientMovement for 116 s, then
+insufficientHorizontalSweep for 3 s, then the user put the iPhone down.
+The UWB distance came all the time (0.07 to 0.43 m).
+The user did not use a ruler. So this run has no value for the zero line
+of the angle and none for the place against a ruler.
+Why the session did not converge is not clear from the record. The path of
+the iPhone was as long as in the third run before its first angle, but the
+iPhone stayed near one place for most of the time (numbers below). The
+light of the room was not measured in either run.
+
+Third run, session start to the first angle: 92 s, path of the iPhone 5.8 m, range 0.49 by 0.37 by 0.39 m,
+   49 percent of the lines within 10 cm of the middle place, sum of the turns of the camera line 1367 degrees
+Third run, session start to converged: 101 s, path of the iPhone 8.2 m, range 0.89 by 0.52 by 0.45 m,
+   43 percent of the lines within 10 cm of the middle place, sum of the turns of the camera line 1555 degrees
+Fourth run, session start to the end: 118 s, path of the iPhone 6.0 m, range 0.45 by 0.38 by 0.26 m,
+   84 percent of the lines within 10 cm of the middle place, sum of the turns of the camera line 2418 degrees
+
+Fifth run (phone-console-6.log, with the roll axes; values in
+result-angle-line.txt, tools probe/uwb/angle_line.py and camera_angle.py)
+
+The user first moved the iPhone from place to place for about 90 s, then
+held poses, then moved the watch arm and moved the iPhone again. The user
+said after the run that the arm was moved by a rough amount, not by the
+A4 sheet of the plan. So the run has no measured truth for the move.
+
+1. The session converged 57 s after its start (48 s after the start of the
+   moves). 264 lines have an angle and a place of the watch.
+
+2. The zero line of the horizontal angle is found. The angle is the angle
+   in the level plane from the top end of the iPhone (its long axis, put
+   on the level plane) to the place of the watch that the session gives.
+   With this definition the computed angle and the angle of the session
+   differ by 0.1 degrees (middle size, 264 lines; 90 percent under 0.2).
+   From the line of the back camera the middle difference is 29 degrees.
+   When the iPhone leans back past upright the angle turns by 180 degrees
+   (two of the sampled lines).
+   So the horizontal angle is not a measurement of its own: the session
+   computes it from its place of the watch and the pose of the iPhone. Its
+   error is the error of that place. With the iPhone near upright the top
+   end is near vertical, so a small tilt turns the zero line by a large
+   angle. That explains the jumps in the first runs, in which the iPhone
+   was upright and the compass gave the reference.
+
+3. The place of the watch before the move of the arm: the middle values of
+   each 5 s from 65 to 95 s stay within 0.6 cm. A fit of one place to all
+   UWB distances of that time lies 3.0 cm from it (rms of the distances
+   1.4 cm). Same limit as before: both use the same UWB distances.
+
+4. After the move of the arm the place of the session moved slowly: 4, 15,
+   21, 24 and 27 cm from the old place in the five steps of 5 s, and it
+   was still moving when the user put the iPhone down (about 20 s after
+   the move). The last value was 26.8 cm. The true size of the move is not
+   known. So the session needs more than 20 s to follow a move of the
+   other device, and this run gives no settled value and no error value.
+   A fit from the distances alone is not
+   firm for this part (the iPhone moved only 0.15 m on one axis).
+
+5. Load: 57 percent of one core in the full minute of this run, 191 MB.
