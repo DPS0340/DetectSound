@@ -1311,6 +1311,54 @@ noise of 100\us{} it is 4\% with one source and 30\% with five. A side
 from turns alone is weak in a room with several sources.
 \end{itemize}
 
+\paragraph{A rule that splits the sounds}
+We tested one more rule for the word ``sure''. The rule splits the
+sounds of one place into two groups and estimates a place from each
+group. The estimator is sure only if the present rule is sure and the
+two places are near to each other (8~cm or 12~cm). A place and its
+mirror image count as the same place. Each group must also have the
+number of direction groups that the present rule needs. We split the
+sounds by time (the first half and the second half) or by turns.
+Table~\ref{tab:split} gives the result for 200 runs of each case.
+
+\begin{table}[t]
+\caption{Sure Answers and Wrong Sure Answers With the Split Rule
+(of 200 Runs, a Wrong Answer Has an Error Above 10~cm)}
+\label{tab:split}
+\centering
+\begin{tabularx}{\columnwidth}{Xcccc}
+\toprule
+ & Present & \multicolumn{2}{c}{Split by time} & By turns \\
+Case & rule & 8~cm & 12~cm & 8~cm \\
+\midrule
+No stereo error & 171 / 1 & 94 / 0 & 103 / 0 & 86 / 0 \\
+Stereo 50~$\mu$s & 179 / 21 & 108 / 7 & 133 / 11 & 114 / 10 \\
+Stereo 100~$\mu$s & 173 / 60 & 85 / 24 & 121 / 39 & 92 / 24 \\
+Stereo 150~$\mu$s & 177 / 98 & 72 / 43 & 104 / 61 & 72 / 37 \\
+Halves $-38$, $+118$~$\mu$s & 146 / 62 & 77 / 31 & 92 / 38 & 72 / 29 \\
+Halves $+118$, $-38$~$\mu$s & 100 / 78 & 29 / 24 & 36 / 28 & 29 / 23 \\
+95 sounds, no stereo error & 186 / 2 & 157 / 2 & 165 / 2 & 155 / 2 \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+The rule does not solve the problem in the simulation. With no stereo
+error it loses 68 to 85 of the 171 sure answers. With a random stereo
+error the share of wrong answers among the sure answers decreases only a
+little (at 100~$\mu$s from 35\% to 26 to 32\%). With a fixed error of
+the two halves the share stays the same (42\% against 40 to 41\%, and
+78\% against 78 to 83\%), because the two groups have the same error and
+agree on the same wrong place. On the recordings the split by time gave
+a different result. For the recording with the ruler
+(Table~\ref{tab:ruler}), the two halves gave 89 and 45 degrees, 32~cm
+apart, and the wrong sure answer became not sure. In that recording the
+sounds of the first half and of the second half came from different
+places, and in the simulation each sound has a random source. So the
+split by time finds a stereo error that changes with the direction of
+the source. This agrees with the measurement on the hard table. We
+have three recordings only, and the simulation has no case where the
+sources change with time.
+
 \subsection{First Recordings on the Devices}
 
 All recordings are from one user in one room on one day. They are
