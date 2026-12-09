@@ -1,0 +1,37 @@
+Place of the watch, claps 1 of 2026-12-09 (short: about 40 s of claps, 67 paired sounds, 37 with a stereo time).
+True place: 0.50 m with a ruler, 90 degrees left of the top end (the user confirmed both).
+
+=== the app itself (lines '[pair] place:' of the record)
+[pair] place: sounds=8 weak=21 groups=1 belief=0.24 reach=0.60 fromTop=81 side=left-assumed uwb=none drift=-40.0 sure=0 cost=0.09 moves=0 restarts=2
+[pair] place: sounds=9 weak=21 groups=1 belief=0.34 reach=0.58 fromTop=111 side=left-assumed uwb=none drift=-36.8 sure=0 cost=0.09 moves=0 restarts=2
+
+=== replay, baseline 0.1492
+11 sounds, 0 during a move, 1 still parts
+part 1: 11 sounds, second 0 to 77, top end at 180, UWB none
+  sounds alone: 0.47 m, 93 degrees right of the top end or 93 degrees left of the top end. belief 0.52, groups of angles 2, drift -3.8 ppm: not sure
+
+=== replay, baseline 0.1492, REACH=0.5
+11 sounds, 0 during a move, 1 still parts
+part 1: 11 sounds, second 0 to 77, top end at 180, UWB 0.50 m
+  sounds alone: 0.47 m, 93 degrees right of the top end or 93 degrees left of the top end. belief 0.52, groups of angles 2, drift -3.8 ppm: not sure
+  with the UWB distance: 0.47 m, 93 degrees right of the top end or 93 degrees left of the top end. belief 0.78, groups of angles 2, drift -3.8 ppm: not sure
+
+=== replay, baseline 0.126
+11 sounds, 0 during a move, 1 still parts
+part 1: 11 sounds, second 0 to 77, top end at 180, UWB none
+  sounds alone: 0.48 m, 80 degrees right of the top end or 80 degrees left of the top end. belief 0.37, groups of angles 2, drift -4.1 ppm: not sure
+
+=== replay, baseline 0.126, REACH=0.5
+11 sounds, 0 during a move, 1 still parts
+part 1: 11 sounds, second 0 to 77, top end at 180, UWB 0.50 m
+  sounds alone: 0.48 m, 80 degrees right of the top end or 80 degrees left of the top end. belief 0.37, groups of angles 2, drift -4.1 ppm: not sure
+  with the UWB distance: 0.48 m, 80 degrees right of the top end or 80 degrees left of the top end. belief 0.69, groups of angles 2, drift -4.1 ppm: not sure
+
+=== place (the calculation of the app, baseline 0.1492)
+   29 s: sounds 8, weak 17, moves 0, groups 2, belief 0.24, spread 1.00, of groups 0.00, place 0.46 m at 100 degrees from the top end (side not known), UWB none, drift -10.8 ppm, not sure, 0.05 s
+   35 s: sounds 10, weak 17, moves 0, groups 2, belief 0.39, spread 1.00, of groups 0.00, place 0.53 m at 113 degrees from the top end (side not known), UWB none, drift -29.9 ppm, not sure, 0.04 s
+sounds left out as too quiet at the iPhone: 18
+sounds with one bearing: 0, with one likely bearing and a faint mirror: 0, with two mirror bearings: 7
+of these from the track of the source: 0. sources: 3, with a side: 0, watch side turned in 0 parts
+tracks (id:first|second bearing, evidence for the first, sounds): 1:282|79 +0.0 n=2, 2:223|138 +0.0 n=2, 3:195|166 +0.0 n=3
+one bearing, as second:degrees from the top end (minus is left, ? is only likely, t is from a track): 

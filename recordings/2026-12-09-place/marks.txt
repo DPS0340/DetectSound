@@ -1,0 +1,5 @@
+layout done at 1796823486
+claps done at 1796823543
+claps 1: from 1796823486 to 1796823575 (file phone-claps-1.log)
+claps 2 asked at 1796823586
+claps 2 done at 1796823692

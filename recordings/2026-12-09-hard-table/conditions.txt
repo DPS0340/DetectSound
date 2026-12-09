@@ -25,3 +25,5 @@ nocase-spin-1  As case-spin-1 without the case.
 nocase-spin-2  The same, second run after the user lifted the iPhone and put it back.
 
 Raw sound: stereo-test-1.bin belongs to phone-console.log, stereo-test-2.bin to phone-console-2.log (block n of a `[stereo]` line starts at byte n * 32000; 16 kHz, 16 bit, left and right in turn).
+
+spin-1m-1    1 m from the left speaker to the middle of the iPhone, Mac volume 100 percent, the MacBook not on the table, the iPhone flat on the table and turned in its place, eight parts. Console in phone-console-3.log, raw sound stereo-test-3.bin. The turns were not 45 degrees each: the compass gave 0, 45, 92, 191, 271, 332, 23, 22. The case was on (the user confirmed it after the run).

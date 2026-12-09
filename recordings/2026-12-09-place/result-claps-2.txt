@@ -1,0 +1,48 @@
+Place of the watch, claps 2 of 2026-12-09 (about 60 s of claps, 91 paired sounds, 59 with a stereo time), and both clap parts as one record.
+True place: 0.50 m with a ruler, 90 degrees left of the top end (the user confirmed both).
+
+=== replay phone-claps-2.log, baseline 0.1492, REACH=0.5
+21 sounds, 0 during a move, 1 still parts
+part 1: 21 sounds, second 0 to 79, top end at 180, UWB 0.50 m
+  sounds alone: 0.38 m, 50 degrees left of the top end or 50 degrees right of the top end. belief 0.50, groups of angles 3, drift -6.5 ppm: not sure
+  with the UWB distance: 0.47 m, 44 degrees left of the top end or 44 degrees right of the top end. belief 0.94, groups of angles 3, drift -4.0 ppm: not sure
+
+=== replay phone-claps-2.log, baseline 0.126, REACH=0.5
+21 sounds, 0 during a move, 1 still parts
+part 1: 21 sounds, second 0 to 79, top end at 180, UWB 0.50 m
+  sounds alone: 0.32 m, 54 degrees left of the top end or 54 degrees right of the top end. belief 0.40, groups of angles 3, drift -7.6 ppm: not sure
+  with the UWB distance: 0.46 m, 37 degrees left of the top end or 37 degrees right of the top end. belief 0.71, groups of angles 3, drift -2.0 ppm: not sure
+
+=== place phone-claps-2.log (the calculation of the app, baseline 0.1492)
+   57 s: sounds 8, weak 16, moves 0, groups 1, belief 0.29, spread 1.00, of groups 0.00, place 0.25 m at 47 degrees from the top end (side not known), UWB none, drift 10.8 ppm, not sure, 0.04 s
+   69 s: sounds 10, weak 22, moves 0, groups 2, belief 0.15, spread 1.00, of groups 0.00, place 0.41 m at 42 degrees from the top end (side not known), UWB none, drift 1.1 ppm, not sure, 0.05 s
+   81 s: sounds 11, weak 27, moves 0, groups 3, belief 0.33, spread 1.00, of groups 0.39, place 0.39 m at 48 degrees from the top end (side not known), UWB none, drift -4.8 ppm, not sure, 0.05 s
+   87 s: sounds 16, weak 29, moves 0, groups 3, belief 0.40, spread 0.78, of groups 0.12, place 0.38 m at 50 degrees from the top end (side not known), UWB none, drift -6.1 ppm, not sure, 0.06 s
+sounds left out as too quiet at the iPhone: 10
+sounds with one bearing: 0, with one likely bearing and a faint mirror: 0, with two mirror bearings: 13
+of these from the track of the source: 0. sources: 3, with a side: 0, watch side turned in 0 parts
+tracks (id:first|second bearing, evidence for the first, sounds): 1:267|94 +0.0 n=3, 2:213|148 +0.0 n=3, 3:248|113 +0.0 n=7
+one bearing, as second:degrees from the top end (minus is left, ? is only likely, t is from a track): 
+
+=== replay phone-claps-both.log, baseline 0.1492, REACH=0.5
+32 sounds, 0 during a move, 1 still parts
+part 1: 32 sounds, second 0 to 185, top end at 180, UWB 0.50 m
+  sounds alone: 0.39 m, 48 degrees left of the top end or 48 degrees right of the top end. belief 0.91, groups of angles 4, drift -5.6 ppm: SURE
+  with the UWB distance: 0.47 m, 46 degrees left of the top end or 46 degrees right of the top end. belief 0.96, groups of angles 4, drift -4.4 ppm: SURE
+
+=== replay phone-claps-both.log, baseline 0.126, REACH=0.5
+32 sounds, 0 during a move, 1 still parts
+part 1: 32 sounds, second 0 to 185, top end at 180, UWB 0.50 m
+  sounds alone: 0.35 m, 52 degrees left of the top end or 52 degrees right of the top end. belief 0.88, groups of angles 4, drift -6.1 ppm: not sure
+  with the UWB distance: 0.46 m, 60 degrees right of the top end or 60 degrees left of the top end. belief 0.82, groups of angles 4, drift -2.6 ppm: not sure
+
+=== place phone-claps-both.log (the calculation of the app, baseline 0.1492)
+  155 s: sounds 18, weak 37, moves 0, groups 2, belief 0.80, spread 0.89, of groups 0.00, place 0.47 m at 87 degrees from the top end (side not known), UWB none, drift 2.2 ppm, likely, 0.07 s
+  166 s: sounds 20, weak 43, moves 0, groups 3, belief 0.75, spread 0.81, of groups 0.00, place 0.47 m at 87 degrees from the top end (side not known), UWB none, drift 2.1 ppm, likely, 0.06 s
+  179 s: sounds 21, weak 48, moves 0, groups 4, belief 0.79, spread 0.94, of groups 0.67, place 0.41 m at 48 degrees from the top end (side not known), UWB none, drift -5.1 ppm, likely, 0.08 s
+  184 s: sounds 25, weak 50, moves 0, groups 4, belief 0.91, spread 0.75, of groups 0.57, place 0.41 m at 48 degrees from the top end (side not known), UWB none, drift -5.3 ppm, SURE, 0.09 s
+sounds left out as too quiet at the iPhone: 28
+sounds with one bearing: 5, with one likely bearing and a faint mirror: 3, with two mirror bearings: 12
+of these from the track of the source: 8. sources: 5, with a side: 2, watch side turned in 0 parts
+tracks (id:first|second bearing, evidence for the first, sounds): 1:282|79 +0.0 n=2, 2:218|142 -4.0 n=5, 3:195|166 +0.0 n=3, 4:267|94 +0.0 n=3, 5:248|113 -10.9 n=7
+one bearing, as second:degrees from the top end (minus is left, ? is only likely, t is from a track): 155:-32?t 163:-35?t 179:-65?t 180:-67t 181:-67t 182:-70t 183:-69t 185:-69t

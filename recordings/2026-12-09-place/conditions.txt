@@ -1,0 +1,11 @@
+Place of the watch, test of 2026-12-09 (test 2 of the list of the paper session).
+
+The iPhone 16 Pro lay flat on a ceramic table with the screen up. The user took the watch off the wrist and put it on the table, the screen up.
+Asked place of the watch: 50 cm from the middle of the iPhone to the middle of the watch, at the left side, 90 degrees from the top end.
+The user confirmed the distance (50 cm with a ruler), the direction (exactly at the left side, 90 degrees from the top end), and that the watch did not move between the two clap parts.
+Sounds: claps of the user from several places around the table. The places and the number of claps were not fixed.
+The app on the iPhone ran with -ambientDump YES, build of 2026-12-09 22:22 (stereo baseline 0.1492 m, channel offset -3 us).
+phone-console.log: console of the iPhone with the time of the Mac in front of each line. marks.txt: the time when the layout was done and when the claps were done.
+The watch console was not recorded: the connection of the Mac to the watch failed at the start.
+UWB: the distance came while the watch was on the wrist (0.23 to 0.34 m, before the layout). It stopped when the watch lay on the table ("uwb: suspended" at 1796823422.942). The first clap part has no UWB distance. Between the two clap parts the UWB distance came again for some seconds ("suspension ended" at 1796823570.070) and read 0.76 to 0.89 m, with the watch at 0.50 m by the ruler.
+Two clap parts: phone-claps-1.log and phone-claps-2.log, both cut from phone-console.log (times in marks.txt). phone-claps-both.log is the two parts as one record.

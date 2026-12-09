@@ -1,0 +1,996 @@
+1796822826.859 Launched application with com.StudiedPeople.DetectSound bundle identifier.
+1796822826.859 Waiting for the application to terminate…
+1796822826.886 [compass] correction 0 degrees
+1796822826.890 [pair] activation 2 : reachable=false paired=true watchAppInstalled=true
+1796822826.909 [compass] correction 0 degrees
+1796822826.974 [stereo] microphone Bottom: patterns ["Omnidirectional"]
+1796822826.974 [stereo] microphone Front: patterns ["Omnidirectional", "Cardioid", "Cardioid", "Stereo"]
+1796822826.974 [stereo] microphone Back: patterns ["Omnidirectional", "Subcardioid", "Stereo"]
+1796822827.013 [stereo] asked for stereo from Front, input channels now 2
+1796822827.019 [stereo] input format: 2 channels, 48000 Hz
+1796822827.019 [direction] without beacons: input 2 channels, 48000 Hz, mode AVAudioSessionModeDefault
+1796822827.200 [pair] uwb: this device can measure distance=true direction=false camera assistance=true
+1796822827.200 [pair] clock: drift from the last run 13.4 ppm
+1796822827.288 [compass] system 9, motion 9, field 81 uT, accuracy of the system compass 26 degrees
+1796822827.687 [direction] block: time +498 us (plain same), level 47 dB (room 0), top end at 9, level of the axis 1.00
+1796822827.695 [stereo] left first by  +497 us, left louder by  -0.0 dB, score 0.21, contrast 4.1, loudness 45 dB, heading 9, block 0
+1796822828.189 [stereo] left first by  +477 us, left louder by  +0.7 dB, score 0.14, contrast 2.5, loudness 48 dB, heading 9, block 1
+1796822828.195 [direction] block: time +486 us (plain same), level 46 dB (room 0), top end at 9, level of the axis 1.00
+1796822828.195 [direction] sound: time +498 us (2 blocks, range 11 us), 0 degrees from the top end, bearing 9 or 9, 10 us of error is 29.5 degrees
+1796822828.487 [direction] block: time +486 us (plain same), level 47 dB (room 0), top end at 9, level of the axis 1.00
+1796822828.694 [stereo] left first by  +487 us, left louder by  +0.5 dB, score 0.17, contrast 3.6, loudness 47 dB, heading 9, block 2
+1796822828.999 [direction] block: time +484 us (plain same), level 46 dB (room 0), top end at 9, level of the axis 1.00
+1796822828.999 [direction] sound: time +486 us (4 blocks, range 14 us), 0 degrees from the top end, bearing 9 or 9, 10 us of error is 29.5 degrees
+1796822829.177 [stereo] left first by  -269 us, left louder by  -0.2 dB, score 0.19, contrast 4.1, loudness 45 dB, heading 9, block 3
+1796822829.183 [direction] block: time -259 us (plain same), level 46 dB (room 0), top end at 9, level of the axis 1.00
+1796822829.481 [direction] block: time -262 us (plain same), level 46 dB (room 0), top end at 9, level of the axis 1.00
+1796822829.683 [direction] block: time +493 us (plain same), level 46 dB (room 0), top end at 9, level of the axis 1.00
+1796822829.688 [stereo] left first by  +477 us, left louder by  +0.1 dB, score 0.17, contrast 3.9, loudness 46 dB, heading 9, block 4
+1796822830.189 [stereo] left first by  +480 us, left louder by  +0.8 dB, score 0.13, contrast 2.9, loudness 46 dB, heading 9, block 5
+1796822830.195 [direction] block: time -264 us (plain same), level 46 dB (room 0), top end at 9, level of the axis 1.00
+1796822830.301 [compass] system 9, motion 9, field 81 uT, accuracy of the system compass 26 degrees
+1796822830.489 [direction] block: time -261 us (plain same), level 46 dB (room 0), top end at 9, level of the axis 1.00
+1796822830.695 [stereo] left first by  -295 us, left louder by  +0.4 dB, score 0.27, contrast 5.9, loudness 46 dB, heading 9, block 6
+1796822830.701 [direction] block: time -266 us (plain same), level 47 dB (room 0), top end at 9, level of the axis 1.00
+1796822830.994 [direction] block: time +479 us (plain same), level 46 dB (room 0), top end at 9, level of the axis 1.00
+1796822831.178 [stereo] left first by  +475 us, left louder by  +0.5 dB, score 0.19, contrast 4.2, loudness 47 dB, heading 9, block 7
+1796822831.184 [direction] block: time -256 us (plain same), level 47 dB (room 0), top end at 9, level of the axis 1.00
+1796822831.684 [stereo] left first by  +482 us, left louder by  +0.4 dB, score 0.16, contrast 3.4, loudness 46 dB, heading 9, block 8
+1796822831.690 [direction] block: time +486 us (plain same), level 46 dB (room 0), top end at 9, level of the axis 1.00
+1796822831.987 [direction] block: time +478 us (plain same), level 46 dB (room 0), top end at 9, level of the axis 1.00
+1796822832.191 [stereo] left first by  +477 us, left louder by  +0.0 dB, score 0.16, contrast 3.5, loudness 45 dB, heading 9, block 9
+1796822832.695 [stereo] left first by  +477 us, left louder by  +0.6 dB, score 0.15, contrast 2.5, loudness 47 dB, heading 9, block 10
+1796822833.178 [stereo] left first by  +510 us, left louder by  +0.1 dB, score 0.17, contrast 3.2, loudness 47 dB, heading 9, block 11
+1796822833.315 [compass] system 9, motion 9, field 81 uT, accuracy of the system compass 26 degrees
+1796822833.685 [stereo] left first by  +504 us, left louder by  +0.1 dB, score 0.19, contrast 4.1, loudness 45 dB, heading 9, block 12
+1796822834.190 [stereo] left first by  -287 us, left louder by  -0.8 dB, score 0.49, contrast 11.9, loudness 48 dB, heading 9, block 13
+1796822834.697 [stereo] left first by  -290 us, left louder by  -0.1 dB, score 0.44, contrast 11.2, loudness 46 dB, heading 9, block 14
+1796822835.179 [stereo] left first by  -298 us, left louder by  -0.0 dB, score 0.27, contrast 6.0, loudness 46 dB, heading 9, block 15
+1796822835.685 [stereo] left first by  -301 us, left louder by  +0.6 dB, score 0.29, contrast 7.6, loudness 46 dB, heading 9, block 16
+1796822836.192 [stereo] left first by  -142 us, left louder by  +0.1 dB, score 0.15, contrast 3.2, loudness 46 dB, heading 9, block 17
+1796822836.326 [compass] system 9, motion 9, field 81 uT, accuracy of the system compass 26 degrees
+1796822836.709 [stereo] left first by  +467 us, left louder by  +0.6 dB, score 0.15, contrast 3.4, loudness 46 dB, heading 9, block 18
+1796822837.180 [stereo] left first by  +469 us, left louder by  +0.6 dB, score 0.17, contrast 3.8, loudness 47 dB, heading 9, block 19
+1796822837.687 [stereo] left first by  +609 us, left louder by  +0.2 dB, score 0.16, contrast 3.2, loudness 47 dB, heading 9, block 20
+1796822838.193 [stereo] left first by  -295 us, left louder by  -0.4 dB, score 0.40, contrast 10.8, loudness 47 dB, heading 9, block 21
+1796822838.678 [stereo] left first by  -547 us, left louder by  -1.5 dB, score 0.20, contrast 4.1, loudness 51 dB, heading 9, block 22
+1796822839.181 [stereo] left first by  -299 us, left louder by  -3.7 dB, score 0.47, contrast 9.5, loudness 62 dB, heading 9, block 23
+1796822839.189 [direction] block: time -293 us (plain same), level 69 dB (room 46), top end at 9, level of the axis 1.00
+1796822839.339 [compass] system 9, motion 9, field 81 uT, accuracy of the system compass 26 degrees
+1796822839.488 [direction] block: time -409 us (plain same), level 69 dB (room 46), top end at 9, level of the axis 1.00
+1796822839.488 [direction] sound: time -293 us (2 blocks, range 116 us), 132 degrees from the top end, bearing 141 or 237, 10 us of error is 1.8 degrees
+1796822839.688 [stereo] left first by  -301 us, left louder by  -2.8 dB, score 0.33, contrast 7.8, loudness 65 dB, heading 9, block 24
+1796822839.694 [direction] block: time -285 us (plain same), level 65 dB (room 46), top end at 9, level of the axis 1.00
+1796822839.993 [direction] block: time -287 us (plain same), level 62 dB (room 46), top end at 9, level of the axis 1.00
+1796822840.193 [stereo] left first by  -311 us, left louder by  -0.8 dB, score 0.44, contrast 8.8, loudness 59 dB, heading 9, block 25
+1796822840.676 [stereo] left first by  -314 us, left louder by  +0.4 dB, score 0.45, contrast 7.8, loudness 47 dB, heading 9, block 26
+1796822841.186 [stereo] left first by  -298 us, left louder by  +0.6 dB, score 0.38, contrast 7.5, loudness 46 dB, heading 9, block 27
+1796822841.688 [stereo] left first by  +430 us, left louder by  +0.1 dB, score 0.12, contrast 2.9, loudness 49 dB, heading 9, block 28
+1796822842.195 [stereo] left first by  +470 us, left louder by  -0.2 dB, score 0.18, contrast 4.0, loudness 46 dB, heading 9, block 29
+1796822842.352 [compass] system 9, motion 9, field 81 uT, accuracy of the system compass 26 degrees
+1796822842.678 [stereo] left first by  -298 us, left louder by  -0.2 dB, score 0.29, contrast 7.0, loudness 46 dB, heading 9, block 30
+1796822843.183 [stereo] left first by  +482 us, left louder by  -0.0 dB, score 0.16, contrast 3.4, loudness 46 dB, heading 9, block 31
+1796822843.690 [stereo] left first by  +476 us, left louder by  -0.6 dB, score 0.17, contrast 4.5, loudness 47 dB, heading 9, block 32
+1796822844.196 [stereo] left first by  -297 us, left louder by  -0.8 dB, score 0.28, contrast 6.7, loudness 48 dB, heading 9, block 33
+1796822844.679 [stereo] left first by  -299 us, left louder by  -0.9 dB, score 0.26, contrast 5.5, loudness 46 dB, heading 9, block 34
+1796822845.183 [stereo] left first by  +515 us, left louder by  +0.1 dB, score 0.14, contrast 2.7, loudness 45 dB, heading 9, block 35
+1796822845.364 [compass] system 9, motion 9, field 81 uT, accuracy of the system compass 26 degrees
+1796822845.690 [stereo] left first by  +470 us, left louder by  -0.3 dB, score 0.20, contrast 5.3, loudness 46 dB, heading 9, block 36
+1796822846.199 [stereo] left first by  -296 us, left louder by  +0.1 dB, score 0.27, contrast 6.8, loudness 46 dB, heading 9, block 37
+1796822846.679 [stereo] left first by  +482 us, left louder by  +0.0 dB, score 0.21, contrast 5.3, loudness 47 dB, heading 9, block 38
+1796822847.185 [stereo] left first by  +464 us, left louder by  -0.4 dB, score 0.12, contrast 3.1, loudness 46 dB, heading 9, block 39
+1796822847.691 [stereo] left first by  -148 us, left louder by  +0.2 dB, score 0.25, contrast 6.0, loudness 46 dB, heading 9, block 40
+1796822848.198 [stereo] left first by  -142 us, left louder by  -0.4 dB, score 0.27, contrast 4.6, loudness 45 dB, heading 9, block 41
+1796822848.378 [compass] system 9, motion 9, field 81 uT, accuracy of the system compass 26 degrees
+1796822848.681 [stereo] left first by  -297 us, left louder by  -0.2 dB, score 0.42, contrast 12.5, loudness 46 dB, heading 9, block 42
+1796822849.187 [stereo] left first by  -147 us, left louder by  +0.3 dB, score 0.17, contrast 2.5, loudness 46 dB, heading 9, block 43
+1796822849.692 [stereo] left first by  -143 us, left louder by  +0.2 dB, score 0.16, contrast 4.1, loudness 46 dB, heading 9, block 44
+1796822850.175 [stereo] left first by  +477 us, left louder by  -0.2 dB, score 0.14, contrast 3.2, loudness 45 dB, heading 9, block 45
+1796822850.682 [stereo] left first by  -314 us, left louder by  -0.1 dB, score 0.31, contrast 4.9, loudness 46 dB, heading 9, block 46
+1796822851.187 [stereo] left first by  -296 us, left louder by  -0.9 dB, score 0.19, contrast 3.0, loudness 47 dB, heading 9, block 47
+1796822851.389 [compass] system 9, motion 9, field 82 uT, accuracy of the system compass 26 degrees
+1796822851.694 [stereo] left first by  -269 us, left louder by  -1.6 dB, score 0.12, contrast 2.2, loudness 50 dB, heading 9, block 48
+1796822852.175 [stereo] left first by  +497 us, left louder by  +0.6 dB, score 0.14, contrast 3.3, loudness 47 dB, heading 9, block 49
+1796822852.682 [stereo] left first by  +476 us, left louder by  +0.9 dB, score 0.17, contrast 4.9, loudness 47 dB, heading 9, block 50
+1796822853.189 [stereo] left first by  +488 us, left louder by  +0.4 dB, score 0.20, contrast 3.8, loudness 46 dB, heading 9, block 51
+1796822853.696 [stereo] left first by  -410 us, left louder by  +0.5 dB, score 0.22, contrast 6.6, loudness 46 dB, heading 9, block 52
+1796822854.182 [stereo] left first by  +521 us, left louder by  -1.6 dB, score 0.30, contrast 5.5, loudness 62 dB, heading 2, block 53
+1796822854.213 [direction] block: time +523 us (plain +523), level 67 dB (room 46), top end at 7, level of the axis 1.00
+1796822854.402 [compass] system 354, motion 351, field 64 uT, accuracy of the system compass 15 degrees
+1796822854.482 [direction] block: time +625 us (plain +625), level 70 dB (room 46), top end at 351, level of the axis 0.99
+1796822854.684 [stereo] left first by  +625 us, left louder by  -2.7 dB, score 0.40, contrast 9.5, loudness 64 dB, heading 320, block 54
+1796822854.989 [direction] block: time +174 us (plain +174), level 66 dB (room 46), top end at 323, level of the axis 0.94
+1796822855.190 [stereo] left first by  +168 us, left louder by  -0.1 dB, score 0.56, contrast 18.4, loudness 63 dB, heading 333, block 55
+1796822855.697 [stereo] left first by  +489 us, left louder by  -3.5 dB, score 0.19, contrast 4.4, loudness 40 dB, heading 350, block 56
+1796822856.096 [pair] tracker: the iPhone moved 0.26 m toward 246, up +0.08 m, in 1.97 s, started 2.1 s ago
+1796822856.182 [stereo] left first by  +467 us, left louder by  -0.4 dB, score 0.12, contrast 3.0, loudness 38 dB, heading 351, block 57
+1796822856.686 [stereo] left first by  -376 us, left louder by  -1.6 dB, score 0.16, contrast 2.8, loudness 62 dB, heading 353, block 58
+1796822857.192 [stereo] left first by  -430 us, left louder by  -0.2 dB, score 0.07, contrast 1.3, loudness 48 dB, heading 342, block 59
+1796822857.414 [compass] system 339, motion 340, field 56 uT, accuracy of the system compass 16 degrees
+1796822857.701 [stereo] left first by  -394 us, left louder by  +0.4 dB, score 0.17, contrast 3.7, loudness 65 dB, heading 352, block 60
+1796822858.185 [stereo] left first by  -380 us, left louder by  -1.5 dB, score 0.16, contrast 4.1, loudness 53 dB, heading 17, block 61
+1796822858.687 [stereo] left first by  +295 us, left louder by  +0.0 dB, score 0.16, contrast 4.4, loudness 56 dB, heading 8, block 62
+1796822858.996 [direction] block: time +331 us (plain +335), level 58 dB (room 46), top end at 7, level of the axis 1.00
+1796822859.191 [stereo] left first by  -444 us, left louder by  -2.4 dB, score 0.17, contrast 4.2, loudness 54 dB, heading 8, block 63
+1796822859.501 [direction] block: time +307 us (plain +310), level 61 dB (room 46), top end at 0, level of the axis 1.00
+1796822859.508 [direction] sound: time +331 us (2 blocks, range 24 us), 40 degrees from the top end, bearing 40 or 321, 10 us of error is 2.1 degrees
+1796822859.508 [alert] direction for the notification: front right or front left
+1796822859.698 [stereo] left first by  +312 us, left louder by  -1.8 dB, score 0.31, contrast 7.3, loudness 57 dB, heading 355, block 64
+1796822860.185 [stereo] left first by  -303 us, left louder by  -0.7 dB, score 0.25, contrast 4.8, loudness 47 dB, heading 356, block 65
+1796822860.427 [compass] system 4, motion 5, field 648 uT, accuracy of the system compass 30 degrees
+1796822860.687 [stereo] left first by  -129 us, left louder by  -1.2 dB, score 0.16, contrast 2.8, loudness 47 dB, heading 8, block 66
+1796822861.198 [stereo] left first by  -125 us, left louder by  -0.7 dB, score 0.28, contrast 5.6, loudness 46 dB, heading 7, block 67
+1796822861.391 [pair] tracker: the iPhone moved for 4.8 s without a rest
+1796822861.678 [stereo] left first by  -133 us, left louder by  -0.3 dB, score 0.22, contrast 4.7, loudness 47 dB, heading 11, block 68
+1796822862.183 [stereo] left first by  -430 us, left louder by  -1.0 dB, score 0.15, contrast 2.9, loudness 46 dB, heading 19, block 69
+1796822862.692 [stereo] left first by  -448 us, left louder by  -0.6 dB, score 0.40, contrast 11.4, loudness 45 dB, heading 42, block 70
+1796822863.196 [stereo] left first by  -136 us, left louder by  -1.1 dB, score 0.30, contrast 7.3, loudness 51 dB, heading 63, block 71
+1796822863.440 [compass] system 67, motion 68, field 93 uT, accuracy of the system compass 30 degrees
+1796822863.684 [stereo] left first by  -136 us, left louder by  +0.3 dB, score 0.29, contrast 5.8, loudness 49 dB, heading 77, block 72
+1796822864.188 [stereo] left first by  -139 us, left louder by  -0.3 dB, score 0.45, contrast 10.7, loudness 51 dB, heading 96, block 73
+1796822864.692 [stereo] left first by  -139 us, left louder by  -0.0 dB, score 0.29, contrast 6.5, loudness 50 dB, heading 106, block 74
+1796822865.199 [stereo] left first by  -424 us, left louder by  -0.9 dB, score 0.14, contrast 2.8, loudness 51 dB, heading 112, block 75
+1796822865.407 [pair] tracker: the iPhone moved for 4.0 s without a rest
+1796822865.677 [stereo] left first by  -134 us, left louder by  -0.2 dB, score 0.27, contrast 5.2, loudness 48 dB, heading 111, block 76
+1796822866.190 [stereo] left first by  -142 us, left louder by  -0.9 dB, score 0.32, contrast 7.0, loudness 48 dB, heading 117, block 77
+1796822866.351 [pair] tracker: the iPhone moved for 0.7 s without a rest
+1796822866.453 [compass] system 118, motion 118, field 130 uT, accuracy of the system compass 30 degrees
+1796822866.489 [direction] block: time -438 us (plain -433), level 70 dB (room 46), top end at 118, level of the axis 0.99
+1796822866.691 [stereo] left first by  +308 us, left louder by  +1.4 dB, score 0.27, contrast 6.7, loudness 69 dB, heading 118, block 78
+1796822867.195 [stereo] left first by  -412 us, left louder by  -1.6 dB, score 0.18, contrast 4.7, loudness 49 dB, heading 124, block 79
+1796822867.682 [stereo] left first by  -289 us, left louder by  +0.4 dB, score 0.21, contrast 4.1, loudness 52 dB, heading 123, block 80
+1796822868.191 [stereo] left first by  -137 us, left louder by  -0.1 dB, score 0.37, contrast 9.8, loudness 48 dB, heading 129, block 81
+1796822868.697 [stereo] left first by  -136 us, left louder by  +1.9 dB, score 0.17, contrast 2.4, loudness 71 dB, heading 123, block 82
+1796822869.200 [stereo] left first by  -302 us, left louder by  +0.6 dB, score 0.36, contrast 8.6, loudness 78 dB, heading 113, block 83
+1796822869.206 [direction] block: time -291 us (plain -291), level 81 dB (room 46), top end at 113, level of the axis 1.00
+1796822869.467 [compass] system 103, motion 103, field 40 uT, accuracy of the system compass 16 degrees
+1796822869.503 [direction] block: time -259 us (plain -261), level 64 dB (room 46), top end at 103, level of the axis 1.00
+1796822869.503 [direction] sound: time -259 us (2 blocks, range 32 us), 126 degrees from the top end, bearing 229 or 337, 10 us of error is 1.6 degrees
+1796822869.508 [alert] direction for the notification: back right or back left
+1796822869.680 [stereo] left first by  -131 us, left louder by  +0.0 dB, score 0.23, contrast 6.7, loudness 62 dB, heading 97, block 84
+1796822869.985 [direction] block: time -238 us (plain -243), level 68 dB (room 46), top end at 91, level of the axis 1.00
+1796822870.186 [stereo] left first by  -241 us, left louder by  -0.9 dB, score 0.44, contrast 15.9, loudness 82 dB, heading 90, block 85
+1796822870.193 [direction] block: time -239 us (plain -239), level 86 dB (room 46), top end at 90, level of the axis 1.00
+1796822870.193 [direction] sound: time -239 us (4 blocks, range 53 us), 123 degrees from the top end, bearing 213 or 327, 10 us of error is 1.6 degrees
+1796822870.494 [direction] block: time -239 us (plain -241), level 87 dB (room 46), top end at 90, level of the axis 1.00
+1796822870.692 [stereo] left first by  -242 us, left louder by  -1.6 dB, score 0.38, contrast 5.1, loudness 83 dB, heading 90, block 86
+1796822870.771 [pair] tracker: the iPhone moved 0.18 m toward 109, up -0.60 m, in 4.30 s, started 4.4 s ago
+1796822871.199 [stereo] left first by  -132 us, left louder by  +0.4 dB, score 0.21, contrast 4.0, loudness 51 dB, heading 90, block 87
+1796822871.681 [stereo] left first by  -120 us, left louder by  +0.3 dB, score 0.15, contrast 2.9, loudness 44 dB, heading 90, block 88
+1796822872.186 [stereo] left first by  -284 us, left louder by  +1.6 dB, score 0.23, contrast 4.6, loudness 42 dB, heading 90, block 89
+1796822872.480 [compass] system 90, motion 90, field 42 uT, accuracy of the system compass 14 degrees
+1796822872.693 [stereo] left first by  -287 us, left louder by  +2.3 dB, score 0.24, contrast 5.3, loudness 47 dB, heading 90, block 90
+1796822873.175 [stereo] left first by  -282 us, left louder by  +1.0 dB, score 0.20, contrast 3.3, loudness 50 dB, heading 90, block 91
+1796822873.681 [stereo] left first by   +40 us, left louder by +10.7 dB, score 0.30, contrast 5.0, loudness 78 dB, heading 90, block 92
+1796822874.189 [stereo] left first by  -244 us, left louder by  -2.8 dB, score 0.42, contrast 14.2, loudness 77 dB, heading 97, block 93
+1796822874.194 [direction] block: time -242 us (plain -244), level 83 dB (room 46), top end at 97, level of the axis 1.00
+1796822874.491 [direction] block: time +483 us (plain +482), level 77 dB (room 46), top end at 97, level of the axis 0.96
+1796822874.695 [stereo] left first by  -124 us, left louder by  -1.1 dB, score 0.33, contrast 4.0, loudness 77 dB, heading 115, block 94
+1796822874.703 [direction] block: time -110 us (plain -110), level 79 dB (room 46), top end at 123, level of the axis 0.94
+1796822875.177 [stereo] left first by   -16 us, left louder by  +1.6 dB, score 0.15, contrast 3.4, loudness 57 dB, heading 168, block 95
+1796822875.184 [direction] block: time -60 us (plain -76), level 56 dB (room 46), top end at 164, level of the axis 0.97
+1796822875.493 [compass] system 186, motion 187, field 123 uT, accuracy of the system compass 13 degrees
+1796822875.679 [stereo] left first by  -129 us, left louder by  +1.0 dB, score 0.16, contrast 3.7, loudness 46 dB, heading 194, block 96
+1796822876.187 [stereo] left first by   +25 us, left louder by  -1.8 dB, score 0.31, contrast 5.2, loudness 43 dB, heading 204, block 97
+1796822876.693 [stereo] left first by   +22 us, left louder by  -0.3 dB, score 0.25, contrast 3.3, loudness 43 dB, heading 197, block 98
+1796822876.717 [monitor] classifier failed: com.apple.SoundAnalysis 2 Error during analysis, restart 1
+1796822877.176 [stereo] left first by   +38 us, left louder by  -1.5 dB, score 0.34, contrast 8.1, loudness 42 dB, heading 185, block 99
+1796822877.685 [stereo] left first by   +32 us, left louder by  -1.5 dB, score 0.29, contrast 7.6, loudness 37 dB, heading 179, block 100
+1796822878.189 [stereo] left first by  -132 us, left louder by  -1.4 dB, score 0.18, contrast 3.4, loudness 41 dB, heading 159, block 101
+1796822878.381 [pair] tracker: the iPhone moved for 4.8 s without a rest
+1796822878.502 [compass] system 148, motion 150, field 78 uT, accuracy of the system compass 20 degrees
+1796822878.695 [stereo] left first by   +26 us, left louder by  -1.4 dB, score 0.30, contrast 5.5, loudness 45 dB, heading 148, block 102
+1796822879.180 [stereo] left first by  -123 us, left louder by  -1.4 dB, score 0.23, contrast 5.4, loudness 43 dB, heading 147, block 103
+1796822879.324 [monitor] classifier failed: com.apple.SoundAnalysis 2 Error during analysis, restart 2
+1796822879.685 [stereo] left first by   +18 us, left louder by  -1.0 dB, score 0.30, contrast 7.6, loudness 44 dB, heading 146, block 104
+1796822880.197 [stereo] left first by   +12 us, left louder by  -1.0 dB, score 0.29, contrast 7.4, loudness 44 dB, heading 144, block 105
+1796822880.698 [stereo] left first by   +23 us, left louder by  -0.3 dB, score 0.23, contrast 4.2, loudness 47 dB, heading 141, block 106
+1796822881.177 [stereo] left first by   +32 us, left louder by  +0.8 dB, score 0.39, contrast 7.5, loudness 47 dB, heading 142, block 107
+1796822881.514 [compass] system 145, motion 152, field 77 uT, accuracy of the system compass 21 degrees
+1796822881.686 [stereo] left first by   +30 us, left louder by  -0.5 dB, score 0.41, contrast 12.7, loudness 45 dB, heading 146, block 108
+1796822882.190 [stereo] left first by   +26 us, left louder by  -0.2 dB, score 0.35, contrast 9.5, loudness 45 dB, heading 138, block 109
+1796822882.259 [pair] tracker: the iPhone moved for 3.6 s without a rest
+1796822882.701 [stereo] left first by   +25 us, left louder by  +0.4 dB, score 0.41, contrast 12.0, loudness 46 dB, heading 130, block 110
+1796822883.170 [monitor] classifier failed: com.apple.SoundAnalysis 2 Error during analysis, restart 3
+1796822883.179 [stereo] left first by  -132 us, left louder by  -0.4 dB, score 0.14, contrast 3.2, loudness 46 dB, heading 124, block 111
+1796822883.690 [stereo] left first by  -131 us, left louder by  -1.0 dB, score 0.19, contrast 5.1, loudness 46 dB, heading 105, block 112
+1796822884.194 [stereo] left first by  -134 us, left louder by  -0.1 dB, score 0.51, contrast 17.3, loudness 47 dB, heading 100, block 113
+1796822884.448 [pair] tracker: the iPhone moved 0.53 m toward 229, up +0.12 m, in 1.91 s, started 2.0 s ago
+1796822884.527 [compass] system 98, motion 104, field 63 uT, accuracy of the system compass 12 degrees
+1796822884.679 [stereo] left first by  -130 us, left louder by  +0.4 dB, score 0.47, contrast 18.4, loudness 47 dB, heading 97, block 114
+1796822885.181 [stereo] left first by  +454 us, left louder by  +0.5 dB, score 0.17, contrast 3.8, loudness 47 dB, heading 95, block 115
+1796822885.691 [stereo] left first by  -114 us, left louder by  +0.5 dB, score 0.23, contrast 4.6, loudness 47 dB, heading 93, block 116
+1796822886.199 [stereo] left first by  -143 us, left louder by  +0.4 dB, score 0.19, contrast 4.2, loudness 48 dB, heading 92, block 117
+1796822886.684 [stereo] left first by  -144 us, left louder by  +0.1 dB, score 0.18, contrast 4.4, loudness 47 dB, heading 91, block 118
+1796822887.181 [stereo] left first by  -143 us, left louder by  +0.4 dB, score 0.21, contrast 3.1, loudness 48 dB, heading 92, block 119
+1796822887.541 [compass] system 104, motion 110, field 61 uT, accuracy of the system compass 12 degrees
+1796822887.690 [stereo] left first by  +440 us, left louder by  +0.6 dB, score 0.20, contrast 4.3, loudness 48 dB, heading 111, block 120
+1796822888.206 [stereo] left first by   +10 us, left louder by  +0.5 dB, score 0.34, contrast 16.2, loudness 47 dB, heading 132, block 121
+1796822888.681 [stereo] left first by    +9 us, left louder by  +0.2 dB, score 0.35, contrast 11.2, loudness 46 dB, heading 132, block 122
+1796822888.916 [monitor] classifier failed: com.apple.SoundAnalysis 2 Error during analysis, restart 4
+1796822889.188 [stereo] left first by  -139 us, left louder by  -0.1 dB, score 0.19, contrast 4.2, loudness 46 dB, heading 124, block 123
+1796822889.689 [stereo] left first by  -585 us, left louder by  +0.2 dB, score 0.15, contrast 3.3, loudness 46 dB, heading 121, block 124
+1796822890.205 [stereo] left first by  +320 us, left louder by  -0.0 dB, score 0.10, contrast 1.5, loudness 47 dB, heading 114, block 125
+1796822890.554 [compass] system 107, motion 110, field 61 uT, accuracy of the system compass 10 degrees
+1796822890.680 [stereo] left first by   +30 us, left louder by  -0.5 dB, score 0.17, contrast 3.7, loudness 46 dB, heading 107, block 126
+1796822891.187 [stereo] left first by   +27 us, left louder by  -0.4 dB, score 0.20, contrast 3.2, loudness 47 dB, heading 104, block 127
+1796822891.690 [stereo] left first by   +22 us, left louder by  -0.7 dB, score 0.31, contrast 7.7, loudness 48 dB, heading 104, block 128
+1796822892.203 [stereo] left first by   +22 us, left louder by  -0.3 dB, score 0.29, contrast 6.5, loudness 48 dB, heading 129, block 129
+1796822892.685 [stereo] left first by   +24 us, left louder by  -0.5 dB, score 0.34, contrast 9.7, loudness 50 dB, heading 136, block 130
+1796822892.882 [pair] tracker: the iPhone moved for 2.9 s without a rest
+1796822893.189 [stereo] left first by  -423 us, left louder by  -0.2 dB, score 0.20, contrast 4.4, loudness 46 dB, heading 135, block 131
+1796822893.565 [compass] system 133, motion 137, field 55 uT, accuracy of the system compass 10 degrees
+1796822893.691 [stereo] left first by  -140 us, left louder by  -0.5 dB, score 0.24, contrast 4.6, loudness 46 dB, heading 132, block 132
+1796822894.202 [stereo] left first by   +26 us, left louder by  -0.4 dB, score 0.51, contrast 15.1, loudness 46 dB, heading 130, block 133
+1796822894.683 [stereo] left first by   +25 us, left louder by  -0.6 dB, score 0.48, contrast 18.3, loudness 46 dB, heading 129, block 134
+1796822895.267 [stereo] left first by  -139 us, left louder by  -0.4 dB, score 0.24, contrast 5.3, loudness 46 dB, heading 128, block 135
+1796822895.695 [stereo] left first by  -586 us, left louder by  -0.4 dB, score 0.20, contrast 4.5, loudness 46 dB, heading 128, block 136
+1796822896.174 [stereo] left first by  +465 us, left louder by  -0.5 dB, score 0.19, contrast 5.2, loudness 46 dB, heading 128, block 137
+1796822896.586 [compass] system 128, motion 133, field 55 uT, accuracy of the system compass 10 degrees
+1796822896.703 [stereo] left first by  +465 us, left louder by  -1.1 dB, score 0.30, contrast 8.2, loudness 47 dB, heading 128, block 138
+1796822897.188 [stereo] left first by  -135 us, left louder by  -1.0 dB, score 0.26, contrast 5.9, loudness 46 dB, heading 129, block 139
+1796822897.696 [stereo] left first by  +482 us, left louder by  +0.0 dB, score 0.22, contrast 4.6, loudness 49 dB, heading 133, block 140
+1796822898.178 [stereo] left first by  +470 us, left louder by  +0.4 dB, score 0.29, contrast 6.1, loudness 48 dB, heading 137, block 141
+1796822898.715 [stereo] left first by  +469 us, left louder by  -0.9 dB, score 0.39, contrast 7.9, loudness 48 dB, heading 136, block 142
+1796822898.928 [monitor] classifier failed: com.apple.SoundAnalysis 2 Error during analysis, restart 5
+1796822898.968 [pair] tracker: the iPhone moved 0.20 m toward 267, up +0.18 m, in 1.61 s, started 1.7 s ago
+1796822899.188 [stereo] left first by  -437 us, left louder by  -2.3 dB, score 0.20, contrast 3.9, loudness 47 dB, heading 136, block 143
+1796822899.591 [compass] system 134, motion 137, field 51 uT, accuracy of the system compass 10 degrees
+1796822899.696 [stereo] left first by  +471 us, left louder by  -1.7 dB, score 0.29, contrast 9.0, loudness 49 dB, heading 133, block 144
+1796822900.177 [stereo] left first by  +446 us, left louder by  +0.9 dB, score 0.28, contrast 5.1, loudness 50 dB, heading 127, block 145
+1796822900.685 [stereo] left first by   +42 us, left louder by  -0.0 dB, score 0.17, contrast 3.4, loudness 49 dB, heading 98, block 146
+1796822900.993 [direction] block: time +196 us (plain -94), level 82 dB (room 46), top end at 92, level of the axis 1.00
+1796822901.189 [stereo] left first by  -270 us, left louder by  -1.8 dB, score 0.52, contrast 37.6, loudness 78 dB, heading 86, block 147
+1796822901.195 [direction] block: time -267 us (plain -268), level 78 dB (room 46), top end at 87, level of the axis 1.00
+1796822901.490 [direction] block: time -241 us (plain -241), level 86 dB (room 46), top end at 83, level of the axis 1.00
+1796822901.692 [stereo] left first by  -241 us, left louder by  -2.5 dB, score 0.47, contrast 17.7, loudness 80 dB, heading 84, block 148
+1796822901.860 [pair] tracker: the iPhone moved 0.40 m toward 161, up -0.71 m, in 2.61 s, started 2.8 s ago
+1796822901.996 [direction] block: time +364 us (plain +364), level 79 dB (room 46), top end at 83, level of the axis 1.00
+1796822902.176 [stereo] left first by  +458 us, left louder by  +7.2 dB, score 0.35, contrast 5.9, loudness 77 dB, heading 84, block 149
+1796822902.182 [direction] block: time -261 us (plain -261), level 75 dB (room 46), top end at 83, level of the axis 1.00
+1796822902.478 [direction] block: time +448 us (plain +448), level 75 dB (room 46), top end at 83, level of the axis 1.00
+1796822902.604 [compass] system 84, motion 83, field 62 uT, accuracy of the system compass 10 degrees
+1796822902.682 [stereo] left first by  +447 us, left louder by  +8.1 dB, score 0.46, contrast 13.8, loudness 74 dB, heading 84, block 150
+1796822902.687 [direction] block: time +432 us (plain +432), level 73 dB (room 46), top end at 83, level of the axis 1.00
+1796822902.988 [direction] block: time +6 us (plain +6), level 65 dB (room 46), top end at 83, level of the axis 1.00
+1796822903.191 [stereo] left first by   +27 us, left louder by  +0.1 dB, score 0.28, contrast 6.1, loudness 64 dB, heading 84, block 151
+1796822903.197 [direction] block: time -149 us (plain -149), level 65 dB (room 46), top end at 83, level of the axis 1.00
+1796822903.699 [stereo] left first by   +30 us, left louder by  -1.1 dB, score 0.12, contrast 1.8, loudness 52 dB, heading 84, block 152
+1796822904.178 [stereo] left first by   -27 us, left louder by  +0.6 dB, score 0.21, contrast 3.6, loudness 47 dB, heading 84, block 153
+1796822904.687 [stereo] left first by  -130 us, left louder by  +0.4 dB, score 0.14, contrast 3.2, loudness 48 dB, heading 84, block 154
+1796822905.191 [stereo] left first by   +26 us, left louder by  +0.4 dB, score 0.13, contrast 2.5, loudness 45 dB, heading 84, block 155
+1796822905.618 [compass] system 84, motion 83, field 62 uT, accuracy of the system compass 10 degrees
+1796822905.697 [stereo] left first by  -134 us, left louder by  +0.2 dB, score 0.18, contrast 3.9, loudness 45 dB, heading 84, block 156
+1796822906.182 [stereo] left first by  +197 us, left louder by  +0.3 dB, score 0.15, contrast 2.7, loudness 45 dB, heading 84, block 157
+1796822906.689 [stereo] left first by  +475 us, left louder by  +0.8 dB, score 0.38, contrast 11.5, loudness 49 dB, heading 84, block 158
+1796822907.193 [stereo] left first by  +494 us, left louder by  +0.9 dB, score 0.13, contrast 2.3, loudness 45 dB, heading 84, block 159
+1796822907.675 [stereo] left first by  -270 us, left louder by  +1.2 dB, score 0.21, contrast 5.5, loudness 46 dB, heading 84, block 160
+1796822908.183 [stereo] left first by  +200 us, left louder by  +1.0 dB, score 0.20, contrast 5.2, loudness 46 dB, heading 84, block 161
+1796822908.630 [compass] system 84, motion 83, field 62 uT, accuracy of the system compass 10 degrees
+1796822908.687 [stereo] left first by  +468 us, left louder by  +0.8 dB, score 0.14, contrast 3.0, loudness 47 dB, heading 84, block 162
+1796822909.194 [stereo] left first by  -269 us, left louder by  -0.8 dB, score 0.25, contrast 5.7, loudness 53 dB, heading 84, block 163
+1796822909.680 [stereo] left first by  +477 us, left louder by  -0.6 dB, score 0.23, contrast 4.1, loudness 49 dB, heading 84, block 164
+1796822910.186 [stereo] left first by  +216 us, left louder by  +1.4 dB, score 0.29, contrast 7.7, loudness 48 dB, heading 84, block 165
+1796822910.687 [stereo] left first by  +222 us, left louder by  +1.3 dB, score 0.18, contrast 2.6, loudness 47 dB, heading 84, block 166
+1796822911.193 [stereo] left first by  -288 us, left louder by  +1.4 dB, score 0.16, contrast 2.7, loudness 46 dB, heading 84, block 167
+1796822911.643 [compass] system 84, motion 83, field 62 uT, accuracy of the system compass 10 degrees
+1796822911.677 [stereo] left first by  -283 us, left louder by  +0.9 dB, score 0.14, contrast 1.9, loudness 45 dB, heading 84, block 168
+1796822912.185 [stereo] left first by  -278 us, left louder by  +1.2 dB, score 0.12, contrast 2.7, loudness 45 dB, heading 84, block 169
+1796822912.692 [stereo] left first by  -282 us, left louder by  +1.2 dB, score 0.14, contrast 3.2, loudness 46 dB, heading 84, block 170
+1796822913.199 [stereo] left first by  -298 us, left louder by  +0.6 dB, score 0.15, contrast 3.3, loudness 46 dB, heading 84, block 171
+1796822913.677 [stereo] left first by  -137 us, left louder by  +1.5 dB, score 0.24, contrast 5.5, loudness 45 dB, heading 84, block 172
+1796822914.186 [stereo] left first by  +368 us, left louder by  +0.8 dB, score 0.21, contrast 4.1, loudness 46 dB, heading 84, block 173
+1796822914.656 [compass] system 84, motion 83, field 62 uT, accuracy of the system compass 10 degrees
+1796822914.689 [stereo] left first by  -280 us, left louder by  +0.6 dB, score 0.14, contrast 2.8, loudness 46 dB, heading 84, block 174
+1796822915.198 [stereo] left first by  -275 us, left louder by  +0.2 dB, score 0.16, contrast 3.2, loudness 45 dB, heading 84, block 175
+1796822915.677 [stereo] left first by  -273 us, left louder by  +1.0 dB, score 0.14, contrast 2.2, loudness 45 dB, heading 84, block 176
+1796822916.189 [stereo] left first by  -274 us, left louder by  +1.2 dB, score 0.16, contrast 3.7, loudness 45 dB, heading 84, block 177
+1796822916.690 [stereo] left first by  -277 us, left louder by  +1.0 dB, score 0.16, contrast 2.9, loudness 45 dB, heading 84, block 178
+1796822917.107 [monitor] classifier failed: com.apple.SoundAnalysis 2 Error during analysis, restart 6
+1796822917.199 [stereo] left first by  -276 us, left louder by  +0.7 dB, score 0.14, contrast 3.0, loudness 45 dB, heading 84, block 179
+1796822917.670 [compass] system 84, motion 83, field 62 uT, accuracy of the system compass 10 degrees
+1796822917.679 [stereo] left first by  -279 us, left louder by  +0.9 dB, score 0.14, contrast 2.2, loudness 46 dB, heading 84, block 180
+1796822918.187 [stereo] left first by  -276 us, left louder by  +0.5 dB, score 0.15, contrast 3.7, loudness 45 dB, heading 84, block 181
+1796822918.692 [stereo] left first by   +20 us, left louder by  +0.9 dB, score 0.17, contrast 4.2, loudness 46 dB, heading 84, block 182
+1796822919.180 [stereo] left first by  -277 us, left louder by  +1.3 dB, score 0.19, contrast 3.6, loudness 49 dB, heading 84, block 183
+1796822919.680 [stereo] left first by  -274 us, left louder by  +0.9 dB, score 0.14, contrast 3.4, loudness 45 dB, heading 84, block 184
+1796822920.187 [stereo] left first by  -278 us, left louder by  +0.4 dB, score 0.17, contrast 3.8, loudness 45 dB, heading 84, block 185
+1796822920.682 [compass] system 84, motion 83, field 62 uT, accuracy of the system compass 10 degrees
+1796822920.692 [stereo] left first by  -276 us, left louder by  +0.5 dB, score 0.14, contrast 2.7, loudness 45 dB, heading 84, block 186
+1796822921.179 [stereo] left first by  -280 us, left louder by  +0.5 dB, score 0.15, contrast 2.8, loudness 45 dB, heading 84, block 187
+1796822921.683 [stereo] left first by  -284 us, left louder by  +0.5 dB, score 0.15, contrast 2.6, loudness 46 dB, heading 84, block 188
+1796822922.192 [stereo] left first by   +37 us, left louder by  +0.8 dB, score 0.14, contrast 3.2, loudness 46 dB, heading 84, block 189
+1796822922.693 [stereo] left first by  -283 us, left louder by  +0.9 dB, score 0.14, contrast 2.8, loudness 46 dB, heading 84, block 190
+1796822923.182 [stereo] left first by  -129 us, left louder by  +0.3 dB, score 0.12, contrast 2.8, loudness 45 dB, heading 84, block 191
+1796822923.682 [stereo] left first by   +45 us, left louder by  +1.0 dB, score 0.15, contrast 3.6, loudness 45 dB, heading 84, block 192
+1796822923.694 [compass] system 84, motion 83, field 62 uT, accuracy of the system compass 10 degrees
+1796822924.192 [stereo] left first by   +33 us, left louder by  +1.0 dB, score 0.18, contrast 2.9, loudness 45 dB, heading 84, block 193
+1796822924.694 [stereo] left first by  -127 us, left louder by  +1.1 dB, score 0.12, contrast 2.6, loudness 45 dB, heading 84, block 194
+1796822925.182 [stereo] left first by  -273 us, left louder by  +1.1 dB, score 0.13, contrast 1.8, loudness 48 dB, heading 84, block 195
+1796822925.683 [stereo] left first by   +32 us, left louder by  +0.6 dB, score 0.12, contrast 1.5, loudness 46 dB, heading 84, block 196
+1796822926.190 [stereo] left first by  -136 us, left louder by  +1.6 dB, score 0.16, contrast 3.7, loudness 48 dB, heading 84, block 197
+1796822926.697 [stereo] left first by  -238 us, left louder by  +0.0 dB, score 0.36, contrast 6.0, loudness 60 dB, heading 56, block 198
+1796822926.712 [direction] block: time -239 us (plain -239), level 63 dB (room 45), top end at 65, level of the axis 1.00
+1796822926.717 [compass] system 55, motion 54, field 58 uT, accuracy of the system compass 10 degrees
+1796822927.005 [direction] block: time -242 us (plain -242), level 55 dB (room 45), top end at 52, level of the axis 1.00
+1796822927.005 [direction] sound: time -239 us (2 blocks, range 3 us), 123 degrees from the top end, bearing 174 or 289, 10 us of error is 1.6 degrees
+1796822927.012 [alert] direction for the notification: back right or back left
+1796822927.181 [stereo] left first by  -242 us, left louder by  +0.7 dB, score 0.35, contrast 5.7, loudness 55 dB, heading 52, block 199
+1796822927.685 [stereo] left first by  +511 us, left louder by  +0.5 dB, score 0.21, contrast 5.6, loudness 42 dB, heading 52, block 200
+1796822928.196 [stereo] left first by  -239 us, left louder by  +1.2 dB, score 0.18, contrast 5.2, loudness 40 dB, heading 52, block 201
+1796822928.697 [stereo] left first by  +492 us, left louder by  +1.2 dB, score 0.14, contrast 2.6, loudness 36 dB, heading 52, block 202
+1796822929.184 [stereo] left first by  +498 us, left louder by  +1.5 dB, score 0.09, contrast 2.0, loudness 40 dB, heading 52, block 203
+1796822929.684 [stereo] left first by   +43 us, left louder by  +0.2 dB, score 0.17, contrast 3.5, loudness 48 dB, heading 52, block 204
+1796822929.720 [compass] system 52, motion 52, field 57 uT, accuracy of the system compass 10 degrees
+1796822930.195 [stereo] left first by  +481 us, left louder by  +1.1 dB, score 0.20, contrast 3.5, loudness 46 dB, heading 52, block 205
+1796822930.677 [stereo] left first by  +493 us, left louder by  +1.6 dB, score 0.14, contrast 3.8, loudness 46 dB, heading 52, block 206
+1796822931.188 [stereo] left first by  +466 us, left louder by  +1.3 dB, score 0.18, contrast 3.8, loudness 46 dB, heading 52, block 207
+1796822931.686 [stereo] left first by  +482 us, left louder by  +1.7 dB, score 0.12, contrast 2.2, loudness 46 dB, heading 52, block 208
+1796822932.196 [stereo] left first by  +484 us, left louder by  +1.2 dB, score 0.13, contrast 3.0, loudness 46 dB, heading 52, block 209
+1796822932.676 [stereo] left first by   +61 us, left louder by  -0.7 dB, score 0.34, contrast 7.2, loudness 52 dB, heading 52, block 210
+1796822932.734 [compass] system 52, motion 52, field 57 uT, accuracy of the system compass 10 degrees
+1796822933.186 [stereo] left first by   +42 us, left louder by  +1.5 dB, score 0.12, contrast 3.0, loudness 46 dB, heading 52, block 211
+1796822933.686 [stereo] left first by  +539 us, left louder by  +1.3 dB, score 0.13, contrast 3.1, loudness 46 dB, heading 52, block 212
+1796822934.198 [stereo] left first by  -278 us, left louder by  +1.2 dB, score 0.18, contrast 4.1, loudness 46 dB, heading 52, block 213
+1796822934.675 [stereo] left first by  -273 us, left louder by  +1.6 dB, score 0.17, contrast 4.6, loudness 46 dB, heading 52, block 214
+1796822935.186 [stereo] left first by  -260 us, left louder by  +1.1 dB, score 0.12, contrast 2.9, loudness 47 dB, heading 52, block 215
+1796822935.687 [stereo] left first by  -148 us, left louder by  +1.4 dB, score 0.19, contrast 3.0, loudness 47 dB, heading 52, block 216
+1796822935.746 [compass] system 52, motion 52, field 57 uT, accuracy of the system compass 10 degrees
+1796822936.195 [stereo] left first by  +474 us, left louder by  +1.2 dB, score 0.13, contrast 2.3, loudness 48 dB, heading 52, block 217
+1796822936.677 [stereo] left first by  +466 us, left louder by  +1.0 dB, score 0.19, contrast 2.7, loudness 46 dB, heading 52, block 218
+1796822937.187 [stereo] left first by  +475 us, left louder by  +1.4 dB, score 0.11, contrast 1.6, loudness 46 dB, heading 52, block 219
+1796822937.689 [stereo] left first by  +456 us, left louder by  +0.9 dB, score 0.35, contrast 4.8, loudness 62 dB, heading 52, block 220
+1796822937.694 [direction] block: time +450 us (plain +450), level 64 dB (room 45), top end at 52, level of the axis 1.00
+1796822937.991 [direction] block: time +465 us (plain +465), level 69 dB (room 45), top end at 52, level of the axis 1.00
+1796822937.996 [direction] sound: time +465 us (2 blocks, range 15 us), 0 degrees from the top end, bearing 52 or 52, 10 us of error is 29.5 degrees
+1796822937.997 [alert] direction for the notification: ahead
+1796822938.194 [stereo] left first by  +457 us, left louder by  +0.4 dB, score 0.27, contrast 4.9, loudness 70 dB, heading 52, block 221
+1796822938.199 [direction] block: time +464 us (plain +464), level 69 dB (room 45), top end at 52, level of the axis 1.00
+1796822938.499 [direction] block: time +461 us (plain +461), level 69 dB (room 45), top end at 52, level of the axis 1.00
+1796822938.500 [direction] sound: time +464 us (4 blocks, range 15 us), 0 degrees from the top end, bearing 52 or 52, 10 us of error is 29.5 degrees
+1796822938.685 [stereo] left first by  +458 us, left louder by  +0.3 dB, score 0.29, contrast 5.5, loudness 70 dB, heading 52, block 222
+1796822938.697 [direction] block: time +460 us (plain +460), level 69 dB (room 45), top end at 52, level of the axis 1.00
+1796822938.763 [compass] system 52, motion 52, field 57 uT, accuracy of the system compass 10 degrees
+1796822938.982 [direction] block: time +453 us (plain +453), level 69 dB (room 45), top end at 52, level of the axis 1.00
+1796822939.185 [stereo] left first by  +454 us, left louder by  +0.1 dB, score 0.28, contrast 5.2, loudness 70 dB, heading 52, block 223
+1796822939.191 [direction] block: time +464 us (plain +464), level 69 dB (room 45), top end at 52, level of the axis 1.00
+1796822939.191 [direction] sound: time +461 us (7 blocks, range 15 us), 0 degrees from the top end, bearing 52 or 52, 10 us of error is 29.5 degrees
+1796822939.194 [pair] alone: sources 1:9|9 +0.0 n=2, 2:141|237 +0.0 n=1, 3:40|321 +0.9 n=1, 4:229|337 -0.0 n=1, 5:213|327 -0.0 n=1, 6:174|289 +0.0 n=1, 7:52|52 +0.0 n=3
+1796822939.496 [direction] block: time +465 us (plain +465), level 69 dB (room 45), top end at 52, level of the axis 1.00
+1796822939.693 [stereo] left first by  +457 us, left louder by  +0.4 dB, score 0.32, contrast 4.8, loudness 70 dB, heading 52, block 224
+1796822939.705 [direction] block: time +463 us (plain +463), level 69 dB (room 45), top end at 52, level of the axis 1.00
+1796822939.705 [direction] sound: time +463 us (7 blocks, range 12 us), 0 degrees from the top end, bearing 52 or 52, 10 us of error is 29.5 degrees
+1796822939.995 [direction] block: time +459 us (plain +459), level 69 dB (room 45), top end at 52, level of the axis 1.00
+1796822940.196 [stereo] left first by  +455 us, left louder by  +0.4 dB, score 0.28, contrast 3.6, loudness 70 dB, heading 52, block 225
+1796822940.506 [direction] block: time +458 us (plain +458), level 68 dB (room 45), top end at 52, level of the axis 1.00
+1796822940.506 [direction] sound: time +463 us (5 blocks, range 8 us), 0 degrees from the top end, bearing 52 or 52, 10 us of error is 29.5 degrees
+1796822940.679 [stereo] left first by  +455 us, left louder by  +0.4 dB, score 0.26, contrast 3.6, loudness 69 dB, heading 52, block 226
+1796822940.684 [direction] block: time +464 us (plain +464), level 68 dB (room 45), top end at 52, level of the axis 1.00
+1796822940.983 [direction] block: time +462 us (plain +462), level 68 dB (room 45), top end at 52, level of the axis 1.00
+1796822941.185 [stereo] left first by  +461 us, left louder by  +0.4 dB, score 0.24, contrast 3.7, loudness 70 dB, heading 52, block 227
+1796822941.492 [direction] block: time +465 us (plain +465), level 69 dB (room 45), top end at 52, level of the axis 1.00
+1796822941.493 [direction] sound: time +462 us (5 blocks, range 8 us), 0 degrees from the top end, bearing 52 or 52, 10 us of error is 29.5 degrees
+1796822941.693 [stereo] left first by  +456 us, left louder by  +0.4 dB, score 0.25, contrast 3.6, loudness 70 dB, heading 52, block 228
+1796822941.698 [direction] block: time +464 us (plain +464), level 68 dB (room 45), top end at 52, level of the axis 1.00
+1796822941.774 [compass] system 52, motion 52, field 57 uT, accuracy of the system compass 10 degrees
+1796822941.993 [direction] block: time +464 us (plain +464), level 68 dB (room 45), top end at 52, level of the axis 1.00
+1796822941.993 [direction] sound: time +464 us (6 blocks, range 8 us), 0 degrees from the top end, bearing 52 or 52, 10 us of error is 29.5 degrees
+1796822942.176 [stereo] left first by  +456 us, left louder by  +0.4 dB, score 0.26, contrast 4.1, loudness 70 dB, heading 52, block 229
+1796822942.183 [direction] block: time +462 us (plain +462), level 68 dB (room 45), top end at 52, level of the axis 1.00
+1796822942.506 [direction] block: time +461 us (plain +461), level 69 dB (room 45), top end at 52, level of the axis 1.00
+1796822942.506 [direction] sound: time +464 us (5 blocks, range 5 us), 0 degrees from the top end, bearing 52 or 52, 10 us of error is 29.5 degrees
+1796822942.684 [stereo] left first by  +452 us, left louder by  +0.3 dB, score 0.26, contrast 4.6, loudness 69 dB, heading 52, block 230
+1796822942.690 [direction] block: time +460 us (plain +460), level 68 dB (room 45), top end at 52, level of the axis 1.00
+1796822942.985 [direction] block: time +462 us (plain +462), level 68 dB (room 45), top end at 52, level of the axis 1.00
+1796822943.189 [stereo] left first by  +452 us, left louder by  +0.3 dB, score 0.26, contrast 3.5, loudness 69 dB, heading 52, block 231
+1796822943.195 [direction] block: time +465 us (plain +465), level 68 dB (room 45), top end at 52, level of the axis 1.00
+1796822943.195 [direction] sound: time +462 us (7 blocks, range 5 us), 0 degrees from the top end, bearing 52 or 52, 10 us of error is 29.5 degrees
+1796822943.696 [stereo] left first by  +452 us, left louder by  +0.3 dB, score 0.27, contrast 3.9, loudness 69 dB, heading 52, block 232
+1796822943.702 [direction] block: time +461 us (plain +461), level 68 dB (room 45), top end at 52, level of the axis 1.00
+1796822943.703 [direction] sound: time +461 us (5 blocks, range 5 us), 0 degrees from the top end, bearing 52 or 52, 10 us of error is 29.5 degrees
+1796822943.997 [direction] block: time +465 us (plain +465), level 68 dB (room 45), top end at 52, level of the axis 1.00
+1796822944.174 [stereo] left first by  +453 us, left louder by  +0.3 dB, score 0.26, contrast 3.7, loudness 69 dB, heading 52, block 233
+1796822944.180 [direction] block: time +465 us (plain +465), level 68 dB (room 45), top end at 52, level of the axis 1.00
+1796822944.479 [direction] block: time +461 us (plain +461), level 68 dB (room 45), top end at 52, level of the axis 1.00
+1796822944.479 [direction] sound: time +465 us (6 blocks, range 4 us), 0 degrees from the top end, bearing 52 or 52, 10 us of error is 29.5 degrees
+1796822944.682 [stereo] left first by  +453 us, left louder by  +0.5 dB, score 0.27, contrast 4.3, loudness 70 dB, heading 52, block 234
+1796822944.688 [direction] block: time +460 us (plain +460), level 69 dB (room 45), top end at 52, level of the axis 1.00
+1796822944.787 [compass] system 52, motion 52, field 57 uT, accuracy of the system compass 10 degrees
+1796822945.190 [stereo] left first by  +458 us, left louder by  +0.3 dB, score 0.25, contrast 3.9, loudness 70 dB, heading 52, block 235
+1796822945.497 [direction] block: time +464 us (plain +464), level 68 dB (room 45), top end at 52, level of the axis 1.00
+1796822945.497 [direction] sound: time +464 us (5 blocks, range 4 us), 0 degrees from the top end, bearing 52 or 52, 10 us of error is 29.5 degrees
+1796822945.697 [stereo] left first by  +452 us, left louder by  +0.4 dB, score 0.27, contrast 3.9, loudness 69 dB, heading 52, block 236
+1796822945.704 [direction] block: time +463 us (plain +463), level 68 dB (room 45), top end at 52, level of the axis 1.00
+1796822945.995 [direction] block: time +465 us (plain +465), level 69 dB (room 45), top end at 52, level of the axis 1.00
+1796822945.995 [direction] sound: time +464 us (4 blocks, range 5 us), 0 degrees from the top end, bearing 52 or 52, 10 us of error is 29.5 degrees
+1796822946.001 [pair] alone: sources 1:9|9 +0.0 n=2, 2:141|237 +0.0 n=1, 3:40|321 +0.9 n=1, 4:229|337 -0.0 n=1, 5:213|327 -0.0 n=1, 6:174|289 +0.0 n=1, 7:52|52 +0.0 n=13
+1796822946.174 [stereo] left first by  +457 us, left louder by  +0.5 dB, score 0.25, contrast 4.2, loudness 70 dB, heading 52, block 237
+1796822946.179 [direction] block: time +461 us (plain +461), level 68 dB (room 45), top end at 52, level of the axis 1.00
+1796822946.484 [direction] block: time +457 us (plain +457), level 69 dB (room 45), top end at 52, level of the axis 1.00
+1796822946.686 [stereo] left first by  +450 us, left louder by  +0.4 dB, score 0.28, contrast 3.9, loudness 70 dB, heading 52, block 238
+1796822946.985 [direction] block: time +461 us (plain +461), level 68 dB (room 45), top end at 52, level of the axis 1.00
+1796822946.985 [direction] sound: time +463 us (6 blocks, range 8 us), 0 degrees from the top end, bearing 52 or 52, 10 us of error is 29.5 degrees
+1796822947.189 [stereo] left first by  +452 us, left louder by  +0.3 dB, score 0.26, contrast 3.3, loudness 69 dB, heading 52, block 239
+1796822947.195 [direction] block: time +458 us (plain +458), level 68 dB (room 45), top end at 52, level of the axis 1.00
+1796822947.697 [stereo] left first by  +454 us, left louder by  +0.2 dB, score 0.27, contrast 3.4, loudness 69 dB, heading 52, block 240
+1796822947.703 [direction] block: time +459 us (plain +459), level 68 dB (room 45), top end at 52, level of the axis 1.00
+1796822947.703 [direction] sound: time +459 us (4 blocks, range 4 us), 0 degrees from the top end, bearing 52 or 52, 10 us of error is 29.5 degrees
+1796822947.796 [compass] system 52, motion 52, field 57 uT, accuracy of the system compass 10 degrees
+1796822947.994 [direction] block: time +460 us (plain +460), level 68 dB (room 45), top end at 52, level of the axis 1.00
+1796822948.178 [stereo] left first by  +455 us, left louder by  +0.2 dB, score 0.26, contrast 2.9, loudness 69 dB, heading 52, block 241
+1796822948.184 [direction] block: time +461 us (plain +461), level 68 dB (room 45), top end at 52, level of the axis 1.00
+1796822948.488 [direction] block: time +459 us (plain +459), level 69 dB (room 45), top end at 52, level of the axis 1.00
+1796822948.488 [direction] sound: time +460 us (6 blocks, range 3 us), 0 degrees from the top end, bearing 52 or 52, 10 us of error is 29.5 degrees
+1796822948.686 [stereo] left first by  +456 us, left louder by  +0.4 dB, score 0.25, contrast 3.1, loudness 70 dB, heading 52, block 242
+1796822948.692 [direction] block: time +461 us (plain +461), level 68 dB (room 45), top end at 52, level of the axis 1.00
+1796822948.986 [direction] block: time +464 us (plain +464), level 69 dB (room 45), top end at 52, level of the axis 1.00
+1796822948.987 [direction] sound: time +461 us (6 blocks, range 5 us), 0 degrees from the top end, bearing 52 or 52, 10 us of error is 29.5 degrees
+1796822949.190 [stereo] left first by  +454 us, left louder by  +0.4 dB, score 0.26, contrast 4.0, loudness 70 dB, heading 52, block 243
+1796822949.196 [direction] block: time +461 us (plain +461), level 68 dB (room 45), top end at 52, level of the axis 1.00
+1796822949.429 [monitor] classifier failed: com.apple.SoundAnalysis 2 Error during analysis, restart 7
+1796822949.495 [direction] block: time +463 us (plain +463), level 68 dB (room 45), top end at 52, level of the axis 1.00
+1796822949.495 [direction] sound: time +461 us (6 blocks, range 5 us), 0 degrees from the top end, bearing 52 or 52, 10 us of error is 29.5 degrees
+1796822949.696 [stereo] left first by  +458 us, left louder by  +0.4 dB, score 0.25, contrast 2.8, loudness 68 dB, heading 52, block 244
+1796822950.177 [stereo] left first by  +345 us, left louder by  +0.9 dB, score 0.11, contrast 1.7, loudness 46 dB, heading 52, block 245
+1796822950.689 [stereo] left first by  -242 us, left louder by  -2.1 dB, score 0.34, contrast 6.7, loudness 74 dB, heading 72, block 246
+1796822950.696 [direction] block: time -241 us (plain -241), level 79 dB (room 45), top end at 68, level of the axis 1.00
+1796822950.813 [compass] system 76, motion 77, field 61 uT, accuracy of the system compass 10 degrees
+1796822950.996 [direction] block: time -240 us (plain -240), level 58 dB (room 45), top end at 82, level of the axis 1.00
+1796822951.189 [stereo] left first by  -241 us, left louder by  +0.1 dB, score 0.47, contrast 17.0, loudness 58 dB, heading 86, block 247
+1796822951.195 [direction] block: time -240 us (plain -240), level 57 dB (room 45), top end at 87, level of the axis 1.00
+1796822951.195 [direction] sound: time -240 us (3 blocks, range 1 us), 123 degrees from the top end, bearing 210 or 324, 10 us of error is 1.6 degrees
+1796822951.699 [stereo] left first by  -278 us, left louder by  +0.3 dB, score 0.15, contrast 4.6, loudness 39 dB, heading 86, block 248
+1796822952.178 [stereo] left first by  -125 us, left louder by  +0.0 dB, score 0.17, contrast 4.2, loudness 45 dB, heading 89, block 249
+1796822952.689 [stereo] left first by  -242 us, left louder by  +1.7 dB, score 0.41, contrast 9.0, loudness 43 dB, heading 89, block 250
+1796822953.191 [stereo] left first by  +186 us, left louder by  +0.7 dB, score 0.14, contrast 3.3, loudness 37 dB, heading 89, block 251
+1796822953.677 [stereo] left first by  -245 us, left louder by  -0.0 dB, score 0.33, contrast 4.2, loudness 44 dB, heading 89, block 252
+1796822953.829 [compass] system 89, motion 90, field 63 uT, accuracy of the system compass 10 degrees
+1796822954.179 [stereo] left first by  -240 us, left louder by  +0.1 dB, score 0.31, contrast 6.3, loudness 43 dB, heading 94, block 253
+1796822954.689 [stereo] left first by  -246 us, left louder by  +0.6 dB, score 0.38, contrast 10.0, loudness 43 dB, heading 97, block 254
+1796822955.192 [stereo] left first by  -278 us, left louder by  -0.3 dB, score 0.18, contrast 4.8, loudness 45 dB, heading 97, block 255
+1796822955.677 [stereo] left first by  +177 us, left louder by  +0.3 dB, score 0.25, contrast 6.1, loudness 43 dB, heading 97, block 256
+1796822956.181 [stereo] left first by  -136 us, left louder by  +0.4 dB, score 0.33, contrast 8.8, loudness 37 dB, heading 97, block 257
+1796822956.691 [stereo] left first by  -125 us, left louder by  +0.3 dB, score 0.12, contrast 2.1, loudness 44 dB, heading 97, block 258
+1796822956.839 [compass] system 97, motion 98, field 65 uT, accuracy of the system compass 10 degrees
+1796822957.193 [stereo] left first by  -133 us, left louder by  +0.6 dB, score 0.26, contrast 5.0, loudness 46 dB, heading 97, block 259
+1796822957.679 [stereo] left first by  -137 us, left louder by  +0.6 dB, score 0.21, contrast 4.7, loudness 46 dB, heading 97, block 260
+1796822958.181 [stereo] left first by  -128 us, left louder by  +0.6 dB, score 0.14, contrast 3.2, loudness 46 dB, heading 97, block 261
+1796822958.692 [stereo] left first by  -279 us, left louder by  +0.6 dB, score 0.15, contrast 3.3, loudness 46 dB, heading 97, block 262
+1796822959.193 [stereo] left first by  -281 us, left louder by  +0.2 dB, score 0.15, contrast 2.8, loudness 46 dB, heading 97, block 263
+1796822959.683 [stereo] left first by  -137 us, left louder by  +0.6 dB, score 0.26, contrast 4.6, loudness 46 dB, heading 97, block 264
+1796822959.854 [compass] system 97, motion 98, field 65 uT, accuracy of the system compass 10 degrees
+1796822960.183 [stereo] left first by  -149 us, left louder by  +0.5 dB, score 0.27, contrast 5.5, loudness 46 dB, heading 97, block 265
+1796822960.692 [stereo] left first by  -140 us, left louder by  +0.6 dB, score 0.22, contrast 5.2, loudness 46 dB, heading 97, block 266
+1796822961.194 [stereo] left first by  -157 us, left louder by  +0.9 dB, score 0.18, contrast 3.3, loudness 46 dB, heading 97, block 267
+1796822961.682 [stereo] left first by  -123 us, left louder by  -0.0 dB, score 0.19, contrast 2.2, loudness 46 dB, heading 97, block 268
+1796822962.183 [stereo] left first by  -127 us, left louder by  +0.1 dB, score 0.19, contrast 2.8, loudness 46 dB, heading 97, block 269
+1796822962.492 [direction] block: time +304 us (plain +306), level 57 dB (room 45), top end at 98, level of the axis 1.00
+1796822962.695 [stereo] left first by  -139 us, left louder by  -0.1 dB, score 0.22, contrast 3.6, loudness 68 dB, heading 97, block 270
+1796822962.860 [compass] system 97, motion 98, field 64 uT, accuracy of the system compass 10 degrees
+1796822963.206 [stereo] left first by  -141 us, left louder by  +0.3 dB, score 0.22, contrast 3.9, loudness 71 dB, heading 97, block 271
+1796822963.683 [stereo] left first by  -135 us, left louder by  +0.1 dB, score 0.20, contrast 3.5, loudness 71 dB, heading 97, block 272
+1796822963.988 [direction] block: time +314 us (plain +314), level 69 dB (room 45), top end at 98, level of the axis 1.00
+1796822963.988 [direction] sound: time +314 us (2 blocks, range 10 us), 43 degrees from the top end, bearing 141 or 54, 10 us of error is 1.9 degrees
+1796822964.006 [alert] direction for the notification: front right or front left
+1796822964.185 [stereo] left first by  -138 us, left louder by  +0.8 dB, score 0.24, contrast 4.0, loudness 70 dB, heading 97, block 273
+1796822964.695 [stereo] left first by  -135 us, left louder by  +0.9 dB, score 0.22, contrast 2.9, loudness 70 dB, heading 97, block 274
+1796822964.999 [direction] block: time +318 us (plain +318), level 68 dB (room 45), top end at 98, level of the axis 1.00
+1796822965.000 [direction] sound: time +318 us (2 blocks, range 3 us), 43 degrees from the top end, bearing 140 or 55, 10 us of error is 1.9 degrees
+1796822965.173 [stereo] left first by  -138 us, left louder by  +0.7 dB, score 0.23, contrast 4.5, loudness 69 dB, heading 97, block 275
+1796822965.683 [stereo] left first by  -138 us, left louder by  +0.4 dB, score 0.26, contrast 4.6, loudness 69 dB, heading 97, block 276
+1796822965.876 [compass] system 97, motion 98, field 64 uT, accuracy of the system compass 10 degrees
+1796822966.185 [stereo] left first by  -136 us, left louder by  +0.5 dB, score 0.23, contrast 3.6, loudness 69 dB, heading 97, block 277
+1796822966.698 [stereo] left first by  -137 us, left louder by  +0.6 dB, score 0.24, contrast 3.6, loudness 69 dB, heading 97, block 278
+1796822967.008 [direction] block: time +318 us (plain +318), level 68 dB (room 45), top end at 98, level of the axis 1.00
+1796822967.176 [stereo] left first by  -138 us, left louder by  +0.9 dB, score 0.24, contrast 3.6, loudness 69 dB, heading 97, block 279
+1796822967.685 [stereo] left first by  -138 us, left louder by  +0.5 dB, score 0.24, contrast 3.5, loudness 69 dB, heading 97, block 280
+1796822968.191 [stereo] left first by  -136 us, left louder by  +0.9 dB, score 0.26, contrast 4.6, loudness 69 dB, heading 97, block 281
+1796822968.697 [stereo] left first by  -138 us, left louder by  +0.8 dB, score 0.24, contrast 3.7, loudness 69 dB, heading 97, block 282
+1796822968.703 [direction] block: time +324 us (plain +324), level 68 dB (room 45), top end at 98, level of the axis 1.00
+1796822968.888 [compass] system 97, motion 98, field 64 uT, accuracy of the system compass 10 degrees
+1796822968.996 [direction] block: time +323 us (plain +323), level 68 dB (room 45), top end at 98, level of the axis 1.00
+1796822968.996 [direction] sound: time +324 us (2 blocks, range 2 us), 41 degrees from the top end, bearing 139 or 56, 10 us of error is 2.0 degrees
+1796822969.004 [direction] side from track 8: 56 (less likely 139), score 2.8
+1796822969.004 [alert] direction for the notification: probably front left
+1796822969.177 [stereo] left first by  -136 us, left louder by  +0.7 dB, score 0.23, contrast 4.3, loudness 69 dB, heading 97, block 283
+1796822969.182 [direction] block: time +320 us (plain +320), level 68 dB (room 45), top end at 98, level of the axis 1.00
+1796822969.482 [direction] block: time +333 us (plain +333), level 68 dB (room 45), top end at 98, level of the axis 1.00
+1796822969.686 [stereo] left first by  -131 us, left louder by  +0.7 dB, score 0.26, contrast 3.9, loudness 70 dB, heading 97, block 284
+1796822969.690 [pair] alone: sources 1:9|9 +0.0 n=2, 2:141|237 +0.0 n=1, 3:40|321 +1.7 n=1, 4:229|337 +0.0 n=1, 5:212|326 +0.0 n=2, 6:174|289 +0.0 n=1, 7:52|52 +0.0 n=18, 8:140|55 -2.8 n=4
+1796822969.694 [direction] block: time +328 us (plain +328), level 68 dB (room 45), top end at 98, level of the axis 1.00
+1796822969.694 [direction] sound: time +324 us (5 blocks, range 14 us), 41 degrees from the top end, bearing 139 or 56, 10 us of error is 2.0 degrees
+1796822969.694 [direction] side from track 8: 56 (less likely 139), score 2.8
+1796822969.987 [direction] block: time +327 us (plain +327), level 69 dB (room 45), top end at 98, level of the axis 1.00
+1796822970.188 [stereo] left first by  -136 us, left louder by  +0.6 dB, score 0.24, contrast 2.9, loudness 70 dB, heading 97, block 285
+1796822970.491 [direction] block: time +328 us (plain +328), level 69 dB (room 45), top end at 98, level of the axis 1.00
+1796822970.491 [direction] sound: time +328 us (6 blocks, range 14 us), 40 degrees from the top end, bearing 138 or 57, 10 us of error is 2.0 degrees
+1796822970.491 [direction] side from track 8: 57 (less likely 138), score 2.8
+1796822970.693 [stereo] left first by  -132 us, left louder by  +0.6 dB, score 0.26, contrast 3.7, loudness 70 dB, heading 97, block 286
+1796822970.703 [direction] block: time +326 us (plain +326), level 68 dB (room 45), top end at 98, level of the axis 1.00
+1796822971.005 [direction] block: time +324 us (plain +324), level 68 dB (room 45), top end at 98, level of the axis 1.00
+1796822971.005 [direction] sound: time +327 us (5 blocks, range 4 us), 41 degrees from the top end, bearing 138 or 57, 10 us of error is 2.0 degrees
+1796822971.005 [direction] side from track 8: 57 (less likely 138), score 2.8
+1796822971.177 [stereo] left first by  -133 us, left louder by  +0.6 dB, score 0.24, contrast 3.1, loudness 70 dB, heading 97, block 287
+1796822971.683 [stereo] left first by  -135 us, left louder by  +0.7 dB, score 0.25, contrast 3.4, loudness 70 dB, heading 97, block 288
+1796822971.692 [direction] block: time +329 us (plain +329), level 68 dB (room 45), top end at 98, level of the axis 1.00
+1796822971.692 [direction] sound: time +328 us (4 blocks, range 5 us), 40 degrees from the top end, bearing 138 or 57, 10 us of error is 2.0 degrees
+1796822971.692 [direction] side from track 8: 57 (less likely 138), score 2.8
+1796822971.899 [compass] system 97, motion 98, field 64 uT, accuracy of the system compass 10 degrees
+1796822972.189 [stereo] left first by  -135 us, left louder by  +0.7 dB, score 0.25, contrast 3.1, loudness 70 dB, heading 97, block 289
+1796822972.194 [direction] block: time +326 us (plain +326), level 68 dB (room 45), top end at 98, level of the axis 1.00
+1796822972.194 [direction] sound: time +326 us (4 blocks, range 5 us), 41 degrees from the top end, bearing 138 or 57, 10 us of error is 2.0 degrees
+1796822972.194 [direction] side from track 8: 57 (less likely 138), score 2.8
+1796822972.493 [direction] block: time +325 us (plain +325), level 68 dB (room 45), top end at 98, level of the axis 1.00
+1796822972.694 [stereo] left first by  -134 us, left louder by  +0.8 dB, score 0.25, contrast 3.2, loudness 70 dB, heading 97, block 290
+1796822972.700 [direction] block: time +325 us (plain +325), level 68 dB (room 45), top end at 98, level of the axis 1.00
+1796822972.700 [direction] sound: time +326 us (4 blocks, range 5 us), 41 degrees from the top end, bearing 138 or 57, 10 us of error is 2.0 degrees
+1796822972.700 [direction] side from track 8: 57 (less likely 138), score 2.8
+1796822973.182 [stereo] left first by  -132 us, left louder by  +0.8 dB, score 0.25, contrast 2.9, loudness 70 dB, heading 97, block 291
+1796822973.687 [stereo] left first by  -134 us, left louder by  +0.8 dB, score 0.25, contrast 3.1, loudness 70 dB, heading 97, block 292
+1796822973.692 [direction] block: time +328 us (plain +328), level 68 dB (room 45), top end at 98, level of the axis 1.00
+1796822973.692 [direction] sound: time +326 us (4 blocks, range 3 us), 41 degrees from the top end, bearing 138 or 57, 10 us of error is 2.0 degrees
+1796822973.692 [direction] side from track 8: 57 (less likely 138), score 2.8
+1796822974.188 [stereo] left first by  -134 us, left louder by  +0.4 dB, score 0.26, contrast 3.4, loudness 70 dB, heading 97, block 293
+1796822974.196 [direction] block: time +323 us (plain +323), level 68 dB (room 45), top end at 98, level of the axis 1.00
+1796822974.201 [direction] sound: time +325 us (3 blocks, range 4 us), 41 degrees from the top end, bearing 139 or 56, 10 us of error is 2.0 degrees
+1796822974.201 [direction] side from track 8: 56 (less likely 139), score 2.8
+1796822974.700 [stereo] left first by  -134 us, left louder by  +0.3 dB, score 0.25, contrast 2.6, loudness 65 dB, heading 97, block 294
+1796822974.911 [compass] system 101, motion 102, field 65 uT, accuracy of the system compass 10 degrees
+1796822975.183 [stereo] left first by  -247 us, left louder by  -0.5 dB, score 0.48, contrast 17.2, loudness 62 dB, heading 115, block 295
+1796822975.192 [direction] block: time -245 us (plain -245), level 57 dB (room 46), top end at 112, level of the axis 1.00
+1796822975.482 [direction] block: time -249 us (plain -249), level 58 dB (room 46), top end at 129, level of the axis 1.00
+1796822975.685 [stereo] left first by  -250 us, left louder by  +1.4 dB, score 0.53, contrast 32.6, loudness 56 dB, heading 136, block 296
+1796822976.194 [stereo] left first by  -248 us, left louder by  +1.8 dB, score 0.53, contrast 24.4, loudness 48 dB, heading 142, block 297
+1796822976.675 [stereo] left first by  -245 us, left louder by  +1.6 dB, score 0.44, contrast 14.2, loudness 49 dB, heading 147, block 298
+1796822977.184 [stereo] left first by  -582 us, left louder by  -0.1 dB, score 0.18, contrast 4.2, loudness 40 dB, heading 147, block 299
+1796822977.692 [stereo] left first by  -245 us, left louder by  +1.4 dB, score 0.45, contrast 8.6, loudness 48 dB, heading 144, block 300
+1796822977.923 [compass] system 144, motion 144, field 65 uT, accuracy of the system compass 10 degrees
+1796822978.193 [stereo] left first by  -280 us, left louder by  -0.2 dB, score 0.18, contrast 3.8, loudness 38 dB, heading 144, block 301
+1796822978.677 [stereo] left first by  -230 us, left louder by  -0.1 dB, score 0.31, contrast 8.0, loudness 44 dB, heading 144, block 302
+1796822979.186 [stereo] left first by  -297 us, left louder by  +0.1 dB, score 0.44, contrast 8.3, loudness 39 dB, heading 144, block 303
+1796822979.693 [stereo] left first by  -307 us, left louder by  -0.7 dB, score 0.26, contrast 5.5, loudness 38 dB, heading 144, block 304
+1796822980.193 [stereo] left first by  -145 us, left louder by  -0.2 dB, score 0.21, contrast 5.7, loudness 40 dB, heading 144, block 305
+1796822980.680 [stereo] left first by  -308 us, left louder by  -0.9 dB, score 0.36, contrast 5.3, loudness 47 dB, heading 144, block 306
+1796822980.996 [compass] system 144, motion 144, field 64 uT, accuracy of the system compass 10 degrees
+1796822981.185 [stereo] left first by  -136 us, left louder by  +0.4 dB, score 0.22, contrast 4.1, loudness 46 dB, heading 144, block 307
+1796822981.691 [stereo] left first by  -137 us, left louder by  +0.1 dB, score 0.22, contrast 3.5, loudness 46 dB, heading 144, block 308
+1796822982.199 [stereo] left first by  -134 us, left louder by  +0.1 dB, score 0.19, contrast 3.2, loudness 45 dB, heading 144, block 309
+1796822982.520 [monitor] classifier failed: com.apple.SoundAnalysis 2 Error during analysis, restart 8
+1796822982.677 [stereo] left first by  -295 us, left louder by  +0.0 dB, score 0.28, contrast 4.7, loudness 45 dB, heading 144, block 310
+1796822983.185 [stereo] left first by  -285 us, left louder by  -0.4 dB, score 0.17, contrast 3.3, loudness 46 dB, heading 144, block 311
+1796822983.694 [stereo] left first by  -147 us, left louder by  +0.7 dB, score 0.26, contrast 6.0, loudness 45 dB, heading 144, block 312
+1796822984.052 [compass] system 144, motion 144, field 65 uT, accuracy of the system compass 10 degrees
+1796822984.195 [stereo] left first by  -398 us, left louder by  -0.2 dB, score 0.22, contrast 5.4, loudness 46 dB, heading 144, block 313
+1796822984.680 [stereo] left first by  -149 us, left louder by  -0.5 dB, score 0.15, contrast 3.0, loudness 46 dB, heading 144, block 314
+1796822985.188 [stereo] left first by  -279 us, left louder by  +0.2 dB, score 0.14, contrast 2.4, loudness 46 dB, heading 144, block 315
+1796822985.693 [stereo] left first by  -369 us, left louder by  +0.3 dB, score 0.13, contrast 3.5, loudness 46 dB, heading 144, block 316
+1796822986.197 [stereo] left first by  -406 us, left louder by  +0.1 dB, score 0.17, contrast 3.5, loudness 46 dB, heading 144, block 317
+1796822986.682 [stereo] left first by  -283 us, left louder by  +0.3 dB, score 0.34, contrast 8.9, loudness 46 dB, heading 144, block 318
+1796822987.064 [compass] system 144, motion 144, field 64 uT, accuracy of the system compass 10 degrees
+1796822987.184 [stereo] left first by  -136 us, left louder by  -0.6 dB, score 0.32, contrast 4.9, loudness 69 dB, heading 144, block 319
+1796822987.695 [stereo] left first by  -135 us, left louder by  -0.5 dB, score 0.31, contrast 4.7, loudness 70 dB, heading 144, block 320
+1796822988.178 [stereo] left first by  -135 us, left louder by  -0.6 dB, score 0.34, contrast 5.1, loudness 69 dB, heading 144, block 321
+1796822988.684 [stereo] left first by  -136 us, left louder by  -0.5 dB, score 0.32, contrast 4.9, loudness 69 dB, heading 144, block 322
+1796822989.189 [stereo] left first by  -132 us, left louder by  -0.7 dB, score 0.32, contrast 5.3, loudness 69 dB, heading 144, block 323
+1796822989.695 [stereo] left first by  -134 us, left louder by  -0.7 dB, score 0.32, contrast 4.2, loudness 68 dB, heading 144, block 324
+1796822990.074 [compass] system 144, motion 144, field 65 uT, accuracy of the system compass 10 degrees
+1796822990.173 [stereo] left first by  -135 us, left louder by  -0.4 dB, score 0.32, contrast 4.2, loudness 68 dB, heading 144, block 325
+1796822990.683 [stereo] left first by  -132 us, left louder by  -0.7 dB, score 0.31, contrast 3.6, loudness 68 dB, heading 144, block 326
+1796822991.191 [stereo] left first by  -131 us, left louder by  -0.6 dB, score 0.30, contrast 3.6, loudness 68 dB, heading 144, block 327
+1796822991.697 [stereo] left first by  -135 us, left louder by  -0.7 dB, score 0.32, contrast 5.1, loudness 68 dB, heading 144, block 328
+1796822992.178 [stereo] left first by  -130 us, left louder by  -0.8 dB, score 0.28, contrast 4.6, loudness 68 dB, heading 144, block 329
+1796822992.681 [stereo] left first by  -133 us, left louder by  -0.4 dB, score 0.29, contrast 5.1, loudness 69 dB, heading 144, block 330
+1796822993.087 [compass] system 144, motion 144, field 65 uT, accuracy of the system compass 10 degrees
+1796822993.189 [stereo] left first by  -135 us, left louder by  -0.5 dB, score 0.30, contrast 4.5, loudness 68 dB, heading 144, block 331
+1796822993.694 [stereo] left first by  -130 us, left louder by  -0.6 dB, score 0.27, contrast 4.8, loudness 68 dB, heading 144, block 332
+1796822994.178 [stereo] left first by  -134 us, left louder by  -0.6 dB, score 0.25, contrast 3.7, loudness 68 dB, heading 144, block 333
+1796822994.683 [stereo] left first by  -136 us, left louder by  -0.5 dB, score 0.22, contrast 2.4, loudness 68 dB, heading 144, block 334
+1796822995.193 [stereo] left first by  -128 us, left louder by  -0.6 dB, score 0.19, contrast 2.5, loudness 68 dB, heading 144, block 335
+1796822995.694 [stereo] left first by  -127 us, left louder by  -1.0 dB, score 0.22, contrast 3.8, loudness 68 dB, heading 144, block 336
+1796822996.102 [compass] system 144, motion 144, field 79 uT, accuracy of the system compass 10 degrees
+1796822996.183 [stereo] left first by  -129 us, left louder by  -0.6 dB, score 0.21, contrast 2.8, loudness 69 dB, heading 144, block 337
+1796822996.683 [stereo] left first by  -130 us, left louder by  -0.7 dB, score 0.20, contrast 3.2, loudness 68 dB, heading 144, block 338
+1796822997.194 [stereo] left first by  -133 us, left louder by  -0.7 dB, score 0.21, contrast 3.5, loudness 68 dB, heading 144, block 339
+1796822997.695 [stereo] left first by  -132 us, left louder by  -0.7 dB, score 0.23, contrast 3.4, loudness 68 dB, heading 144, block 340
+1796822998.178 [stereo] left first by  -129 us, left louder by  -0.9 dB, score 0.22, contrast 2.7, loudness 68 dB, heading 144, block 341
+1796822998.684 [stereo] left first by  -127 us, left louder by  -1.0 dB, score 0.23, contrast 3.4, loudness 68 dB, heading 144, block 342
+1796822999.116 [compass] system 149, motion 150, field 82 uT, accuracy of the system compass 10 degrees
+1796822999.191 [stereo] left first by  -137 us, left louder by  -1.4 dB, score 0.24, contrast 3.1, loudness 59 dB, heading 154, block 343
+1796822999.196 [direction] block: time -244 us (plain -246), level 60 dB (room 46), top end at 150, level of the axis 1.00
+1796822999.501 [direction] block: time -243 us (plain -243), level 56 dB (room 46), top end at 176, level of the axis 1.00
+1796822999.501 [direction] sound: time -243 us (2 blocks, range 1 us), 124 degrees from the top end, bearing 299 or 52, 10 us of error is 1.6 degrees
+1796822999.674 [stereo] left first by  -246 us, left louder by  +0.4 dB, score 0.36, contrast 13.2, loudness 56 dB, heading 196, block 344
+1796823000.179 [stereo] left first by  -242 us, left louder by  +2.1 dB, score 0.37, contrast 14.9, loudness 54 dB, heading 230, block 345
+1796823000.685 [stereo] left first by   -90 us, left louder by  +1.0 dB, score 0.34, contrast 11.7, loudness 51 dB, heading 240, block 346
+1796823001.193 [stereo] left first by   -74 us, left louder by  +0.8 dB, score 0.36, contrast 10.9, loudness 45 dB, heading 243, block 347
+1796823001.676 [stereo] left first by  -139 us, left louder by  +0.1 dB, score 0.29, contrast 5.8, loudness 48 dB, heading 243, block 348
+1796823002.128 [compass] system 243, motion 243, field 50 uT, accuracy of the system compass 10 degrees
+1796823002.179 [stereo] left first by  -273 us, left louder by  +0.4 dB, score 0.16, contrast 2.6, loudness 42 dB, heading 243, block 349
+1796823002.690 [stereo] left first by  -147 us, left louder by  -0.5 dB, score 0.20, contrast 3.6, loudness 45 dB, heading 243, block 350
+1796823003.197 [stereo] left first by  -139 us, left louder by  -0.7 dB, score 0.24, contrast 5.1, loudness 46 dB, heading 243, block 351
+1796823003.675 [stereo] left first by  -284 us, left louder by  +1.2 dB, score 0.15, contrast 2.3, loudness 50 dB, heading 243, block 352
+1796823004.182 [stereo] left first by  -312 us, left louder by  -0.7 dB, score 0.23, contrast 2.9, loudness 45 dB, heading 243, block 353
+1796823004.687 [stereo] left first by  -139 us, left louder by  -0.8 dB, score 0.18, contrast 2.4, loudness 45 dB, heading 243, block 354
+1796823005.139 [compass] system 243, motion 243, field 50 uT, accuracy of the system compass 10 degrees
+1796823005.193 [stereo] left first by  -155 us, left louder by  -0.3 dB, score 0.22, contrast 3.9, loudness 45 dB, heading 243, block 355
+1796823005.676 [stereo] left first by  -134 us, left louder by  -0.6 dB, score 0.17, contrast 2.7, loudness 45 dB, heading 243, block 356
+1796823006.190 [stereo] left first by  -284 us, left louder by  +0.1 dB, score 0.16, contrast 4.2, loudness 45 dB, heading 243, block 357
+1796823006.690 [stereo] left first by  -130 us, left louder by  -0.6 dB, score 0.21, contrast 3.2, loudness 45 dB, heading 243, block 358
+1796823007.197 [stereo] left first by  -289 us, left louder by  -0.5 dB, score 0.11, contrast 2.4, loudness 45 dB, heading 243, block 359
+1796823007.679 [stereo] left first by   +27 us, left louder by  -0.1 dB, score 0.28, contrast 5.5, loudness 46 dB, heading 243, block 360
+1796823008.157 [compass] system 243, motion 243, field 50 uT, accuracy of the system compass 10 degrees
+1796823008.184 [stereo] left first by  -335 us, left louder by  +0.5 dB, score 0.16, contrast 3.7, loudness 45 dB, heading 243, block 361
+1796823008.690 [stereo] left first by   +35 us, left louder by  -0.4 dB, score 0.14, contrast 2.0, loudness 44 dB, heading 243, block 362
+1796823009.195 [stereo] left first by  -294 us, left louder by  -0.9 dB, score 0.17, contrast 2.2, loudness 44 dB, heading 243, block 363
+1796823009.678 [stereo] left first by  -139 us, left louder by  -0.9 dB, score 0.18, contrast 3.2, loudness 45 dB, heading 243, block 364
+1796823010.183 [stereo] left first by  -128 us, left louder by  -1.0 dB, score 0.19, contrast 4.3, loudness 45 dB, heading 243, block 365
+1796823010.693 [stereo] left first by   +26 us, left louder by  -0.4 dB, score 0.18, contrast 3.3, loudness 45 dB, heading 243, block 366
+1796823011.167 [compass] system 243, motion 243, field 50 uT, accuracy of the system compass 10 degrees
+1796823011.173 [stereo] left first by  -379 us, left louder by  -3.0 dB, score 0.33, contrast 3.8, loudness 59 dB, heading 243, block 367
+1796823011.178 [direction] block: time -391 us (plain -391), level 64 dB (room 45), top end at 243, level of the axis 1.00
+1796823011.501 [direction] block: time -397 us (plain -397), level 71 dB (room 45), top end at 243, level of the axis 1.00
+1796823011.501 [direction] sound: time -391 us (2 blocks, range 6 us), 153 degrees from the top end, bearing 36 or 90, 10 us of error is 2.9 degrees
+1796823011.506 [alert] direction for the notification: behind
+1796823011.680 [stereo] left first by  -368 us, left louder by  -2.6 dB, score 0.21, contrast 3.2, loudness 69 dB, heading 243, block 368
+1796823012.190 [stereo] left first by  -373 us, left louder by  -2.8 dB, score 0.21, contrast 3.6, loudness 69 dB, heading 243, block 369
+1796823012.194 [pair] alone: sources 1:9|9 +0.0 n=2, 2:141|237 +0.0 n=1, 3:40|321 +1.7 n=1, 4:229|337 +0.0 n=1, 5:212|326 +0.0 n=2, 6:174|289 +0.0 n=1, 7:52|52 +0.0 n=18, 8:139|56 -2.8 n=11, 9:299|52 -1.9 n=1, 10:37|89 -0.1 n=2
+1796823012.199 [direction] block: time -400 us (plain -400), level 70 dB (room 45), top end at 243, level of the axis 1.00
+1796823012.199 [direction] sound: time -397 us (3 blocks, range 9 us), 155 degrees from the top end, bearing 38 or 88, 10 us of error is 3.1 degrees
+1796823012.695 [stereo] left first by  -368 us, left louder by  -2.7 dB, score 0.22, contrast 3.2, loudness 69 dB, heading 243, block 370
+1796823012.994 [direction] block: time -393 us (plain -393), level 70 dB (room 45), top end at 243, level of the axis 1.00
+1796823012.994 [direction] sound: time -397 us (3 blocks, range 7 us), 155 degrees from the top end, bearing 38 or 88, 10 us of error is 3.1 degrees
+1796823013.175 [stereo] left first by  -375 us, left louder by  -2.7 dB, score 0.23, contrast 3.3, loudness 68 dB, heading 243, block 371
+1796823013.483 [direction] block: time -398 us (plain -398), level 70 dB (room 45), top end at 243, level of the axis 1.00
+1796823013.683 [stereo] left first by  -372 us, left louder by  -2.6 dB, score 0.24, contrast 3.4, loudness 68 dB, heading 243, block 372
+1796823014.178 [compass] system 243, motion 243, field 50 uT, accuracy of the system compass 10 degrees
+1796823014.185 [stereo] left first by  -153 us, left louder by  -2.5 dB, score 0.21, contrast 2.6, loudness 68 dB, heading 243, block 373
+1796823014.418 [monitor] classifier failed: com.apple.SoundAnalysis 2 Error during analysis, restart 9
+1796823014.695 [stereo] left first by  -370 us, left louder by  -2.5 dB, score 0.25, contrast 4.1, loudness 68 dB, heading 243, block 374
+1796823014.700 [direction] block: time -393 us (plain -393), level 69 dB (room 45), top end at 243, level of the axis 1.00
+1796823014.700 [direction] sound: time -393 us (2 blocks, range 4 us), 154 degrees from the top end, bearing 37 or 89, 10 us of error is 3.0 degrees
+1796823014.993 [direction] block: time -394 us (plain -394), level 69 dB (room 45), top end at 243, level of the axis 1.00
+1796823015.181 [stereo] left first by  -362 us, left louder by  -2.7 dB, score 0.26, contrast 4.5, loudness 67 dB, heading 243, block 375
+1796823015.188 [direction] block: time -395 us (plain -395), level 69 dB (room 45), top end at 243, level of the axis 1.00
+1796823015.480 [direction] block: time -399 us (plain -399), level 69 dB (room 45), top end at 243, level of the axis 1.00
+1796823015.480 [direction] sound: time -394 us (4 blocks, range 6 us), 154 degrees from the top end, bearing 37 or 89, 10 us of error is 3.0 degrees
+1796823015.683 [stereo] left first by  -374 us, left louder by  -2.6 dB, score 0.23, contrast 3.6, loudness 68 dB, heading 243, block 376
+1796823015.985 [direction] block: time -393 us (plain -393), level 69 dB (room 45), top end at 243, level of the axis 1.00
+1796823015.985 [direction] sound: time -394 us (5 blocks, range 6 us), 154 degrees from the top end, bearing 37 or 89, 10 us of error is 3.0 degrees
+1796823016.189 [stereo] left first by  -374 us, left louder by  -2.6 dB, score 0.24, contrast 4.2, loudness 68 dB, heading 243, block 377
+1796823016.194 [direction] block: time -390 us (plain -390), level 70 dB (room 45), top end at 243, level of the axis 1.00
+1796823016.698 [stereo] left first by  -381 us, left louder by  -2.5 dB, score 0.23, contrast 3.3, loudness 68 dB, heading 243, block 378
+1796823016.705 [direction] block: time -397 us (plain -397), level 69 dB (room 45), top end at 243, level of the axis 1.00
+1796823016.705 [direction] sound: time -393 us (4 blocks, range 9 us), 154 degrees from the top end, bearing 37 or 89, 10 us of error is 3.0 degrees
+1796823016.999 [direction] block: time -397 us (plain -397), level 70 dB (room 45), top end at 243, level of the axis 1.00
+1796823017.176 [stereo] left first by  -373 us, left louder by  -2.8 dB, score 0.24, contrast 3.7, loudness 68 dB, heading 243, block 379
+1796823017.182 [direction] block: time -398 us (plain -398), level 69 dB (room 45), top end at 243, level of the axis 1.00
+1796823017.189 [compass] system 243, motion 243, field 50 uT, accuracy of the system compass 10 degrees
+1796823017.685 [stereo] left first by  -368 us, left louder by  -2.5 dB, score 0.20, contrast 2.8, loudness 68 dB, heading 243, block 380
+1796823018.192 [stereo] left first by  -375 us, left louder by  -2.6 dB, score 0.22, contrast 3.4, loudness 68 dB, heading 243, block 381
+1796823018.490 [direction] block: time -408 us (plain -408), level 69 dB (room 45), top end at 243, level of the axis 1.00
+1796823018.496 [direction] sound: time -398 us (3 blocks, range 11 us), 155 degrees from the top end, bearing 38 or 88, 10 us of error is 3.2 degrees
+1796823018.694 [stereo] left first by  -390 us, left louder by  -3.1 dB, score 0.22, contrast 3.2, loudness 67 dB, heading 243, block 382
+1796823018.699 [direction] block: time -406 us (plain -406), level 70 dB (room 45), top end at 243, level of the axis 1.00
+1796823018.998 [direction] block: time -408 us (plain -408), level 70 dB (room 45), top end at 243, level of the axis 1.00
+1796823018.998 [direction] sound: time -408 us (3 blocks, range 2 us), 159 degrees from the top end, bearing 42 or 84, 10 us of error is 3.6 degrees
+1796823019.178 [stereo] left first by  -389 us, left louder by  -3.2 dB, score 0.24, contrast 3.4, loudness 67 dB, heading 243, block 383
+1796823019.685 [stereo] left first by  -357 us, left louder by  -3.1 dB, score 0.19, contrast 2.9, loudness 67 dB, heading 243, block 384
+1796823020.196 [stereo] left first by  -347 us, left louder by  -3.1 dB, score 0.19, contrast 3.0, loudness 67 dB, heading 243, block 385
+1796823020.203 [compass] system 243, motion 243, field 50 uT, accuracy of the system compass 10 degrees
+1796823020.699 [stereo] left first by  -153 us, left louder by  -3.3 dB, score 0.18, contrast 2.7, loudness 67 dB, heading 243, block 386
+1796823021.183 [stereo] left first by  -341 us, left louder by  -3.2 dB, score 0.21, contrast 2.9, loudness 67 dB, heading 243, block 387
+1796823021.687 [stereo] left first by  -149 us, left louder by  -3.2 dB, score 0.17, contrast 2.3, loudness 67 dB, heading 243, block 388
+1796823022.191 [stereo] left first by  -327 us, left louder by  -3.2 dB, score 0.18, contrast 2.9, loudness 67 dB, heading 243, block 389
+1796823022.678 [stereo] left first by  -150 us, left louder by  -3.1 dB, score 0.17, contrast 2.3, loudness 67 dB, heading 243, block 390
+1796823023.183 [stereo] left first by  -149 us, left louder by  -3.1 dB, score 0.16, contrast 2.6, loudness 66 dB, heading 243, block 391
+1796823023.218 [compass] system 243, motion 243, field 50 uT, accuracy of the system compass 10 degrees
+1796823023.688 [stereo] left first by  -250 us, left louder by  -0.5 dB, score 0.36, contrast 5.6, loudness 57 dB, heading 250, block 392
+1796823023.694 [direction] block: time -245 us (plain -245), level 57 dB (room 45), top end at 247, level of the axis 1.00
+1796823023.990 [direction] block: time -246 us (plain -246), level 57 dB (room 45), top end at 266, level of the axis 1.00
+1796823023.991 [direction] sound: time -245 us (2 blocks, range 1 us), 124 degrees from the top end, bearing 29 or 142, 10 us of error is 1.6 degrees
+1796823024.194 [stereo] left first by  -244 us, left louder by  -0.5 dB, score 0.38, contrast 9.6, loudness 55 dB, heading 278, block 393
+1796823024.677 [stereo] left first by  -247 us, left louder by  +0.6 dB, score 0.40, contrast 14.8, loudness 52 dB, heading 307, block 394
+1796823025.180 [stereo] left first by  -245 us, left louder by  +2.6 dB, score 0.40, contrast 11.8, loudness 49 dB, heading 319, block 395
+1796823025.689 [stereo] left first by  -245 us, left louder by  +1.9 dB, score 0.32, contrast 5.6, loudness 43 dB, heading 321, block 396
+1796823026.193 [stereo] left first by  -248 us, left louder by  +3.1 dB, score 0.47, contrast 11.9, loudness 44 dB, heading 322, block 397
+1796823026.226 [compass] system 322, motion 322, field 49 uT, accuracy of the system compass 10 degrees
+1796823026.678 [stereo] left first by  +566 us, left louder by  +0.6 dB, score 0.12, contrast 2.8, loudness 37 dB, heading 322, block 398
+1796823027.182 [stereo] left first by   +35 us, left louder by  +1.2 dB, score 0.14, contrast 2.2, loudness 40 dB, heading 322, block 399
+1796823027.692 [stereo] left first by  -273 us, left louder by  +0.2 dB, score 0.14, contrast 2.9, loudness 44 dB, heading 322, block 400
+1796823028.192 [stereo] left first by  +604 us, left louder by  +0.8 dB, score 0.13, contrast 2.5, loudness 46 dB, heading 322, block 401
+1796823028.679 [stereo] left first by  +308 us, left louder by  +0.7 dB, score 0.14, contrast 2.9, loudness 46 dB, heading 322, block 402
+1796823029.187 [stereo] left first by  -140 us, left louder by  +0.2 dB, score 0.11, contrast 2.2, loudness 45 dB, heading 322, block 403
+1796823029.239 [compass] system 323, motion 323, field 49 uT, accuracy of the system compass 10 degrees
+1796823029.692 [stereo] left first by  +474 us, left louder by  +0.2 dB, score 0.18, contrast 2.7, loudness 45 dB, heading 323, block 404
+1796823030.193 [stereo] left first by  +309 us, left louder by  +0.2 dB, score 0.16, contrast 3.0, loudness 45 dB, heading 323, block 405
+1796823030.677 [stereo] left first by  +271 us, left louder by  +1.5 dB, score 0.21, contrast 2.9, loudness 48 dB, heading 323, block 406
+1796823031.182 [stereo] left first by  +261 us, left louder by  +0.1 dB, score 0.20, contrast 4.5, loudness 46 dB, heading 323, block 407
+1796823031.693 [stereo] left first by  -293 us, left louder by  +0.4 dB, score 0.14, contrast 3.5, loudness 45 dB, heading 323, block 408
+1796823032.196 [stereo] left first by  +336 us, left louder by  +0.6 dB, score 0.29, contrast 6.0, loudness 45 dB, heading 323, block 409
+1796823032.255 [compass] system 323, motion 324, field 49 uT, accuracy of the system compass 10 degrees
+1796823032.679 [stereo] left first by  +316 us, left louder by  +0.3 dB, score 0.12, contrast 2.7, loudness 45 dB, heading 323, block 410
+1796823033.183 [stereo] left first by  +490 us, left louder by  +0.9 dB, score 0.14, contrast 1.8, loudness 46 dB, heading 323, block 411
+1796823033.694 [stereo] left first by  +318 us, left louder by  +0.4 dB, score 0.22, contrast 5.9, loudness 46 dB, heading 323, block 412
+1796823034.174 [stereo] left first by  +471 us, left louder by  +0.4 dB, score 0.15, contrast 2.3, loudness 46 dB, heading 323, block 413
+1796823034.680 [stereo] left first by  +477 us, left louder by  +1.0 dB, score 0.17, contrast 3.3, loudness 45 dB, heading 323, block 414
+1796823035.185 [stereo] left first by  -279 us, left louder by  -0.1 dB, score 0.14, contrast 2.5, loudness 45 dB, heading 323, block 415
+1796823035.270 [compass] system 323, motion 324, field 50 uT, accuracy of the system compass 10 degrees
+1796823035.690 [stereo] left first by  +473 us, left louder by  +0.7 dB, score 0.13, contrast 2.1, loudness 46 dB, heading 323, block 416
+1796823036.175 [stereo] left first by  -136 us, left louder by  -1.0 dB, score 0.23, contrast 2.9, loudness 65 dB, heading 323, block 417
+1796823036.686 [stereo] left first by  -135 us, left louder by  -0.9 dB, score 0.23, contrast 3.8, loudness 69 dB, heading 323, block 418
+1796823037.187 [stereo] left first by  -133 us, left louder by  -1.1 dB, score 0.23, contrast 3.2, loudness 68 dB, heading 323, block 419
+1796823037.701 [stereo] left first by  -134 us, left louder by  -1.1 dB, score 0.24, contrast 3.0, loudness 68 dB, heading 323, block 420
+1796823038.183 [stereo] left first by  -132 us, left louder by  -1.2 dB, score 0.25, contrast 3.8, loudness 68 dB, heading 323, block 421
+1796823038.277 [compass] system 323, motion 324, field 49 uT, accuracy of the system compass 10 degrees
+1796823038.684 [stereo] left first by  -138 us, left louder by  -1.0 dB, score 0.22, contrast 2.7, loudness 68 dB, heading 323, block 422
+1796823039.191 [stereo] left first by  -136 us, left louder by  -1.3 dB, score 0.24, contrast 4.3, loudness 67 dB, heading 323, block 423
+1796823039.699 [stereo] left first by   +42 us, left louder by  -1.1 dB, score 0.23, contrast 3.9, loudness 68 dB, heading 323, block 424
+1796823040.176 [stereo] left first by  -132 us, left louder by  -1.1 dB, score 0.24, contrast 3.0, loudness 68 dB, heading 323, block 425
+1796823040.687 [stereo] left first by  -134 us, left louder by  -0.9 dB, score 0.25, contrast 2.9, loudness 68 dB, heading 323, block 426
+1796823041.189 [stereo] left first by  -129 us, left louder by  -0.9 dB, score 0.26, contrast 3.6, loudness 68 dB, heading 323, block 427
+1796823041.291 [compass] system 323, motion 324, field 49 uT, accuracy of the system compass 10 degrees
+1796823041.698 [stereo] left first by  -134 us, left louder by  -1.1 dB, score 0.25, contrast 4.2, loudness 68 dB, heading 323, block 428
+1796823042.180 [stereo] left first by  -135 us, left louder by  -1.2 dB, score 0.21, contrast 2.7, loudness 67 dB, heading 323, block 429
+1796823042.686 [stereo] left first by  -135 us, left louder by  -0.7 dB, score 0.27, contrast 4.9, loudness 68 dB, heading 323, block 430
+1796823043.193 [stereo] left first by  -134 us, left louder by  -1.0 dB, score 0.28, contrast 4.1, loudness 68 dB, heading 323, block 431
+1796823043.698 [stereo] left first by  -136 us, left louder by  -1.2 dB, score 0.26, contrast 3.7, loudness 68 dB, heading 323, block 432
+1796823044.183 [stereo] left first by  -135 us, left louder by  -1.1 dB, score 0.24, contrast 3.0, loudness 68 dB, heading 323, block 433
+1796823044.304 [compass] system 323, motion 324, field 49 uT, accuracy of the system compass 10 degrees
+1796823044.685 [stereo] left first by  -133 us, left louder by  -1.1 dB, score 0.22, contrast 2.7, loudness 68 dB, heading 323, block 434
+1796823045.192 [stereo] left first by  -131 us, left louder by  -1.3 dB, score 0.24, contrast 3.4, loudness 68 dB, heading 323, block 435
+1796823045.672 [stereo] left first by  -132 us, left louder by  -1.1 dB, score 0.23, contrast 3.0, loudness 68 dB, heading 323, block 436
+1796823046.116 [monitor] classifier failed: com.apple.SoundAnalysis 2 Error during analysis, restart 10
+1796823046.181 [stereo] left first by  -133 us, left louder by  -1.0 dB, score 0.24, contrast 3.6, loudness 68 dB, heading 323, block 437
+1796823046.684 [stereo] left first by  -134 us, left louder by  -1.2 dB, score 0.23, contrast 3.0, loudness 68 dB, heading 323, block 438
+1796823047.194 [stereo] left first by  -135 us, left louder by  -0.9 dB, score 0.22, contrast 2.8, loudness 68 dB, heading 323, block 439
+1796823047.320 [compass] system 323, motion 324, field 49 uT, accuracy of the system compass 10 degrees
+1796823047.673 [stereo] left first by  -133 us, left louder by  -1.1 dB, score 0.22, contrast 2.9, loudness 68 dB, heading 323, block 440
+1796823048.186 [stereo] left first by   +50 us, left louder by  -1.4 dB, score 0.21, contrast 2.7, loudness 64 dB, heading 323, block 441
+1796823048.685 [stereo] left first by  +508 us, left louder by  +0.2 dB, score 0.18, contrast 3.6, loudness 46 dB, heading 323, block 442
+1796823049.195 [stereo] left first by  +520 us, left louder by  +0.2 dB, score 0.21, contrast 5.7, loudness 47 dB, heading 324, block 443
+1796823049.494 [direction] block: time -235 us (plain -236), level 79 dB (room 46), top end at 337, level of the axis 1.00
+1796823049.679 [stereo] left first by  -237 us, left louder by  -2.5 dB, score 0.35, contrast 12.2, loudness 74 dB, heading 352, block 444
+1796823049.692 [direction] block: time -241 us (plain -241), level 67 dB (room 46), top end at 350, level of the axis 1.00
+1796823049.692 [direction] sound: time -235 us (2 blocks, range 5 us), 122 degrees from the top end, bearing 112 or 228, 10 us of error is 1.6 degrees
+1796823049.985 [direction] block: time -240 us (plain -240), level 57 dB (room 46), top end at 4, level of the axis 1.00
+1796823050.185 [stereo] left first by   -89 us, left louder by  -0.4 dB, score 0.36, contrast 12.0, loudness 57 dB, heading 11, block 445
+1796823050.191 [direction] block: time -89 us (plain -89), level 57 dB (room 46), top end at 10, level of the axis 1.00
+1796823050.329 [compass] system 15, motion 16, field 50 uT, accuracy of the system compass 10 degrees
+1796823050.692 [stereo] left first by  -240 us, left louder by  +0.1 dB, score 0.32, contrast 11.5, loudness 53 dB, heading 20, block 446
+1796823051.197 [stereo] left first by   -88 us, left louder by  +0.1 dB, score 0.30, contrast 6.1, loudness 49 dB, heading 22, block 447
+1796823051.681 [stereo] left first by  -242 us, left louder by  -0.1 dB, score 0.39, contrast 9.8, loudness 63 dB, heading 24, block 448
+1796823051.689 [direction] block: time -241 us (plain -244), level 66 dB (room 46), top end at 24, level of the axis 1.00
+1796823052.186 [stereo] left first by  +603 us, left louder by  +0.7 dB, score 0.37, contrast 18.3, loudness 56 dB, heading 24, block 449
+1796823052.693 [stereo] left first by  -211 us, left louder by  +0.2 dB, score 0.41, contrast 8.4, loudness 73 dB, heading 24, block 450
+1796823052.701 [pair] alone: sources 1:9|9 +0.0 n=2, 2:141|237 +0.0 n=1, 3:40|321 +1.7 n=1, 4:229|337 +0.0 n=1, 5:212|326 +0.0 n=2, 6:174|289 +0.0 n=1, 7:52|52 +0.0 n=18, 8:139|56 -5.5 n=11, 9:299|52 -2.8 n=1, 10:38|88 -0.1 n=9, 11:29|142 +0.9 n=1, 12:112|228 +1.5 n=1, 13:142|266 +0.9 n=1
+1796823052.708 [direction] block: time -206 us (plain -207), level 76 dB (room 46), top end at 24, level of the axis 1.00
+1796823052.708 [direction] sound: time -206 us (2 blocks, range 35 us), 118 degrees from the top end, bearing 142 or 266, 10 us of error is 1.5 degrees
+1796823053.197 [stereo] left first by  +488 us, left louder by  +0.1 dB, score 0.21, contrast 3.0, loudness 46 dB, heading 24, block 451
+1796823053.345 [compass] system 24, motion 24, field 50 uT, accuracy of the system compass 10 degrees
+1796823053.678 [stereo] left first by  -132 us, left louder by  +1.0 dB, score 0.20, contrast 3.8, loudness 38 dB, heading 24, block 452
+1796823054.186 [stereo] left first by  +465 us, left louder by  +1.3 dB, score 0.14, contrast 2.5, loudness 40 dB, heading 24, block 453
+1796823054.689 [stereo] left first by  +314 us, left louder by  +1.3 dB, score 0.19, contrast 4.7, loudness 42 dB, heading 24, block 454
+1796823055.199 [stereo] left first by  +460 us, left louder by  +0.9 dB, score 0.15, contrast 2.2, loudness 47 dB, heading 24, block 455
+1796823055.679 [stereo] left first by  +192 us, left louder by  +0.9 dB, score 0.19, contrast 4.4, loudness 46 dB, heading 24, block 456
+1796823056.187 [stereo] left first by  +181 us, left louder by  +0.5 dB, score 0.30, contrast 5.9, loudness 45 dB, heading 24, block 457
+1796823056.355 [compass] system 24, motion 24, field 49 uT, accuracy of the system compass 10 degrees
+1796823056.693 [stereo] left first by  +480 us, left louder by  +1.5 dB, score 0.15, contrast 2.8, loudness 47 dB, heading 24, block 458
+1796823057.180 [stereo] left first by  +306 us, left louder by  +0.9 dB, score 0.33, contrast 6.6, loudness 45 dB, heading 24, block 459
+1796823057.679 [stereo] left first by  +321 us, left louder by  +1.0 dB, score 0.15, contrast 3.3, loudness 46 dB, heading 24, block 460
+1796823058.185 [stereo] left first by  +464 us, left louder by  +1.1 dB, score 0.14, contrast 2.2, loudness 47 dB, heading 24, block 461
+1796823058.692 [stereo] left first by  -277 us, left louder by  +1.1 dB, score 0.16, contrast 3.6, loudness 46 dB, heading 24, block 462
+1796823059.179 [stereo] left first by  +499 us, left louder by  +1.5 dB, score 0.19, contrast 3.0, loudness 46 dB, heading 24, block 463
+1796823059.367 [compass] system 24, motion 24, field 50 uT, accuracy of the system compass 10 degrees
+1796823059.679 [stereo] left first by  +522 us, left louder by  +1.0 dB, score 0.12, contrast 2.0, loudness 47 dB, heading 24, block 464
+1796823060.189 [stereo] left first by  -279 us, left louder by  +0.9 dB, score 0.15, contrast 2.9, loudness 47 dB, heading 24, block 465
+1796823060.693 [stereo] left first by  -279 us, left louder by  +0.8 dB, score 0.14, contrast 2.6, loudness 46 dB, heading 24, block 466
+1796823061.175 [stereo] left first by  -139 us, left louder by  +0.6 dB, score 0.22, contrast 3.1, loudness 69 dB, heading 24, block 467
+1796823061.685 [stereo] left first by  -137 us, left louder by  +0.6 dB, score 0.20, contrast 3.1, loudness 71 dB, heading 24, block 468
+1796823061.694 [direction] block: time +417 us (plain +417), level 69 dB (room 45), top end at 23, level of the axis 1.00
+1796823062.189 [stereo] left first by  +417 us, left louder by  +0.7 dB, score 0.21, contrast 3.7, loudness 70 dB, heading 24, block 469
+1796823062.194 [direction] block: time +389 us (plain +389), level 69 dB (room 45), top end at 23, level of the axis 1.00
+1796823062.194 [direction] sound: time +417 us (2 blocks, range 28 us), 15 degrees from the top end, bearing 39 or 8, 10 us of error is 5.0 degrees
+1796823062.199 [alert] direction for the notification: ahead
+1796823062.380 [compass] system 24, motion 23, field 49 uT, accuracy of the system compass 10 degrees
+1796823062.698 [stereo] left first by  -135 us, left louder by  +0.7 dB, score 0.21, contrast 3.9, loudness 70 dB, heading 24, block 470
+1796823063.181 [stereo] left first by  -137 us, left louder by  +0.9 dB, score 0.17, contrast 2.9, loudness 70 dB, heading 24, block 471
+1796823063.685 [stereo] left first by  -137 us, left louder by  +0.7 dB, score 0.22, contrast 4.1, loudness 69 dB, heading 24, block 472
+1796823064.192 [stereo] left first by  -140 us, left louder by  +0.7 dB, score 0.20, contrast 3.4, loudness 69 dB, heading 24, block 473
+1796823064.696 [stereo] left first by  -141 us, left louder by  +0.8 dB, score 0.21, contrast 3.4, loudness 70 dB, heading 24, block 474
+1796823065.180 [stereo] left first by  -138 us, left louder by  +0.7 dB, score 0.19, contrast 3.3, loudness 70 dB, heading 24, block 475
+1796823065.396 [compass] system 24, motion 23, field 50 uT, accuracy of the system compass 10 degrees
+1796823065.686 [stereo] left first by  -139 us, left louder by  +0.7 dB, score 0.19, contrast 2.6, loudness 70 dB, heading 24, block 476
+1796823066.193 [stereo] left first by  -138 us, left louder by  +0.6 dB, score 0.22, contrast 3.2, loudness 70 dB, heading 24, block 477
+1796823066.699 [stereo] left first by  -138 us, left louder by  +0.8 dB, score 0.24, contrast 3.6, loudness 70 dB, heading 24, block 478
+1796823067.177 [stereo] left first by  -139 us, left louder by  +0.7 dB, score 0.21, contrast 2.4, loudness 70 dB, heading 24, block 479
+1796823067.688 [stereo] left first by  -137 us, left louder by  +0.7 dB, score 0.22, contrast 3.6, loudness 69 dB, heading 24, block 480
+1796823068.193 [stereo] left first by  -138 us, left louder by  +0.5 dB, score 0.22, contrast 3.4, loudness 70 dB, heading 24, block 481
+1796823068.410 [compass] system 24, motion 23, field 50 uT, accuracy of the system compass 10 degrees
+1796823068.675 [stereo] left first by  -138 us, left louder by  +0.8 dB, score 0.20, contrast 3.0, loudness 69 dB, heading 24, block 482
+1796823069.181 [stereo] left first by  -139 us, left louder by  +0.5 dB, score 0.21, contrast 3.3, loudness 70 dB, heading 24, block 483
+1796823069.689 [stereo] left first by  -141 us, left louder by  +0.6 dB, score 0.23, contrast 3.0, loudness 70 dB, heading 24, block 484
+1796823070.194 [stereo] left first by  -140 us, left louder by  +0.6 dB, score 0.21, contrast 3.9, loudness 69 dB, heading 24, block 485
+1796823070.676 [stereo] left first by  +434 us, left louder by  +0.8 dB, score 0.20, contrast 3.0, loudness 70 dB, heading 24, block 486
+1796823071.183 [stereo] left first by  -140 us, left louder by  +0.8 dB, score 0.21, contrast 3.0, loudness 70 dB, heading 24, block 487
+1796823071.423 [compass] system 24, motion 23, field 50 uT, accuracy of the system compass 10 degrees
+1796823071.688 [stereo] left first by  -139 us, left louder by  +0.6 dB, score 0.21, contrast 3.8, loudness 69 dB, heading 24, block 488
+1796823071.694 [direction] block: time +417 us (plain +417), level 68 dB (room 46), top end at 23, level of the axis 1.00
+1796823072.195 [stereo] left first by  -137 us, left louder by  +0.7 dB, score 0.22, contrast 3.5, loudness 70 dB, heading 24, block 489
+1796823072.676 [stereo] left first by  -141 us, left louder by  +0.7 dB, score 0.22, contrast 3.7, loudness 70 dB, heading 24, block 490
+1796823073.183 [stereo] left first by  -139 us, left louder by  +0.7 dB, score 0.18, contrast 2.0, loudness 62 dB, heading 24, block 491
+1796823073.691 [stereo] left first by  +359 us, left louder by  +0.8 dB, score 0.41, contrast 12.5, loudness 46 dB, heading 24, block 492
+1796823074.198 [stereo] left first by  -282 us, left louder by  +1.0 dB, score 0.13, contrast 2.6, loudness 46 dB, heading 23, block 493
+1796823074.433 [compass] system 23, motion 23, field 50 uT, accuracy of the system compass 10 degrees
+1796823074.679 [stereo] left first by  -296 us, left louder by  +0.7 dB, score 0.17, contrast 4.2, loudness 46 dB, heading 23, block 494
+1796823075.185 [stereo] left first by  -278 us, left louder by  +1.1 dB, score 0.16, contrast 3.9, loudness 45 dB, heading 23, block 495
+1796823075.690 [stereo] left first by  +480 us, left louder by  +1.2 dB, score 0.15, contrast 2.4, loudness 49 dB, heading 23, block 496
+1796823076.193 [stereo] left first by  +330 us, left louder by  +1.3 dB, score 0.16, contrast 3.7, loudness 46 dB, heading 23, block 497
+1796823076.679 [stereo] left first by  +325 us, left louder by  +1.2 dB, score 0.17, contrast 3.9, loudness 46 dB, heading 23, block 498
+1796823077.186 [stereo] left first by  -279 us, left louder by  +1.4 dB, score 0.18, contrast 4.3, loudness 46 dB, heading 23, block 499
+1796823077.445 [compass] system 23, motion 23, field 50 uT, accuracy of the system compass 10 degrees
+1796823077.690 [stereo] left first by  -280 us, left louder by  +0.9 dB, score 0.17, contrast 4.5, loudness 45 dB, heading 23, block 500
+1796823078.200 [stereo] left first by  -280 us, left louder by  +1.0 dB, score 0.15, contrast 3.5, loudness 45 dB, heading 23, block 501
+1796823078.681 [stereo] left first by  -270 us, left louder by  +1.0 dB, score 0.15, contrast 4.1, loudness 45 dB, heading 23, block 502
+1796823079.121 [monitor] classifier failed: com.apple.SoundAnalysis 2 Error during analysis, restart 11
+1796823079.184 [stereo] left first by  -276 us, left louder by  +1.0 dB, score 0.15, contrast 3.4, loudness 46 dB, heading 23, block 503
+1796823079.694 [stereo] left first by  -272 us, left louder by  +0.8 dB, score 0.19, contrast 4.5, loudness 45 dB, heading 23, block 504
+1796823080.173 [stereo] left first by  -274 us, left louder by  +1.1 dB, score 0.15, contrast 3.5, loudness 45 dB, heading 23, block 505
+1796823080.458 [compass] system 23, motion 22, field 50 uT, accuracy of the system compass 10 degrees
+1796823080.678 [stereo] left first by  -276 us, left louder by  +1.4 dB, score 0.19, contrast 3.6, loudness 46 dB, heading 23, block 506
+1796823081.189 [stereo] left first by  -270 us, left louder by  +1.1 dB, score 0.15, contrast 3.1, loudness 45 dB, heading 23, block 507
+1796823081.693 [stereo] left first by  -278 us, left louder by  +0.3 dB, score 0.19, contrast 3.3, loudness 45 dB, heading 23, block 508
+1796823082.172 [stereo] left first by  +438 us, left louder by  +0.9 dB, score 0.22, contrast 5.2, loudness 46 dB, heading 23, block 509
+1796823082.682 [stereo] left first by  +485 us, left louder by  +1.2 dB, score 0.16, contrast 2.4, loudness 50 dB, heading 23, block 510
+1796823083.185 [stereo] left first by  +459 us, left louder by  +2.1 dB, score 0.37, contrast 7.7, loudness 51 dB, heading 23, block 511
+1796823083.471 [compass] system 23, motion 22, field 50 uT, accuracy of the system compass 10 degrees
+1796823083.693 [stereo] left first by  +333 us, left louder by  +1.0 dB, score 0.15, contrast 2.4, loudness 47 dB, heading 23, block 512
+1796823084.180 [stereo] left first by  -276 us, left louder by  +0.3 dB, score 0.18, contrast 4.4, loudness 46 dB, heading 23, block 513
+1796823084.685 [stereo] left first by  +328 us, left louder by  +0.6 dB, score 0.23, contrast 4.2, loudness 45 dB, heading 23, block 514
+1796823085.186 [stereo] left first by  +471 us, left louder by  +2.2 dB, score 0.32, contrast 8.1, loudness 48 dB, heading 23, block 515
+1796823085.698 [stereo] left first by  +451 us, left louder by  +2.0 dB, score 0.33, contrast 7.2, loudness 54 dB, heading 23, block 516
+1796823086.175 [stereo] left first by  -134 us, left louder by  +0.7 dB, score 0.20, contrast 3.6, loudness 71 dB, heading 23, block 517
+1796823086.180 [direction] block: time +402 us (plain +402), level 70 dB (room 46), top end at 22, level of the axis 1.00
+1796823086.482 [direction] block: time +415 us (plain +415), level 69 dB (room 46), top end at 22, level of the axis 1.00
+1796823086.482 [direction] sound: time +415 us (2 blocks, range 13 us), 16 degrees from the top end, bearing 38 or 6, 10 us of error is 4.8 degrees
+1796823086.489 [direction] side from track 14: 38 (less likely 6), score 3.0
+1796823086.489 [alert] direction for the notification: probably ahead
+1796823086.500 [compass] system 23, motion 22, field 50 uT, accuracy of the system compass 10 degrees
+1796823086.682 [stereo] left first by  +424 us, left louder by  +0.6 dB, score 0.21, contrast 3.9, loudness 70 dB, heading 23, block 518
+1796823087.188 [stereo] left first by  +411 us, left louder by  +0.8 dB, score 0.23, contrast 4.5, loudness 70 dB, heading 23, block 519
+1796823087.193 [direction] block: time +394 us (plain +394), level 69 dB (room 46), top end at 22, level of the axis 1.00
+1796823087.199 [direction] sound: time +402 us (3 blocks, range 21 us), 21 degrees from the top end, bearing 44 or 1, 10 us of error is 3.6 degrees
+1796823087.199 [direction] side from track 14: 44 (less likely 1), score 4.9
+1796823087.696 [stereo] left first by  -131 us, left louder by  +0.4 dB, score 0.23, contrast 5.3, loudness 71 dB, heading 57, block 520
+1796823088.175 [stereo] left first by  +447 us, left louder by  +1.2 dB, score 0.20, contrast 2.6, loudness 70 dB, heading 68, block 521
+1796823088.686 [stereo] left first by  +430 us, left louder by  +1.7 dB, score 0.20, contrast 2.6, loudness 69 dB, heading 75, block 522
+1796823089.188 [stereo] left first by  -130 us, left louder by  +1.6 dB, score 0.18, contrast 2.8, loudness 69 dB, heading 75, block 523
+1796823089.594 [compass] system 75, motion 76, field 52 uT, accuracy of the system compass 10 degrees
+1796823089.697 [stereo] left first by  +402 us, left louder by  +1.2 dB, score 0.17, contrast 2.3, loudness 69 dB, heading 75, block 524
+1796823090.180 [stereo] left first by  -140 us, left louder by  +0.9 dB, score 0.18, contrast 3.0, loudness 69 dB, heading 75, block 525
+1796823090.688 [stereo] left first by  +410 us, left louder by  +0.8 dB, score 0.20, contrast 3.3, loudness 69 dB, heading 75, block 526
+1796823091.189 [stereo] left first by  +404 us, left louder by  +0.9 dB, score 0.18, contrast 2.6, loudness 69 dB, heading 75, block 527
+1796823091.673 [stereo] left first by  +375 us, left louder by  +0.9 dB, score 0.19, contrast 3.0, loudness 69 dB, heading 75, block 528
+1796823092.181 [stereo] left first by  +434 us, left louder by  +1.0 dB, score 0.16, contrast 2.7, loudness 69 dB, heading 75, block 529
+1796823092.194 [direction] block: time -268 us (plain -268), level 68 dB (room 46), top end at 75, level of the axis 1.00
+1796823092.609 [compass] system 75, motion 75, field 52 uT, accuracy of the system compass 10 degrees
+1796823092.685 [stereo] left first by  +426 us, left louder by  +0.8 dB, score 0.16, contrast 2.5, loudness 69 dB, heading 75, block 530
+1796823093.193 [stereo] left first by  +376 us, left louder by  +1.0 dB, score 0.18, contrast 2.8, loudness 70 dB, heading 75, block 531
+1796823093.675 [stereo] left first by  +389 us, left louder by  +0.9 dB, score 0.16, contrast 2.9, loudness 69 dB, heading 75, block 532
+1796823093.681 [direction] block: time +361 us (plain +361), level 69 dB (room 46), top end at 75, level of the axis 1.00
+1796823094.183 [stereo] left first by  +394 us, left louder by  +0.8 dB, score 0.17, contrast 2.7, loudness 69 dB, heading 75, block 533
+1796823094.688 [stereo] left first by  +369 us, left louder by  +0.9 dB, score 0.17, contrast 2.2, loudness 69 dB, heading 75, block 534
+1796823095.195 [stereo] left first by  +372 us, left louder by  +1.0 dB, score 0.18, contrast 2.9, loudness 69 dB, heading 75, block 535
+1796823095.620 [compass] system 75, motion 75, field 52 uT, accuracy of the system compass 10 degrees
+1796823095.675 [stereo] left first by  +382 us, left louder by  +0.8 dB, score 0.17, contrast 2.5, loudness 69 dB, heading 75, block 536
+1796823095.986 [direction] block: time +361 us (plain +361), level 69 dB (room 46), top end at 75, level of the axis 1.00
+1796823096.185 [stereo] left first by  +366 us, left louder by  +1.0 dB, score 0.17, contrast 3.3, loudness 70 dB, heading 75, block 537
+1796823096.485 [direction] block: time +364 us (plain +364), level 69 dB (room 46), top end at 75, level of the axis 1.00
+1796823096.485 [direction] sound: time +364 us (2 blocks, range 3 us), 32 degrees from the top end, bearing 107 or 42, 10 us of error is 2.5 degrees
+1796823096.687 [stereo] left first by  +375 us, left louder by  +0.9 dB, score 0.18, contrast 2.9, loudness 69 dB, heading 75, block 538
+1796823096.693 [direction] block: time +367 us (plain +367), level 69 dB (room 46), top end at 75, level of the axis 1.00
+1796823097.195 [stereo] left first by  +396 us, left louder by  +0.8 dB, score 0.20, contrast 2.9, loudness 69 dB, heading 75, block 539
+1796823097.676 [stereo] left first by  -133 us, left louder by  +0.9 dB, score 0.16, contrast 3.1, loudness 69 dB, heading 75, block 540
+1796823098.184 [stereo] left first by   +30 us, left louder by  -0.1 dB, score 0.11, contrast 1.3, loudness 47 dB, heading 75, block 541
+1796823098.632 [compass] system 75, motion 75, field 52 uT, accuracy of the system compass 10 degrees
+1796823098.687 [stereo] left first by  -288 us, left louder by  +0.9 dB, score 0.16, contrast 2.5, loudness 45 dB, heading 75, block 542
+1796823099.196 [stereo] left first by  +192 us, left louder by  +1.1 dB, score 0.16, contrast 3.8, loudness 45 dB, heading 75, block 543
+1796823099.679 [stereo] left first by  +177 us, left louder by  +1.0 dB, score 0.15, contrast 3.4, loudness 47 dB, heading 75, block 544
+1796823100.186 [stereo] left first by  +345 us, left louder by  +0.3 dB, score 0.13, contrast 1.2, loudness 46 dB, heading 75, block 545
+1796823100.694 [stereo] left first by  -125 us, left louder by  +0.9 dB, score 0.11, contrast 2.3, loudness 46 dB, heading 75, block 546
+1796823101.198 [stereo] left first by   +41 us, left louder by  +0.4 dB, score 0.15, contrast 2.7, loudness 46 dB, heading 75, block 547
+1796823101.645 [compass] system 75, motion 74, field 52 uT, accuracy of the system compass 10 degrees
+1796823101.676 [stereo] left first by  -270 us, left louder by  +0.6 dB, score 0.13, contrast 2.8, loudness 45 dB, heading 75, block 548
+1796823102.183 [stereo] left first by  -270 us, left louder by  +0.5 dB, score 0.15, contrast 3.1, loudness 45 dB, heading 75, block 549
+1796823102.692 [stereo] left first by   +41 us, left louder by  +0.7 dB, score 0.15, contrast 2.0, loudness 46 dB, heading 75, block 550
+1796823103.176 [stereo] left first by  -138 us, left louder by  +0.3 dB, score 0.16, contrast 3.2, loudness 46 dB, heading 75, block 551
+1796823103.683 [stereo] left first by  +338 us, left louder by  +0.2 dB, score 0.14, contrast 2.7, loudness 46 dB, heading 75, block 552
+1796823104.187 [stereo] left first by  -132 us, left louder by  +0.8 dB, score 0.17, contrast 3.7, loudness 45 dB, heading 75, block 553
+1796823104.659 [compass] system 75, motion 74, field 52 uT, accuracy of the system compass 10 degrees
+1796823104.691 [stereo] left first by  -120 us, left louder by  +0.9 dB, score 0.11, contrast 2.4, loudness 45 dB, heading 75, block 554
+1796823105.176 [stereo] left first by   +31 us, left louder by  +0.8 dB, score 0.16, contrast 2.3, loudness 46 dB, heading 75, block 555
+1796823105.684 [stereo] left first by  -272 us, left louder by  +0.9 dB, score 0.12, contrast 2.2, loudness 46 dB, heading 75, block 556
+1796823106.188 [stereo] left first by  +335 us, left louder by  +1.0 dB, score 0.16, contrast 2.7, loudness 46 dB, heading 75, block 557
+1796823106.694 [stereo] left first by   +41 us, left louder by  +0.5 dB, score 0.14, contrast 2.2, loudness 46 dB, heading 75, block 558
+1796823107.176 [stereo] left first by  -144 us, left louder by  +0.9 dB, score 0.14, contrast 2.1, loudness 45 dB, heading 75, block 559
+1796823107.669 [compass] system 75, motion 74, field 52 uT, accuracy of the system compass 10 degrees
+1796823107.679 [stereo] left first by   +37 us, left louder by  +1.3 dB, score 0.12, contrast 2.6, loudness 46 dB, heading 75, block 560
+1796823108.190 [stereo] left first by   +36 us, left louder by  +0.8 dB, score 0.13, contrast 2.7, loudness 46 dB, heading 75, block 561
+1796823108.695 [stereo] left first by   +36 us, left louder by  +1.0 dB, score 0.20, contrast 4.2, loudness 46 dB, heading 75, block 562
+1796823109.177 [stereo] left first by   +33 us, left louder by  +0.3 dB, score 0.40, contrast 11.4, loudness 45 dB, heading 74, block 563
+1796823109.684 [stereo] left first by   -12 us, left louder by  +0.4 dB, score 0.23, contrast 5.4, loudness 45 dB, heading 74, block 564
+1796823110.190 [stereo] left first by   -95 us, left louder by  +1.1 dB, score 0.16, contrast 3.2, loudness 46 dB, heading 74, block 565
+1796823110.682 [compass] system 74, motion 74, field 52 uT, accuracy of the system compass 10 degrees
+1796823110.693 [stereo] left first by  +415 us, left louder by  +1.2 dB, score 0.20, contrast 2.7, loudness 66 dB, heading 74, block 566
+1796823110.699 [direction] block: time +399 us (plain +399), level 68 dB (room 46), top end at 74, level of the axis 1.00
+1796823111.006 [direction] block: time +403 us (plain +403), level 70 dB (room 46), top end at 74, level of the axis 1.00
+1796823111.006 [direction] sound: time +403 us (2 blocks, range 4 us), 21 degrees from the top end, bearing 95 or 53, 10 us of error is 3.7 degrees
+1796823111.014 [alert] direction for the notification: ahead
+1796823111.177 [stereo] left first by  +425 us, left louder by  +0.7 dB, score 0.17, contrast 3.1, loudness 71 dB, heading 74, block 567
+1796823111.481 [direction] block: time +429 us (plain +429), level 70 dB (room 46), top end at 74, level of the axis 1.00
+1796823111.685 [stereo] left first by  +420 us, left louder by  +0.9 dB, score 0.20, contrast 3.6, loudness 71 dB, heading 74, block 568
+1796823112.104 [monitor] classifier failed: com.apple.SoundAnalysis 2 Error during analysis, restart 12
+1796823112.188 [stereo] left first by  +415 us, left louder by  +0.8 dB, score 0.19, contrast 2.8, loudness 70 dB, heading 74, block 569
+1796823112.697 [stereo] left first by  +436 us, left louder by  +0.9 dB, score 0.16, contrast 2.5, loudness 70 dB, heading 74, block 570
+1796823113.177 [stereo] left first by  +432 us, left louder by  +0.7 dB, score 0.19, contrast 3.5, loudness 69 dB, heading 74, block 571
+1796823113.685 [stereo] left first by  +427 us, left louder by  +0.9 dB, score 0.19, contrast 3.4, loudness 69 dB, heading 74, block 572
+1796823113.691 [compass] system 74, motion 74, field 52 uT, accuracy of the system compass 10 degrees
+1796823113.991 [direction] block: time +388 us (plain +388), level 69 dB (room 46), top end at 74, level of the axis 1.00
+1796823114.188 [stereo] left first by  +436 us, left louder by  +1.1 dB, score 0.17, contrast 2.3, loudness 69 dB, heading 74, block 573
+1796823114.674 [stereo] left first by  -136 us, left louder by  +1.1 dB, score 0.18, contrast 2.7, loudness 69 dB, heading 74, block 574
+1796823115.182 [stereo] left first by  -137 us, left louder by  +1.2 dB, score 0.20, contrast 3.6, loudness 69 dB, heading 74, block 575
+1796823115.689 [stereo] left first by  -133 us, left louder by  +1.1 dB, score 0.19, contrast 3.5, loudness 68 dB, heading 74, block 576
+1796823116.190 [stereo] left first by  -132 us, left louder by  +1.1 dB, score 0.20, contrast 4.3, loudness 69 dB, heading 74, block 577
+1796823116.494 [direction] block: time -268 us (plain -268), level 68 dB (room 46), top end at 73, level of the axis 1.00
+1796823116.673 [stereo] left first by  -136 us, left louder by  +1.3 dB, score 0.19, contrast 3.1, loudness 69 dB, heading 74, block 578
+1796823116.704 [compass] system 74, motion 73, field 53 uT, accuracy of the system compass 10 degrees
+1796823117.182 [stereo] left first by  -137 us, left louder by  +1.3 dB, score 0.19, contrast 3.0, loudness 69 dB, heading 74, block 579
+1796823117.688 [stereo] left first by  -138 us, left louder by  +1.1 dB, score 0.20, contrast 3.1, loudness 69 dB, heading 74, block 580
+1796823118.192 [stereo] left first by  -136 us, left louder by  +1.2 dB, score 0.17, contrast 3.2, loudness 69 dB, heading 74, block 581
+1796823118.673 [stereo] left first by  -135 us, left louder by  +1.2 dB, score 0.21, contrast 3.7, loudness 69 dB, heading 74, block 582
+1796823119.180 [stereo] left first by  -136 us, left louder by  +1.3 dB, score 0.18, contrast 2.6, loudness 69 dB, heading 74, block 583
+1796823119.686 [stereo] left first by  -136 us, left louder by  +1.1 dB, score 0.19, contrast 3.4, loudness 69 dB, heading 74, block 584
+1796823119.717 [compass] system 74, motion 73, field 52 uT, accuracy of the system compass 10 degrees
+1796823120.191 [stereo] left first by  -133 us, left louder by  +1.5 dB, score 0.15, contrast 3.0, loudness 69 dB, heading 74, block 585
+1796823120.674 [stereo] left first by  +431 us, left louder by  +1.3 dB, score 0.15, contrast 2.9, loudness 70 dB, heading 74, block 586
+1796823120.983 [direction] block: time +399 us (plain +399), level 68 dB (room 46), top end at 73, level of the axis 1.00
+1796823121.180 [stereo] left first by  -132 us, left louder by  -1.8 dB, score 0.22, contrast 4.2, loudness 76 dB, heading 82, block 587
+1796823121.490 [direction] block: time +351 us (plain +351), level 69 dB (room 46), top end at 105, level of the axis 1.00
+1796823121.490 [direction] sound: time +399 us (2 blocks, range 48 us), 22 degrees from the top end, bearing 128 or 83, 10 us of error is 3.5 degrees
+1796823121.724 [stereo] left first by  -130 us, left louder by  +1.2 dB, score 0.20, contrast 3.9, loudness 69 dB, heading 116, block 588
+1796823122.227 [stereo] left first by   +41 us, left louder by  +0.7 dB, score 0.21, contrast 3.4, loudness 68 dB, heading 133, block 589
+1796823122.677 [stereo] left first by   +36 us, left louder by  +0.3 dB, score 0.20, contrast 3.4, loudness 66 dB, heading 139, block 590
+1796823122.854 [compass] system 140, motion 140, field 68 uT, accuracy of the system compass 10 degrees
+1796823123.209 [stereo] left first by   -93 us, left louder by  +0.2 dB, score 0.22, contrast 5.4, loudness 46 dB, heading 140, block 591
+1796823123.747 [stereo] left first by  -124 us, left louder by  +0.6 dB, score 0.13, contrast 2.4, loudness 43 dB, heading 140, block 592
+1796823124.286 [stereo] left first by  -370 us, left louder by  -0.6 dB, score 0.12, contrast 2.8, loudness 37 dB, heading 140, block 593
+1796823124.677 [stereo] left first by  -140 us, left louder by  -0.3 dB, score 0.26, contrast 5.2, loudness 36 dB, heading 140, block 594
+1796823125.186 [stereo] left first by  -269 us, left louder by  -0.1 dB, score 0.12, contrast 2.7, loudness 44 dB, heading 140, block 595
+1796823125.689 [stereo] left first by  -414 us, left louder by  +0.4 dB, score 0.12, contrast 2.8, loudness 45 dB, heading 140, block 596
+1796823125.741 [compass] system 140, motion 141, field 68 uT, accuracy of the system compass 10 degrees
+1796823126.171 [stereo] left first by  -281 us, left louder by  +0.4 dB, score 0.14, contrast 2.3, loudness 45 dB, heading 140, block 597
+1796823126.683 [stereo] left first by  -588 us, left louder by  +0.4 dB, score 0.16, contrast 3.6, loudness 47 dB, heading 140, block 598
+1796823127.184 [stereo] left first by  -273 us, left louder by  -0.4 dB, score 0.15, contrast 3.2, loudness 47 dB, heading 140, block 599
+1796823127.695 [stereo] left first by  -147 us, left louder by  +0.2 dB, score 0.23, contrast 4.7, loudness 46 dB, heading 140, block 600
+1796823128.176 [stereo] left first by  -284 us, left louder by  +0.7 dB, score 0.14, contrast 2.7, loudness 46 dB, heading 140, block 601
+1796823128.682 [stereo] left first by  -277 us, left louder by  +0.3 dB, score 0.14, contrast 3.5, loudness 45 dB, heading 140, block 602
+1796823128.754 [compass] system 140, motion 140, field 68 uT, accuracy of the system compass 10 degrees
+1796823129.184 [stereo] left first by  -277 us, left louder by  -0.0 dB, score 0.15, contrast 3.2, loudness 46 dB, heading 140, block 603
+1796823129.694 [stereo] left first by  -141 us, left louder by  +0.6 dB, score 0.14, contrast 3.1, loudness 45 dB, heading 140, block 604
+1796823130.174 [stereo] left first by  -280 us, left louder by  -0.0 dB, score 0.14, contrast 3.2, loudness 45 dB, heading 140, block 605
+1796823130.683 [stereo] left first by  -136 us, left louder by  +0.0 dB, score 0.11, contrast 2.3, loudness 45 dB, heading 140, block 606
+1796823131.186 [stereo] left first by  -131 us, left louder by  +0.5 dB, score 0.15, contrast 3.7, loudness 46 dB, heading 140, block 607
+1796823131.695 [stereo] left first by  -134 us, left louder by  +0.4 dB, score 0.11, contrast 1.9, loudness 46 dB, heading 140, block 608
+1796823131.767 [compass] system 140, motion 141, field 68 uT, accuracy of the system compass 10 degrees
+1796823132.175 [stereo] left first by  -276 us, left louder by  +0.3 dB, score 0.14, contrast 3.0, loudness 46 dB, heading 140, block 609
+1796823132.685 [stereo] left first by  -387 us, left louder by  -0.1 dB, score 0.13, contrast 2.5, loudness 46 dB, heading 140, block 610
+1796823133.186 [stereo] left first by  -123 us, left louder by  +0.3 dB, score 0.11, contrast 2.5, loudness 46 dB, heading 140, block 611
+1796823133.697 [stereo] left first by  -124 us, left louder by  +0.6 dB, score 0.12, contrast 2.2, loudness 46 dB, heading 140, block 612
+1796823134.175 [stereo] left first by  -141 us, left louder by  -0.2 dB, score 0.13, contrast 1.9, loudness 46 dB, heading 140, block 613
+1796823134.684 [stereo] left first by  -130 us, left louder by  +1.1 dB, score 0.11, contrast 2.6, loudness 47 dB, heading 140, block 614
+1796823134.780 [compass] system 140, motion 140, field 68 uT, accuracy of the system compass 10 degrees
+1796823135.190 [stereo] left first by  -401 us, left louder by  +0.6 dB, score 0.11, contrast 2.3, loudness 46 dB, heading 140, block 615
+1796823135.696 [stereo] left first by  -270 us, left louder by  -0.2 dB, score 0.11, contrast 3.0, loudness 45 dB, heading 140, block 616
+1796823136.176 [stereo] left first by  -285 us, left louder by  -0.2 dB, score 0.14, contrast 3.4, loudness 45 dB, heading 140, block 617
+1796823136.682 [stereo] left first by  -273 us, left louder by  +0.3 dB, score 0.14, contrast 3.2, loudness 46 dB, heading 140, block 618
+1796823137.192 [stereo] left first by  -140 us, left louder by  +0.2 dB, score 0.15, contrast 2.8, loudness 45 dB, heading 140, block 619
+1796823137.349 App terminated due to signal 15.
