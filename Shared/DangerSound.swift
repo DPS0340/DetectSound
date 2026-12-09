@@ -26,6 +26,28 @@ struct DangerSound: Equatable {
     private static let door = DangerSound(key: "door", title: "초인종 또는 노크", symbol: "door.left.hand.closed", isUrgent: false)
     private static let alarmClock = DangerSound(key: "alarmClock", title: "알람 소리", symbol: "alarm.fill", isUrgent: false)
 
+    /// The loud sound without a name. The app finds it from the level alone.
+    static let spike = DangerSound(key: "spike", title: "갑작스러운 큰 소리", symbol: "waveform.badge.exclamationmark", isUrgent: false)
+
+    /// Each sound with a name, in the order of the choice list.
+    static let all = [siren, horn, fireAlarm, blast, glass, scream, skid, reverse, baby, dog, door, alarmClock]
+
+    // MARK: - The choice of the user
+
+    /// The key of the stored choice: the keys of the sounds that are off,
+    /// with commas between them. Each sound is on at the start.
+    static let mutedKey = "mutedSounds"
+
+    /// The keys in a stored text.
+    static func muted(in text: String) -> Set<String> {
+        Set(text.split(separator: ",").map(String.init))
+    }
+
+    /// `false` when the user turned the alert for this sound off.
+    static func isOn(_ key: String) -> Bool {
+        !muted(in: UserDefaults.standard.string(forKey: mutedKey) ?? "").contains(key)
+    }
+
     private static let table: [String: DangerSound] = [
         "siren": siren,
         "civil_defense_siren": siren,

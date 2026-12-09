@@ -61,6 +61,7 @@ private struct RootView: View {
             RadarView(monitor: monitor, pair: pair)
             HistoryView(monitor: monitor)
             AlertMapView(monitor: monitor)
+            SoundChoiceView()
         }
         .tabViewStyle(.verticalPage)
     }
@@ -251,8 +252,60 @@ private struct PairSettingsView: View {
 }
 #endif
 
+/// The choice of the sounds that give an alert. Each device keeps its own
+/// choice.
+private struct SoundChoiceView: View {
+    @AppStorage(DangerSound.mutedKey) private var mutedText = ""
+
+    private func isOn(_ sound: DangerSound) -> Binding<Bool> {
+        Binding(
+            get: { !DangerSound.muted(in: mutedText).contains(sound.key) },
+            set: { isOn in
+                var muted = DangerSound.muted(in: mutedText)
+                if isOn { muted.remove(sound.key) } else { muted.insert(sound.key) }
+                mutedText = muted.sorted().joined(separator: ",")
+            }
+        )
+    }
+
+    private func row(_ sound: DangerSound) -> some View {
+        Toggle(isOn: isOn(sound)) {
+            Label(sound.title, systemImage: sound.symbol)
+        }
+    }
+
+    var body: some View {
+        List {
+            Section("긴급한 소리") {
+                ForEach(DangerSound.all.filter(\.isUrgent), id: \.key) { row($0) }
+            }
+            Section("생활 소리") {
+                ForEach(DangerSound.all.filter { !$0.isUrgent }, id: \.key) { row($0) }
+            }
+            Section {
+                row(DangerSound.spike)
+            } header: {
+                Text("이름 없는 소리")
+            } footer: {
+                Text("끈 소리는 경보도 기록도 남기지 않습니다. \(Int(AnomalyDetector.Config().dangerLevel)) dB가 넘는 매우 큰 소리는 항상 알립니다. 끈 소리도 갑자기 크게 나면 \"갑작스러운 큰 소리\"로 알릴 수 있습니다.")
+            }
+        }
+    }
+}
+
 private struct MonitorView: View {
     @ObservedObject var monitor: SoundMonitor
+    #if os(iOS)
+    @AppStorage(DangerSound.mutedKey) private var mutedText = ""
+    /// `true` while the sheet with the choice of sounds is open.
+    @State private var showsChoice = false
+
+    /// The button text tells how many sounds are off.
+    private var choiceTitle: String {
+        let off = DangerSound.muted(in: mutedText).count
+        return off == 0 ? "알림 받을 소리" : "알림 받을 소리 (\(off)개 끔)"
+    }
+    #endif
 
     private var tint: Color {
         if monitor.isAnomalous { return .red }
@@ -298,6 +351,29 @@ private struct MonitorView: View {
                 }
             }
             .tint(monitor.isRunning ? .gray : .green)
+
+            #if os(iOS)
+            // The watch has this list as its last page.
+            Button {
+                showsChoice = true
+            } label: {
+                Label(choiceTitle, systemImage: "bell.badge")
+                    .font(.subheadline)
+            }
+            .padding(.top, 28)
+            .sheet(isPresented: $showsChoice) {
+                NavigationStack {
+                    SoundChoiceView()
+                        .navigationTitle("알림 받을 소리")
+                        .navigationBarTitleDisplayMode(.inline)
+                        .toolbar {
+                            ToolbarItem(placement: .confirmationAction) {
+                                Button("완료") { showsChoice = false }
+                            }
+                        }
+                }
+            }
+            #endif
         }
         .padding(.horizontal)
     }
@@ -305,31 +381,55 @@ private struct MonitorView: View {
 
 private struct HistoryView: View {
     @ObservedObject var monitor: SoundMonitor
+    /// `true` while the app asks before it deletes the history.
+    @State private var asksToClear = false
 
     var body: some View {
-        if monitor.history.isEmpty {
-            VStack(spacing: 6) {
-                Image(systemName: "bell.slash")
-                    .font(.title2)
-                    .foregroundStyle(.secondary)
-                Text("감지된 소리가 없습니다")
-                    .font(.footnote)
-                    .foregroundStyle(.secondary)
-            }
-        } else {
-            List(monitor.history) { alert in
-                HStack {
-                    Image(systemName: alert.symbol)
-                        .foregroundStyle(alert.isUrgent ? .red : .orange)
-                        .frame(width: 26)
-                    VStack(alignment: .leading) {
-                        Text(alert.title)
-                            .font(.headline)
-                        Text("\(Self.time(of: alert.date)), \(Int(alert.level.rounded())) dB")
-                            .font(.caption2)
-                            .foregroundStyle(.secondary)
-                        if let direction = alert.direction {
-                            Self.row(of: direction)
+        // One view for the two states. As two views, the tab changes to
+        // the first one when the history gets empty or gets its first alert.
+        ZStack {
+            if monitor.history.isEmpty {
+                VStack(spacing: 6) {
+                    Image(systemName: "bell.slash")
+                        .font(.title2)
+                        .foregroundStyle(.secondary)
+                    Text("감지된 소리가 없습니다")
+                        .font(.footnote)
+                        .foregroundStyle(.secondary)
+                }
+            } else {
+                List {
+                    ForEach(monitor.history) { alert in
+                        HStack {
+                            Image(systemName: alert.symbol)
+                                .foregroundStyle(alert.isUrgent ? .red : .orange)
+                                .frame(width: 26)
+                            VStack(alignment: .leading) {
+                                Text(alert.title)
+                                    .font(.headline)
+                                Text("\(Self.time(of: alert.date)), \(Int(alert.level.rounded())) dB")
+                                    .font(.caption2)
+                                    .foregroundStyle(.secondary)
+                                if let direction = alert.direction {
+                                    Self.row(of: direction)
+                                }
+                            }
+                        }
+                    }
+                    // The history stays after the app stops and has places in
+                    // it, so the user can delete it. The app asks first.
+                    Section {
+                        Button(role: .destructive) {
+                            asksToClear = true
+                        } label: {
+                            Label("기록 지우기", systemImage: "trash")
+                                .foregroundStyle(.red)
+                        }
+                        .confirmationDialog("기록 \(monitor.history.count)개를 지울까요?", isPresented: $asksToClear, titleVisibility: .visible) {
+                            Button("지우기", role: .destructive) { monitor.clearHistory() }
+                            Button("취소", role: .cancel) {}
+                        } message: {
+                            Text("지도의 표시도 함께 지워집니다. 되돌릴 수 없습니다.")
                         }
                     }
                 }

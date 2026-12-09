@@ -1029,6 +1029,9 @@ final class SoundMonitor: NSObject, ObservableObject {
     }
 
     private func raise(key: String, title: String, symbol: String, isUrgent: Bool) {
+        // The user can turn the alert for each sound off. A very loud sound
+        // (the urgent form of the sound without a name) always gets its alert.
+        guard DangerSound.isOn(key) || (key == DangerSound.spike.key && isUrgent) else { return }
         let now = Date()
         if let last = lastAlertDates[key], now.timeIntervalSince(last) < Self.cooldown { return }
         lastAlertDates[key] = now
@@ -1129,6 +1132,19 @@ final class SoundMonitor: NSObject, ObservableObject {
             try JSONEncoder().encode(saved).write(to: file, options: .atomic)
         } catch {
             print("[alert] the history was not saved: \(error.localizedDescription)")
+        }
+    }
+
+    /// Deletes each alert of the history and the file. The alert on the
+    /// screen stays until its time ends.
+    func clearHistory() {
+        history = []
+        guard let file = Self.historyFile, FileManager.default.fileExists(atPath: file.path) else { return }
+        do {
+            try FileManager.default.removeItem(at: file)
+        } catch {
+            print("[alert] the history file was not deleted: \(error.localizedDescription)")
+            saveHistory()
         }
     }
 
