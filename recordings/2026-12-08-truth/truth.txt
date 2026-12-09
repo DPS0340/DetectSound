@@ -4,7 +4,7 @@ Setup, as told to the user:
 - The iPhone lies flat in front of the keyboard of the Mac, about 30 cm from the front edge of the Mac, screen up, the top end to the left of the user. Compass bearing of the top end in the log: 210 to 211.
 - So the Mac is on the right side of the long axis of the iPhone (plus degrees from the top end, clockwise) and the user is on the left side.
 - The watch is on the left wrist. Place 1: on the desk about 30 cm from the iPhone toward the user. Place 2: about 20 cm to the left of place 1. Place 3: place 1 again.
-- Mac volume 69 percent. The user did not say if the iPhone had a case or what the surface was.
+- Mac volume 69 percent. At the time of the record the user did not say if the iPhone had a case or what the surface was. On 2026-12-10 the user said from memory that this record was made on the bed. So the word "desk" above is the word of the instruction, not the real surface. The case and what lay under the iPhone are not recorded.
 
 Sounds (sections.txt has the parts by the clock of the watch): in each place a cue, speech from the left speaker, speech from the right speaker, 4 s of noise from each speaker, then the user counts from one to ten. The cues come from the left speaker.
 
