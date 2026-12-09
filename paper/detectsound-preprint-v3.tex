@@ -796,10 +796,48 @@ of the watch, and whether the side is measured or assumed. The radar
 draws each sound on its outer ring, because the system knows the
 direction of a sound and not its distance.
 
-\authornote{To measure and report: processor load, the time from a sound
-to the display, and the battery use of both devices for each hour of use.
-The stereo mode keeps the audio hardware of the phone on, and the watch
-sends two pieces each second.}
+\emph{Load and delay.} We measured the cost of the app with a test mode
+that writes the processor time and the memory once a minute, and for
+each alert the time from the start of the sound to the alert. The start
+of a sound is the first loud sample after 3~s of silence. The time does
+not include the one or two frames that the screen needs to draw. A laptop
+played five rounds of 2~s of white noise and 8~s of a synthetic siren
+tone, each after 14~s of silence. Table~\ref{tab:cost} gives the values.
+The alert for a loud sound came 235 to 332~ms after the start of the
+sound on the phone (median 311~ms, 7 alerts) and 315 and 347~ms on the
+watch (2 alerts). The alert with a name from the classifier came after
+0.7 to 9.5~s on the phone (median 4.3~s, 5 alerts). The watch gave no
+alert with a name in this test, and we did not find the reason. The
+phone gave an alert for 7 of the 10 loud sounds and the watch for 2 of
+10. We did not record the places of the devices in this test. In the
+background with the screen locked, the phone used 8 to 14\% of one core
+in 8 minutes.
+
+This test showed a defect. With the app in the background, the
+classifier of the phone failed about each 33~s (17 times in 11 minutes).
+In these moments the app gives the alert for a loud sound only and no
+name. We did not find the cause.
+
+The numbers are few: one value for each sound, one session, and a
+synthetic siren. \authornote{To measure: the battery use of both devices
+for each hour of use. The stereo mode keeps the audio hardware of the
+phone on, and the watch sends two pieces each second.}
+
+\begin{table}[t]
+\caption{Cost of the App in One Session of 4 Minutes}
+\label{tab:cost}
+\centering
+\begin{tabularx}{\columnwidth}{Xll}
+\toprule
+Measure & Phone & Watch \\
+\midrule
+Processor load, share of one core & 12 to 14\% & 23 to 27\% \\
+Memory & 45 to 48~MB & 16 to 18~MB \\
+Alert for a loud sound, median & 311~ms & 331~ms \\
+Alert with a name (siren), median & 4.3~s & none \\
+\bottomrule
+\end{tabularx}
+\end{table}
 
 % ---------------------------------------------------------------------
 \section{Evaluation}
