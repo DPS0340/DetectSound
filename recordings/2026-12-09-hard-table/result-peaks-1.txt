@@ -1,0 +1,38 @@
+Peaks of the correlation between the two channels, 2026-12-09 (program probe/testsound/hard_table_peaks.py, raw sound stereo-test-1.bin, log phone-console.log).
+nocase-1: MacBook and iPhone both on the bare ceramic table, 25 cm. mactowel-1: towel under the MacBook, iPhone on the bare table, 25 cm. nocase-1m-1 and -2: 1 m, Mac volume 100 percent; the user said after the runs that the iPhone was raised above the table (details not known yet).
+
+== nocase-1
+band 300 to 7000 Hz. peaks as time in us (more than 0: left first) and height against the highest; a minus height is a peak below zero
+   0:  +477 (+1.00)    -39 (-0.54)   +352 (-0.32)   +133 (-0.32)   -133 (+0.24)
+  45:  +469 (+1.00)    -31 (-0.48)   -125 (+0.46)   +133 (-0.42)   +320 (-0.35)
+  90:  +469 (+1.00)   +773 (+0.41)   +352 (-0.40)   -203 (-0.40)    -16 (-0.39)
+ 135:  +469 (+1.00)    -31 (-0.42)   -125 (+0.37)   +125 (-0.29)   -219 (-0.28)
+ 180:   -47 (-1.00)   +148 (-0.64)   -219 (-0.53)   -141 (+0.53)    +47 (+0.49)
+ 225:  +461 (+1.00)    -31 (-0.49)   -125 (+0.42)   +141 (-0.40)   -219 (-0.29)
+ 270:  +445 (+1.00)    -39 (-0.95)   +297 (-0.61)   +766 (+0.50)   -133 (+0.41)
+ 315:  +633 (+1.00)   +461 (+0.60)    -39 (-0.38)   -211 (-0.31)   +359 (-0.26)
+== mactowel-1
+band 300 to 7000 Hz. peaks as time in us (more than 0: left first) and height against the highest; a minus height is a peak below zero
+   0:  +461 (+1.00)    -39 (-0.51)   +344 (-0.39)   +141 (-0.27)   -211 (-0.25)
+ 180:  -500 (+1.00)   -625 (-0.77)   +125 (-0.63)   -289 (-0.60)    -47 (-0.59)
+== nocase-1m-1
+band 300 to 7000 Hz. peaks as time in us (more than 0: left first) and height against the highest; a minus height is a peak below zero
+   0:  -141 (+1.00)   -242 (-0.79)    -47 (-0.68)   +453 (+0.62)   +602 (+0.49)
+  45:   -47 (-1.00)   -148 (+0.97)   +461 (+0.87)   -242 (-0.84)   +609 (+0.57)
+  90:   -39 (-1.00)   -133 (+0.85)   +453 (+0.69)   -227 (-0.66)   -586 (+0.51)
+ 135:   -47 (-1.00)   -141 (+0.80)   -234 (-0.66)   +453 (+0.62)   +641 (+0.45)
+ 180:  -141 (+1.00)    -47 (-0.89)   -234 (-0.79)   +477 (+0.63)   +109 (-0.41)
+ 225:   -47 (-1.00)   -141 (+0.85)   +469 (+0.69)   -242 (-0.59)   +250 (-0.41)
+ 270:  +461 (+1.00)   -234 (-0.56)    -47 (-0.49)   -133 (+0.49)   +703 (-0.35)
+ 315:  +453 (+1.00)    -47 (-0.92)   -141 (+0.81)   -234 (-0.74)   +266 (-0.40)
+== nocase-1m-2
+band 300 to 7000 Hz. peaks as time in us (more than 0: left first) and height against the highest; a minus height is a peak below zero
+   0:   -39 (-1.00)   -141 (+0.75)   +406 (+0.72)   -234 (-0.54)   -328 (+0.37)
+  45:  -125 (+1.00)    -39 (-0.94)   -219 (-0.88)   +133 (-0.87)   +445 (+0.75)
+  90:   -39 (-1.00)   -133 (+0.77)   -227 (-0.68)   +344 (+0.54)   +117 (-0.51)
+ 135:   -39 (-1.00)   -141 (+0.97)   +125 (-0.62)   -234 (-0.59)   +352 (+0.42)
+ 180:   -47 (-1.00)   -141 (+0.82)   +430 (+0.63)   -234 (-0.54)   +125 (-0.30)
+ 225:  +453 (+1.00)    -31 (-0.99)   -125 (+0.74)   -219 (-0.56)   -406 (+0.50)
+ 270:  +453 (+1.00)   -227 (-0.86)   -133 (+0.71)    -39 (-0.59)   +680 (-0.50)
+ 315:  +477 (+1.00)   -133 (+0.85)    -31 (-0.80)   -234 (-0.67)   +109 (-0.44)
+

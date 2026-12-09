@@ -1,0 +1,27 @@
+Conditions of the runs of 2026-12-09 (hard table test of the stereo time)
+
+All runs: iPhone 16 Pro, white noise 12 s per direction from the left channel of the built-in MacBook Pro speakers, the user turned the iPhone clockwise (seen from above) in steps of 45 degrees, direction 0 is the top end toward the left speaker. The table is ceramic. The user said that the sound came from the left side only. Values: one per 0.5 s block (`[stereo]` lines) and the values of the app (`[direction] block` lines).
+
+nocase-1     MacBook and iPhone both on the bare table, no case, 25 cm (ruler), Mac volume 75 percent, eight directions.
+towel-1      As nocase-1, with a folded towel under the iPhone. Directions 0 and 180.
+mactowel-1   The towel under the MacBook, the iPhone on the bare table, no case, 25 cm. Directions 0 and 180.
+nocase-1m-1  1 m, Mac volume 100 percent, no case, eight directions. The user held the iPhone in the hand above the table.
+nocase-1m-2  The same, second run. The place of the MacBook in these two runs is not recorded.
+
+Files: marks-<run>.txt (time of each noise part on the Mac clock), phone-console.log and phone-console-2.log (console of the iPhone, Mac time in front of each line), result-<run>.txt, result-peaks-1.txt. The raw sound (stereo-test-*.bin) is not in git.
+nocase-25-1  The towel under the MacBook, the iPhone flat on the bare table (not held), no case, 25 cm, Mac volume 75 percent, eight directions. Console in phone-console-2.log.
+nocase-25-2  The same, second run after the user lifted the iPhone and put it back.
+case-check-1 As nocase-25, with the case on the iPhone. Directions 0 and 180 (one half turn).
+case-25-1    The case on, the towel under the MacBook, 25 cm, eight directions in steps of 45 degrees.
+case-25-2    The same, second run.
+
+Correction, said by the user after the runs: in all runs with eight "directions" (nocase-1, nocase-1m-1 and -2, nocase-25-1 and -2, case-25-1 and -2) the user did not turn the iPhone in its place. The user moved it around the speaker in steps of 45 degrees and kept the top end toward the speaker. So these runs measure one direction (the top end toward the speaker) from eight places around the MacBook, and the word "direction" in their marks and result files is the place on that circle, not the angle of the speaker from the top end. The fits and the lines "value minus ..." in those result files have no meaning. Behind the screen of the MacBook (places 180 and 225) the values were not steady.
+
+Only the three short checks (towel-1, mactowel-1, case-check-1) turned the iPhone in its place, by one half turn. They are the only values for the bottom end toward the speaker: -439 us (no case, on a towel), -467 us (no case, bare table), -401 us (case on, bare table).
+
+case-spin-1  The case on, the iPhone flat on the bare table and turned in its place (the middle stays at one point), clockwise in steps of 45 degrees. The towel under the MacBook, 25 cm, Mac volume 75 percent. This is the first run with real directions.
+case-spin-2  The same, second run after the user lifted the iPhone and put it back. In the last part the compass heading was 353, so the iPhone was back at direction 0 and not at 315.
+nocase-spin-1  As case-spin-1 without the case.
+nocase-spin-2  The same, second run after the user lifted the iPhone and put it back.
+
+Raw sound: stereo-test-1.bin belongs to phone-console.log, stereo-test-2.bin to phone-console-2.log (block n of a `[stereo]` line starts at byte n * 32000; 16 kHz, 16 bit, left and right in turn).

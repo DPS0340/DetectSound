@@ -1,0 +1,9 @@
+Towel check, 2026-12-09: the iPhone without the case on a folded towel at the same place, left MacBook speaker alone, directions 0 and 180.
+
+direction  values  median   mean  spread  loudness  left-right  contrast  heading | app values  app median  top end
+        0      20    -132   -101   133.1        72        +3.3       6.5        8 |         41        +477        9
+      180      21    -439   -439     1.9        67        -2.8       7.4      185 |         41        -439      185
+
+all directions: too few directions (2)
+value minus 367 * cos(direction), speaker taken at 0 degrees (us): 0:-499, 180:-72
+mean of these on the half of the top end: -499 us, on the half of the bottom end: -72 us

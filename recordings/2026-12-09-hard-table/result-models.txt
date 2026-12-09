@@ -1,0 +1,32 @@
+case-spin-1: 0:+458, 46:+276, 94:-101, 135:-317, 184:-392, 224:-298, 268:+38, 305:+316
+case-spin-1 (8 values)
+   A, size free:                offset +11 us, size 440 us, speaker at +6.7 degrees, rms 26 us
+   B, size 367:                 offset +8 us, speaker at +6.7 degrees, rms 62 us
+   C, size 367 and two offsets: top half +61 us, bottom half -43 us, speaker at +3.9 degrees, rms 27 us
+case-spin-2: 0:+447, 40:+297, 90:-89, 125:-285, 183:-385, 225:-302, 268:+32, 1:+443
+case-spin-2 (8 values)
+   A, size free:                offset +0 us, size 436 us, speaker at +7.1 degrees, rms 31 us
+   B, size 367:                 offset +2 us, speaker at +5.5 degrees, rms 64 us
+   C, size 367 and two offsets: top half +53 us, bottom half -50 us, speaker at +3.5 degrees, rms 28 us
+nocase-spin-1: 0:+452, 42:+305, 90:-41, 122:-266, 178:-393, 222:-309, 266:+58, 304:+297
+nocase-spin-1 (8 values)
+   A, size free:                offset +15 us, size 438 us, speaker at +6.9 degrees, rms 23 us
+   B, size 367:                 offset +15 us, speaker at +6.8 degrees, rms 59 us
+   C, size 367 and two offsets: top half +66 us, bottom half -36 us, speaker at +4.1 degrees, rms 19 us
+nocase-spin-2: 0:+441, 51:+248, 86:-2, 117:-244, 175:-384, 217:-305, 265:+44, 306:+302
+nocase-spin-2 (8 values)
+   A, size free:                offset +17 us, size 426 us, speaker at +7.3 degrees, rms 18 us
+   B, size 367:                 offset +17 us, speaker at +7.2 degrees, rms 48 us
+   C, size 367 and two offsets: top half +56 us, bottom half -23 us, speaker at +5.1 degrees, rms 21 us
+case-spin, both runs (16 values)
+   A, size free:                offset +5 us, size 438 us, speaker at +7.0 degrees, rms 26 us
+   B, size 367:                 offset +6 us, speaker at +6.2 degrees, rms 59 us
+   C, size 367 and two offsets: top half +57 us, bottom half -46 us, speaker at +3.8 degrees, rms 25 us
+nocase-spin, both runs (16 values)
+   A, size free:                offset +16 us, size 432 us, speaker at +7.1 degrees, rms 19 us
+   B, size 367:                 offset +16 us, speaker at +7.0 degrees, rms 50 us
+   C, size 367 and two offsets: top half +60 us, bottom half -29 us, speaker at +5.1 degrees, rms 19 us
+all runs (32 values)
+   A, size free:                offset +11 us, size 435 us, speaker at +7.0 degrees, rms 22 us
+   B, size 367:                 offset +11 us, speaker at +6.6 degrees, rms 53 us
+   C, size 367 and two offsets: top half +58 us, bottom half -37 us, speaker at +5.1 degrees, rms 22 us

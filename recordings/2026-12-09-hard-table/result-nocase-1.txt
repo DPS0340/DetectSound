@@ -1,0 +1,30 @@
+Run 1 without the case, 2026-12-09. Hard table, left MacBook speaker alone, the iPhone turned clockwise (seen from above) in steps of 45 degrees.
+
+direction  values  median   mean  spread  loudness  left-right  contrast  heading | app values  app median  top end
+        0      21    +474   +474     0.9        73        +3.4       8.0       19 |         42        +476       18
+       45      19    +471   +471     1.4        71        +3.1       9.7       60 |         39        +473       60
+       90      20    +466   +466     0.7        73        +2.4      13.9      105 |         40        +470      105
+      135      21    +470   +470     0.9        70        +2.9      10.7      141 |         41        +471      141
+      180      21    +460   +420   182.2        67        +4.8       2.1      192 |          0        none     none
+      225      19    +465   +464     3.1        68        +2.0       5.0      269 |         39        +465      269
+      270      21    +443   +443     3.3        69        +2.4       3.3      325 |         17        +449      326
+      315      20    +625   +585    68.8        75        +2.3      11.6        5 |         40        +625        6
+
+all directions: offset +484 us, size 38 us (model 367), speaker at +32.8 degrees from the top end at direction 0, rms 47 us
+   rest of each direction (us): 0:-42, 45:-21, 90:+2, 135:+23, 180:+8, 225:-11, 270:-62, 315:+104
+value minus 367 * cos(direction), speaker taken at 0 degrees (us): 0:+107, 45:+211, 90:+466, 135:+730, 180:+827, 225:+725, 270:+443, 315:+365
+mean of these on the half of the top end: +228 us, on the half of the bottom end: +761 us
+
+Bands (the raw copy ended before direction 315):
+the time is plain / with equal weight of each frequency, in us (more than 0: the left channel first); levels in dB of the left, and left minus right
+direction  blocks    300-1000  Hz           1000-2000  Hz           2000-4000  Hz           4000-7000  Hz            300-7000  Hz        
+        0      12   +664/ +656  -39  +6.6   +492/ +500  -42  +1.0   +469/ +469  -40  +2.8   +477/  +47  -43  +2.0   +477/ +477  -35  +3.2
+       45      12   +594/ +602  -42  +4.9   +492/ +492  -43  +3.0   +477/ +469  -42  +1.9    +47/  +47  -43  +3.0   +477/ +469  -37  +3.0
+       90      12   +672/ +672  -41  +5.0   +492/ +492  -40  +1.2   +484/ +477  -40  +1.3   +750/ -117  -41  +3.6   +477/ +469  -34  +2.3
+      135      12   +562/ +570  -45  +5.7   +477/ +484  -45  +1.6   +477/ +469  -42  +2.1   +469/  +47  -45  +3.0   +477/ +469  -38  +2.8
+      180      12   +750/ +750  -44  +8.6   +391/ -227  -49  +3.8    +47/  +70  -46  +3.1    +47/ -133  -53  +0.6   +477/ -141  -41  +4.6
+      225      12   +680/ +664  -46  +2.8   +445/ +453  -46  +1.3   +461/ +461  -43  +2.0    +55/ -125  -47  +1.0   +461/ +461  -39  +1.8
+      270      12   +625/ +656  -46  +1.4   -312/ -312  -49  +0.9   +453/ +445  -43  +2.1   -117/ -125  -45  +3.6   +445/ +445  -39  +2.1
+      315  no sound in the file
+
+NOTE: the user moved the iPhone around the speaker with the top end toward it in this run. Read conditions.txt. The fit lines above have no meaning.

@@ -1,0 +1,16 @@
+direction  values  median   mean  spread  loudness  left-right  contrast  heading | app values  app median  top end
+        0      21    +459   +460     2.6        73        +3.6       6.3        4 |         41        +463        4
+       45      21    +468   +469     2.3        73        +3.6       6.2       47 |         42        +469       46
+       90      19    +470   +470     0.9        73        +4.0       4.6       97 |         39        +471       96
+      135      20    +465   +465     0.8        71        +3.2       4.4      138 |         39        +466      138
+      180      20    +482   +482     3.5        67        +4.8       2.7      181 |         22        +484      182
+      225      20    +594   +551    79.5        65        +1.7       2.4      229 |          0        none     none
+      270      20    +443   +443     1.2        69        +2.0       6.9      276 |         41        +441      276
+      315      20    +450   +452     3.2        68        +1.5       5.9      316 |         39        +445      315
+
+all directions: offset +479 us, size 33 us (model 367), speaker at +157.0 degrees from the top end at direction 0, rms 38 us
+   rest of each direction (us): 0:+11, 45:+20, 90:+4, 135:-26, 180:-28, 225:+84, 270:-49, 315:-16
+value minus the path difference from a speaker at 0.25 m (baseline 0.126 m), speaker taken at 0 degrees (us): 0:+92, 45:+212, 90:+470, 135:+721, 180:+849, 225:+850, 270:+443, 315:+195
+mean of these on the half of the top end: +166 us, on the half of the bottom end: +807 us
+
+NOTE: the user moved the iPhone around the speaker with the top end toward it in this run. Read conditions.txt. The fit lines above have no meaning.

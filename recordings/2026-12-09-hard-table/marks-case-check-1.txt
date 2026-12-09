@@ -1,0 +1,3 @@
+# speaker left, started 2026-12-09 21:48:22
+direction 0 start 1796820522.480 end 1796820534.823
+direction 180 start 1796820549.827 end 1796820562.670

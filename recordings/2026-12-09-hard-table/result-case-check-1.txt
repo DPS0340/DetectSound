@@ -1,0 +1,7 @@
+direction  values  median   mean  spread  loudness  left-right  contrast  heading | app values  app median  top end
+        0      19    +458   +458     1.0        73        +4.5       5.6        5 |         39        +458        5
+      180      21    -401   -401     1.2        67        -4.9       7.0      183 |         41        -404      183
+
+all directions: too few directions (2)
+value minus the path difference from a speaker at 0.25 m (baseline 0.126 m), speaker taken at 0 degrees (us): 0:+91, 180:-34
+mean of these on the half of the top end: +91 us, on the half of the bottom end: -34 us

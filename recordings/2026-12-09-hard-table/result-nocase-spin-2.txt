@@ -1,0 +1,16 @@
+direction  values  median   mean  spread  loudness  left-right  contrast  heading | app values  app median  top end
+        0      21    +441   +441     1.0        78        +7.0       9.4      354 |         42        +439      354
+       45      20    +248   +248     2.3        73        +3.7       7.0       45 |         39        +249       45
+       90      20      -2    -44    52.5        72        +1.9       3.2       80 |         25         -66       80
+      135      20    -244   -244     0.9        68        -3.8       5.5      111 |         41        -244      111
+      180      21    -384   -384     1.6        70        -4.6       4.2      169 |         41        -393      169
+      225      21    -305   -305     3.2        67        -5.8       4.3      211 |         42        -288      212
+      270      19     +44    +44     1.1        69        -2.2      11.4      259 |         39         +48      259
+      315      21    +302   +302     3.9        74        +4.7       7.3      300 |         41        +307      300
+
+all directions: offset +12 us, size 401 us (model 367), speaker at +1.5 degrees from the top end at direction 0, rms 27 us
+   rest of each direction (us): 0:+28, 45:-40, 90:-5, 135:+34, 180:+4, 225:-42, 270:+21, 315:-1
+all directions, angles from the compass heading: offset +17 us, size 426 us (model 367), speaker at +7.3 degrees from the top end at direction 0, rms 14 us
+   rest of each direction (us): 0:+1, 51:+7, 86:+5, 117:-21, 175:+24, 217:-17, 265:+10, 306:-7
+value minus the path difference from a speaker at 0.25 m (baseline 0.126 m), speaker taken at 0 degrees (us): 0:+74, 45:-8, 90:-2, 135:+12, 180:-17, 225:-49, 270:+44, 315:+46
+mean of these on the half of the top end: +37 us, on the half of the bottom end: -18 us
