@@ -11,7 +11,9 @@ guard arguments.count >= 2, let text = try? String(contentsOfFile: arguments[1],
 }
 let first = arguments.count > 2 ? Double(arguments[2]) ?? 0 : 0
 let last = arguments.count > 3 ? Double(arguments[3]) ?? 1e9 : 1e9
-let baseline = 0.126, channelOffset = -0.000_003
+// The same values as `StereoBearing` in the app. "BASELINE=0.126 replay ..."
+// gives the runs from before 2026-12-09.
+let baseline = Double(ProcessInfo.processInfo.environment["BASELINE"] ?? "") ?? 0.1492, channelOffset = -0.000_003
 /// The lowest score of the match between the devices that counts.
 let minScore = 0.2
 

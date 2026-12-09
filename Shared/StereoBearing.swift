@@ -11,28 +11,30 @@ import Foundation
 /// two apart.
 enum StereoBearing {
     /// Meters between the two places where the channels hear, on the long
-    /// axis of an iPhone 16 Pro. From two noise tests of 2026-12-08
-    /// (`recordings/2026-12-08-quarter` and `-eight`): loud noise from the
-    /// Mac, turns that the gyroscope measured. The iPhone was in a case
-    /// and lay on a bed with a blanket, not on a hard table.
-    /// The size of the cosine was 368, 358 and 354 microseconds in three
-    /// fits, so the baseline is sure within a few percent. An older test
-    /// with a voice gave 300; it cut off all sounds near the ends.
+    /// axis of an iPhone 16 Pro: 435 microseconds of sound. From the test
+    /// of 2026-12-09 on a hard table (`recordings/2026-12-09-hard-table`):
+    /// noise from one MacBook speaker at 25 cm, the iPhone turned in its
+    /// place in steps of 45 degrees, two runs with the case and two
+    /// without. The 32 values fit an offset of +11 microseconds and a size
+    /// of 435 with an error of 22. The case made little difference, and a
+    /// second placing changed the offset by 2 to 11 microseconds.
     ///
-    /// The offset is not sure. The first test gave -3 microseconds. In the
-    /// second test the sounds on the half of the bottom end fit an offset
-    /// of -38 and the sounds on the half of the top end an offset of +118,
-    /// each within 8 microseconds. A sound at the top end gave +364 in one
-    /// test and +473 in the other. At the bottom end the value was -360 to
-    /// -385 in all tests. So a bearing on the half of the top end can be
-    /// wrong by 100 microseconds: 16 degrees at the side, more near the end.
-    /// The cause is not known. The blanket can be a part of it: a soft
-    /// surface covers the microphone at the back in a new way each time
-    /// the iPhone is put down. A test on a hard table must come before a
-    /// change of these values.
-    static let baseline = 0.126
+    /// Before that the value was 0.126 (367 microseconds), from two noise
+    /// tests of 2026-12-08 with the iPhone in a case on a bed with a
+    /// blanket (`recordings/2026-12-08-quarter` and `-eight`): sizes of
+    /// 368, 358 and 354. Why the size is larger on the hard table is not
+    /// known. The surface, the distance and the speaker all were different.
+    /// With 367 the values of 2026-12-09 fit as well when each half of the
+    /// axis has its own offset (+58 at the top end, -37 at the bottom end),
+    /// so eight directions do not tell a larger size from such offsets.
+    /// The time also changes with the band: from 300 to 1000 Hz the values
+    /// at the ends are about 1.5 times larger.
+    static let baseline = 0.1492
     /// Seconds. The left channel is this much early for a sound at the
     /// side of the axis, where the two channels must hear at the same time.
+    /// The hard table test of 2026-12-09 fit +11 microseconds, 0 to +17 in
+    /// its four runs. The value from 2026-12-08 stays, because the
+    /// difference is as small as the change from one placing to the next.
     static let channelOffset = -0.000_003
     /// A time difference up to this much above the largest possible value
     /// is a sound at the end of the axis. A larger one is a wrong measure.

@@ -80,7 +80,8 @@ struct Outcome {
 let c = SelfCalibration.speedOfSound
 /// Meters between the two microphones, as the app has it. Before
 /// 2026-12-08 this simulation had the old value 0.103.
-/// "BASELINE=0.103 selfcal C" gives the old runs again.
+/// "BASELINE=0.103 selfcal C" gives the old runs again, and "BASELINE=0.126"
+/// the runs from 2026-12-08 to the hard table test of 2026-12-09.
 let baseline = Double(ProcessInfo.processInfo.environment["BASELINE"] ?? "") ?? StereoBearing.baseline
 /// Seconds. The noise of the stereo time of one sound.
 /// "STEREO=100 selfcal C" sets it in microseconds.
