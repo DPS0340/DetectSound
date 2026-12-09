@@ -1526,8 +1526,16 @@ In principle it adds a direction. With pieces of 0.4~s it is only an
 error.
 \item \emph{Height.} The model is in the horizontal plane. A source or a
 watch above the desk adds an error.
-\item \emph{Phone in motion.} If the phone is in a pocket or a hand, the
-method needs an extension.
+\item \emph{A user who walks.} The estimator of the place needs that
+neither device moves while it collects the sounds for one place. A
+moving watch in this paper is a watch that goes from one place to the
+next and stays at each place. When the user walks, the wrist moves at
+each step and the phone turns in a pocket or a hand, so each sound has a
+different place of the watch and a different axis of the phone. The app
+drops the collected sounds after each move, so it finds no place while
+the user walks. A pocket also covers the microphones of the phone. We
+did not test this state. The alert on the watch does not need the place
+and still works.
 \item \emph{Chosen values.} The limits of the tracker and of the
 estimator in Table~\ref{tab:impl} are choices and not derived values.
 We compared several values in the simulation for four of them only: the
@@ -1695,6 +1703,14 @@ on the devices, and the same array cannot give the distance of a source.
 added hardware and plays no signal, so a user who is deaf or hard of
 hearing can get the direction of a sound from two devices that many people
 already own.
+
+Future work has two parts. The first is the stereo angle of the phone,
+which is the weak part on the devices. The second is a user who walks.
+The motion sensors of the two devices can give the turn of the phone and
+the motion of the wrist between two sounds, so that sounds from
+different moments fit one model. A first step is to measure how the time
+differences change with the steps of the user, and to see if sounds from
+the same phase of a step give the same place. We did not test this.
 
 \section*{Code and Data}
 
