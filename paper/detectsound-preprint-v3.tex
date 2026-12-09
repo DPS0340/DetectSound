@@ -1020,8 +1020,11 @@ than 30 degrees for many sounds. We did not count the two parts apart.
 The error by halves gives fewer sure places, and 62 of 146 or 78 of 100
 of them are wrong. With this error the tracker still gives one direction
 for most sounds. The wrong share depends on the order of the two values:
-4 to 8\% in one order and 26 to 36\% in the other. We do not know which
-order is that of our phone. The estimator needs a stereo error
+4 to 8\% in one order and 26 to 36\% in the other. On the hard table
+(Section~\ref{sec:evalstereo}) the half of the top end had the larger
+value, which is the order with 4 to 8\%. But a cosine with a larger size
+and one offset fitted that test equally, so the error by halves is one
+of two readings. The estimator needs a stereo error
 under about 50\us, or a model of the larger error, before the numbers of
 Table~\ref{tab:sim} hold on a device.
 
@@ -1122,9 +1125,67 @@ $+118$\us{} with 8\us. The value at the top end was $+473$\us{} in this
 test, $+364$\us{} in a test with four directions, and $+205$ to
 $+547$\us{} in tests with a voice. The value at the bottom end was
 $-360$ to $-385$\us{} in all tests. The app gave no value in four of the
-eight directions. \authornote{Repeat this test on a hard table, with and
-with no case, and with one small loudspeaker. A laptop has more than one
-speaker unit.}
+eight directions. The next test repeats this on a hard table.
+
+\emph{Eight directions on a hard table.} The phone lay on a table with a
+ceramic top, which is hard and flat, with the screen up. One speaker of
+a laptop played white noise in parts of 12~s. The noise file has sound
+in one channel only, so one side of the laptop was silent. The distance
+from this speaker to the center of the phone was 25~cm, and a towel lay
+under the laptop. Between the parts the user turned the phone by about
+45 degrees about its center. The compass of the phone gave the angle of
+each turn. We did the eight directions two times with the case and two
+times with no case, and the user put the phone down again between the
+two times. Each value is the median of 19 to 21 blocks of 0.5~s.
+Table~\ref{tab:hard} gives the values. The app gave a value in all
+directions. In one direction the values spread by 1 to 4\us{} in most
+parts, and by 11 to 52\us{} in three parts, two of them near 90 degrees.
+
+We fitted three models to the 32 values. A cosine with a free size gave
+an offset of $+11$\us, a size of 435\us, and a residual of 22\us. The
+size of 367\us{} of our baseline with one offset gave a residual of
+53\us. The size of 367\us{} with one offset for each half of the axis
+gave $+58$\us{} on the half of the top end, $-37$\us{} on the half of
+the bottom end, and a residual of 22\us. So the first and the third
+model fit equally, and eight directions do not tell them apart. The
+signs of the two halves are those of the test on the soft surface, and
+the value of the top half is about half as large. The size of 435\us{}
+is a distance of 14.9~cm, which is the length of the body of the phone
+and not the distance of 12.6~cm that our other fits gave. On the soft
+surface the size was 354\us. We do not know which of the differences
+between the two tests is the cause. The case changed little: the size
+was 438\us{} with the case and 432\us{} with no case, and the offset was
+$+5$ and $+16$\us. When the user put the phone down again, the offset
+changed by 2 to 11\us{} and the size by 4 to 12\us. In the band of 300
+to 1000~Hz the values at the two ends were larger, about 620 to 720\us.
+
+This test has limits. The source was near, and one side of this laptop
+has more than one speaker unit, so the source is not one point. The
+screen of the laptop reflects sound. The angles are from the compass of
+the phone near the magnets of the laptop, and they differ from the steps
+of 45 degrees by as much as 18 degrees. We used the measured angles in
+the fits. It is one table, one room, and one day.
+
+\begin{table}[t]
+\caption{Stereo Time Difference on a Hard Table, Median in \us{} (The
+Measured Angles Differ From the Nominal Ones by as Much as 18 Degrees)}
+\label{tab:hard}
+\centering
+\begin{tabularx}{\columnwidth}{Xrrrr}
+\toprule
+Direction & Case 1 & Case 2 & No case 1 & No case 2 \\
+\midrule
+0 deg (top end) & $+458$ & $+447$ & $+452$ & $+441$ \\
+45 deg & $+276$ & $+297$ & $+305$ & $+248$ \\
+90 deg & $-101$ & $-89$ & $-41$ & $-2$ \\
+135 deg & $-317$ & $-285$ & $-266$ & $-244$ \\
+180 deg (bottom end) & $-392$ & $-385$ & $-393$ & $-384$ \\
+225 deg & $-298$ & $-302$ & $-309$ & $-305$ \\
+270 deg & $+38$ & $+32$ & $+58$ & $+44$ \\
+315 deg & $+316$ & none & $+297$ & $+302$ \\
+\bottomrule
+\end{tabularx}
+\end{table}
 
 \begin{table}[t]
 \caption{Stereo Time Difference for Noise From Eight Directions (One
