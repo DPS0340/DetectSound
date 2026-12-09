@@ -1191,29 +1191,41 @@ in 181~s, and a drift of 13.0~ppm against 13.4~ppm from the beacons.
 \subsubsection{Place of the Watch}
 
 Table~\ref{tab:device} gives two early recordings in which neither device
-moved. The watch lay at the left side of the phone, about 0.5~m away. The
-estimator found that the watch is at the side of the phone and not at its
-ends. The distance and the angle are far from the accuracy of the
-simulation, and with a known distance the estimator was sure of a place
-that was 26~cm wrong. These recordings used the first stereo fit (300\us)
-and no background subtraction, and in the clap recording 80\% of the
-matched sounds were one quiet sound of the room from one direction.
-\authornote{Run these recordings again with the present calibration, and
-make a recording with the place of the watch measured by a ruler.}
+moved. The watch lay at the left side of the phone, about 0.5~m away and
+about 90 degrees from the top end. We did not measure this place to the
+centimeter. The table uses the present stereo calibration (baseline
+12.6~cm, offset $-3$\us). The estimator found that the watch is nearer
+the side of the phone than its ends. The distance and the angle are far
+from the accuracy of the simulation. The answers were 25 to 47~cm from
+the true place. In three of the four rows the estimator was sure, and
+each of these places was wrong. In the clap recording it was sure with
+no distance, at a place 33~cm from the true place. The claps gave a bad
+time at the watch: the median error of the start of a clap was 0.5~ms.
+The estimator as the app runs it gave the same picture: 0.34~m at 118
+degrees for the voice (belief 0.72, not sure), and 0.48~m at 146 degrees
+for the claps with the UWB distance (sure).
+
+The present calibration did not make these places better than the first
+one (baseline 10.3~cm, offset $+54$\us). With the first calibration the
+same program gave 0.26~m at 105 degrees and 0.46~m at 120 degrees for the
+voice, and 0.19~m at 101 degrees and 0.48~m at 135 degrees for the claps,
+and it was sure only in the second of these four.
+\authornote{Make a recording with the place of the watch measured by a
+ruler.}
 
 \begin{table}[t]
-\caption{Place of the Watch on the Devices With the First Stereo Fit
-(True: 90 Degrees From the Top End, About 0.5~m)}
+\caption{Place of the Watch on the Devices With the Present Stereo
+Calibration (True: About 90 Degrees From the Top End, About 0.5~m)}
 \label{tab:device}
 \centering
 \begin{tabularx}{\columnwidth}{Xll}
 \toprule
 Recording and method & Answer & Sure \\
 \midrule
-Voice from 5 places, sounds only & 0.26~m, 105 deg & No \\
+Voice from 5 places, sounds only & 0.33~m, 124 deg & No \\
 Voice, with the ruler distance & 0.46~m, 120 deg & Yes \\
-Claps from 5 places, sounds only & 0.19~m, 116 deg & No \\
-Claps, with the UWB distance & 0.48~m, 135 deg & Yes \\
+Claps from 5 places, sounds only & 0.25~m, 125 deg & Yes \\
+Claps, with the UWB distance & 0.48~m, 147 deg & Yes \\
 \bottomrule
 \end{tabularx}
 \end{table}
