@@ -47,6 +47,10 @@ struct LegOutcome {
     var truePlace = (x: Double.nan, y: Double.nan), bestPlace = (x: Double.nan, y: Double.nan)
     var mass = Double.nan
     var groups = 0, sounds = 0
+    /// For the split rule: one value for each way to split the sounds, and
+    /// the answer of the present rule before a split rule changed it.
+    var splits: [(gap: Double, groups: Int)] = []
+    var wasSure = false
 }
 
 func runLegs(_ test: LegCase, seed: Int, isChained: Bool) -> [LegOutcome] {
@@ -124,11 +128,14 @@ func runLegs(_ test: LegCase, seed: Int, isChained: Bool) -> [LegOutcome] {
         if let line = used { used?.sigma = max(line.sigma, 0.000_15) + 1e-6 * max(now - line.time, 0) }
         var solution = used == nil || events.count >= 30 ? estimator.solve(events: events, moves: []) : nil
         let isOwnSure = solution.map { $0.massOfPair >= 0.9 && $0.groups >= 4 } ?? false
+        // The estimator that gave the answer, for the split rule.
+        var final = estimator
         if let used, !isOwnSure {
             var withClock = estimator
             withClock.knownLine = used
             solution = withClock.solve(events: events, moves: [])
             outcome.usesOldClock = true
+            final = withClock
         }
         outcome.truePlace = (watch.x, watch.y)
         outcome.sounds = events.count
@@ -145,6 +152,13 @@ func runLegs(_ test: LegCase, seed: Int, isChained: Bool) -> [LegOutcome] {
         outcome.mass = solution.massOfPair
         outcome.groups = solution.groups
         outcome.isSure = solution.massOfPair >= 0.9 && (outcome.usesOldClock || solution.groups >= 4)
+        outcome.wasSure = outcome.isSure
+        if usesSplit {
+            outcome.splits = splitCheck(final, events: events, moves: [], axis: axis)
+            // With "SPLITRULE" the rule decides in the chain: a place that
+            // fails it hands no clock difference on.
+            if let rule = appliedSplitRule, outcome.isSure, !rule.passes(outcome.splits, neededGroups: outcome.usesOldClock ? 0 : 4) { outcome.isSure = false }
+        }
         outcome.isLikely = !outcome.isSure && solution.massOfPair >= 0.7 && (outcome.usesOldClock || solution.groups >= 2)
         let image = estimator.mirror(solution, axis: axis)
         func far(_ a: SelfCalibration.Solution) -> Double {
@@ -251,6 +265,21 @@ func reportLegs() {
             }
             append(lines, to: runsPath, header: "case,variant,run,seed,place,true_x_m,true_y_m,est_x_m,est_y_m,error_cm,belief,groups,sure,likely,old_clock,wrong_assumed_side,side_turned,sounds_used,has_answer")
         }
+        if let splitRunsPath {
+            var lines: [String] = []
+            for (index, run) in all.enumerated() {
+                for (leg, row) in run.enumerated() {
+                    var cells = [name, variant, "\(index)", "\(5000 + index)", "\(leg + 1)", row.wasSure ? "1" : "0", row.hasAnswer ? cell(100 * row.error, 2) : "na",
+                                 cell(row.mass, 3), "\(row.groups)", "\(row.sounds)"]
+                    for kind in 0..<splitNames.count {
+                        let split = row.splits.count > kind ? row.splits[kind] : (gap: Double.nan, groups: 0)
+                        cells += [cell(100 * split.gap, 2), "\(split.groups)"]
+                    }
+                    lines.append(cells.joined(separator: ",") + "," + (row.usesOldClock ? "1" : "0"))
+                }
+            }
+            append(lines, to: splitRunsPath, header: splitRunsHeader + ",old_clock")
+        }
         print(test.name + (isChained ? "" : " (the clock difference is not renewed along the chain)"))
         for leg in 0..<test.legs {
             let rows = all.map { $0[leg] }
@@ -260,6 +289,10 @@ func reportLegs() {
             print(String(format: "  place %d: sure %d (wrong by more than 10 cm: %d), likely %d, median error %.1f cm, with the old clock %d. wrong assumed side found: %@, right side turned by error: %@",
                          leg + 1, sure.count, sure.filter { $0.error > 0.10 }.count, likely.count, 100 * median(rows.filter(\.hasAnswer).map(\.error)),
                          rows.filter(\.usesOldClock).count, percent(wrongSides.filter(\.isFlipped).count, wrongSides.count), percent(rightSides.filter(\.isFlipped).count, rightSides.count)))
+            if usesSplit {
+                if let rule = appliedSplitRule { print("    the chain uses the rule: \(rule.name). the lines below start from the answers of the present rule in this chain") }
+                reportSplit(rows.map { ($0.hasAnswer && $0.wasSure, $0.error, $0.splits, $0.usesOldClock ? 0 : 4) }, indent: "    ")
+            }
             func sum(_ path: KeyPath<LegOutcome, Counts>) -> Counts { rows.map { $0[keyPath: path] }.reduce(Counts(), +) }
             print("    before the new place is known, tracks: \(share(sum(\.early)))")
             print("    with the new place: place alone: \(share(sum(\.single))). tracks: \(share(sum(\.tracks))). app: \(share(sum(\.both)))")

@@ -85,7 +85,49 @@ func solve(_ part: [Row], name: String) {
                      known == nil ? "sounds alone" : "with the UWB distance",
                      (solution.x * solution.x + solution.y * solution.y).squareRoot(), side(solution.x, solution.y), side(other.x, other.y),
                      solution.massOfPair, solution.groups, solution.drift * 1e6, isSure ? "SURE" : "not sure"))
+        if ProcessInfo.processInfo.environment["SPLIT"] != nil {
+            splitReport(part, estimator: estimator, isSure: isSure, top: firstRow.top, axis: firstRow.event.axis)
+        }
         if uwb == nil { break }
+    }
+}
+
+/// "SPLIT=1 replay <log>": the split rule, a test of 2026-12-09. The
+/// sounds of the part go to two groups, each group gives its own place
+/// with the same estimator, and the answer of all sounds stays sure only
+/// when the two places are near each other. A place and its mirror image
+/// count as one place. The app does not have this rule.
+func splitReport(_ part: [Row], estimator: SelfCalibration, isSure: Bool, top: Double, axis: Double) {
+    let events = part.map(\.event)
+    let half = events.count / 2
+    var even: [SoundEvent] = [], odd: [SoundEvent] = []
+    for (index, event) in events.enumerated() {
+        if index % 2 == 0 { even.append(event) } else { odd.append(event) }
+    }
+    func text(_ solution: SelfCalibration.Solution?, _ count: Int) -> String {
+        guard let solution else { return "\(count) sounds, no answer" }
+        let fromTop = (bearing(solution.x, solution.y) - top + 540).truncatingRemainder(dividingBy: 360) - 180
+        return String(format: "%d sounds, %.2f m at %.0f degrees from the top end, belief %.2f, groups %d", count,
+                      (solution.x * solution.x + solution.y * solution.y).squareRoot(), abs(fromTop), solution.massOfPair, solution.groups)
+    }
+    for (name, first, second) in [("time halves", Array(events[..<half]), Array(events[half...])), ("alternate sounds", even, odd)] {
+        let a = estimator.solve(events: first, moves: []), b = estimator.solve(events: second, moves: [])
+        var gap = Double.nan, groups = 0
+        if let a, let b {
+            let image = estimator.mirror(b, axis: axis)
+            func far(_ other: SelfCalibration.Solution) -> Double { ((a.x - other.x) * (a.x - other.x) + (a.y - other.y) * (a.y - other.y)).squareRoot() }
+            gap = min(far(b), far(image))
+            groups = min(a.groups, b.groups)
+        }
+        print("    split, \(name): first group \(text(a, first.count)); second group \(text(b, second.count))")
+        var verdicts: [String] = []
+        for needsGroups in [true, false] {
+            for limit in [0.08, 0.12] {
+                let passes = gap.isFinite && gap <= limit + 1e-9 && (!needsGroups || groups >= 4)
+                verdicts.append(String(format: "%.0f cm, %@: %@", limit * 100, needsGroups ? "groups" : "answer", isSure && passes ? "SURE" : "not sure"))
+            }
+        }
+        print(String(format: "      the two places are %@ apart. present rule: %@. with the split rule: ", gap.isFinite ? String(format: "%.1f cm", gap * 100) : "(no answer)", isSure ? "SURE" : "not sure") + verdicts.joined(separator: "; "))
     }
 }
 

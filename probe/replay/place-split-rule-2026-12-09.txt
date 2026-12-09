@@ -1,0 +1,366 @@
+The split rule for "sure" on the recordings, run on 2026-12-09. The rule is described in
+probe/selfcal/split-rule-result-2026-12-09-baseline-0.126.txt.
+
+Program: probe/replay/main.swift with Shared/SelfCalibration.swift, the program that gave the answers
+"93 degrees not sure", "50 degrees" and "48 degrees SURE" of the place test. Build: swiftc -O Shared/SelfCalibration.swift probe/replay/main.swift -o replay.
+Run: SPLIT=1 [BASELINE=0.126] [REACH=0.5] replay <log>. Without SPLIT the output is the same as before.
+The program of the app calculation (probe/place/main.swift with Shared/WatchPlace.swift) was not changed: it keeps a state
+over the record and starts anew by its own rules, so two groups can not go through it the same way. This is not done.
+
+True places. Place test of 2026-12-09: 0.50 m by a ruler, 90 degrees left of the top end. Voice and clap of 2026-12-08:
+about 0.5 m, about 90 degrees left of the top end, not measured to the centimeter.
+
+In each line below: the answer of all sounds, then for each way to split the places of the two groups
+(meters / degrees from the top end / angle groups), the distance between them, and the verdict of the four rules in the order
+8 cm groups, 12 cm groups, 8 cm answer, 12 cm answer ("S" is SURE, "-" is not sure).
+
+What the lines show:
+- Place test of 2026-12-09, the two clap parts as one record, baseline 0.1492: the present rule says SURE at 48 degrees
+  (wrong by about 40 degrees). The time halves give 89 and 45 degrees, 32 cm apart (38 cm with the ruler distance), so no
+  split rule by time says SURE. The alternate split gives 17 cm apart without a known distance (not sure) and 7.5 cm with
+  the ruler distance: "groups" says not sure (each group has 3 angle groups), "answer" says SURE.
+  With the baseline 0.126 the present rule is not sure already.
+- Clap of 2026-12-08, part 2 (100 sounds): the present rule says SURE at 125 to 153 degrees with both baselines (truth
+  about 90). The time halves are 36 to 84 cm apart, so no split rule by time says SURE. The alternate split keeps SURE in
+  three of the four runs (0 to 8 cm apart) and removes it in one (baseline 0.1492 without the UWB distance, 14 cm).
+- Voice of 2026-12-08 with REACH=0.5 (85 sounds): the present rule says SURE at 120 to 127 degrees (truth about 90).
+  The time halves are 6 cm apart, and the first group has 3 angle groups: "groups" says not sure, "answer" says SURE.
+  The alternate split keeps SURE with all four rules (0 to 5 cm apart).
+- The single clap parts of 2026-12-09 and the voice record without a known distance are not sure with the present rule,
+  so no split rule changes them.
+- So on these records the split by time removes each wrong SURE when "groups" is used, and the alternate split keeps
+  most of them. In these records the first and the second half hold sounds from different places, and the alternate
+  groups hold the same places. The records are few (three), and the true place of two of them is not measured exactly.
+
+=== place test of 2026-12-09, claps-1, baseline 0.1492, no known distance
+  part 1 (11 sounds), sounds alone: 0.47 m at 93 degrees, belief 0.52, groups 2: not sure
+      time halves: 0.39 / 80 / 1 and 0.56 / 33 / 1; 41.2 cm apart; rules - - - -
+      alternate sounds: 0.49 / 89 / 1 and 0.73 / 122 / 0; 41.3 cm apart; rules - - - -
+=== place test of 2026-12-09, claps-1, baseline 0.1492, REACH=0.5 (ruler)
+  part 1 (11 sounds), sounds alone: 0.47 m at 93 degrees, belief 0.52, groups 2: not sure
+      time halves: 0.39 / 80 / 1 and 0.56 / 33 / 1; 41.2 cm apart; rules - - - -
+      alternate sounds: 0.49 / 89 / 1 and 0.73 / 122 / 0; 41.3 cm apart; rules - - - -
+  part 1 (11 sounds), with the UWB distance: 0.47 m at 93 degrees, belief 0.78, groups 2: not sure
+      time halves: 0.46 / 106 / 1 and 0.54 / 35 / 1; 58.6 cm apart; rules - - - -
+      alternate sounds: 0.49 / 89 / 1 and 0.54 / 125 / 0; 31.8 cm apart; rules - - - -
+=== place test of 2026-12-09, claps-2, baseline 0.1492, no known distance
+  part 1 (21 sounds), sounds alone: 0.38 m at 50 degrees, belief 0.50, groups 3: not sure
+      time halves: 0.26 / 52 / 1 and 0.58 / 158 / 1; 69.0 cm apart; rules - - - -
+      alternate sounds: 0.66 / 42 / 2 and 0.29 / 67 / 2; 41.6 cm apart; rules - - - -
+=== place test of 2026-12-09, claps-2, baseline 0.1492, REACH=0.5 (ruler)
+  part 1 (21 sounds), sounds alone: 0.38 m at 50 degrees, belief 0.50, groups 3: not sure
+      time halves: 0.26 / 52 / 1 and 0.58 / 158 / 1; 69.0 cm apart; rules - - - -
+      alternate sounds: 0.66 / 42 / 2 and 0.29 / 67 / 2; 41.6 cm apart; rules - - - -
+  part 1 (21 sounds), with the UWB distance: 0.47 m at 44 degrees, belief 0.94, groups 3: not sure
+      time halves: 0.46 / 37 / 1 and 0.53 / 156 / 1; 85.7 cm apart; rules - - - -
+      alternate sounds: 0.53 / 46 / 2 and 0.47 / 41 / 2; 7.6 cm apart; rules - - - -
+=== place test of 2026-12-09, claps-both, baseline 0.1492, no known distance
+  part 1 (32 sounds), sounds alone: 0.39 m at 48 degrees, belief 0.91, groups 4: SURE
+      time halves: 0.46 / 89 / 2 and 0.37 / 45 / 2; 32.1 cm apart; rules - - - -
+      alternate sounds: 0.29 / 64 / 3 and 0.42 / 46 / 3; 17.1 cm apart; rules - - - -
+=== place test of 2026-12-09, claps-both, baseline 0.1492, REACH=0.5 (ruler)
+  part 1 (32 sounds), sounds alone: 0.39 m at 48 degrees, belief 0.91, groups 4: SURE
+      time halves: 0.46 / 89 / 2 and 0.37 / 45 / 2; 32.1 cm apart; rules - - - -
+      alternate sounds: 0.29 / 64 / 3 and 0.42 / 46 / 3; 17.1 cm apart; rules - - - -
+  part 1 (32 sounds), with the UWB distance: 0.47 m at 46 degrees, belief 0.96, groups 4: SURE
+      time halves: 0.47 / 89 / 2 and 0.47 / 41 / 2; 38.2 cm apart; rules - - - -
+      alternate sounds: 0.46 / 56 / 3 and 0.47 / 46 / 3; 7.5 cm apart; rules - - S S
+=== voice of 2026-12-08, baseline 0.1492, no known distance
+  part 1 (85 sounds), sounds alone: 0.36 m at 127 degrees, belief 0.89, groups 6: not sure
+      time halves: 0.56 / 109 / 3 and 0.31 / 98 / 4; 26.5 cm apart; rules - - - -
+      alternate sounds: 0.36 / 127 / 6 and 0.35 / 128 / 6; 1.5 cm apart; rules - - - -
+=== voice of 2026-12-08, baseline 0.1492, REACH=0.5
+  part 1 (85 sounds), sounds alone: 0.36 m at 127 degrees, belief 0.89, groups 6: not sure
+      time halves: 0.56 / 109 / 3 and 0.31 / 98 / 4; 26.5 cm apart; rules - - - -
+      alternate sounds: 0.36 / 127 / 6 and 0.35 / 128 / 6; 1.5 cm apart; rules - - - -
+  part 1 (85 sounds), with the UWB distance: 0.46 m at 127 degrees, belief 1.00, groups 6: SURE
+      time halves: 0.53 / 109 / 3 and 0.47 / 108 / 4; 5.9 cm apart; rules - - S S
+      alternate sounds: 0.46 / 127 / 6 and 0.46 / 127 / 6; 0.0 cm apart; rules S S S S
+=== clap of 2026-12-08, baseline 0.1492 (the record has a UWB distance)
+  part 1 (14 sounds), sounds alone: 0.70 m at 179 degrees, belief 0.01, groups 1: not sure
+      time halves: 0.64 / 138 / 1 and 0.89 / 179 / 1; 58.3 cm apart; rules - - - -
+      alternate sounds: 0.89 / 0 / 1 and 0.31 / 4 / 1; 58.5 cm apart; rules - - - -
+  part 1 (14 sounds), with the UWB distance: 0.47 m at 179 degrees, belief 0.04, groups 1: not sure
+      time halves: 0.47 / 139 / 1 and 0.47 / 177 / 1; 30.9 cm apart; rules - - - -
+      alternate sounds: 0.47 / 1 / 1 and 0.41 / 3 / 1; 6.2 cm apart; rules - - - -
+  part 2 (100 sounds), sounds alone: 0.27 m at 135 degrees, belief 0.91, groups 5: SURE
+      time halves: 0.26 / 52 / 2 and 0.28 / 137 / 4; 35.8 cm apart; rules - - - -
+      alternate sounds: 0.21 / 126 / 4 and 0.33 / 142 / 4; 13.8 cm apart; rules - - - -
+  part 2 (100 sounds), with the UWB distance: 0.48 m at 153 degrees, belief 1.00, groups 5: SURE
+      time halves: 0.48 / 27 / 2 and 0.47 / 151 / 4; 84.2 cm apart; rules - - - -
+      alternate sounds: 0.47 / 151 / 4 and 0.48 / 153 / 4; 2.1 cm apart; rules S S S S
+=== place test of 2026-12-09, claps-1, baseline 0.126, no known distance
+  part 1 (11 sounds), sounds alone: 0.48 m at 80 degrees, belief 0.37, groups 2: not sure
+      time halves: 0.42 / 99 / 1 and 0.58 / 63 / 1; 34.6 cm apart; rules - - - -
+      alternate sounds: 0.53 / 79 / 1 and 0.89 / 43 / 0; 56.2 cm apart; rules - - - -
+=== place test of 2026-12-09, claps-1, baseline 0.126, REACH=0.5 (ruler)
+  part 1 (11 sounds), sounds alone: 0.48 m at 80 degrees, belief 0.37, groups 2: not sure
+      time halves: 0.42 / 99 / 1 and 0.58 / 63 / 1; 34.6 cm apart; rules - - - -
+      alternate sounds: 0.53 / 79 / 1 and 0.89 / 43 / 0; 56.2 cm apart; rules - - - -
+  part 1 (11 sounds), with the UWB distance: 0.48 m at 80 degrees, belief 0.69, groups 2: not sure
+      time halves: 0.46 / 106 / 1 and 0.54 / 75 / 1; 28.0 cm apart; rules - - - -
+      alternate sounds: 0.53 / 79 / 1 and 0.53 / 46 / 0; 30.2 cm apart; rules - - - -
+=== place test of 2026-12-09, claps-2, baseline 0.126, no known distance
+  part 1 (21 sounds), sounds alone: 0.32 m at 54 degrees, belief 0.40, groups 3: not sure
+      time halves: 0.16 / 53 / 1 and 0.34 / 176 / 1; 44.7 cm apart; rules - - - -
+      alternate sounds: 0.15 / 105 / 2 and 0.27 / 82 / 2; 14.2 cm apart; rules - - - -
+=== place test of 2026-12-09, claps-2, baseline 0.126, REACH=0.5 (ruler)
+  part 1 (21 sounds), sounds alone: 0.32 m at 54 degrees, belief 0.40, groups 3: not sure
+      time halves: 0.16 / 53 / 1 and 0.34 / 176 / 1; 44.7 cm apart; rules - - - -
+      alternate sounds: 0.15 / 105 / 2 and 0.27 / 82 / 2; 14.2 cm apart; rules - - - -
+  part 1 (21 sounds), with the UWB distance: 0.46 m at 37 degrees, belief 0.71, groups 3: not sure
+      time halves: 0.53 / 57 / 1 and 0.47 / 175 / 1; 86.5 cm apart; rules - - - -
+      alternate sounds: 0.47 / 14 / 2 and 0.46 / 37 / 2; 18.8 cm apart; rules - - - -
+=== place test of 2026-12-09, claps-both, baseline 0.126, no known distance
+  part 1 (32 sounds), sounds alone: 0.35 m at 52 degrees, belief 0.88, groups 4: not sure
+      time halves: 0.46 / 74 / 2 and 0.29 / 49 / 3; 23.3 cm apart; rules - - - -
+      alternate sounds: 0.31 / 63 / 3 and 0.84 / 117 / 3; 70.1 cm apart; rules - - - -
+=== place test of 2026-12-09, claps-both, baseline 0.126, REACH=0.5 (ruler)
+  part 1 (32 sounds), sounds alone: 0.35 m at 52 degrees, belief 0.88, groups 4: not sure
+      time halves: 0.46 / 74 / 2 and 0.29 / 49 / 3; 23.3 cm apart; rules - - - -
+      alternate sounds: 0.31 / 63 / 3 and 0.84 / 117 / 3; 70.1 cm apart; rules - - - -
+  part 1 (32 sounds), with the UWB distance: 0.46 m at 60 degrees, belief 0.82, groups 4: not sure
+      time halves: 0.46 / 74 / 2 and 0.46 / 34 / 3; 31.2 cm apart; rules - - - -
+      alternate sounds: 0.46 / 68 / 3 and 0.54 / 110 / 3; 36.8 cm apart; rules - - - -
+=== voice of 2026-12-08, baseline 0.126, no known distance
+  part 1 (85 sounds), sounds alone: 0.33 m at 124 degrees, belief 0.73, groups 6: not sure
+      time halves: 0.41 / 106 / 3 and 0.29 / 166 / 4; 37.1 cm apart; rules - - - -
+      alternate sounds: 0.33 / 124 / 6 and 0.32 / 126 / 6; 1.5 cm apart; rules - - - -
+=== voice of 2026-12-08, baseline 0.126, REACH=0.5
+  part 1 (85 sounds), sounds alone: 0.33 m at 124 degrees, belief 0.73, groups 6: not sure
+      time halves: 0.41 / 106 / 3 and 0.29 / 166 / 4; 37.1 cm apart; rules - - - -
+      alternate sounds: 0.33 / 124 / 6 and 0.32 / 126 / 6; 1.5 cm apart; rules - - - -
+  part 1 (85 sounds), with the UWB distance: 0.46 m at 120 degrees, belief 0.99, groups 6: SURE
+      time halves: 0.46 / 108 / 3 and 0.46 / 115 / 4; 6.1 cm apart; rules - - S S
+      alternate sounds: 0.46 / 120 / 6 and 0.46 / 127 / 6; 5.4 cm apart; rules S S S S
+=== clap of 2026-12-08, baseline 0.126 (the record has a UWB distance)
+  part 1 (14 sounds), sounds alone: 0.46 m at 3 degrees, belief 0.01, groups 1: not sure
+      time halves: 0.85 / 31 / 1 and 0.89 / 179 / 1; 167.4 cm apart; rules - - - -
+      alternate sounds: 0.89 / 0 / 1 and 0.53 / 178 / 1; 142.5 cm apart; rules - - - -
+  part 1 (14 sounds), with the UWB distance: 0.46 m at 3 degrees, belief 0.08, groups 1: not sure
+      time halves: 0.48 / 45 / 1 and 0.47 / 177 / 1; 86.9 cm apart; rules - - - -
+      alternate sounds: 0.47 / 1 / 1 and 0.47 / 177 / 1; 94.5 cm apart; rules - - - -
+  part 2 (100 sounds), sounds alone: 0.25 m at 125 degrees, belief 0.95, groups 5: SURE
+      time halves: 0.36 / 47 / 3 and 0.25 / 125 / 3; 39.2 cm apart; rules - - - -
+      alternate sounds: 0.23 / 119 / 4 and 0.29 / 131 / 4; 7.6 cm apart; rules S S S S
+  part 2 (100 sounds), with the UWB distance: 0.48 m at 147 degrees, belief 1.00, groups 5: SURE
+      time halves: 0.48 / 37 / 3 and 0.50 / 147 / 3; 79.8 cm apart; rules - - - -
+      alternate sounds: 0.48 / 147 / 4 and 0.48 / 147 / 4; 0.0 cm apart; rules S S S S
+
+Full output of the runs
+=== place test of 2026-12-09, claps-1, baseline 0.1492, no known distance
+11 sounds, 0 during a move, 1 still parts
+part 1: 11 sounds, second 0 to 77, top end at 180, UWB none
+  sounds alone: 0.47 m, 93 degrees right of the top end or 93 degrees left of the top end. belief 0.52, groups of angles 2, drift -3.8 ppm: not sure
+    split, time halves: first group 5 sounds, 0.39 m at 80 degrees from the top end, belief 0.24, groups 1; second group 6 sounds, 0.56 m at 33 degrees from the top end, belief 0.04, groups 1
+      the two places are 41.2 cm apart. present rule: not sure. with the split rule: 8 cm, groups: not sure; 12 cm, groups: not sure; 8 cm, answer: not sure; 12 cm, answer: not sure
+    split, alternate sounds: first group 6 sounds, 0.49 m at 89 degrees from the top end, belief 0.37, groups 1; second group 5 sounds, 0.73 m at 122 degrees from the top end, belief 0.11, groups 0
+      the two places are 41.3 cm apart. present rule: not sure. with the split rule: 8 cm, groups: not sure; 12 cm, groups: not sure; 8 cm, answer: not sure; 12 cm, answer: not sure
+=== place test of 2026-12-09, claps-1, baseline 0.1492, REACH=0.5 (ruler)
+11 sounds, 0 during a move, 1 still parts
+part 1: 11 sounds, second 0 to 77, top end at 180, UWB 0.50 m
+  sounds alone: 0.47 m, 93 degrees right of the top end or 93 degrees left of the top end. belief 0.52, groups of angles 2, drift -3.8 ppm: not sure
+    split, time halves: first group 5 sounds, 0.39 m at 80 degrees from the top end, belief 0.24, groups 1; second group 6 sounds, 0.56 m at 33 degrees from the top end, belief 0.04, groups 1
+      the two places are 41.2 cm apart. present rule: not sure. with the split rule: 8 cm, groups: not sure; 12 cm, groups: not sure; 8 cm, answer: not sure; 12 cm, answer: not sure
+    split, alternate sounds: first group 6 sounds, 0.49 m at 89 degrees from the top end, belief 0.37, groups 1; second group 5 sounds, 0.73 m at 122 degrees from the top end, belief 0.11, groups 0
+      the two places are 41.3 cm apart. present rule: not sure. with the split rule: 8 cm, groups: not sure; 12 cm, groups: not sure; 8 cm, answer: not sure; 12 cm, answer: not sure
+  with the UWB distance: 0.47 m, 93 degrees right of the top end or 93 degrees left of the top end. belief 0.78, groups of angles 2, drift -3.8 ppm: not sure
+    split, time halves: first group 5 sounds, 0.46 m at 106 degrees from the top end, belief 0.39, groups 1; second group 6 sounds, 0.54 m at 35 degrees from the top end, belief 0.20, groups 1
+      the two places are 58.6 cm apart. present rule: not sure. with the split rule: 8 cm, groups: not sure; 12 cm, groups: not sure; 8 cm, answer: not sure; 12 cm, answer: not sure
+    split, alternate sounds: first group 6 sounds, 0.49 m at 89 degrees from the top end, belief 0.62, groups 1; second group 5 sounds, 0.54 m at 125 degrees from the top end, belief 0.39, groups 0
+      the two places are 31.8 cm apart. present rule: not sure. with the split rule: 8 cm, groups: not sure; 12 cm, groups: not sure; 8 cm, answer: not sure; 12 cm, answer: not sure
+=== place test of 2026-12-09, claps-2, baseline 0.1492, no known distance
+21 sounds, 0 during a move, 1 still parts
+part 1: 21 sounds, second 0 to 79, top end at 180, UWB none
+  sounds alone: 0.38 m, 50 degrees left of the top end or 50 degrees right of the top end. belief 0.50, groups of angles 3, drift -6.5 ppm: not sure
+    split, time halves: first group 10 sounds, 0.26 m at 52 degrees from the top end, belief 0.28, groups 1; second group 11 sounds, 0.58 m at 158 degrees from the top end, belief 0.05, groups 1
+      the two places are 69.0 cm apart. present rule: not sure. with the split rule: 8 cm, groups: not sure; 12 cm, groups: not sure; 8 cm, answer: not sure; 12 cm, answer: not sure
+    split, alternate sounds: first group 11 sounds, 0.66 m at 42 degrees from the top end, belief 0.26, groups 2; second group 10 sounds, 0.29 m at 67 degrees from the top end, belief 0.38, groups 2
+      the two places are 41.6 cm apart. present rule: not sure. with the split rule: 8 cm, groups: not sure; 12 cm, groups: not sure; 8 cm, answer: not sure; 12 cm, answer: not sure
+=== place test of 2026-12-09, claps-2, baseline 0.1492, REACH=0.5 (ruler)
+21 sounds, 0 during a move, 1 still parts
+part 1: 21 sounds, second 0 to 79, top end at 180, UWB 0.50 m
+  sounds alone: 0.38 m, 50 degrees left of the top end or 50 degrees right of the top end. belief 0.50, groups of angles 3, drift -6.5 ppm: not sure
+    split, time halves: first group 10 sounds, 0.26 m at 52 degrees from the top end, belief 0.28, groups 1; second group 11 sounds, 0.58 m at 158 degrees from the top end, belief 0.05, groups 1
+      the two places are 69.0 cm apart. present rule: not sure. with the split rule: 8 cm, groups: not sure; 12 cm, groups: not sure; 8 cm, answer: not sure; 12 cm, answer: not sure
+    split, alternate sounds: first group 11 sounds, 0.66 m at 42 degrees from the top end, belief 0.26, groups 2; second group 10 sounds, 0.29 m at 67 degrees from the top end, belief 0.38, groups 2
+      the two places are 41.6 cm apart. present rule: not sure. with the split rule: 8 cm, groups: not sure; 12 cm, groups: not sure; 8 cm, answer: not sure; 12 cm, answer: not sure
+  with the UWB distance: 0.47 m, 44 degrees left of the top end or 44 degrees right of the top end. belief 0.94, groups of angles 3, drift -4.0 ppm: not sure
+    split, time halves: first group 10 sounds, 0.46 m at 37 degrees from the top end, belief 0.41, groups 1; second group 11 sounds, 0.53 m at 156 degrees from the top end, belief 0.20, groups 1
+      the two places are 85.7 cm apart. present rule: not sure. with the split rule: 8 cm, groups: not sure; 12 cm, groups: not sure; 8 cm, answer: not sure; 12 cm, answer: not sure
+    split, alternate sounds: first group 11 sounds, 0.53 m at 46 degrees from the top end, belief 0.66, groups 2; second group 10 sounds, 0.47 m at 41 degrees from the top end, belief 0.54, groups 2
+      the two places are 7.6 cm apart. present rule: not sure. with the split rule: 8 cm, groups: not sure; 12 cm, groups: not sure; 8 cm, answer: not sure; 12 cm, answer: not sure
+=== place test of 2026-12-09, claps-both, baseline 0.1492, no known distance
+32 sounds, 0 during a move, 1 still parts
+part 1: 32 sounds, second 0 to 185, top end at 180, UWB none
+  sounds alone: 0.39 m, 48 degrees left of the top end or 48 degrees right of the top end. belief 0.91, groups of angles 4, drift -5.6 ppm: SURE
+    split, time halves: first group 16 sounds, 0.46 m at 89 degrees from the top end, belief 0.66, groups 2; second group 16 sounds, 0.37 m at 45 degrees from the top end, belief 0.40, groups 2
+      the two places are 32.1 cm apart. present rule: SURE. with the split rule: 8 cm, groups: not sure; 12 cm, groups: not sure; 8 cm, answer: not sure; 12 cm, answer: not sure
+    split, alternate sounds: first group 16 sounds, 0.29 m at 64 degrees from the top end, belief 0.78, groups 3; second group 16 sounds, 0.42 m at 46 degrees from the top end, belief 0.29, groups 3
+      the two places are 17.1 cm apart. present rule: SURE. with the split rule: 8 cm, groups: not sure; 12 cm, groups: not sure; 8 cm, answer: not sure; 12 cm, answer: not sure
+=== place test of 2026-12-09, claps-both, baseline 0.1492, REACH=0.5 (ruler)
+32 sounds, 0 during a move, 1 still parts
+part 1: 32 sounds, second 0 to 185, top end at 180, UWB 0.50 m
+  sounds alone: 0.39 m, 48 degrees left of the top end or 48 degrees right of the top end. belief 0.91, groups of angles 4, drift -5.6 ppm: SURE
+    split, time halves: first group 16 sounds, 0.46 m at 89 degrees from the top end, belief 0.66, groups 2; second group 16 sounds, 0.37 m at 45 degrees from the top end, belief 0.40, groups 2
+      the two places are 32.1 cm apart. present rule: SURE. with the split rule: 8 cm, groups: not sure; 12 cm, groups: not sure; 8 cm, answer: not sure; 12 cm, answer: not sure
+    split, alternate sounds: first group 16 sounds, 0.29 m at 64 degrees from the top end, belief 0.78, groups 3; second group 16 sounds, 0.42 m at 46 degrees from the top end, belief 0.29, groups 3
+      the two places are 17.1 cm apart. present rule: SURE. with the split rule: 8 cm, groups: not sure; 12 cm, groups: not sure; 8 cm, answer: not sure; 12 cm, answer: not sure
+  with the UWB distance: 0.47 m, 46 degrees left of the top end or 46 degrees right of the top end. belief 0.96, groups of angles 4, drift -4.4 ppm: SURE
+    split, time halves: first group 16 sounds, 0.47 m at 89 degrees from the top end, belief 0.77, groups 2; second group 16 sounds, 0.47 m at 41 degrees from the top end, belief 0.88, groups 2
+      the two places are 38.2 cm apart. present rule: SURE. with the split rule: 8 cm, groups: not sure; 12 cm, groups: not sure; 8 cm, answer: not sure; 12 cm, answer: not sure
+    split, alternate sounds: first group 16 sounds, 0.46 m at 56 degrees from the top end, belief 0.75, groups 3; second group 16 sounds, 0.47 m at 46 degrees from the top end, belief 0.37, groups 3
+      the two places are 7.5 cm apart. present rule: SURE. with the split rule: 8 cm, groups: not sure; 12 cm, groups: not sure; 8 cm, answer: SURE; 12 cm, answer: SURE
+=== voice of 2026-12-08, baseline 0.1492, no known distance
+86 sounds, 1 during a move, 1 still parts
+part 1: 85 sounds, second 0 to 77, top end at 339, UWB none
+  sounds alone: 0.36 m, 127 degrees right of the top end or 127 degrees left of the top end. belief 0.89, groups of angles 6, drift -7.9 ppm: not sure
+    split, time halves: first group 42 sounds, 0.56 m at 109 degrees from the top end, belief 0.17, groups 3; second group 43 sounds, 0.31 m at 98 degrees from the top end, belief 0.32, groups 4
+      the two places are 26.5 cm apart. present rule: not sure. with the split rule: 8 cm, groups: not sure; 12 cm, groups: not sure; 8 cm, answer: not sure; 12 cm, answer: not sure
+    split, alternate sounds: first group 43 sounds, 0.36 m at 127 degrees from the top end, belief 0.69, groups 6; second group 42 sounds, 0.35 m at 128 degrees from the top end, belief 0.67, groups 6
+      the two places are 1.5 cm apart. present rule: not sure. with the split rule: 8 cm, groups: not sure; 12 cm, groups: not sure; 8 cm, answer: not sure; 12 cm, answer: not sure
+=== voice of 2026-12-08, baseline 0.1492, REACH=0.5
+86 sounds, 1 during a move, 1 still parts
+part 1: 85 sounds, second 0 to 77, top end at 339, UWB 0.50 m
+  sounds alone: 0.36 m, 127 degrees right of the top end or 127 degrees left of the top end. belief 0.89, groups of angles 6, drift -7.9 ppm: not sure
+    split, time halves: first group 42 sounds, 0.56 m at 109 degrees from the top end, belief 0.17, groups 3; second group 43 sounds, 0.31 m at 98 degrees from the top end, belief 0.32, groups 4
+      the two places are 26.5 cm apart. present rule: not sure. with the split rule: 8 cm, groups: not sure; 12 cm, groups: not sure; 8 cm, answer: not sure; 12 cm, answer: not sure
+    split, alternate sounds: first group 43 sounds, 0.36 m at 127 degrees from the top end, belief 0.69, groups 6; second group 42 sounds, 0.35 m at 128 degrees from the top end, belief 0.67, groups 6
+      the two places are 1.5 cm apart. present rule: not sure. with the split rule: 8 cm, groups: not sure; 12 cm, groups: not sure; 8 cm, answer: not sure; 12 cm, answer: not sure
+  with the UWB distance: 0.46 m, 127 degrees right of the top end or 127 degrees left of the top end. belief 1.00, groups of angles 6, drift -0.0 ppm: SURE
+    split, time halves: first group 42 sounds, 0.53 m at 109 degrees from the top end, belief 0.45, groups 3; second group 43 sounds, 0.47 m at 108 degrees from the top end, belief 0.74, groups 4
+      the two places are 5.9 cm apart. present rule: SURE. with the split rule: 8 cm, groups: not sure; 12 cm, groups: not sure; 8 cm, answer: SURE; 12 cm, answer: SURE
+    split, alternate sounds: first group 43 sounds, 0.46 m at 127 degrees from the top end, belief 0.94, groups 6; second group 42 sounds, 0.46 m at 127 degrees from the top end, belief 0.95, groups 6
+      the two places are 0.0 cm apart. present rule: SURE. with the split rule: 8 cm, groups: SURE; 12 cm, groups: SURE; 8 cm, answer: SURE; 12 cm, answer: SURE
+=== clap of 2026-12-08, baseline 0.1492 (the record has a UWB distance)
+117 sounds, 3 during a move, 2 still parts
+part 1: 14 sounds, second 0 to 8, top end at 313, UWB 0.45 m
+  sounds alone: 0.70 m, 179 degrees right of the top end or 179 degrees left of the top end. belief 0.01, groups of angles 1, drift -7.1 ppm: not sure
+    split, time halves: first group 7 sounds, 0.64 m at 138 degrees from the top end, belief 0.02, groups 1; second group 7 sounds, 0.89 m at 179 degrees from the top end, belief 0.01, groups 1
+      the two places are 58.3 cm apart. present rule: not sure. with the split rule: 8 cm, groups: not sure; 12 cm, groups: not sure; 8 cm, answer: not sure; 12 cm, answer: not sure
+    split, alternate sounds: first group 7 sounds, 0.89 m at 0 degrees from the top end, belief 0.00, groups 1; second group 7 sounds, 0.31 m at 4 degrees from the top end, belief 0.01, groups 1
+      the two places are 58.5 cm apart. present rule: not sure. with the split rule: 8 cm, groups: not sure; 12 cm, groups: not sure; 8 cm, answer: not sure; 12 cm, answer: not sure
+  with the UWB distance: 0.47 m, 179 degrees right of the top end or 179 degrees left of the top end. belief 0.04, groups of angles 1, drift -7.2 ppm: not sure
+    split, time halves: first group 7 sounds, 0.47 m at 139 degrees from the top end, belief 0.12, groups 1; second group 7 sounds, 0.47 m at 177 degrees from the top end, belief 0.06, groups 1
+      the two places are 30.9 cm apart. present rule: not sure. with the split rule: 8 cm, groups: not sure; 12 cm, groups: not sure; 8 cm, answer: not sure; 12 cm, answer: not sure
+    split, alternate sounds: first group 7 sounds, 0.47 m at 1 degrees from the top end, belief 0.05, groups 1; second group 7 sounds, 0.41 m at 3 degrees from the top end, belief 0.07, groups 1
+      the two places are 6.2 cm apart. present rule: not sure. with the split rule: 8 cm, groups: not sure; 12 cm, groups: not sure; 8 cm, answer: not sure; 12 cm, answer: not sure
+part 2: 100 sounds, second 10 to 72, top end at 313, UWB 0.51 m
+  sounds alone: 0.27 m, 135 degrees right of the top end or 135 degrees left of the top end. belief 0.91, groups of angles 5, drift -12.7 ppm: SURE
+    split, time halves: first group 50 sounds, 0.26 m at 52 degrees from the top end, belief 0.24, groups 2; second group 50 sounds, 0.28 m at 137 degrees from the top end, belief 0.87, groups 4
+      the two places are 35.8 cm apart. present rule: SURE. with the split rule: 8 cm, groups: not sure; 12 cm, groups: not sure; 8 cm, answer: not sure; 12 cm, answer: not sure
+    split, alternate sounds: first group 50 sounds, 0.21 m at 126 degrees from the top end, belief 0.74, groups 4; second group 50 sounds, 0.33 m at 142 degrees from the top end, belief 0.75, groups 4
+      the two places are 13.8 cm apart. present rule: SURE. with the split rule: 8 cm, groups: not sure; 12 cm, groups: not sure; 8 cm, answer: not sure; 12 cm, answer: not sure
+  with the UWB distance: 0.48 m, 153 degrees left of the top end or 153 degrees right of the top end. belief 1.00, groups of angles 5, drift -13.3 ppm: SURE
+    split, time halves: first group 50 sounds, 0.48 m at 27 degrees from the top end, belief 0.82, groups 2; second group 50 sounds, 0.47 m at 151 degrees from the top end, belief 1.00, groups 4
+      the two places are 84.2 cm apart. present rule: SURE. with the split rule: 8 cm, groups: not sure; 12 cm, groups: not sure; 8 cm, answer: not sure; 12 cm, answer: not sure
+    split, alternate sounds: first group 50 sounds, 0.47 m at 151 degrees from the top end, belief 0.81, groups 4; second group 50 sounds, 0.48 m at 153 degrees from the top end, belief 1.00, groups 4
+      the two places are 2.1 cm apart. present rule: SURE. with the split rule: 8 cm, groups: SURE; 12 cm, groups: SURE; 8 cm, answer: SURE; 12 cm, answer: SURE
+=== place test of 2026-12-09, claps-1, baseline 0.126, no known distance
+11 sounds, 0 during a move, 1 still parts
+part 1: 11 sounds, second 0 to 77, top end at 180, UWB none
+  sounds alone: 0.48 m, 80 degrees right of the top end or 80 degrees left of the top end. belief 0.37, groups of angles 2, drift -4.1 ppm: not sure
+    split, time halves: first group 5 sounds, 0.42 m at 99 degrees from the top end, belief 0.20, groups 1; second group 6 sounds, 0.58 m at 63 degrees from the top end, belief 0.06, groups 1
+      the two places are 34.6 cm apart. present rule: not sure. with the split rule: 8 cm, groups: not sure; 12 cm, groups: not sure; 8 cm, answer: not sure; 12 cm, answer: not sure
+    split, alternate sounds: first group 6 sounds, 0.53 m at 79 degrees from the top end, belief 0.47, groups 1; second group 5 sounds, 0.89 m at 43 degrees from the top end, belief 0.12, groups 0
+      the two places are 56.2 cm apart. present rule: not sure. with the split rule: 8 cm, groups: not sure; 12 cm, groups: not sure; 8 cm, answer: not sure; 12 cm, answer: not sure
+=== place test of 2026-12-09, claps-1, baseline 0.126, REACH=0.5 (ruler)
+11 sounds, 0 during a move, 1 still parts
+part 1: 11 sounds, second 0 to 77, top end at 180, UWB 0.50 m
+  sounds alone: 0.48 m, 80 degrees right of the top end or 80 degrees left of the top end. belief 0.37, groups of angles 2, drift -4.1 ppm: not sure
+    split, time halves: first group 5 sounds, 0.42 m at 99 degrees from the top end, belief 0.20, groups 1; second group 6 sounds, 0.58 m at 63 degrees from the top end, belief 0.06, groups 1
+      the two places are 34.6 cm apart. present rule: not sure. with the split rule: 8 cm, groups: not sure; 12 cm, groups: not sure; 8 cm, answer: not sure; 12 cm, answer: not sure
+    split, alternate sounds: first group 6 sounds, 0.53 m at 79 degrees from the top end, belief 0.47, groups 1; second group 5 sounds, 0.89 m at 43 degrees from the top end, belief 0.12, groups 0
+      the two places are 56.2 cm apart. present rule: not sure. with the split rule: 8 cm, groups: not sure; 12 cm, groups: not sure; 8 cm, answer: not sure; 12 cm, answer: not sure
+  with the UWB distance: 0.48 m, 80 degrees right of the top end or 80 degrees left of the top end. belief 0.69, groups of angles 2, drift -4.1 ppm: not sure
+    split, time halves: first group 5 sounds, 0.46 m at 106 degrees from the top end, belief 0.43, groups 1; second group 6 sounds, 0.54 m at 75 degrees from the top end, belief 0.19, groups 1
+      the two places are 28.0 cm apart. present rule: not sure. with the split rule: 8 cm, groups: not sure; 12 cm, groups: not sure; 8 cm, answer: not sure; 12 cm, answer: not sure
+    split, alternate sounds: first group 6 sounds, 0.53 m at 79 degrees from the top end, belief 0.70, groups 1; second group 5 sounds, 0.53 m at 46 degrees from the top end, belief 0.30, groups 0
+      the two places are 30.2 cm apart. present rule: not sure. with the split rule: 8 cm, groups: not sure; 12 cm, groups: not sure; 8 cm, answer: not sure; 12 cm, answer: not sure
+=== place test of 2026-12-09, claps-2, baseline 0.126, no known distance
+21 sounds, 0 during a move, 1 still parts
+part 1: 21 sounds, second 0 to 79, top end at 180, UWB none
+  sounds alone: 0.32 m, 54 degrees left of the top end or 54 degrees right of the top end. belief 0.40, groups of angles 3, drift -7.6 ppm: not sure
+    split, time halves: first group 10 sounds, 0.16 m at 53 degrees from the top end, belief 0.24, groups 1; second group 11 sounds, 0.34 m at 176 degrees from the top end, belief 0.02, groups 1
+      the two places are 44.7 cm apart. present rule: not sure. with the split rule: 8 cm, groups: not sure; 12 cm, groups: not sure; 8 cm, answer: not sure; 12 cm, answer: not sure
+    split, alternate sounds: first group 11 sounds, 0.15 m at 105 degrees from the top end, belief 0.11, groups 2; second group 10 sounds, 0.27 m at 82 degrees from the top end, belief 0.32, groups 2
+      the two places are 14.2 cm apart. present rule: not sure. with the split rule: 8 cm, groups: not sure; 12 cm, groups: not sure; 8 cm, answer: not sure; 12 cm, answer: not sure
+=== place test of 2026-12-09, claps-2, baseline 0.126, REACH=0.5 (ruler)
+21 sounds, 0 during a move, 1 still parts
+part 1: 21 sounds, second 0 to 79, top end at 180, UWB 0.50 m
+  sounds alone: 0.32 m, 54 degrees left of the top end or 54 degrees right of the top end. belief 0.40, groups of angles 3, drift -7.6 ppm: not sure
+    split, time halves: first group 10 sounds, 0.16 m at 53 degrees from the top end, belief 0.24, groups 1; second group 11 sounds, 0.34 m at 176 degrees from the top end, belief 0.02, groups 1
+      the two places are 44.7 cm apart. present rule: not sure. with the split rule: 8 cm, groups: not sure; 12 cm, groups: not sure; 8 cm, answer: not sure; 12 cm, answer: not sure
+    split, alternate sounds: first group 11 sounds, 0.15 m at 105 degrees from the top end, belief 0.11, groups 2; second group 10 sounds, 0.27 m at 82 degrees from the top end, belief 0.32, groups 2
+      the two places are 14.2 cm apart. present rule: not sure. with the split rule: 8 cm, groups: not sure; 12 cm, groups: not sure; 8 cm, answer: not sure; 12 cm, answer: not sure
+  with the UWB distance: 0.46 m, 37 degrees left of the top end or 37 degrees right of the top end. belief 0.71, groups of angles 3, drift -2.0 ppm: not sure
+    split, time halves: first group 10 sounds, 0.53 m at 57 degrees from the top end, belief 0.37, groups 1; second group 11 sounds, 0.47 m at 175 degrees from the top end, belief 0.12, groups 1
+      the two places are 86.5 cm apart. present rule: not sure. with the split rule: 8 cm, groups: not sure; 12 cm, groups: not sure; 8 cm, answer: not sure; 12 cm, answer: not sure
+    split, alternate sounds: first group 11 sounds, 0.47 m at 14 degrees from the top end, belief 0.15, groups 2; second group 10 sounds, 0.46 m at 37 degrees from the top end, belief 0.43, groups 2
+      the two places are 18.8 cm apart. present rule: not sure. with the split rule: 8 cm, groups: not sure; 12 cm, groups: not sure; 8 cm, answer: not sure; 12 cm, answer: not sure
+=== place test of 2026-12-09, claps-both, baseline 0.126, no known distance
+32 sounds, 0 during a move, 1 still parts
+part 1: 32 sounds, second 0 to 185, top end at 180, UWB none
+  sounds alone: 0.35 m, 52 degrees left of the top end or 52 degrees right of the top end. belief 0.88, groups of angles 4, drift -6.1 ppm: not sure
+    split, time halves: first group 16 sounds, 0.46 m at 74 degrees from the top end, belief 0.62, groups 2; second group 16 sounds, 0.29 m at 49 degrees from the top end, belief 0.38, groups 3
+      the two places are 23.3 cm apart. present rule: not sure. with the split rule: 8 cm, groups: not sure; 12 cm, groups: not sure; 8 cm, answer: not sure; 12 cm, answer: not sure
+    split, alternate sounds: first group 16 sounds, 0.31 m at 63 degrees from the top end, belief 0.72, groups 3; second group 16 sounds, 0.84 m at 117 degrees from the top end, belief 0.39, groups 3
+      the two places are 70.1 cm apart. present rule: not sure. with the split rule: 8 cm, groups: not sure; 12 cm, groups: not sure; 8 cm, answer: not sure; 12 cm, answer: not sure
+=== place test of 2026-12-09, claps-both, baseline 0.126, REACH=0.5 (ruler)
+32 sounds, 0 during a move, 1 still parts
+part 1: 32 sounds, second 0 to 185, top end at 180, UWB 0.50 m
+  sounds alone: 0.35 m, 52 degrees left of the top end or 52 degrees right of the top end. belief 0.88, groups of angles 4, drift -6.1 ppm: not sure
+    split, time halves: first group 16 sounds, 0.46 m at 74 degrees from the top end, belief 0.62, groups 2; second group 16 sounds, 0.29 m at 49 degrees from the top end, belief 0.38, groups 3
+      the two places are 23.3 cm apart. present rule: not sure. with the split rule: 8 cm, groups: not sure; 12 cm, groups: not sure; 8 cm, answer: not sure; 12 cm, answer: not sure
+    split, alternate sounds: first group 16 sounds, 0.31 m at 63 degrees from the top end, belief 0.72, groups 3; second group 16 sounds, 0.84 m at 117 degrees from the top end, belief 0.39, groups 3
+      the two places are 70.1 cm apart. present rule: not sure. with the split rule: 8 cm, groups: not sure; 12 cm, groups: not sure; 8 cm, answer: not sure; 12 cm, answer: not sure
+  with the UWB distance: 0.46 m, 60 degrees right of the top end or 60 degrees left of the top end. belief 0.82, groups of angles 4, drift -2.6 ppm: not sure
+    split, time halves: first group 16 sounds, 0.46 m at 74 degrees from the top end, belief 0.74, groups 2; second group 16 sounds, 0.46 m at 34 degrees from the top end, belief 0.54, groups 3
+      the two places are 31.2 cm apart. present rule: not sure. with the split rule: 8 cm, groups: not sure; 12 cm, groups: not sure; 8 cm, answer: not sure; 12 cm, answer: not sure
+    split, alternate sounds: first group 16 sounds, 0.46 m at 68 degrees from the top end, belief 0.78, groups 3; second group 16 sounds, 0.54 m at 110 degrees from the top end, belief 0.66, groups 3
+      the two places are 36.8 cm apart. present rule: not sure. with the split rule: 8 cm, groups: not sure; 12 cm, groups: not sure; 8 cm, answer: not sure; 12 cm, answer: not sure
+=== voice of 2026-12-08, baseline 0.126, no known distance
+86 sounds, 1 during a move, 1 still parts
+part 1: 85 sounds, second 0 to 77, top end at 339, UWB none
+  sounds alone: 0.33 m, 124 degrees right of the top end or 124 degrees left of the top end. belief 0.73, groups of angles 6, drift -11.4 ppm: not sure
+    split, time halves: first group 42 sounds, 0.41 m at 106 degrees from the top end, belief 0.24, groups 3; second group 43 sounds, 0.29 m at 166 degrees from the top end, belief 0.21, groups 4
+      the two places are 37.1 cm apart. present rule: not sure. with the split rule: 8 cm, groups: not sure; 12 cm, groups: not sure; 8 cm, answer: not sure; 12 cm, answer: not sure
+    split, alternate sounds: first group 43 sounds, 0.33 m at 124 degrees from the top end, belief 0.58, groups 6; second group 42 sounds, 0.32 m at 126 degrees from the top end, belief 0.65, groups 6
+      the two places are 1.5 cm apart. present rule: not sure. with the split rule: 8 cm, groups: not sure; 12 cm, groups: not sure; 8 cm, answer: not sure; 12 cm, answer: not sure
+=== voice of 2026-12-08, baseline 0.126, REACH=0.5
+86 sounds, 1 during a move, 1 still parts
+part 1: 85 sounds, second 0 to 77, top end at 339, UWB 0.50 m
+  sounds alone: 0.33 m, 124 degrees right of the top end or 124 degrees left of the top end. belief 0.73, groups of angles 6, drift -11.4 ppm: not sure
+    split, time halves: first group 42 sounds, 0.41 m at 106 degrees from the top end, belief 0.24, groups 3; second group 43 sounds, 0.29 m at 166 degrees from the top end, belief 0.21, groups 4
+      the two places are 37.1 cm apart. present rule: not sure. with the split rule: 8 cm, groups: not sure; 12 cm, groups: not sure; 8 cm, answer: not sure; 12 cm, answer: not sure
+    split, alternate sounds: first group 43 sounds, 0.33 m at 124 degrees from the top end, belief 0.58, groups 6; second group 42 sounds, 0.32 m at 126 degrees from the top end, belief 0.65, groups 6
+      the two places are 1.5 cm apart. present rule: not sure. with the split rule: 8 cm, groups: not sure; 12 cm, groups: not sure; 8 cm, answer: not sure; 12 cm, answer: not sure
+  with the UWB distance: 0.46 m, 120 degrees right of the top end or 120 degrees left of the top end. belief 0.99, groups of angles 6, drift -0.1 ppm: SURE
+    split, time halves: first group 42 sounds, 0.46 m at 108 degrees from the top end, belief 0.66, groups 3; second group 43 sounds, 0.46 m at 115 degrees from the top end, belief 0.71, groups 4
+      the two places are 6.1 cm apart. present rule: SURE. with the split rule: 8 cm, groups: not sure; 12 cm, groups: not sure; 8 cm, answer: SURE; 12 cm, answer: SURE
+    split, alternate sounds: first group 43 sounds, 0.46 m at 120 degrees from the top end, belief 0.92, groups 6; second group 42 sounds, 0.46 m at 127 degrees from the top end, belief 0.94, groups 6
+      the two places are 5.4 cm apart. present rule: SURE. with the split rule: 8 cm, groups: SURE; 12 cm, groups: SURE; 8 cm, answer: SURE; 12 cm, answer: SURE
+=== clap of 2026-12-08, baseline 0.126 (the record has a UWB distance)
+117 sounds, 3 during a move, 2 still parts
+part 1: 14 sounds, second 0 to 8, top end at 313, UWB 0.45 m
+  sounds alone: 0.46 m, 3 degrees left of the top end or 3 degrees right of the top end. belief 0.01, groups of angles 1, drift -7.8 ppm: not sure
+    split, time halves: first group 7 sounds, 0.85 m at 31 degrees from the top end, belief 0.02, groups 1; second group 7 sounds, 0.89 m at 179 degrees from the top end, belief 0.01, groups 1
+      the two places are 167.4 cm apart. present rule: not sure. with the split rule: 8 cm, groups: not sure; 12 cm, groups: not sure; 8 cm, answer: not sure; 12 cm, answer: not sure
+    split, alternate sounds: first group 7 sounds, 0.89 m at 0 degrees from the top end, belief 0.01, groups 1; second group 7 sounds, 0.53 m at 178 degrees from the top end, belief 0.01, groups 1
+      the two places are 142.5 cm apart. present rule: not sure. with the split rule: 8 cm, groups: not sure; 12 cm, groups: not sure; 8 cm, answer: not sure; 12 cm, answer: not sure
+  with the UWB distance: 0.46 m, 3 degrees left of the top end or 3 degrees right of the top end. belief 0.08, groups of angles 1, drift -7.8 ppm: not sure
+    split, time halves: first group 7 sounds, 0.48 m at 45 degrees from the top end, belief 0.12, groups 1; second group 7 sounds, 0.47 m at 177 degrees from the top end, belief 0.08, groups 1
+      the two places are 86.9 cm apart. present rule: not sure. with the split rule: 8 cm, groups: not sure; 12 cm, groups: not sure; 8 cm, answer: not sure; 12 cm, answer: not sure
+    split, alternate sounds: first group 7 sounds, 0.47 m at 1 degrees from the top end, belief 0.06, groups 1; second group 7 sounds, 0.47 m at 177 degrees from the top end, belief 0.07, groups 1
+      the two places are 94.5 cm apart. present rule: not sure. with the split rule: 8 cm, groups: not sure; 12 cm, groups: not sure; 8 cm, answer: not sure; 12 cm, answer: not sure
+part 2: 100 sounds, second 10 to 72, top end at 313, UWB 0.51 m
+  sounds alone: 0.25 m, 125 degrees right of the top end or 125 degrees left of the top end. belief 0.95, groups of angles 5, drift -13.1 ppm: SURE
+    split, time halves: first group 50 sounds, 0.36 m at 47 degrees from the top end, belief 0.16, groups 3; second group 50 sounds, 0.25 m at 125 degrees from the top end, belief 0.89, groups 3
+      the two places are 39.2 cm apart. present rule: SURE. with the split rule: 8 cm, groups: not sure; 12 cm, groups: not sure; 8 cm, answer: not sure; 12 cm, answer: not sure
+    split, alternate sounds: first group 50 sounds, 0.23 m at 119 degrees from the top end, belief 0.63, groups 4; second group 50 sounds, 0.29 m at 131 degrees from the top end, belief 0.70, groups 4
+      the two places are 7.6 cm apart. present rule: SURE. with the split rule: 8 cm, groups: SURE; 12 cm, groups: SURE; 8 cm, answer: SURE; 12 cm, answer: SURE
+  with the UWB distance: 0.48 m, 147 degrees left of the top end or 147 degrees right of the top end. belief 1.00, groups of angles 5, drift -12.5 ppm: SURE
+    split, time halves: first group 50 sounds, 0.48 m at 37 degrees from the top end, belief 0.76, groups 3; second group 50 sounds, 0.50 m at 147 degrees from the top end, belief 1.00, groups 3
+      the two places are 79.8 cm apart. present rule: SURE. with the split rule: 8 cm, groups: not sure; 12 cm, groups: not sure; 8 cm, answer: not sure; 12 cm, answer: not sure
+    split, alternate sounds: first group 50 sounds, 0.48 m at 147 degrees from the top end, belief 0.64, groups 4; second group 50 sounds, 0.48 m at 147 degrees from the top end, belief 0.99, groups 4
+      the two places are 0.0 cm apart. present rule: SURE. with the split rule: 8 cm, groups: SURE; 12 cm, groups: SURE; 8 cm, answer: SURE; 12 cm, answer: SURE

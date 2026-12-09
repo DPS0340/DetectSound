@@ -81,6 +81,8 @@ struct Outcome {
     var sounds = 0
     /// For each test sound: the true bearing and the bearing with the watch, in degrees.
     var bearings: [(truth: Double, answer: Double)] = []
+    /// For the split rule: one value for each way to split the sounds. See `splitCheck`.
+    var splits: [(gap: Double, groups: Int)] = []
 }
 
 /// "RUNS=file.csv selfcal C" adds one line for each run to the file, and
@@ -89,6 +91,87 @@ struct Outcome {
 let runsPath = ProcessInfo.processInfo.environment["RUNS"]
 let testsPath = ProcessInfo.processInfo.environment["TESTS"]
 let variant = ProcessInfo.processInfo.environment["LABEL"] ?? "base"
+
+// The split rule, a test of 2026-12-09. The sounds of one place go to two
+// groups, each group gives its own place, and the answer of all sounds is
+// sure only when the present rule says so and the two places are near
+// each other. The rule lives in this program only. The app does not have it.
+// "SPLIT=1 selfcal C" prints the present rule and each new rule side by side.
+// "SPLITRUNS=file.csv" adds one line for each run to the file.
+// "SPLITRULE=time,8,groups selfcal legs L1" uses one rule in the chain of
+// the places (time or alternate; centimeters; groups or answer).
+// Without these switches nothing changes.
+let splitNames = ["time halves", "alternate sounds"]
+struct SplitRule {
+    /// 0: the first half and the second half in time. 1: each second sound.
+    var kind: Int
+    /// Meters. The two places are near each other up to this distance.
+    var limit: Double
+    /// Each group must fill the groups of angles that the present rule
+    /// needs for all sounds. When this is off, a group needs only an answer.
+    var needsGroups: Bool
+    var name: String {
+        "\(splitNames[kind]), \(Int((limit * 100).rounded())) cm, " + (needsGroups ? "each group fills the angle groups" : "each group needs only an answer")
+    }
+    /// A group without an answer never passes.
+    func passes(_ splits: [(gap: Double, groups: Int)], neededGroups: Int) -> Bool {
+        guard kind < splits.count else { return false }
+        let split = splits[kind]
+        return split.gap.isFinite && split.gap <= limit + 1e-9 && (!needsGroups || split.groups >= neededGroups)
+    }
+}
+let splitRules: [SplitRule] = [0, 1].flatMap { kind in
+    [true, false].flatMap { needsGroups in [0.08, 0.12].map { SplitRule(kind: kind, limit: $0, needsGroups: needsGroups) } }
+}
+let appliedSplitRule: SplitRule? = {
+    let parts = (ProcessInfo.processInfo.environment["SPLITRULE"] ?? "").split(separator: ",").map(String.init)
+    guard parts.count == 3, let centimeters = Double(parts[1]) else { return nil }
+    return SplitRule(kind: parts[0] == "alternate" ? 1 : 0, limit: centimeters / 100, needsGroups: parts[2] != "answer")
+}()
+let splitRunsPath = ProcessInfo.processInfo.environment["SPLITRUNS"]
+let usesSplit = ProcessInfo.processInfo.environment["SPLIT"] != nil || splitRunsPath != nil || appliedSplitRule != nil
+
+/// For each way to split the sounds: the meters between the places of the
+/// two groups, and the smaller number of angle groups of the two. A place
+/// and its mirror image count as one place, so the distance is the smaller
+/// of the two. Not a number when a group gives no answer.
+/// The estimator is the one that gave the answer of all sounds.
+func splitCheck(_ estimator: SelfCalibration, events: [SoundEvent], moves: [WatchMove], axis: Double) -> [(gap: Double, groups: Int)] {
+    let half = events.count / 2
+    var even: [SoundEvent] = [], odd: [SoundEvent] = []
+    for (index, event) in events.enumerated() {
+        if index % 2 == 0 { even.append(event) } else { odd.append(event) }
+    }
+    let ways = [(Array(events[..<half]), Array(events[half...])), (even, odd)]
+    return ways.map { first, second in
+        guard let a = estimator.solve(events: first, moves: moves), let b = estimator.solve(events: second, moves: moves) else { return (.nan, 0) }
+        let image = estimator.mirror(b, axis: axis)
+        func far(_ other: SelfCalibration.Solution) -> Double { ((a.x - other.x) * (a.x - other.x) + (a.y - other.y) * (a.y - other.y)).squareRoot() }
+        return (min(far(b), far(image)), min(a.groups, b.groups))
+    }
+}
+
+/// Prints the present rule and each split rule side by side.
+/// Each row: sure under the present rule, the error in meters, the values of `splitCheck`, the angle groups that the present rule needs.
+func reportSplit(_ rows: [(isSure: Bool, error: Double, splits: [(gap: Double, groups: Int)], neededGroups: Int)], indent: String) {
+    let sure = rows.filter(\.isSure)
+    let wrong = sure.filter { $0.error > 0.10 }.count, right = sure.count - wrong
+    print("\(indent)split rule. present rule: sure \(sure.count) (wrong by more than 10 cm: \(wrong))")
+    for rule in splitRules {
+        let kept = sure.filter { rule.passes($0.splits, neededGroups: $0.neededGroups) }
+        let keptWrong = kept.filter { $0.error > 0.10 }.count
+        print("\(indent)  \(rule.name): sure \(kept.count) (wrong: \(keptWrong)). right sure answers lost \(right - (kept.count - keptWrong)) of \(right), wrong sure answers removed \(wrong - keptWrong) of \(wrong)")
+    }
+    for kind in 0..<splitNames.count {
+        let gaps = sure.compactMap { $0.splits.count > kind && $0.splits[kind].gap.isFinite ? ($0.splits[kind].gap, $0.error > 0.10) : nil }
+        let short = sure.filter { $0.splits.count > kind && $0.splits[kind].gap.isFinite && $0.splits[kind].groups < $0.neededGroups }.count
+        let none = sure.filter { !($0.splits.count > kind && $0.splits[kind].gap.isFinite) }.count
+        print(String(format: "\(indent)  \(splitNames[kind]): distance between the two places in the sure runs: right runs median %.1f cm, 90%% %.1f cm; wrong runs median %.1f cm. a group has too few angle groups in %d sure runs, no answer in %d",
+                     100 * median(gaps.filter { !$0.1 }.map(\.0)), 100 * median(gaps.filter { !$0.1 }.map(\.0), 0.9), 100 * median(gaps.filter { $0.1 }.map(\.0)), short, none))
+    }
+}
+
+let splitRunsHeader = "case,variant,run,seed,place,sure,error_cm,belief,groups,sounds_used,time_halves_gap_cm,time_halves_groups,alternate_gap_cm,alternate_groups"
 
 /// Adds lines to a file. A new file gets the header first.
 func append(_ lines: [String], to path: String, header: String) {
@@ -295,6 +378,7 @@ func run(_ test: Case, seed: Int) -> Outcome {
     outcome.errorOfPlace = far((solution.x, solution.y), firstWatch.x, firstWatch.y)
     outcome.errorOfPair = min(outcome.errorOfPlace, far((other.x, other.y), firstWatch.x, firstWatch.y))
     outcome.errorOfDrift = abs(solution.drift - drift) * 1e6
+    if usesSplit { outcome.splits = splitCheck(estimator, events: events, moves: moves, axis: firstAxis) }
     outcome.across = abs(-solution.x * sin(firstAxis) + solution.y * cos(firstAxis))
     // When nothing moved, sound can not tell the two sides apart. The
     // tests of single sounds then use the side that is right.
@@ -401,8 +485,11 @@ let sure = Double(ProcessInfo.processInfo.environment["SURE"] ?? "") ?? 0.9
 let sideSure = Double(ProcessInfo.processInfo.environment["SIDE"] ?? "") ?? 0.9
 /// The groups of angles that a place with the old clock line needs to be sure.
 let lineGroups = Int(ProcessInfo.processInfo.environment["LINEGROUPS"] ?? "") ?? 2
+/// "DURATION=300 selfcal C" sets the seconds of record of each wanted case.
+let durationOverride = Double(ProcessInfo.processInfo.environment["DURATION"] ?? "")
 for name in names {
-    let test = cases[name]!
+    var test = cases[name]!
+    if let durationOverride { test.duration = durationOverride }
     var outcomes = [Outcome](repeating: Outcome(), count: test.runs)
     let lock = NSLock()
     let start = Date()
@@ -452,10 +539,26 @@ for name in names {
         }
         append(lines, to: testsPath, header: "case,variant,run,sound,true_deg,est_deg,error_deg,error_phone_alone_deg,one_direction,near_end,run_in_summary")
     }
-    print(test.name)
+    print(test.name + (durationOverride == nil ? "" : String(format: " (record of %.0f s)", test.duration)))
     print(String(format: "  %d runs, %d sounds each, %.0f s for the case", test.runs, Int(test.duration * test.rate / 60), Date().timeIntervalSince(start)))
     print(String(format: "  place sure up to the mirror image: %d of %d (wrong by more than 10 cm: %d, by more than 20 cm: %d). place sure with the side: %d (wrong: %d)",
                  pair.count, test.runs, pairWrong.count, pairFar.count, place.count, placeWrong.count))
+    if usesSplit {
+        reportSplit(outcomes.map { ($0.hasAnswer && $0.massOfPair >= sure && $0.groups >= 4, $0.errorOfPair, $0.splits, 4) }, indent: "  ")
+    }
+    if let splitRunsPath {
+        let lines = outcomes.enumerated().map { index, run -> String in
+            let isSure = run.hasAnswer && run.massOfPair >= sure && run.groups >= 4
+            var cells = [name, variant, "\(index)", "\(1000 + index)", "1", isSure ? "1" : "0", run.hasAnswer ? cell(100 * run.errorOfPair, 2) : "na",
+                         run.hasAnswer ? cell(run.massOfPair, 3) : "na", "\(run.groups)", "\(run.sounds)"]
+            for kind in 0..<splitNames.count {
+                let split = run.splits.count > kind ? run.splits[kind] : (gap: Double.nan, groups: 0)
+                cells += [cell(100 * split.gap, 2), "\(split.groups)"]
+            }
+            return cells.joined(separator: ",")
+        }
+        append(lines, to: splitRunsPath, header: splitRunsHeader)
+    }
     print(String(format: "  error of the place, all runs: median %.1f cm, 90%% under %.1f cm. error of the drift: median %.1f ppm",
                  100 * median(answered.map(\.errorOfPair)), 100 * median(answered.map(\.errorOfPair), 0.9), median(answered.map(\.errorOfDrift))))
     do {

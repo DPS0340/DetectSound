@@ -1,0 +1,630 @@
+The split rule for "sure", simulation of 2026-12-09. Baseline 0.126 m, the seeds and the number of runs of 2026-12-08.
+
+The rule: the sounds of one place go to two groups. Each group gives its own place with the same estimator
+(Shared/SelfCalibration.swift, the same settings and the same known distance as for all sounds). The answer of all
+sounds is sure only when the present rule says sure AND the two places are near each other. A place and its mirror
+image count as one place, so the distance is the smaller of the two. The answer itself stays the answer of all sounds.
+The rule is in the probe programs only (probe/selfcal/main.swift, legs.swift, probe/replay/main.swift). The app does not have it.
+
+Two ways to split: "time" (the first half and the second half of the sounds in time) and "alt" (each second sound).
+Two limits for "near": 8 cm and 12 cm.
+Two ways for a group that is too small:
+  "groups": each group must fill the angle groups that the present rule needs for all sounds (4 without an old
+            clock difference, none with it). A group that does not fill them makes the answer not sure.
+  "answer": each group needs only an answer of the estimator. A group without an answer makes the answer not sure.
+The choice of this test is "groups", because a group with fewer than four angle groups has more than one place that
+fits its sounds, so two such groups can agree or differ by chance. The table gives both, because "groups" costs many
+right answers with 57 sounds.
+
+Build: swiftc -O Shared/SelfCalibration.swift Shared/SourceTracks.swift <copy of StereoBearing.swift with baseline 0.126> Shared/PairMath.swift Shared/FrontBack.swift Shared/LowPass.swift Shared/StereoBackground.swift probe/selfcal/main.swift probe/selfcal/legs.swift probe/selfcal/usual.swift -o selfcal
+Run: BASELINE=0.126 SPLIT=1 [STEREO=<us>] [OFFSETS=<us>,<us>] [DURATION=300] selfcal C, and "selfcal legs L1".
+Check: without the new switches the output of case C and of L1 is the same as before, line for line
+(case C: 171 of 200 sure, 1 wrong by more than 10 cm).
+Values of each run: split-rule-runs-2026-12-09-baseline-0.126.csv (case C, 7 variants), split-rule-runs-legs-2026-12-09-baseline-0.126.csv
+(L1, 6 variants, one line for each place), split-rule-runs-5min-2026-12-09-baseline-0.126.csv (case C with a record of 300 s, 95 sounds).
+Columns: sure is the present rule; error_cm as in runs-2026-12-09-notes.txt; time_halves_gap_cm and alternate_gap_cm are the
+centimeters between the places of the two groups ("na": a group gave no answer); the two columns "groups" give the smaller
+number of angle groups of the two groups.
+
+In L1 the table counts each rule on the answers of the present chain: the chain itself does not change. The last part
+of this file gives L1 with one rule in the chain (SPLITRULE), where a place that fails the rule hands no clock difference on.
+
+What the numbers show:
+- Without errors that the model does not have (case C base, 57 sounds), the rule loses 24 to 84 of the 170 right sure
+  answers. Five of the eight rules remove the one wrong sure answer, three keep it. With 95 sounds the rule loses 2 to 29
+  of the 184 right ones and removes none of the 2 wrong ones.
+- With a random error of the stereo time (stereo-50 to 150) the rule removes 30 to 67 percent of the wrong sure answers
+  and 13 to 63 percent of the right ones. The share of wrong answers among the sure ones goes down only a little
+  (stereo-100: from 35 percent to 26 to 32 percent).
+- With a fixed error of the stereo time (offsets) the share of wrong answers among the sure ones stays the same
+  (offsets-38,118: from 42 percent to 38 to 44 percent; offsets118,-38: from 78 percent to 73 to 83 percent). The two groups
+  have the same error, so they agree on the same wrong place.
+- In the simulation each sound picks its source at random, so the two ways to split give the same kind of groups.
+  On the recordings they do not (see probe/replay/place-split-rule-2026-12-09.txt).
+
+sure / of these wrong by more than 10 cm. 'groups': each half must fill the angle groups that the present rule needs. 'answer': each half needs only an answer.
+case                                             present | time 8 cm groups  | time 12 cm groups | time 8 cm answer  | time 12 cm answer | alt 8 cm groups   | alt 12 cm groups  | alt 8 cm answer   | alt 12 cm answer 
+case C, base                                    171 /  1 |       94 /  0     |      103 /  0     |      125 /  1     |      144 /  1     |       86 /  0     |      106 /  0     |      119 /  0     |      147 /  1    
+case C, stereo-15 (the same as base)            171 /  1 |       94 /  0     |      103 /  0     |      125 /  1     |      144 /  1     |       86 /  0     |      106 /  0     |      119 /  0     |      147 /  1    
+case C, stereo-50                               179 / 21 |      108 /  7     |      133 / 11     |      118 /  7     |      147 / 12     |      114 / 10     |      137 / 10     |      122 / 11     |      149 / 12    
+case C, stereo-100                              173 / 60 |       85 / 24     |      121 / 39     |       91 / 25     |      128 / 40     |       92 / 24     |      129 / 40     |       97 / 26     |      135 / 42    
+case C, stereo-150                              177 / 98 |       72 / 43     |      104 / 61     |       79 / 44     |      115 / 64     |       72 / 37     |      113 / 61     |       74 / 38     |      115 / 62    
+case C, offsets-38,118                          146 / 62 |       77 / 31     |       92 / 38     |       99 / 38     |      122 / 49     |       72 / 29     |       93 / 41     |      102 / 41     |      131 / 54    
+case C, offsets118,-38                          100 / 78 |       29 / 24     |       36 / 28     |       54 / 41     |       65 / 49     |       29 / 23     |       37 / 27     |       57 / 45     |       73 / 55    
+L1, base place 1                                180 /  2 |      127 /  0     |      131 /  0     |      166 /  0     |      171 /  0     |      136 /  0     |      151 /  0     |      159 /  1     |      174 /  1    
+L1, base place 2                                 45 /  1 |       34 /  0     |       41 /  0     |       34 /  0     |       41 /  0     |       29 /  0     |       39 /  1     |       29 /  0     |       39 /  1    
+L1, base place 3                                 65 /  0 |       41 /  0     |       58 /  0     |       41 /  0     |       58 /  0     |       44 /  0     |       58 /  0     |       44 /  0     |       58 /  0    
+L1, base place 4                                 68 /  0 |       49 /  0     |       59 /  0     |       49 /  0     |       59 /  0     |       50 /  0     |       58 /  0     |       50 /  0     |       58 /  0    
+L1, stereo-50 place 1                           190 /  8 |      127 /  3     |      149 /  4     |      142 /  3     |      168 /  4     |      135 /  4     |      161 /  5     |      145 /  4     |      171 /  5    
+L1, stereo-50 place 2                            47 /  4 |       27 /  1     |       32 /  1     |       27 /  1     |       32 /  1     |       28 /  1     |       37 /  1     |       28 /  1     |       37 /  1    
+L1, stereo-50 place 3                            71 /  4 |       47 /  2     |       60 /  3     |       47 /  2     |       60 /  3     |       43 /  1     |       62 /  2     |       43 /  1     |       62 /  2    
+L1, stereo-50 place 4                            70 /  2 |       40 /  1     |       54 /  1     |       40 /  1     |       54 /  1     |       34 /  0     |       51 /  1     |       34 /  0     |       51 /  1    
+L1, stereo-100 place 1                          177 / 38 |       93 / 15     |      117 / 21     |      100 / 17     |      125 / 23     |      106 / 14     |      126 / 18     |      110 / 17     |      132 / 22    
+L1, stereo-100 place 2                           47 /  8 |       27 /  5     |       36 /  6     |       27 /  5     |       36 /  6     |       23 /  4     |       31 /  5     |       23 /  4     |       31 /  5    
+L1, stereo-100 place 3                           58 / 13 |       23 /  5     |       39 /  7     |       23 /  5     |       39 /  7     |       32 /  7     |       44 / 10     |       32 /  7     |       44 / 10    
+L1, stereo-100 place 4                           42 /  6 |       23 /  3     |       30 /  3     |       23 /  3     |       30 /  3     |       20 /  4     |       29 /  4     |       20 /  4     |       29 /  4    
+L1, stereo-150 place 1                          160 / 68 |       78 / 29     |      104 / 41     |       80 / 30     |      108 / 43     |       85 / 29     |      110 / 42     |       85 / 29     |      110 / 42    
+L1, stereo-150 place 2                           35 / 11 |       19 /  4     |       28 /  8     |       19 /  4     |       28 /  8     |       19 /  6     |       24 /  8     |       19 /  6     |       24 /  8    
+L1, stereo-150 place 3                           29 /  9 |        7 /  2     |       17 /  6     |        7 /  2     |       17 /  6     |       18 /  6     |       22 /  7     |       18 /  6     |       22 /  7    
+L1, stereo-150 place 4                           27 / 14 |       12 /  7     |       19 / 11     |       12 /  7     |       19 / 11     |       12 /  7     |       19 / 10     |       12 /  7     |       19 / 10    
+L1, offsets-38,118 place 1                      168 / 46 |      114 / 33     |      128 / 37     |      148 / 41     |      164 / 45     |      110 / 26     |      125 / 33     |      136 / 33     |      154 / 41    
+L1, offsets-38,118 place 2                       34 / 14 |       20 /  7     |       29 / 13     |       20 /  7     |       29 / 13     |       20 / 11     |       27 / 13     |       20 / 11     |       27 / 13    
+L1, offsets-38,118 place 3                       39 /  9 |       28 /  7     |       32 /  7     |       28 /  7     |       32 /  7     |       29 /  6     |       34 /  6     |       29 /  6     |       34 /  6    
+L1, offsets-38,118 place 4                       36 /  7 |       24 /  5     |       32 /  7     |       24 /  5     |       32 /  7     |       25 /  4     |       31 /  6     |       25 /  4     |       31 /  6    
+L1, offsets118,-38 place 1                      123 / 72 |       62 / 35     |       64 / 35     |       99 / 57     |      108 / 61     |       57 / 30     |       66 / 37     |       83 / 47     |       98 / 57    
+L1, offsets118,-38 place 2                       29 / 17 |       16 /  9     |       21 / 11     |       16 /  9     |       21 / 11     |       18 / 11     |       21 / 11     |       18 / 11     |       21 / 11    
+L1, offsets118,-38 place 3                       41 / 17 |       28 / 11     |       33 / 13     |       28 / 11     |       33 / 13     |       25 / 10     |       30 / 11     |       25 / 10     |       30 / 11    
+L1, offsets118,-38 place 4                       39 / 16 |       26 /  8     |       32 /  9     |       26 /  8     |       32 /  9     |       27 / 12     |       30 / 13     |       27 / 12     |       30 / 13    
+case C with 5 minutes (95 sounds), base         186 /  2 |      157 /  2     |      165 /  2     |      169 /  2     |      179 /  2     |      155 /  2     |      166 /  2     |      173 /  2     |      184 /  2    
+case C with 5 minutes (95 sounds), stereo-50    194 / 16 |      159 /  8     |      179 / 13     |      159 /  8     |      179 / 13     |      166 /  7     |      183 / 10     |      166 /  7     |      183 / 10    
+case C with 5 minutes (95 sounds), stereo-100   195 / 67 |      134 / 42     |      159 / 48     |      134 / 42     |      159 / 48     |      149 / 45     |      173 / 56     |      149 / 45     |      173 / 56    
+case C with 5 minutes (95 sounds), stereo-150   189 /107 |      108 / 61     |      151 / 84     |      108 / 61     |      151 / 84     |      123 / 63     |      165 / 91     |      123 / 63     |      165 / 91    
+case C with 5 minutes (95 sounds), offsets-38,118  166 / 65 |      135 / 51     |      147 / 57     |      145 / 54     |      157 / 60     |      154 / 57     |      156 / 59     |      160 / 60     |      163 / 63    
+case C with 5 minutes (95 sounds), offsets118,-38  134 / 96 |       78 / 54     |       87 / 60     |      103 / 71     |      114 / 78     |       86 / 63     |       92 / 67     |      107 / 75     |      118 / 83    
+
+L1 with one rule in the chain (present chain first, for the comparison)
+=== L1, base, present rule
+  place 1: sure 180 (wrong by more than 10 cm: 2), likely 20, median error 2.4 cm, with the old clock 0. wrong assumed side found: -, right side turned by error: 0%
+  place 2: sure 45 (wrong by more than 10 cm: 1), likely 107, median error 4.6 cm, with the old clock 180. wrong assumed side found: 72%, right side turned by error: 4%
+  place 3: sure 65 (wrong by more than 10 cm: 0), likely 97, median error 3.8 cm, with the old clock 180. wrong assumed side found: 72%, right side turned by error: 1%
+  place 4: sure 68 (wrong by more than 10 cm: 0), likely 97, median error 4.1 cm, with the old clock 180. wrong assumed side found: 72%, right side turned by error: 3%
+=== L1, base, the chain uses SPLITRULE=time,8,groups
+  place 1: sure 127 (wrong by more than 10 cm: 0), likely 73, median error 2.4 cm, with the old clock 0. wrong assumed side found: -, right side turned by error: 0%
+  place 2: sure 23 (wrong by more than 10 cm: 0), likely 118, median error 4.7 cm, with the old clock 127. wrong assumed side found: 71%, right side turned by error: 7%
+  place 3: sure 30 (wrong by more than 10 cm: 0), likely 126, median error 3.8 cm, with the old clock 127. wrong assumed side found: 70%, right side turned by error: 1%
+  place 4: sure 33 (wrong by more than 10 cm: 0), likely 128, median error 4.3 cm, with the old clock 127. wrong assumed side found: 70%, right side turned by error: 3%
+=== L1, OFFSETS=-38,118, the chain uses SPLITRULE=time,8,groups
+  place 1: sure 114 (wrong by more than 10 cm: 33), likely 85, median error 7.5 cm, with the old clock 0. wrong assumed side found: -, right side turned by error: 0%
+  place 2: sure 16 (wrong by more than 10 cm: 6), likely 105, median error 8.6 cm, with the old clock 114. wrong assumed side found: 76%, right side turned by error: 4%
+  place 3: sure 25 (wrong by more than 10 cm: 6), likely 118, median error 7.0 cm, with the old clock 114. wrong assumed side found: 73%, right side turned by error: 6%
+  place 4: sure 14 (wrong by more than 10 cm: 2), likely 113, median error 8.1 cm, with the old clock 114. wrong assumed side found: 82%, right side turned by error: 5%
+=== L1, STEREO=100, the chain uses SPLITRULE=time,8,groups
+  place 1: sure 93 (wrong by more than 10 cm: 15), likely 99, median error 6.4 cm, with the old clock 0. wrong assumed side found: -, right side turned by error: 0%
+  place 2: sure 16 (wrong by more than 10 cm: 2), likely 96, median error 8.1 cm, with the old clock 93. wrong assumed side found: 45%, right side turned by error: 13%
+  place 3: sure 12 (wrong by more than 10 cm: 2), likely 111, median error 8.0 cm, with the old clock 93. wrong assumed side found: 20%, right side turned by error: 7%
+  place 4: sure 10 (wrong by more than 10 cm: 2), likely 117, median error 7.3 cm, with the old clock 93. wrong assumed side found: 52%, right side turned by error: 20%
+=== L1, base, the chain uses SPLITRULE=time,12,answer
+  place 1: sure 171 (wrong by more than 10 cm: 0), likely 29, median error 2.4 cm, with the old clock 0. wrong assumed side found: -, right side turned by error: 0%
+  place 2: sure 38 (wrong by more than 10 cm: 0), likely 114, median error 4.5 cm, with the old clock 171. wrong assumed side found: 70%, right side turned by error: 4%
+  place 3: sure 59 (wrong by more than 10 cm: 0), likely 102, median error 3.8 cm, with the old clock 171. wrong assumed side found: 72%, right side turned by error: 1%
+  place 4: sure 56 (wrong by more than 10 cm: 0), likely 111, median error 4.1 cm, with the old clock 171. wrong assumed side found: 72%, right side turned by error: 3%
+=== L1, OFFSETS=-38,118, the chain uses SPLITRULE=time,12,answer
+  place 1: sure 164 (wrong by more than 10 cm: 45), likely 35, median error 7.5 cm, with the old clock 0. wrong assumed side found: -, right side turned by error: 0%
+  place 2: sure 29 (wrong by more than 10 cm: 13), likely 107, median error 8.6 cm, with the old clock 164. wrong assumed side found: 76%, right side turned by error: 6%
+  place 3: sure 33 (wrong by more than 10 cm: 8), likely 124, median error 7.1 cm, with the old clock 164. wrong assumed side found: 73%, right side turned by error: 7%
+  place 4: sure 32 (wrong by more than 10 cm: 8), likely 110, median error 7.8 cm, with the old clock 164. wrong assumed side found: 80%, right side turned by error: 6%
+=== L1, STEREO=100, the chain uses SPLITRULE=time,12,answer
+  place 1: sure 125 (wrong by more than 10 cm: 23), likely 67, median error 6.4 cm, with the old clock 0. wrong assumed side found: -, right side turned by error: 0%
+  place 2: sure 27 (wrong by more than 10 cm: 5), likely 92, median error 7.9 cm, with the old clock 125. wrong assumed side found: 45%, right side turned by error: 11%
+  place 3: sure 31 (wrong by more than 10 cm: 4), likely 103, median error 7.5 cm, with the old clock 125. wrong assumed side found: 21%, right side turned by error: 6%
+  place 4: sure 22 (wrong by more than 10 cm: 1), likely 110, median error 7.5 cm, with the old clock 125. wrong assumed side found: 53%, right side turned by error: 23%
+
+Full output of the runs
+=== case C, base
+C five places of sound
+  200 runs, 57 sounds each, 10 s for the case
+  place sure up to the mirror image: 171 of 200 (wrong by more than 10 cm: 1, by more than 20 cm: 0). place sure with the side: 0 (wrong: 0)
+  split rule. present rule: sure 171 (wrong by more than 10 cm: 1)
+    time halves, 8 cm, each group fills the angle groups: sure 94 (wrong: 0). right sure answers lost 76 of 170, wrong sure answers removed 1 of 1
+    time halves, 12 cm, each group fills the angle groups: sure 103 (wrong: 0). right sure answers lost 67 of 170, wrong sure answers removed 1 of 1
+    time halves, 8 cm, each group needs only an answer: sure 125 (wrong: 1). right sure answers lost 46 of 170, wrong sure answers removed 0 of 1
+    time halves, 12 cm, each group needs only an answer: sure 144 (wrong: 1). right sure answers lost 27 of 170, wrong sure answers removed 0 of 1
+    alternate sounds, 8 cm, each group fills the angle groups: sure 86 (wrong: 0). right sure answers lost 84 of 170, wrong sure answers removed 1 of 1
+    alternate sounds, 12 cm, each group fills the angle groups: sure 106 (wrong: 0). right sure answers lost 64 of 170, wrong sure answers removed 1 of 1
+    alternate sounds, 8 cm, each group needs only an answer: sure 119 (wrong: 0). right sure answers lost 51 of 170, wrong sure answers removed 1 of 1
+    alternate sounds, 12 cm, each group needs only an answer: sure 147 (wrong: 1). right sure answers lost 24 of 170, wrong sure answers removed 0 of 1
+    time halves: distance between the two places in the sure runs: right runs median 5.4 cm, 90% 16.8 cm; wrong runs median 7.6 cm. a group has too few angle groups in 50 sure runs, no answer in 0
+    alternate sounds: distance between the two places in the sure runs: right runs median 5.4 cm, 90% 15.7 cm; wrong runs median 10.5 cm. a group has too few angle groups in 46 sure runs, no answer in 0
+  error of the place, all runs: median 3.0 cm, 90% under 7.7 cm. error of the drift: median 0.4 ppm
+=== case C, stereo-15 (the same as base)
+C five places of sound
+  200 runs, 57 sounds each, 10 s for the case
+  place sure up to the mirror image: 171 of 200 (wrong by more than 10 cm: 1, by more than 20 cm: 0). place sure with the side: 0 (wrong: 0)
+  split rule. present rule: sure 171 (wrong by more than 10 cm: 1)
+    time halves, 8 cm, each group fills the angle groups: sure 94 (wrong: 0). right sure answers lost 76 of 170, wrong sure answers removed 1 of 1
+    time halves, 12 cm, each group fills the angle groups: sure 103 (wrong: 0). right sure answers lost 67 of 170, wrong sure answers removed 1 of 1
+    time halves, 8 cm, each group needs only an answer: sure 125 (wrong: 1). right sure answers lost 46 of 170, wrong sure answers removed 0 of 1
+    time halves, 12 cm, each group needs only an answer: sure 144 (wrong: 1). right sure answers lost 27 of 170, wrong sure answers removed 0 of 1
+    alternate sounds, 8 cm, each group fills the angle groups: sure 86 (wrong: 0). right sure answers lost 84 of 170, wrong sure answers removed 1 of 1
+    alternate sounds, 12 cm, each group fills the angle groups: sure 106 (wrong: 0). right sure answers lost 64 of 170, wrong sure answers removed 1 of 1
+    alternate sounds, 8 cm, each group needs only an answer: sure 119 (wrong: 0). right sure answers lost 51 of 170, wrong sure answers removed 1 of 1
+    alternate sounds, 12 cm, each group needs only an answer: sure 147 (wrong: 1). right sure answers lost 24 of 170, wrong sure answers removed 0 of 1
+    time halves: distance between the two places in the sure runs: right runs median 5.4 cm, 90% 16.8 cm; wrong runs median 7.6 cm. a group has too few angle groups in 50 sure runs, no answer in 0
+    alternate sounds: distance between the two places in the sure runs: right runs median 5.4 cm, 90% 15.7 cm; wrong runs median 10.5 cm. a group has too few angle groups in 46 sure runs, no answer in 0
+  error of the place, all runs: median 3.0 cm, 90% under 7.7 cm. error of the drift: median 0.4 ppm
+=== case C, stereo-50
+C five places of sound
+  200 runs, 57 sounds each, 10 s for the case
+  place sure up to the mirror image: 179 of 200 (wrong by more than 10 cm: 21, by more than 20 cm: 1). place sure with the side: 0 (wrong: 0)
+  split rule. present rule: sure 179 (wrong by more than 10 cm: 21)
+    time halves, 8 cm, each group fills the angle groups: sure 108 (wrong: 7). right sure answers lost 57 of 158, wrong sure answers removed 14 of 21
+    time halves, 12 cm, each group fills the angle groups: sure 133 (wrong: 11). right sure answers lost 36 of 158, wrong sure answers removed 10 of 21
+    time halves, 8 cm, each group needs only an answer: sure 118 (wrong: 7). right sure answers lost 47 of 158, wrong sure answers removed 14 of 21
+    time halves, 12 cm, each group needs only an answer: sure 147 (wrong: 12). right sure answers lost 23 of 158, wrong sure answers removed 9 of 21
+    alternate sounds, 8 cm, each group fills the angle groups: sure 114 (wrong: 10). right sure answers lost 54 of 158, wrong sure answers removed 11 of 21
+    alternate sounds, 12 cm, each group fills the angle groups: sure 137 (wrong: 10). right sure answers lost 31 of 158, wrong sure answers removed 11 of 21
+    alternate sounds, 8 cm, each group needs only an answer: sure 122 (wrong: 11). right sure answers lost 47 of 158, wrong sure answers removed 10 of 21
+    alternate sounds, 12 cm, each group needs only an answer: sure 149 (wrong: 12). right sure answers lost 21 of 158, wrong sure answers removed 9 of 21
+    time halves: distance between the two places in the sure runs: right runs median 5.4 cm, 90% 13.8 cm; wrong runs median 10.9 cm. a group has too few angle groups in 18 sure runs, no answer in 0
+    alternate sounds: distance between the two places in the sure runs: right runs median 5.4 cm, 90% 13.5 cm; wrong runs median 7.6 cm. a group has too few angle groups in 16 sure runs, no answer in 0
+  error of the place, all runs: median 5.0 cm, 90% under 11.0 cm. error of the drift: median 0.5 ppm
+=== case C, stereo-100
+C five places of sound
+  200 runs, 57 sounds each, 10 s for the case
+  place sure up to the mirror image: 173 of 200 (wrong by more than 10 cm: 60, by more than 20 cm: 14). place sure with the side: 0 (wrong: 0)
+  split rule. present rule: sure 173 (wrong by more than 10 cm: 60)
+    time halves, 8 cm, each group fills the angle groups: sure 85 (wrong: 24). right sure answers lost 52 of 113, wrong sure answers removed 36 of 60
+    time halves, 12 cm, each group fills the angle groups: sure 121 (wrong: 39). right sure answers lost 31 of 113, wrong sure answers removed 21 of 60
+    time halves, 8 cm, each group needs only an answer: sure 91 (wrong: 25). right sure answers lost 47 of 113, wrong sure answers removed 35 of 60
+    time halves, 12 cm, each group needs only an answer: sure 128 (wrong: 40). right sure answers lost 25 of 113, wrong sure answers removed 20 of 60
+    alternate sounds, 8 cm, each group fills the angle groups: sure 92 (wrong: 24). right sure answers lost 45 of 113, wrong sure answers removed 36 of 60
+    alternate sounds, 12 cm, each group fills the angle groups: sure 129 (wrong: 40). right sure answers lost 24 of 113, wrong sure answers removed 20 of 60
+    alternate sounds, 8 cm, each group needs only an answer: sure 97 (wrong: 26). right sure answers lost 42 of 113, wrong sure answers removed 34 of 60
+    alternate sounds, 12 cm, each group needs only an answer: sure 135 (wrong: 42). right sure answers lost 20 of 113, wrong sure answers removed 18 of 60
+    time halves: distance between the two places in the sure runs: right runs median 6.7 cm, 90% 19.5 cm; wrong runs median 9.1 cm. a group has too few angle groups in 10 sure runs, no answer in 0
+    alternate sounds: distance between the two places in the sure runs: right runs median 6.4 cm, 90% 13.5 cm; wrong runs median 9.5 cm. a group has too few angle groups in 6 sure runs, no answer in 0
+  error of the place, all runs: median 8.4 cm, 90% under 20.4 cm. error of the drift: median 0.7 ppm
+=== case C, stereo-150
+C five places of sound
+  200 runs, 57 sounds each, 10 s for the case
+  place sure up to the mirror image: 177 of 200 (wrong by more than 10 cm: 98, by more than 20 cm: 28). place sure with the side: 0 (wrong: 0)
+  split rule. present rule: sure 177 (wrong by more than 10 cm: 98)
+    time halves, 8 cm, each group fills the angle groups: sure 72 (wrong: 43). right sure answers lost 50 of 79, wrong sure answers removed 55 of 98
+    time halves, 12 cm, each group fills the angle groups: sure 104 (wrong: 61). right sure answers lost 36 of 79, wrong sure answers removed 37 of 98
+    time halves, 8 cm, each group needs only an answer: sure 79 (wrong: 44). right sure answers lost 44 of 79, wrong sure answers removed 54 of 98
+    time halves, 12 cm, each group needs only an answer: sure 115 (wrong: 64). right sure answers lost 28 of 79, wrong sure answers removed 34 of 98
+    alternate sounds, 8 cm, each group fills the angle groups: sure 72 (wrong: 37). right sure answers lost 44 of 79, wrong sure answers removed 61 of 98
+    alternate sounds, 12 cm, each group fills the angle groups: sure 113 (wrong: 61). right sure answers lost 27 of 79, wrong sure answers removed 37 of 98
+    alternate sounds, 8 cm, each group needs only an answer: sure 74 (wrong: 38). right sure answers lost 43 of 79, wrong sure answers removed 60 of 98
+    alternate sounds, 12 cm, each group needs only an answer: sure 115 (wrong: 62). right sure answers lost 26 of 79, wrong sure answers removed 36 of 98
+    time halves: distance between the two places in the sure runs: right runs median 8.5 cm, 90% 25.5 cm; wrong runs median 8.7 cm. a group has too few angle groups in 13 sure runs, no answer in 0
+    alternate sounds: distance between the two places in the sure runs: right runs median 8.7 cm, 90% 19.5 cm; wrong runs median 9.5 cm. a group has too few angle groups in 3 sure runs, no answer in 0
+  error of the place, all runs: median 11.4 cm, 90% under 25.3 cm. error of the drift: median 0.8 ppm
+=== case C, offsets-38,118
+C five places of sound
+  200 runs, 57 sounds each, 10 s for the case
+  place sure up to the mirror image: 146 of 200 (wrong by more than 10 cm: 62, by more than 20 cm: 8). place sure with the side: 0 (wrong: 0)
+  split rule. present rule: sure 146 (wrong by more than 10 cm: 62)
+    time halves, 8 cm, each group fills the angle groups: sure 77 (wrong: 31). right sure answers lost 38 of 84, wrong sure answers removed 31 of 62
+    time halves, 12 cm, each group fills the angle groups: sure 92 (wrong: 38). right sure answers lost 30 of 84, wrong sure answers removed 24 of 62
+    time halves, 8 cm, each group needs only an answer: sure 99 (wrong: 38). right sure answers lost 23 of 84, wrong sure answers removed 24 of 62
+    time halves, 12 cm, each group needs only an answer: sure 122 (wrong: 49). right sure answers lost 11 of 84, wrong sure answers removed 13 of 62
+    alternate sounds, 8 cm, each group fills the angle groups: sure 72 (wrong: 29). right sure answers lost 41 of 84, wrong sure answers removed 33 of 62
+    alternate sounds, 12 cm, each group fills the angle groups: sure 93 (wrong: 41). right sure answers lost 32 of 84, wrong sure answers removed 21 of 62
+    alternate sounds, 8 cm, each group needs only an answer: sure 102 (wrong: 41). right sure answers lost 23 of 84, wrong sure answers removed 21 of 62
+    alternate sounds, 12 cm, each group needs only an answer: sure 131 (wrong: 54). right sure answers lost 7 of 84, wrong sure answers removed 8 of 62
+    time halves: distance between the two places in the sure runs: right runs median 5.4 cm, 90% 14.8 cm; wrong runs median 6.4 cm. a group has too few angle groups in 44 sure runs, no answer in 0
+    alternate sounds: distance between the two places in the sure runs: right runs median 6.0 cm, 90% 10.8 cm; wrong runs median 5.4 cm. a group has too few angle groups in 44 sure runs, no answer in 0
+  error of the place, all runs: median 9.4 cm, 90% under 19.7 cm. error of the drift: median 0.4 ppm
+=== case C, offsets118,-38
+C five places of sound
+  200 runs, 57 sounds each, 10 s for the case
+  place sure up to the mirror image: 100 of 200 (wrong by more than 10 cm: 78, by more than 20 cm: 32). place sure with the side: 0 (wrong: 0)
+  split rule. present rule: sure 100 (wrong by more than 10 cm: 78)
+    time halves, 8 cm, each group fills the angle groups: sure 29 (wrong: 24). right sure answers lost 17 of 22, wrong sure answers removed 54 of 78
+    time halves, 12 cm, each group fills the angle groups: sure 36 (wrong: 28). right sure answers lost 14 of 22, wrong sure answers removed 50 of 78
+    time halves, 8 cm, each group needs only an answer: sure 54 (wrong: 41). right sure answers lost 9 of 22, wrong sure answers removed 37 of 78
+    time halves, 12 cm, each group needs only an answer: sure 65 (wrong: 49). right sure answers lost 6 of 22, wrong sure answers removed 29 of 78
+    alternate sounds, 8 cm, each group fills the angle groups: sure 29 (wrong: 23). right sure answers lost 16 of 22, wrong sure answers removed 55 of 78
+    alternate sounds, 12 cm, each group fills the angle groups: sure 37 (wrong: 27). right sure answers lost 12 of 22, wrong sure answers removed 51 of 78
+    alternate sounds, 8 cm, each group needs only an answer: sure 57 (wrong: 45). right sure answers lost 10 of 22, wrong sure answers removed 33 of 78
+    alternate sounds, 12 cm, each group needs only an answer: sure 73 (wrong: 55). right sure answers lost 4 of 22, wrong sure answers removed 23 of 78
+    time halves: distance between the two places in the sure runs: right runs median 7.5 cm, 90% 34.6 cm; wrong runs median 7.5 cm. a group has too few angle groups in 48 sure runs, no answer in 0
+    alternate sounds: distance between the two places in the sure runs: right runs median 5.4 cm, 90% 16.6 cm; wrong runs median 6.7 cm. a group has too few angle groups in 51 sure runs, no answer in 0
+  error of the place, all runs: median 14.9 cm, 90% under 32.1 cm. error of the drift: median 0.4 ppm
+=== L1, base
+L1 five sources, UWB, four places of the watch
+  place 1: sure 180 (wrong by more than 10 cm: 2), likely 20, median error 2.4 cm, with the old clock 0. wrong assumed side found: -, right side turned by error: 0%
+    split rule. present rule: sure 180 (wrong by more than 10 cm: 2)
+      time halves, 8 cm, each group fills the angle groups: sure 127 (wrong: 0). right sure answers lost 51 of 178, wrong sure answers removed 2 of 2
+      time halves, 12 cm, each group fills the angle groups: sure 131 (wrong: 0). right sure answers lost 47 of 178, wrong sure answers removed 2 of 2
+      time halves, 8 cm, each group needs only an answer: sure 166 (wrong: 0). right sure answers lost 12 of 178, wrong sure answers removed 2 of 2
+      time halves, 12 cm, each group needs only an answer: sure 171 (wrong: 0). right sure answers lost 7 of 178, wrong sure answers removed 2 of 2
+      alternate sounds, 8 cm, each group fills the angle groups: sure 136 (wrong: 0). right sure answers lost 42 of 178, wrong sure answers removed 2 of 2
+      alternate sounds, 12 cm, each group fills the angle groups: sure 151 (wrong: 0). right sure answers lost 27 of 178, wrong sure answers removed 2 of 2
+      alternate sounds, 8 cm, each group needs only an answer: sure 159 (wrong: 1). right sure answers lost 20 of 178, wrong sure answers removed 1 of 2
+      alternate sounds, 12 cm, each group needs only an answer: sure 174 (wrong: 1). right sure answers lost 5 of 178, wrong sure answers removed 1 of 2
+      time halves: distance between the two places in the sure runs: right runs median 4.2 cm, 90% 7.5 cm; wrong runs median 29.1 cm. a group has too few angle groups in 43 sure runs, no answer in 0
+      alternate sounds: distance between the two places in the sure runs: right runs median 4.5 cm, 90% 8.1 cm; wrong runs median 20.8 cm. a group has too few angle groups in 24 sure runs, no answer in 0
+  place 2: sure 45 (wrong by more than 10 cm: 1), likely 107, median error 4.6 cm, with the old clock 180. wrong assumed side found: 72%, right side turned by error: 4%
+    split rule. present rule: sure 45 (wrong by more than 10 cm: 1)
+      time halves, 8 cm, each group fills the angle groups: sure 34 (wrong: 0). right sure answers lost 10 of 44, wrong sure answers removed 1 of 1
+      time halves, 12 cm, each group fills the angle groups: sure 41 (wrong: 0). right sure answers lost 3 of 44, wrong sure answers removed 1 of 1
+      time halves, 8 cm, each group needs only an answer: sure 34 (wrong: 0). right sure answers lost 10 of 44, wrong sure answers removed 1 of 1
+      time halves, 12 cm, each group needs only an answer: sure 41 (wrong: 0). right sure answers lost 3 of 44, wrong sure answers removed 1 of 1
+      alternate sounds, 8 cm, each group fills the angle groups: sure 29 (wrong: 0). right sure answers lost 15 of 44, wrong sure answers removed 1 of 1
+      alternate sounds, 12 cm, each group fills the angle groups: sure 39 (wrong: 1). right sure answers lost 6 of 44, wrong sure answers removed 0 of 1
+      alternate sounds, 8 cm, each group needs only an answer: sure 29 (wrong: 0). right sure answers lost 15 of 44, wrong sure answers removed 1 of 1
+      alternate sounds, 12 cm, each group needs only an answer: sure 39 (wrong: 1). right sure answers lost 6 of 44, wrong sure answers removed 0 of 1
+      time halves: distance between the two places in the sure runs: right runs median 4.7 cm, 90% 10.9 cm; wrong runs median 14.2 cm. a group has too few angle groups in 0 sure runs, no answer in 0
+      alternate sounds: distance between the two places in the sure runs: right runs median 6.2 cm, 90% 20.4 cm; wrong runs median 11.4 cm. a group has too few angle groups in 0 sure runs, no answer in 0
+  place 3: sure 65 (wrong by more than 10 cm: 0), likely 97, median error 3.8 cm, with the old clock 180. wrong assumed side found: 72%, right side turned by error: 1%
+    split rule. present rule: sure 65 (wrong by more than 10 cm: 0)
+      time halves, 8 cm, each group fills the angle groups: sure 41 (wrong: 0). right sure answers lost 24 of 65, wrong sure answers removed 0 of 0
+      time halves, 12 cm, each group fills the angle groups: sure 58 (wrong: 0). right sure answers lost 7 of 65, wrong sure answers removed 0 of 0
+      time halves, 8 cm, each group needs only an answer: sure 41 (wrong: 0). right sure answers lost 24 of 65, wrong sure answers removed 0 of 0
+      time halves, 12 cm, each group needs only an answer: sure 58 (wrong: 0). right sure answers lost 7 of 65, wrong sure answers removed 0 of 0
+      alternate sounds, 8 cm, each group fills the angle groups: sure 44 (wrong: 0). right sure answers lost 21 of 65, wrong sure answers removed 0 of 0
+      alternate sounds, 12 cm, each group fills the angle groups: sure 58 (wrong: 0). right sure answers lost 7 of 65, wrong sure answers removed 0 of 0
+      alternate sounds, 8 cm, each group needs only an answer: sure 44 (wrong: 0). right sure answers lost 21 of 65, wrong sure answers removed 0 of 0
+      alternate sounds, 12 cm, each group needs only an answer: sure 58 (wrong: 0). right sure answers lost 7 of 65, wrong sure answers removed 0 of 0
+      time halves: distance between the two places in the sure runs: right runs median 6.2 cm, 90% 12.1 cm; wrong runs median nan cm. a group has too few angle groups in 0 sure runs, no answer in 0
+      alternate sounds: distance between the two places in the sure runs: right runs median 6.4 cm, 90% 13.5 cm; wrong runs median nan cm. a group has too few angle groups in 0 sure runs, no answer in 0
+  place 4: sure 68 (wrong by more than 10 cm: 0), likely 97, median error 4.1 cm, with the old clock 180. wrong assumed side found: 72%, right side turned by error: 3%
+    split rule. present rule: sure 68 (wrong by more than 10 cm: 0)
+      time halves, 8 cm, each group fills the angle groups: sure 49 (wrong: 0). right sure answers lost 19 of 68, wrong sure answers removed 0 of 0
+      time halves, 12 cm, each group fills the angle groups: sure 59 (wrong: 0). right sure answers lost 9 of 68, wrong sure answers removed 0 of 0
+      time halves, 8 cm, each group needs only an answer: sure 49 (wrong: 0). right sure answers lost 19 of 68, wrong sure answers removed 0 of 0
+      time halves, 12 cm, each group needs only an answer: sure 59 (wrong: 0). right sure answers lost 9 of 68, wrong sure answers removed 0 of 0
+      alternate sounds, 8 cm, each group fills the angle groups: sure 50 (wrong: 0). right sure answers lost 18 of 68, wrong sure answers removed 0 of 0
+      alternate sounds, 12 cm, each group fills the angle groups: sure 58 (wrong: 0). right sure answers lost 10 of 68, wrong sure answers removed 0 of 0
+      alternate sounds, 8 cm, each group needs only an answer: sure 50 (wrong: 0). right sure answers lost 18 of 68, wrong sure answers removed 0 of 0
+      alternate sounds, 12 cm, each group needs only an answer: sure 58 (wrong: 0). right sure answers lost 10 of 68, wrong sure answers removed 0 of 0
+      time halves: distance between the two places in the sure runs: right runs median 6.2 cm, 90% 16.6 cm; wrong runs median nan cm. a group has too few angle groups in 0 sure runs, no answer in 0
+      alternate sounds: distance between the two places in the sure runs: right runs median 6.2 cm, 90% 16.2 cm; wrong runs median nan cm. a group has too few angle groups in 0 sure runs, no answer in 0
+=== L1, stereo-50
+L1 five sources, UWB, four places of the watch
+  place 1: sure 190 (wrong by more than 10 cm: 8), likely 6, median error 3.9 cm, with the old clock 0. wrong assumed side found: -, right side turned by error: 0%
+    split rule. present rule: sure 190 (wrong by more than 10 cm: 8)
+      time halves, 8 cm, each group fills the angle groups: sure 127 (wrong: 3). right sure answers lost 58 of 182, wrong sure answers removed 5 of 8
+      time halves, 12 cm, each group fills the angle groups: sure 149 (wrong: 4). right sure answers lost 37 of 182, wrong sure answers removed 4 of 8
+      time halves, 8 cm, each group needs only an answer: sure 142 (wrong: 3). right sure answers lost 43 of 182, wrong sure answers removed 5 of 8
+      time halves, 12 cm, each group needs only an answer: sure 168 (wrong: 4). right sure answers lost 18 of 182, wrong sure answers removed 4 of 8
+      alternate sounds, 8 cm, each group fills the angle groups: sure 135 (wrong: 4). right sure answers lost 51 of 182, wrong sure answers removed 4 of 8
+      alternate sounds, 12 cm, each group fills the angle groups: sure 161 (wrong: 5). right sure answers lost 26 of 182, wrong sure answers removed 3 of 8
+      alternate sounds, 8 cm, each group needs only an answer: sure 145 (wrong: 4). right sure answers lost 41 of 182, wrong sure answers removed 4 of 8
+      alternate sounds, 12 cm, each group needs only an answer: sure 171 (wrong: 5). right sure answers lost 16 of 182, wrong sure answers removed 3 of 8
+      time halves: distance between the two places in the sure runs: right runs median 4.7 cm, 90% 11.7 cm; wrong runs median 14.8 cm. a group has too few angle groups in 21 sure runs, no answer in 0
+      alternate sounds: distance between the two places in the sure runs: right runs median 4.7 cm, 90% 11.4 cm; wrong runs median 8.7 cm. a group has too few angle groups in 11 sure runs, no answer in 0
+  place 2: sure 47 (wrong by more than 10 cm: 4), likely 98, median error 5.5 cm, with the old clock 190. wrong assumed side found: 62%, right side turned by error: 4%
+    split rule. present rule: sure 47 (wrong by more than 10 cm: 4)
+      time halves, 8 cm, each group fills the angle groups: sure 27 (wrong: 1). right sure answers lost 17 of 43, wrong sure answers removed 3 of 4
+      time halves, 12 cm, each group fills the angle groups: sure 32 (wrong: 1). right sure answers lost 12 of 43, wrong sure answers removed 3 of 4
+      time halves, 8 cm, each group needs only an answer: sure 27 (wrong: 1). right sure answers lost 17 of 43, wrong sure answers removed 3 of 4
+      time halves, 12 cm, each group needs only an answer: sure 32 (wrong: 1). right sure answers lost 12 of 43, wrong sure answers removed 3 of 4
+      alternate sounds, 8 cm, each group fills the angle groups: sure 28 (wrong: 1). right sure answers lost 16 of 43, wrong sure answers removed 3 of 4
+      alternate sounds, 12 cm, each group fills the angle groups: sure 37 (wrong: 1). right sure answers lost 7 of 43, wrong sure answers removed 3 of 4
+      alternate sounds, 8 cm, each group needs only an answer: sure 28 (wrong: 1). right sure answers lost 16 of 43, wrong sure answers removed 3 of 4
+      alternate sounds, 12 cm, each group needs only an answer: sure 37 (wrong: 1). right sure answers lost 7 of 43, wrong sure answers removed 3 of 4
+      time halves: distance between the two places in the sure runs: right runs median 6.7 cm, 90% 27.6 cm; wrong runs median 57.5 cm. a group has too few angle groups in 0 sure runs, no answer in 0
+      alternate sounds: distance between the two places in the sure runs: right runs median 6.0 cm, 90% 18.1 cm; wrong runs median 26.2 cm. a group has too few angle groups in 0 sure runs, no answer in 0
+  place 3: sure 71 (wrong by more than 10 cm: 4), likely 92, median error 5.1 cm, with the old clock 190. wrong assumed side found: 59%, right side turned by error: 7%
+    split rule. present rule: sure 71 (wrong by more than 10 cm: 4)
+      time halves, 8 cm, each group fills the angle groups: sure 47 (wrong: 2). right sure answers lost 22 of 67, wrong sure answers removed 2 of 4
+      time halves, 12 cm, each group fills the angle groups: sure 60 (wrong: 3). right sure answers lost 10 of 67, wrong sure answers removed 1 of 4
+      time halves, 8 cm, each group needs only an answer: sure 47 (wrong: 2). right sure answers lost 22 of 67, wrong sure answers removed 2 of 4
+      time halves, 12 cm, each group needs only an answer: sure 60 (wrong: 3). right sure answers lost 10 of 67, wrong sure answers removed 1 of 4
+      alternate sounds, 8 cm, each group fills the angle groups: sure 43 (wrong: 1). right sure answers lost 25 of 67, wrong sure answers removed 3 of 4
+      alternate sounds, 12 cm, each group fills the angle groups: sure 62 (wrong: 2). right sure answers lost 7 of 67, wrong sure answers removed 2 of 4
+      alternate sounds, 8 cm, each group needs only an answer: sure 43 (wrong: 1). right sure answers lost 25 of 67, wrong sure answers removed 3 of 4
+      alternate sounds, 12 cm, each group needs only an answer: sure 62 (wrong: 2). right sure answers lost 7 of 67, wrong sure answers removed 2 of 4
+      time halves: distance between the two places in the sure runs: right runs median 6.2 cm, 90% 13.6 cm; wrong runs median 10.8 cm. a group has too few angle groups in 0 sure runs, no answer in 0
+      alternate sounds: distance between the two places in the sure runs: right runs median 6.7 cm, 90% 12.8 cm; wrong runs median 16.8 cm. a group has too few angle groups in 0 sure runs, no answer in 0
+  place 4: sure 70 (wrong by more than 10 cm: 2), likely 92, median error 5.0 cm, with the old clock 190. wrong assumed side found: 77%, right side turned by error: 11%
+    split rule. present rule: sure 70 (wrong by more than 10 cm: 2)
+      time halves, 8 cm, each group fills the angle groups: sure 40 (wrong: 1). right sure answers lost 29 of 68, wrong sure answers removed 1 of 2
+      time halves, 12 cm, each group fills the angle groups: sure 54 (wrong: 1). right sure answers lost 15 of 68, wrong sure answers removed 1 of 2
+      time halves, 8 cm, each group needs only an answer: sure 40 (wrong: 1). right sure answers lost 29 of 68, wrong sure answers removed 1 of 2
+      time halves, 12 cm, each group needs only an answer: sure 54 (wrong: 1). right sure answers lost 15 of 68, wrong sure answers removed 1 of 2
+      alternate sounds, 8 cm, each group fills the angle groups: sure 34 (wrong: 0). right sure answers lost 34 of 68, wrong sure answers removed 2 of 2
+      alternate sounds, 12 cm, each group fills the angle groups: sure 51 (wrong: 1). right sure answers lost 18 of 68, wrong sure answers removed 1 of 2
+      alternate sounds, 8 cm, each group needs only an answer: sure 34 (wrong: 0). right sure answers lost 34 of 68, wrong sure answers removed 2 of 2
+      alternate sounds, 12 cm, each group needs only an answer: sure 51 (wrong: 1). right sure answers lost 18 of 68, wrong sure answers removed 1 of 2
+      time halves: distance between the two places in the sure runs: right runs median 7.5 cm, 90% 16.2 cm; wrong runs median 12.4 cm. a group has too few angle groups in 0 sure runs, no answer in 0
+      alternate sounds: distance between the two places in the sure runs: right runs median 8.5 cm, 90% 15.9 cm; wrong runs median 31.6 cm. a group has too few angle groups in 0 sure runs, no answer in 0
+=== L1, stereo-100
+L1 five sources, UWB, four places of the watch
+  place 1: sure 177 (wrong by more than 10 cm: 38), likely 15, median error 6.4 cm, with the old clock 0. wrong assumed side found: -, right side turned by error: 0%
+    split rule. present rule: sure 177 (wrong by more than 10 cm: 38)
+      time halves, 8 cm, each group fills the angle groups: sure 93 (wrong: 15). right sure answers lost 61 of 139, wrong sure answers removed 23 of 38
+      time halves, 12 cm, each group fills the angle groups: sure 117 (wrong: 21). right sure answers lost 43 of 139, wrong sure answers removed 17 of 38
+      time halves, 8 cm, each group needs only an answer: sure 100 (wrong: 17). right sure answers lost 56 of 139, wrong sure answers removed 21 of 38
+      time halves, 12 cm, each group needs only an answer: sure 125 (wrong: 23). right sure answers lost 37 of 139, wrong sure answers removed 15 of 38
+      alternate sounds, 8 cm, each group fills the angle groups: sure 106 (wrong: 14). right sure answers lost 47 of 139, wrong sure answers removed 24 of 38
+      alternate sounds, 12 cm, each group fills the angle groups: sure 126 (wrong: 18). right sure answers lost 31 of 139, wrong sure answers removed 20 of 38
+      alternate sounds, 8 cm, each group needs only an answer: sure 110 (wrong: 17). right sure answers lost 46 of 139, wrong sure answers removed 21 of 38
+      alternate sounds, 12 cm, each group needs only an answer: sure 132 (wrong: 22). right sure answers lost 29 of 139, wrong sure answers removed 16 of 38
+      time halves: distance between the two places in the sure runs: right runs median 6.4 cm, 90% 20.1 cm; wrong runs median 9.0 cm. a group has too few angle groups in 13 sure runs, no answer in 0
+      alternate sounds: distance between the two places in the sure runs: right runs median 6.2 cm, 90% 24.6 cm; wrong runs median 9.5 cm. a group has too few angle groups in 8 sure runs, no answer in 0
+  place 2: sure 47 (wrong by more than 10 cm: 8), likely 82, median error 7.7 cm, with the old clock 177. wrong assumed side found: 48%, right side turned by error: 15%
+    split rule. present rule: sure 47 (wrong by more than 10 cm: 8)
+      time halves, 8 cm, each group fills the angle groups: sure 27 (wrong: 5). right sure answers lost 17 of 39, wrong sure answers removed 3 of 8
+      time halves, 12 cm, each group fills the angle groups: sure 36 (wrong: 6). right sure answers lost 9 of 39, wrong sure answers removed 2 of 8
+      time halves, 8 cm, each group needs only an answer: sure 27 (wrong: 5). right sure answers lost 17 of 39, wrong sure answers removed 3 of 8
+      time halves, 12 cm, each group needs only an answer: sure 36 (wrong: 6). right sure answers lost 9 of 39, wrong sure answers removed 2 of 8
+      alternate sounds, 8 cm, each group fills the angle groups: sure 23 (wrong: 4). right sure answers lost 20 of 39, wrong sure answers removed 4 of 8
+      alternate sounds, 12 cm, each group fills the angle groups: sure 31 (wrong: 5). right sure answers lost 13 of 39, wrong sure answers removed 3 of 8
+      alternate sounds, 8 cm, each group needs only an answer: sure 23 (wrong: 4). right sure answers lost 20 of 39, wrong sure answers removed 4 of 8
+      alternate sounds, 12 cm, each group needs only an answer: sure 31 (wrong: 5). right sure answers lost 13 of 39, wrong sure answers removed 3 of 8
+      time halves: distance between the two places in the sure runs: right runs median 7.6 cm, 90% 35.0 cm; wrong runs median 7.6 cm. a group has too few angle groups in 0 sure runs, no answer in 0
+      alternate sounds: distance between the two places in the sure runs: right runs median 8.1 cm, 90% 34.2 cm; wrong runs median 9.6 cm. a group has too few angle groups in 0 sure runs, no answer in 0
+  place 3: sure 58 (wrong by more than 10 cm: 13), likely 87, median error 7.1 cm, with the old clock 177. wrong assumed side found: 23%, right side turned by error: 13%
+    split rule. present rule: sure 58 (wrong by more than 10 cm: 13)
+      time halves, 8 cm, each group fills the angle groups: sure 23 (wrong: 5). right sure answers lost 27 of 45, wrong sure answers removed 8 of 13
+      time halves, 12 cm, each group fills the angle groups: sure 39 (wrong: 7). right sure answers lost 13 of 45, wrong sure answers removed 6 of 13
+      time halves, 8 cm, each group needs only an answer: sure 23 (wrong: 5). right sure answers lost 27 of 45, wrong sure answers removed 8 of 13
+      time halves, 12 cm, each group needs only an answer: sure 39 (wrong: 7). right sure answers lost 13 of 45, wrong sure answers removed 6 of 13
+      alternate sounds, 8 cm, each group fills the angle groups: sure 32 (wrong: 7). right sure answers lost 20 of 45, wrong sure answers removed 6 of 13
+      alternate sounds, 12 cm, each group fills the angle groups: sure 44 (wrong: 10). right sure answers lost 11 of 45, wrong sure answers removed 3 of 13
+      alternate sounds, 8 cm, each group needs only an answer: sure 32 (wrong: 7). right sure answers lost 20 of 45, wrong sure answers removed 6 of 13
+      alternate sounds, 12 cm, each group needs only an answer: sure 44 (wrong: 10). right sure answers lost 11 of 45, wrong sure answers removed 3 of 13
+      time halves: distance between the two places in the sure runs: right runs median 8.7 cm, 90% 25.0 cm; wrong runs median 9.6 cm. a group has too few angle groups in 0 sure runs, no answer in 0
+      alternate sounds: distance between the two places in the sure runs: right runs median 7.5 cm, 90% 26.7 cm; wrong runs median 7.6 cm. a group has too few angle groups in 0 sure runs, no answer in 0
+  place 4: sure 42 (wrong by more than 10 cm: 6), likely 92, median error 7.3 cm, with the old clock 177. wrong assumed side found: 49%, right side turned by error: 23%
+    split rule. present rule: sure 42 (wrong by more than 10 cm: 6)
+      time halves, 8 cm, each group fills the angle groups: sure 23 (wrong: 3). right sure answers lost 16 of 36, wrong sure answers removed 3 of 6
+      time halves, 12 cm, each group fills the angle groups: sure 30 (wrong: 3). right sure answers lost 9 of 36, wrong sure answers removed 3 of 6
+      time halves, 8 cm, each group needs only an answer: sure 23 (wrong: 3). right sure answers lost 16 of 36, wrong sure answers removed 3 of 6
+      time halves, 12 cm, each group needs only an answer: sure 30 (wrong: 3). right sure answers lost 9 of 36, wrong sure answers removed 3 of 6
+      alternate sounds, 8 cm, each group fills the angle groups: sure 20 (wrong: 4). right sure answers lost 20 of 36, wrong sure answers removed 2 of 6
+      alternate sounds, 12 cm, each group fills the angle groups: sure 29 (wrong: 4). right sure answers lost 11 of 36, wrong sure answers removed 2 of 6
+      alternate sounds, 8 cm, each group needs only an answer: sure 20 (wrong: 4). right sure answers lost 20 of 36, wrong sure answers removed 2 of 6
+      alternate sounds, 12 cm, each group needs only an answer: sure 29 (wrong: 4). right sure answers lost 11 of 36, wrong sure answers removed 2 of 6
+      time halves: distance between the two places in the sure runs: right runs median 7.5 cm, 90% 16.2 cm; wrong runs median 12.1 cm. a group has too few angle groups in 0 sure runs, no answer in 0
+      alternate sounds: distance between the two places in the sure runs: right runs median 9.1 cm, 90% 24.0 cm; wrong runs median 6.7 cm. a group has too few angle groups in 0 sure runs, no answer in 0
+=== L1, stereo-150
+L1 five sources, UWB, four places of the watch
+  place 1: sure 160 (wrong by more than 10 cm: 68), likely 28, median error 9.3 cm, with the old clock 0. wrong assumed side found: -, right side turned by error: 0%
+    split rule. present rule: sure 160 (wrong by more than 10 cm: 68)
+      time halves, 8 cm, each group fills the angle groups: sure 78 (wrong: 29). right sure answers lost 43 of 92, wrong sure answers removed 39 of 68
+      time halves, 12 cm, each group fills the angle groups: sure 104 (wrong: 41). right sure answers lost 29 of 92, wrong sure answers removed 27 of 68
+      time halves, 8 cm, each group needs only an answer: sure 80 (wrong: 30). right sure answers lost 42 of 92, wrong sure answers removed 38 of 68
+      time halves, 12 cm, each group needs only an answer: sure 108 (wrong: 43). right sure answers lost 27 of 92, wrong sure answers removed 25 of 68
+      alternate sounds, 8 cm, each group fills the angle groups: sure 85 (wrong: 29). right sure answers lost 36 of 92, wrong sure answers removed 39 of 68
+      alternate sounds, 12 cm, each group fills the angle groups: sure 110 (wrong: 42). right sure answers lost 24 of 92, wrong sure answers removed 26 of 68
+      alternate sounds, 8 cm, each group needs only an answer: sure 85 (wrong: 29). right sure answers lost 36 of 92, wrong sure answers removed 39 of 68
+      alternate sounds, 12 cm, each group needs only an answer: sure 110 (wrong: 42). right sure answers lost 24 of 92, wrong sure answers removed 26 of 68
+      time halves: distance between the two places in the sure runs: right runs median 7.5 cm, 90% 25.5 cm; wrong runs median 8.7 cm. a group has too few angle groups in 4 sure runs, no answer in 0
+      alternate sounds: distance between the two places in the sure runs: right runs median 6.7 cm, 90% 24.6 cm; wrong runs median 9.5 cm. a group has too few angle groups in 0 sure runs, no answer in 0
+  place 2: sure 35 (wrong by more than 10 cm: 11), likely 97, median error 9.9 cm, with the old clock 160. wrong assumed side found: 40%, right side turned by error: 13%
+    split rule. present rule: sure 35 (wrong by more than 10 cm: 11)
+      time halves, 8 cm, each group fills the angle groups: sure 19 (wrong: 4). right sure answers lost 9 of 24, wrong sure answers removed 7 of 11
+      time halves, 12 cm, each group fills the angle groups: sure 28 (wrong: 8). right sure answers lost 4 of 24, wrong sure answers removed 3 of 11
+      time halves, 8 cm, each group needs only an answer: sure 19 (wrong: 4). right sure answers lost 9 of 24, wrong sure answers removed 7 of 11
+      time halves, 12 cm, each group needs only an answer: sure 28 (wrong: 8). right sure answers lost 4 of 24, wrong sure answers removed 3 of 11
+      alternate sounds, 8 cm, each group fills the angle groups: sure 19 (wrong: 6). right sure answers lost 11 of 24, wrong sure answers removed 5 of 11
+      alternate sounds, 12 cm, each group fills the angle groups: sure 24 (wrong: 8). right sure answers lost 8 of 24, wrong sure answers removed 3 of 11
+      alternate sounds, 8 cm, each group needs only an answer: sure 19 (wrong: 6). right sure answers lost 11 of 24, wrong sure answers removed 5 of 11
+      alternate sounds, 12 cm, each group needs only an answer: sure 24 (wrong: 8). right sure answers lost 8 of 24, wrong sure answers removed 3 of 11
+      time halves: distance between the two places in the sure runs: right runs median 6.4 cm, 90% 17.1 cm; wrong runs median 10.1 cm. a group has too few angle groups in 0 sure runs, no answer in 0
+      alternate sounds: distance between the two places in the sure runs: right runs median 7.6 cm, 90% 48.4 cm; wrong runs median 7.6 cm. a group has too few angle groups in 0 sure runs, no answer in 0
+  place 3: sure 29 (wrong by more than 10 cm: 9), likely 99, median error 10.2 cm, with the old clock 160. wrong assumed side found: 25%, right side turned by error: 20%
+    split rule. present rule: sure 29 (wrong by more than 10 cm: 9)
+      time halves, 8 cm, each group fills the angle groups: sure 7 (wrong: 2). right sure answers lost 15 of 20, wrong sure answers removed 7 of 9
+      time halves, 12 cm, each group fills the angle groups: sure 17 (wrong: 6). right sure answers lost 9 of 20, wrong sure answers removed 3 of 9
+      time halves, 8 cm, each group needs only an answer: sure 7 (wrong: 2). right sure answers lost 15 of 20, wrong sure answers removed 7 of 9
+      time halves, 12 cm, each group needs only an answer: sure 17 (wrong: 6). right sure answers lost 9 of 20, wrong sure answers removed 3 of 9
+      alternate sounds, 8 cm, each group fills the angle groups: sure 18 (wrong: 6). right sure answers lost 8 of 20, wrong sure answers removed 3 of 9
+      alternate sounds, 12 cm, each group fills the angle groups: sure 22 (wrong: 7). right sure answers lost 5 of 20, wrong sure answers removed 2 of 9
+      alternate sounds, 8 cm, each group needs only an answer: sure 18 (wrong: 6). right sure answers lost 8 of 20, wrong sure answers removed 3 of 9
+      alternate sounds, 12 cm, each group needs only an answer: sure 22 (wrong: 7). right sure answers lost 5 of 20, wrong sure answers removed 2 of 9
+      time halves: distance between the two places in the sure runs: right runs median 10.9 cm, 90% 42.1 cm; wrong runs median 9.0 cm. a group has too few angle groups in 0 sure runs, no answer in 0
+      alternate sounds: distance between the two places in the sure runs: right runs median 7.5 cm, 90% 39.4 cm; wrong runs median 7.5 cm. a group has too few angle groups in 0 sure runs, no answer in 0
+  place 4: sure 27 (wrong by more than 10 cm: 14), likely 98, median error 10.9 cm, with the old clock 160. wrong assumed side found: 32%, right side turned by error: 16%
+    split rule. present rule: sure 27 (wrong by more than 10 cm: 14)
+      time halves, 8 cm, each group fills the angle groups: sure 12 (wrong: 7). right sure answers lost 8 of 13, wrong sure answers removed 7 of 14
+      time halves, 12 cm, each group fills the angle groups: sure 19 (wrong: 11). right sure answers lost 5 of 13, wrong sure answers removed 3 of 14
+      time halves, 8 cm, each group needs only an answer: sure 12 (wrong: 7). right sure answers lost 8 of 13, wrong sure answers removed 7 of 14
+      time halves, 12 cm, each group needs only an answer: sure 19 (wrong: 11). right sure answers lost 5 of 13, wrong sure answers removed 3 of 14
+      alternate sounds, 8 cm, each group fills the angle groups: sure 12 (wrong: 7). right sure answers lost 8 of 13, wrong sure answers removed 7 of 14
+      alternate sounds, 12 cm, each group fills the angle groups: sure 19 (wrong: 10). right sure answers lost 4 of 13, wrong sure answers removed 4 of 14
+      alternate sounds, 8 cm, each group needs only an answer: sure 12 (wrong: 7). right sure answers lost 8 of 13, wrong sure answers removed 7 of 14
+      alternate sounds, 12 cm, each group needs only an answer: sure 19 (wrong: 10). right sure answers lost 4 of 13, wrong sure answers removed 4 of 14
+      time halves: distance between the two places in the sure runs: right runs median 10.1 cm, 90% 34.5 cm; wrong runs median 8.7 cm. a group has too few angle groups in 0 sure runs, no answer in 0
+      alternate sounds: distance between the two places in the sure runs: right runs median 9.5 cm, 90% 46.7 cm; wrong runs median 8.1 cm. a group has too few angle groups in 0 sure runs, no answer in 0
+=== L1, offsets-38,118
+L1 five sources, UWB, four places of the watch
+  place 1: sure 168 (wrong by more than 10 cm: 46), likely 31, median error 7.5 cm, with the old clock 0. wrong assumed side found: -, right side turned by error: 0%
+    split rule. present rule: sure 168 (wrong by more than 10 cm: 46)
+      time halves, 8 cm, each group fills the angle groups: sure 114 (wrong: 33). right sure answers lost 41 of 122, wrong sure answers removed 13 of 46
+      time halves, 12 cm, each group fills the angle groups: sure 128 (wrong: 37). right sure answers lost 31 of 122, wrong sure answers removed 9 of 46
+      time halves, 8 cm, each group needs only an answer: sure 148 (wrong: 41). right sure answers lost 15 of 122, wrong sure answers removed 5 of 46
+      time halves, 12 cm, each group needs only an answer: sure 164 (wrong: 45). right sure answers lost 3 of 122, wrong sure answers removed 1 of 46
+      alternate sounds, 8 cm, each group fills the angle groups: sure 110 (wrong: 26). right sure answers lost 38 of 122, wrong sure answers removed 20 of 46
+      alternate sounds, 12 cm, each group fills the angle groups: sure 125 (wrong: 33). right sure answers lost 30 of 122, wrong sure answers removed 13 of 46
+      alternate sounds, 8 cm, each group needs only an answer: sure 136 (wrong: 33). right sure answers lost 19 of 122, wrong sure answers removed 13 of 46
+      alternate sounds, 12 cm, each group needs only an answer: sure 154 (wrong: 41). right sure answers lost 9 of 122, wrong sure answers removed 5 of 46
+      time halves: distance between the two places in the sure runs: right runs median 4.2 cm, 90% 8.7 cm; wrong runs median 3.4 cm. a group has too few angle groups in 37 sure runs, no answer in 0
+      alternate sounds: distance between the two places in the sure runs: right runs median 4.5 cm, 90% 10.8 cm; wrong runs median 5.4 cm. a group has too few angle groups in 31 sure runs, no answer in 0
+  place 2: sure 34 (wrong by more than 10 cm: 14), likely 102, median error 8.6 cm, with the old clock 168. wrong assumed side found: 76%, right side turned by error: 6%
+    split rule. present rule: sure 34 (wrong by more than 10 cm: 14)
+      time halves, 8 cm, each group fills the angle groups: sure 20 (wrong: 7). right sure answers lost 7 of 20, wrong sure answers removed 7 of 14
+      time halves, 12 cm, each group fills the angle groups: sure 29 (wrong: 13). right sure answers lost 4 of 20, wrong sure answers removed 1 of 14
+      time halves, 8 cm, each group needs only an answer: sure 20 (wrong: 7). right sure answers lost 7 of 20, wrong sure answers removed 7 of 14
+      time halves, 12 cm, each group needs only an answer: sure 29 (wrong: 13). right sure answers lost 4 of 20, wrong sure answers removed 1 of 14
+      alternate sounds, 8 cm, each group fills the angle groups: sure 20 (wrong: 11). right sure answers lost 11 of 20, wrong sure answers removed 3 of 14
+      alternate sounds, 12 cm, each group fills the angle groups: sure 27 (wrong: 13). right sure answers lost 6 of 20, wrong sure answers removed 1 of 14
+      alternate sounds, 8 cm, each group needs only an answer: sure 20 (wrong: 11). right sure answers lost 11 of 20, wrong sure answers removed 3 of 14
+      alternate sounds, 12 cm, each group needs only an answer: sure 27 (wrong: 13). right sure answers lost 6 of 20, wrong sure answers removed 1 of 14
+      time halves: distance between the two places in the sure runs: right runs median 6.7 cm, 90% 21.3 cm; wrong runs median 8.7 cm. a group has too few angle groups in 0 sure runs, no answer in 0
+      alternate sounds: distance between the two places in the sure runs: right runs median 9.5 cm, 90% 19.6 cm; wrong runs median 4.7 cm. a group has too few angle groups in 0 sure runs, no answer in 0
+  place 3: sure 39 (wrong by more than 10 cm: 9), likely 117, median error 7.1 cm, with the old clock 168. wrong assumed side found: 73%, right side turned by error: 8%
+    split rule. present rule: sure 39 (wrong by more than 10 cm: 9)
+      time halves, 8 cm, each group fills the angle groups: sure 28 (wrong: 7). right sure answers lost 9 of 30, wrong sure answers removed 2 of 9
+      time halves, 12 cm, each group fills the angle groups: sure 32 (wrong: 7). right sure answers lost 5 of 30, wrong sure answers removed 2 of 9
+      time halves, 8 cm, each group needs only an answer: sure 28 (wrong: 7). right sure answers lost 9 of 30, wrong sure answers removed 2 of 9
+      time halves, 12 cm, each group needs only an answer: sure 32 (wrong: 7). right sure answers lost 5 of 30, wrong sure answers removed 2 of 9
+      alternate sounds, 8 cm, each group fills the angle groups: sure 29 (wrong: 6). right sure answers lost 7 of 30, wrong sure answers removed 3 of 9
+      alternate sounds, 12 cm, each group fills the angle groups: sure 34 (wrong: 6). right sure answers lost 2 of 30, wrong sure answers removed 3 of 9
+      alternate sounds, 8 cm, each group needs only an answer: sure 29 (wrong: 6). right sure answers lost 7 of 30, wrong sure answers removed 3 of 9
+      alternate sounds, 12 cm, each group needs only an answer: sure 34 (wrong: 6). right sure answers lost 2 of 30, wrong sure answers removed 3 of 9
+      time halves: distance between the two places in the sure runs: right runs median 6.2 cm, 90% 13.4 cm; wrong runs median 5.4 cm. a group has too few angle groups in 0 sure runs, no answer in 0
+      alternate sounds: distance between the two places in the sure runs: right runs median 4.7 cm, 90% 11.4 cm; wrong runs median 7.5 cm. a group has too few angle groups in 0 sure runs, no answer in 0
+  place 4: sure 36 (wrong by more than 10 cm: 7), likely 106, median error 7.8 cm, with the old clock 168. wrong assumed side found: 80%, right side turned by error: 7%
+    split rule. present rule: sure 36 (wrong by more than 10 cm: 7)
+      time halves, 8 cm, each group fills the angle groups: sure 24 (wrong: 5). right sure answers lost 10 of 29, wrong sure answers removed 2 of 7
+      time halves, 12 cm, each group fills the angle groups: sure 32 (wrong: 7). right sure answers lost 4 of 29, wrong sure answers removed 0 of 7
+      time halves, 8 cm, each group needs only an answer: sure 24 (wrong: 5). right sure answers lost 10 of 29, wrong sure answers removed 2 of 7
+      time halves, 12 cm, each group needs only an answer: sure 32 (wrong: 7). right sure answers lost 4 of 29, wrong sure answers removed 0 of 7
+      alternate sounds, 8 cm, each group fills the angle groups: sure 25 (wrong: 4). right sure answers lost 8 of 29, wrong sure answers removed 3 of 7
+      alternate sounds, 12 cm, each group fills the angle groups: sure 31 (wrong: 6). right sure answers lost 4 of 29, wrong sure answers removed 1 of 7
+      alternate sounds, 8 cm, each group needs only an answer: sure 25 (wrong: 4). right sure answers lost 8 of 29, wrong sure answers removed 3 of 7
+      alternate sounds, 12 cm, each group needs only an answer: sure 31 (wrong: 6). right sure answers lost 4 of 29, wrong sure answers removed 1 of 7
+      time halves: distance between the two places in the sure runs: right runs median 6.7 cm, 90% 12.9 cm; wrong runs median 4.7 cm. a group has too few angle groups in 0 sure runs, no answer in 0
+      alternate sounds: distance between the two places in the sure runs: right runs median 4.7 cm, 90% 13.4 cm; wrong runs median 7.5 cm. a group has too few angle groups in 0 sure runs, no answer in 0
+=== L1, offsets118,-38
+L1 five sources, UWB, four places of the watch
+  place 1: sure 123 (wrong by more than 10 cm: 72), likely 73, median error 11.0 cm, with the old clock 0. wrong assumed side found: -, right side turned by error: 0%
+    split rule. present rule: sure 123 (wrong by more than 10 cm: 72)
+      time halves, 8 cm, each group fills the angle groups: sure 62 (wrong: 35). right sure answers lost 24 of 51, wrong sure answers removed 37 of 72
+      time halves, 12 cm, each group fills the angle groups: sure 64 (wrong: 35). right sure answers lost 22 of 51, wrong sure answers removed 37 of 72
+      time halves, 8 cm, each group needs only an answer: sure 99 (wrong: 57). right sure answers lost 9 of 51, wrong sure answers removed 15 of 72
+      time halves, 12 cm, each group needs only an answer: sure 108 (wrong: 61). right sure answers lost 4 of 51, wrong sure answers removed 11 of 72
+      alternate sounds, 8 cm, each group fills the angle groups: sure 57 (wrong: 30). right sure answers lost 24 of 51, wrong sure answers removed 42 of 72
+      alternate sounds, 12 cm, each group fills the angle groups: sure 66 (wrong: 37). right sure answers lost 22 of 51, wrong sure answers removed 35 of 72
+      alternate sounds, 8 cm, each group needs only an answer: sure 83 (wrong: 47). right sure answers lost 15 of 51, wrong sure answers removed 25 of 72
+      alternate sounds, 12 cm, each group needs only an answer: sure 98 (wrong: 57). right sure answers lost 10 of 51, wrong sure answers removed 15 of 72
+      time halves: distance between the two places in the sure runs: right runs median 4.7 cm, 90% 9.6 cm; wrong runs median 4.2 cm. a group has too few angle groups in 54 sure runs, no answer in 0
+      alternate sounds: distance between the two places in the sure runs: right runs median 3.4 cm, 90% 14.2 cm; wrong runs median 5.4 cm. a group has too few angle groups in 35 sure runs, no answer in 0
+  place 2: sure 29 (wrong by more than 10 cm: 17), likely 107, median error 10.2 cm, with the old clock 123. wrong assumed side found: 47%, right side turned by error: 8%
+    split rule. present rule: sure 29 (wrong by more than 10 cm: 17)
+      time halves, 8 cm, each group fills the angle groups: sure 16 (wrong: 9). right sure answers lost 5 of 12, wrong sure answers removed 8 of 17
+      time halves, 12 cm, each group fills the angle groups: sure 21 (wrong: 11). right sure answers lost 2 of 12, wrong sure answers removed 6 of 17
+      time halves, 8 cm, each group needs only an answer: sure 16 (wrong: 9). right sure answers lost 5 of 12, wrong sure answers removed 8 of 17
+      time halves, 12 cm, each group needs only an answer: sure 21 (wrong: 11). right sure answers lost 2 of 12, wrong sure answers removed 6 of 17
+      alternate sounds, 8 cm, each group fills the angle groups: sure 18 (wrong: 11). right sure answers lost 5 of 12, wrong sure answers removed 6 of 17
+      alternate sounds, 12 cm, each group fills the angle groups: sure 21 (wrong: 11). right sure answers lost 2 of 12, wrong sure answers removed 6 of 17
+      alternate sounds, 8 cm, each group needs only an answer: sure 18 (wrong: 11). right sure answers lost 5 of 12, wrong sure answers removed 6 of 17
+      alternate sounds, 12 cm, each group needs only an answer: sure 21 (wrong: 11). right sure answers lost 2 of 12, wrong sure answers removed 6 of 17
+      time halves: distance between the two places in the sure runs: right runs median 7.6 cm, 90% 60.3 cm; wrong runs median 7.6 cm. a group has too few angle groups in 0 sure runs, no answer in 0
+      alternate sounds: distance between the two places in the sure runs: right runs median 7.5 cm, 90% 55.0 cm; wrong runs median 5.4 cm. a group has too few angle groups in 0 sure runs, no answer in 0
+  place 3: sure 41 (wrong by more than 10 cm: 17), likely 97, median error 10.0 cm, with the old clock 123. wrong assumed side found: 68%, right side turned by error: 7%
+    split rule. present rule: sure 41 (wrong by more than 10 cm: 17)
+      time halves, 8 cm, each group fills the angle groups: sure 28 (wrong: 11). right sure answers lost 7 of 24, wrong sure answers removed 6 of 17
+      time halves, 12 cm, each group fills the angle groups: sure 33 (wrong: 13). right sure answers lost 4 of 24, wrong sure answers removed 4 of 17
+      time halves, 8 cm, each group needs only an answer: sure 28 (wrong: 11). right sure answers lost 7 of 24, wrong sure answers removed 6 of 17
+      time halves, 12 cm, each group needs only an answer: sure 33 (wrong: 13). right sure answers lost 4 of 24, wrong sure answers removed 4 of 17
+      alternate sounds, 8 cm, each group fills the angle groups: sure 25 (wrong: 10). right sure answers lost 9 of 24, wrong sure answers removed 7 of 17
+      alternate sounds, 12 cm, each group fills the angle groups: sure 30 (wrong: 11). right sure answers lost 5 of 24, wrong sure answers removed 6 of 17
+      alternate sounds, 8 cm, each group needs only an answer: sure 25 (wrong: 10). right sure answers lost 9 of 24, wrong sure answers removed 7 of 17
+      alternate sounds, 12 cm, each group needs only an answer: sure 30 (wrong: 11). right sure answers lost 5 of 24, wrong sure answers removed 6 of 17
+      time halves: distance between the two places in the sure runs: right runs median 5.4 cm, 90% 22.5 cm; wrong runs median 4.7 cm. a group has too few angle groups in 0 sure runs, no answer in 0
+      alternate sounds: distance between the two places in the sure runs: right runs median 7.6 cm, 90% 15.9 cm; wrong runs median 7.5 cm. a group has too few angle groups in 0 sure runs, no answer in 0
+  place 4: sure 39 (wrong by more than 10 cm: 16), likely 95, median error 10.8 cm, with the old clock 123. wrong assumed side found: 60%, right side turned by error: 17%
+    split rule. present rule: sure 39 (wrong by more than 10 cm: 16)
+      time halves, 8 cm, each group fills the angle groups: sure 26 (wrong: 8). right sure answers lost 5 of 23, wrong sure answers removed 8 of 16
+      time halves, 12 cm, each group fills the angle groups: sure 32 (wrong: 9). right sure answers lost 0 of 23, wrong sure answers removed 7 of 16
+      time halves, 8 cm, each group needs only an answer: sure 26 (wrong: 8). right sure answers lost 5 of 23, wrong sure answers removed 8 of 16
+      time halves, 12 cm, each group needs only an answer: sure 32 (wrong: 9). right sure answers lost 0 of 23, wrong sure answers removed 7 of 16
+      alternate sounds, 8 cm, each group fills the angle groups: sure 27 (wrong: 12). right sure answers lost 8 of 23, wrong sure answers removed 4 of 16
+      alternate sounds, 12 cm, each group fills the angle groups: sure 30 (wrong: 13). right sure answers lost 6 of 23, wrong sure answers removed 3 of 16
+      alternate sounds, 8 cm, each group needs only an answer: sure 27 (wrong: 12). right sure answers lost 8 of 23, wrong sure answers removed 4 of 16
+      alternate sounds, 12 cm, each group needs only an answer: sure 30 (wrong: 13). right sure answers lost 6 of 23, wrong sure answers removed 3 of 16
+      time halves: distance between the two places in the sure runs: right runs median 5.4 cm, 90% 10.9 cm; wrong runs median 8.1 cm. a group has too few angle groups in 0 sure runs, no answer in 0
+      alternate sounds: distance between the two places in the sure runs: right runs median 6.0 cm, 90% 24.4 cm; wrong runs median 6.2 cm. a group has too few angle groups in 0 sure runs, no answer in 0
+=== case C with 5 minutes (95 sounds), base
+C five places of sound (record of 300 s)
+  200 runs, 95 sounds each, 18 s for the case
+  place sure up to the mirror image: 186 of 200 (wrong by more than 10 cm: 2, by more than 20 cm: 0). place sure with the side: 0 (wrong: 0)
+  split rule. present rule: sure 186 (wrong by more than 10 cm: 2)
+    time halves, 8 cm, each group fills the angle groups: sure 157 (wrong: 2). right sure answers lost 29 of 184, wrong sure answers removed 0 of 2
+    time halves, 12 cm, each group fills the angle groups: sure 165 (wrong: 2). right sure answers lost 21 of 184, wrong sure answers removed 0 of 2
+    time halves, 8 cm, each group needs only an answer: sure 169 (wrong: 2). right sure answers lost 17 of 184, wrong sure answers removed 0 of 2
+    time halves, 12 cm, each group needs only an answer: sure 179 (wrong: 2). right sure answers lost 7 of 184, wrong sure answers removed 0 of 2
+    alternate sounds, 8 cm, each group fills the angle groups: sure 155 (wrong: 2). right sure answers lost 31 of 184, wrong sure answers removed 0 of 2
+    alternate sounds, 12 cm, each group fills the angle groups: sure 166 (wrong: 2). right sure answers lost 20 of 184, wrong sure answers removed 0 of 2
+    alternate sounds, 8 cm, each group needs only an answer: sure 173 (wrong: 2). right sure answers lost 13 of 184, wrong sure answers removed 0 of 2
+    alternate sounds, 12 cm, each group needs only an answer: sure 184 (wrong: 2). right sure answers lost 2 of 184, wrong sure answers removed 0 of 2
+    time halves: distance between the two places in the sure runs: right runs median 3.4 cm, 90% 7.6 cm; wrong runs median 4.2 cm. a group has too few angle groups in 14 sure runs, no answer in 0
+    alternate sounds: distance between the two places in the sure runs: right runs median 3.0 cm, 90% 6.7 cm; wrong runs median 4.5 cm. a group has too few angle groups in 18 sure runs, no answer in 0
+  error of the place, all runs: median 2.8 cm, 90% under 5.7 cm. error of the drift: median 0.1 ppm
+=== case C with 5 minutes (95 sounds), stereo-50
+C five places of sound (record of 300 s)
+  200 runs, 95 sounds each, 18 s for the case
+  place sure up to the mirror image: 194 of 200 (wrong by more than 10 cm: 16, by more than 20 cm: 2). place sure with the side: 0 (wrong: 0)
+  split rule. present rule: sure 194 (wrong by more than 10 cm: 16)
+    time halves, 8 cm, each group fills the angle groups: sure 159 (wrong: 8). right sure answers lost 27 of 178, wrong sure answers removed 8 of 16
+    time halves, 12 cm, each group fills the angle groups: sure 179 (wrong: 13). right sure answers lost 12 of 178, wrong sure answers removed 3 of 16
+    time halves, 8 cm, each group needs only an answer: sure 159 (wrong: 8). right sure answers lost 27 of 178, wrong sure answers removed 8 of 16
+    time halves, 12 cm, each group needs only an answer: sure 179 (wrong: 13). right sure answers lost 12 of 178, wrong sure answers removed 3 of 16
+    alternate sounds, 8 cm, each group fills the angle groups: sure 166 (wrong: 7). right sure answers lost 19 of 178, wrong sure answers removed 9 of 16
+    alternate sounds, 12 cm, each group fills the angle groups: sure 183 (wrong: 10). right sure answers lost 5 of 178, wrong sure answers removed 6 of 16
+    alternate sounds, 8 cm, each group needs only an answer: sure 166 (wrong: 7). right sure answers lost 19 of 178, wrong sure answers removed 9 of 16
+    alternate sounds, 12 cm, each group needs only an answer: sure 183 (wrong: 10). right sure answers lost 5 of 178, wrong sure answers removed 6 of 16
+    time halves: distance between the two places in the sure runs: right runs median 4.5 cm, 90% 9.1 cm; wrong runs median 8.1 cm. a group has too few angle groups in 0 sure runs, no answer in 0
+    alternate sounds: distance between the two places in the sure runs: right runs median 3.4 cm, 90% 8.7 cm; wrong runs median 9.0 cm. a group has too few angle groups in 0 sure runs, no answer in 0
+  error of the place, all runs: median 4.7 cm, 90% under 9.9 cm. error of the drift: median 0.2 ppm
+=== case C with 5 minutes (95 sounds), stereo-100
+C five places of sound (record of 300 s)
+  200 runs, 95 sounds each, 18 s for the case
+  place sure up to the mirror image: 195 of 200 (wrong by more than 10 cm: 67, by more than 20 cm: 8). place sure with the side: 0 (wrong: 0)
+  split rule. present rule: sure 195 (wrong by more than 10 cm: 67)
+    time halves, 8 cm, each group fills the angle groups: sure 134 (wrong: 42). right sure answers lost 36 of 128, wrong sure answers removed 25 of 67
+    time halves, 12 cm, each group fills the angle groups: sure 159 (wrong: 48). right sure answers lost 17 of 128, wrong sure answers removed 19 of 67
+    time halves, 8 cm, each group needs only an answer: sure 134 (wrong: 42). right sure answers lost 36 of 128, wrong sure answers removed 25 of 67
+    time halves, 12 cm, each group needs only an answer: sure 159 (wrong: 48). right sure answers lost 17 of 128, wrong sure answers removed 19 of 67
+    alternate sounds, 8 cm, each group fills the angle groups: sure 149 (wrong: 45). right sure answers lost 24 of 128, wrong sure answers removed 22 of 67
+    alternate sounds, 12 cm, each group fills the angle groups: sure 173 (wrong: 56). right sure answers lost 11 of 128, wrong sure answers removed 11 of 67
+    alternate sounds, 8 cm, each group needs only an answer: sure 149 (wrong: 45). right sure answers lost 24 of 128, wrong sure answers removed 22 of 67
+    alternate sounds, 12 cm, each group needs only an answer: sure 173 (wrong: 56). right sure answers lost 11 of 128, wrong sure answers removed 11 of 67
+    time halves: distance between the two places in the sure runs: right runs median 5.4 cm, 90% 13.4 cm; wrong runs median 7.5 cm. a group has too few angle groups in 0 sure runs, no answer in 0
+    alternate sounds: distance between the two places in the sure runs: right runs median 4.7 cm, 90% 10.8 cm; wrong runs median 5.4 cm. a group has too few angle groups in 0 sure runs, no answer in 0
+  error of the place, all runs: median 7.8 cm, 90% under 16.5 cm. error of the drift: median 0.3 ppm
+=== case C with 5 minutes (95 sounds), stereo-150
+C five places of sound (record of 300 s)
+  200 runs, 95 sounds each, 19 s for the case
+  place sure up to the mirror image: 189 of 200 (wrong by more than 10 cm: 107, by more than 20 cm: 20). place sure with the side: 0 (wrong: 0)
+  split rule. present rule: sure 189 (wrong by more than 10 cm: 107)
+    time halves, 8 cm, each group fills the angle groups: sure 108 (wrong: 61). right sure answers lost 35 of 82, wrong sure answers removed 46 of 107
+    time halves, 12 cm, each group fills the angle groups: sure 151 (wrong: 84). right sure answers lost 15 of 82, wrong sure answers removed 23 of 107
+    time halves, 8 cm, each group needs only an answer: sure 108 (wrong: 61). right sure answers lost 35 of 82, wrong sure answers removed 46 of 107
+    time halves, 12 cm, each group needs only an answer: sure 151 (wrong: 84). right sure answers lost 15 of 82, wrong sure answers removed 23 of 107
+    alternate sounds, 8 cm, each group fills the angle groups: sure 123 (wrong: 63). right sure answers lost 22 of 82, wrong sure answers removed 44 of 107
+    alternate sounds, 12 cm, each group fills the angle groups: sure 165 (wrong: 91). right sure answers lost 8 of 82, wrong sure answers removed 16 of 107
+    alternate sounds, 8 cm, each group needs only an answer: sure 123 (wrong: 63). right sure answers lost 22 of 82, wrong sure answers removed 44 of 107
+    alternate sounds, 12 cm, each group needs only an answer: sure 165 (wrong: 91). right sure answers lost 8 of 82, wrong sure answers removed 16 of 107
+    time halves: distance between the two places in the sure runs: right runs median 6.7 cm, 90% 15.4 cm; wrong runs median 6.7 cm. a group has too few angle groups in 0 sure runs, no answer in 0
+    alternate sounds: distance between the two places in the sure runs: right runs median 4.7 cm, 90% 11.4 cm; wrong runs median 6.7 cm. a group has too few angle groups in 0 sure runs, no answer in 0
+  error of the place, all runs: median 11.5 cm, 90% under 20.8 cm. error of the drift: median 0.4 ppm
+=== case C with 5 minutes (95 sounds), offsets-38,118
+C five places of sound (record of 300 s)
+  200 runs, 95 sounds each, 18 s for the case
+  place sure up to the mirror image: 166 of 200 (wrong by more than 10 cm: 65, by more than 20 cm: 6). place sure with the side: 0 (wrong: 0)
+  split rule. present rule: sure 166 (wrong by more than 10 cm: 65)
+    time halves, 8 cm, each group fills the angle groups: sure 135 (wrong: 51). right sure answers lost 17 of 101, wrong sure answers removed 14 of 65
+    time halves, 12 cm, each group fills the angle groups: sure 147 (wrong: 57). right sure answers lost 11 of 101, wrong sure answers removed 8 of 65
+    time halves, 8 cm, each group needs only an answer: sure 145 (wrong: 54). right sure answers lost 10 of 101, wrong sure answers removed 11 of 65
+    time halves, 12 cm, each group needs only an answer: sure 157 (wrong: 60). right sure answers lost 4 of 101, wrong sure answers removed 5 of 65
+    alternate sounds, 8 cm, each group fills the angle groups: sure 154 (wrong: 57). right sure answers lost 4 of 101, wrong sure answers removed 8 of 65
+    alternate sounds, 12 cm, each group fills the angle groups: sure 156 (wrong: 59). right sure answers lost 4 of 101, wrong sure answers removed 6 of 65
+    alternate sounds, 8 cm, each group needs only an answer: sure 160 (wrong: 60). right sure answers lost 1 of 101, wrong sure answers removed 5 of 65
+    alternate sounds, 12 cm, each group needs only an answer: sure 163 (wrong: 63). right sure answers lost 1 of 101, wrong sure answers removed 2 of 65
+    time halves: distance between the two places in the sure runs: right runs median 3.4 cm, 90% 7.6 cm; wrong runs median 4.5 cm. a group has too few angle groups in 10 sure runs, no answer in 0
+    alternate sounds: distance between the two places in the sure runs: right runs median 3.0 cm, 90% 5.4 cm; wrong runs median 3.4 cm. a group has too few angle groups in 7 sure runs, no answer in 0
+  error of the place, all runs: median 9.0 cm, 90% under 16.3 cm. error of the drift: median 0.2 ppm
+=== case C with 5 minutes (95 sounds), offsets118,-38
+C five places of sound (record of 300 s)
+  200 runs, 95 sounds each, 19 s for the case
+  place sure up to the mirror image: 134 of 200 (wrong by more than 10 cm: 96, by more than 20 cm: 42). place sure with the side: 0 (wrong: 0)
+  split rule. present rule: sure 134 (wrong by more than 10 cm: 96)
+    time halves, 8 cm, each group fills the angle groups: sure 78 (wrong: 54). right sure answers lost 14 of 38, wrong sure answers removed 42 of 96
+    time halves, 12 cm, each group fills the angle groups: sure 87 (wrong: 60). right sure answers lost 11 of 38, wrong sure answers removed 36 of 96
+    time halves, 8 cm, each group needs only an answer: sure 103 (wrong: 71). right sure answers lost 6 of 38, wrong sure answers removed 25 of 96
+    time halves, 12 cm, each group needs only an answer: sure 114 (wrong: 78). right sure answers lost 2 of 38, wrong sure answers removed 18 of 96
+    alternate sounds, 8 cm, each group fills the angle groups: sure 86 (wrong: 63). right sure answers lost 15 of 38, wrong sure answers removed 33 of 96
+    alternate sounds, 12 cm, each group fills the angle groups: sure 92 (wrong: 67). right sure answers lost 13 of 38, wrong sure answers removed 29 of 96
+    alternate sounds, 8 cm, each group needs only an answer: sure 107 (wrong: 75). right sure answers lost 6 of 38, wrong sure answers removed 21 of 96
+    alternate sounds, 12 cm, each group needs only an answer: sure 118 (wrong: 83). right sure answers lost 3 of 38, wrong sure answers removed 13 of 96
+    time halves: distance between the two places in the sure runs: right runs median 4.5 cm, 90% 10.8 cm; wrong runs median 4.7 cm. a group has too few angle groups in 34 sure runs, no answer in 0
+    alternate sounds: distance between the two places in the sure runs: right runs median 3.4 cm, 90% 10.6 cm; wrong runs median 4.2 cm. a group has too few angle groups in 31 sure runs, no answer in 0
+  error of the place, all runs: median 14.6 cm, 90% under 31.9 cm. error of the drift: median 0.2 ppm
