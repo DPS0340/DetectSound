@@ -13,7 +13,7 @@ import NearbyInteraction
 final class UWBRanger: NSObject, ObservableObject, NISessionDelegate {
     /// Newest distance in meters. `nil` without a recent measurement.
     @Published private(set) var distance: Double?
-    @Published private(set) var status = "대기"
+    @Published private(set) var status = String(localized: "대기")
 
     /// Receives lines for the diagnosis record.
     /// The second value is `true` for a line that comes often.
@@ -66,7 +66,7 @@ final class UWBRanger: NSObject, ObservableObject, NISessionDelegate {
     /// device arrives.
     func prepare() {
         guard Self.isSupported else {
-            status = "이 기기는 UWB 거리 측정을 지원하지 않음"
+            status = String(localized: "이 기기는 UWB 거리 측정을 지원하지 않음")
             return
         }
         guard !isDenied, session == nil else { return }
@@ -78,7 +78,7 @@ final class UWBRanger: NSObject, ObservableObject, NISessionDelegate {
         if let token = session.discoveryToken {
             setToken(try? NSKeyedArchiver.archivedData(withRootObject: token, requiringSecureCoding: true))
         }
-        status = "상대 기기를 기다리는 중"
+        status = String(localized: "상대 기기를 기다리는 중")
         if let peerToken {
             session.run(NINearbyPeerConfiguration(peerToken: peerToken))
         }
@@ -86,7 +86,7 @@ final class UWBRanger: NSObject, ObservableObject, NISessionDelegate {
             staleTimer = Timer.scheduledTimer(withTimeInterval: 0.5, repeats: true) { [weak self] _ in
                 guard let self, self.distance != nil, Self.freshDistance() == nil else { return }
                 self.distance = nil
-                if self.session != nil { self.status = "측정이 멈춤, 기본값 사용" }
+                if self.session != nil { self.status = String(localized: "측정이 멈춤, 기본값 사용") }
             }
         }
     }
@@ -111,7 +111,7 @@ final class UWBRanger: NSObject, ObservableObject, NISessionDelegate {
         staleTimer?.invalidate()
         staleTimer = nil
         distance = nil
-        if Self.isSupported, !isDenied { status = "대기" }
+        if Self.isSupported, !isDenied { status = String(localized: "대기") }
     }
 
     // MARK: - NISessionDelegate
@@ -124,7 +124,7 @@ final class UWBRanger: NSObject, ObservableObject, NISessionDelegate {
         Self.latest = (value, now)
         Self.storeLock.unlock()
         distance = value
-        status = "측정 중"
+        status = String(localized: "측정 중")
         retries = 0
         if now - lastLogTime >= 5 {
             lastLogTime = now
@@ -147,7 +147,7 @@ final class UWBRanger: NSObject, ObservableObject, NISessionDelegate {
             onLog?("uwb: the other device ended its session", false)
             peerData = nil
             peerToken = nil
-            status = "상대 기기를 기다리는 중"
+            status = String(localized: "상대 기기를 기다리는 중")
         @unknown default:
             break
         }
@@ -156,7 +156,7 @@ final class UWBRanger: NSObject, ObservableObject, NISessionDelegate {
     func sessionWasSuspended(_ session: NISession) {
         guard session === self.session else { return }
         onLog?("uwb: suspended", false)
-        status = "앱이 화면에 없어서 측정이 멈춤"
+        status = String(localized: "앱이 화면에 없어서 측정이 멈춤")
     }
 
     func sessionSuspensionEnded(_ session: NISession) {
@@ -172,11 +172,11 @@ final class UWBRanger: NSObject, ObservableObject, NISessionDelegate {
         setToken(nil)
         if (error as? NIError)?.code == .userDidNotAllow {
             isDenied = true
-            status = "권한이 꺼져 있음 (설정에서 허용)"
+            status = String(localized: "권한이 꺼져 있음 (설정에서 허용)")
             return
         }
         guard retries < Self.maxRetries else {
-            status = "UWB를 쓸 수 없음, 기본값 사용"
+            status = String(localized: "UWB를 쓸 수 없음, 기본값 사용")
             return
         }
         retries += 1

@@ -30,37 +30,37 @@ struct RadarView: View {
     @AppStorage("radarRange") private var range = 2.0
 
     private var caption: String {
-        guard monitor.isRunning else { return "시작하면 소리 방위를 표시합니다" }
-        guard let heading = monitor.heading else { return "이 기기에서는 방위를 측정할 수 없습니다" }
+        guard monitor.isRunning else { return String(localized: "시작하면 소리 방위를 표시합니다") }
+        guard let heading = monitor.heading else { return String(localized: "이 기기에서는 방위를 측정할 수 없습니다") }
         // An abnormal sound comes before a quiet sound in the text.
         if let estimate = monitor.pairBlips.last(where: { $0.isAnomalous }) ?? monitor.pairEstimate {
             let places = estimate.bearings.map { Self.fromThisDevice(bearing: $0, distance: estimate.distance, heading: heading, axis: estimate.axisBearing) }
             let words = places.map { Self.relativeDirection($0.bearing - heading) }
-            let distance = (places.count == 1 ? places[0].distance : nil).map { String(format: ", 약 %.1f m", $0) } ?? ""
+            let distance = (places.count == 1 ? places[0].distance : nil).map { String(localized: ", 약 \(String(format: "%.1f", $0)) m") } ?? ""
             // A source near one device, from the levels at the two devices,
             // has that in place of the title. A longer text would take a
             // second line and make the radar smaller.
-            let title = estimate.near.map { $0 == .watch ? "워치 가까이: " : "iPhone 가까이: " } ?? (estimate.isPhoneOnly ? "iPhone만: " : estimate.isAnomalous ? "두 기기 측정: " : "작은 소리: ")
+            let title = estimate.near.map { $0 == .watch ? String(localized: "워치 가까이: ") : String(localized: "iPhone 가까이: ") } ?? (estimate.isPhoneOnly ? String(localized: "iPhone만: ") : estimate.isAnomalous ? String(localized: "두 기기 측정: ") : String(localized: "작은 소리: "))
             if let mirror = estimate.mirror, words.count == 1 {
                 // Only the more likely of the two mirror bearings.
                 let other = Self.relativeDirection(Self.fromThisDevice(bearing: mirror, distance: estimate.distance, heading: heading, axis: estimate.axisBearing).bearing - heading)
-                return title + "아마 " + words[0] + (other == words[0] ? "" : " (또는 " + other + ")") + distance
+                return title + (other == words[0] ? String(localized: "아마 \(words[0])") : String(localized: "아마 \(words[0]) (또는 \(other))")) + distance
             }
-            return title + words.joined(separator: " 또는 ") + distance
+            return title + Self.phrase(words, isLikely: false) + distance
         }
         if let source = monitor.source {
-            return "\(source.title): \(Self.relativeDirection(source.bearing - heading)), 약 \(Self.roundedDistance(source.distance)) m"
+            return String(localized: "\(source.title): \(Self.relativeDirection(source.bearing - heading)), 약 \(Self.roundedDistance(source.distance)) m")
         }
         // Beside a magnet the compass can be wrong, and nothing holds the
         // heading. A sound comes first in the text, so this is only for the
         // time without one.
         if monitor.isCompassDisturbed, !monitor.isHeadingHeld {
-            return "자석 근처: 방위가 틀릴 수 있습니다"
+            return String(localized: "자석 근처: 방위가 틀릴 수 있습니다")
         }
         if pair.isLinked {
-            return "두 기기 연동됨. 소리를 기다리는 중"
+            return String(localized: "두 기기 연동됨. 소리를 기다리는 중")
         }
-        return monitor.isAnomalous ? "몸을 천천히 반 바퀴 돌려 주세요" : "큰 소리가 나면 방위를 찾습니다"
+        return monitor.isAnomalous ? String(localized: "몸을 천천히 반 바퀴 돌려 주세요") : String(localized: "큰 소리가 나면 방위를 찾습니다")
     }
 
     /// The estimate that the caption describes. An abnormal sound comes
@@ -100,8 +100,8 @@ struct RadarView: View {
         }
         guard same.count >= hintSounds else { return nil }
         return estimate.mirror == nil
-            ? "소리가 나는 동안 iPhone을 눕힌 채 30도 넘게 돌리면 한쪽을 알 수 있습니다"
-            : "iPhone을 눕힌 채 다른 방향으로 돌리면 더 확실해집니다"
+            ? String(localized: "소리가 나는 동안 iPhone을 눕힌 채 30도 넘게 돌리면 한쪽을 알 수 있습니다")
+            : String(localized: "iPhone을 눕힌 채 다른 방향으로 돌리면 더 확실해집니다")
     }
 
     private var captionColor: Color {
@@ -186,7 +186,7 @@ struct RadarView: View {
         .buttonStyle(.plain)
         .foregroundStyle(.white)
         .disabled(!Self.ranges.indices.contains(next))
-        .accessibilityLabel(step < 0 ? "확대" : "축소")
+        .accessibilityLabel(step < 0 ? String(localized: "확대") : String(localized: "축소"))
     }
 
     // MARK: - Geometry
@@ -463,21 +463,32 @@ struct RadarView: View {
         }
         let bearings = estimate.bearings.map(seen)
         let mirror = bearings.count == 1 ? estimate.mirror.map(seen) : nil
+        return (bearings, mirror, phrase(bearings.map { relativeDirection($0 - heading) }, isLikely: mirror != nil))
+    }
+
+    /// The words for one place or for two mirror places, with "probably"
+    /// for a place that is not sure. Two places with the same word show
+    /// one time. Each form is one text with places for the words, so a
+    /// translation can put them in its own order.
+    static func phrase(_ words: [String], isLikely: Bool) -> String {
         var unique: [String] = []
-        for word in bearings.map({ relativeDirection($0 - heading) }) where !unique.contains(word) { unique.append(word) }
-        return (bearings, mirror, (mirror == nil ? "" : "아마 ") + unique.joined(separator: " 또는 "))
+        for word in words where !unique.contains(word) { unique.append(word) }
+        let places = unique.count == 2 ? String(localized: "\(unique[0]) 또는 \(unique[1])") : unique.first ?? ""
+        return isLikely ? String(localized: "아마 \(places)") : places
     }
 
     /// Words for a direction relative to the way that the wearer faces.
     static func relativeDirection(_ degrees: Double) -> String {
         let angle = (degrees.truncatingRemainder(dividingBy: 360) + 540).truncatingRemainder(dividingBy: 360) - 180
-        let side = angle >= 0 ? "오른쪽" : "왼쪽"
+        let isRight = angle >= 0
+        // Each direction is one text of its own. Another language does not
+        // put the words for the side and for the front in this order.
         switch abs(angle) {
-        case ..<30: return "정면"
-        case ..<60: return "\(side) 앞"
-        case ..<120: return side
-        case ..<150: return "\(side) 뒤"
-        default: return "뒤"
+        case ..<30: return String(localized: "정면")
+        case ..<60: return isRight ? String(localized: "오른쪽 앞") : String(localized: "왼쪽 앞")
+        case ..<120: return isRight ? String(localized: "오른쪽") : String(localized: "왼쪽")
+        case ..<150: return isRight ? String(localized: "오른쪽 뒤") : String(localized: "왼쪽 뒤")
+        default: return String(localized: "뒤")
         }
     }
 

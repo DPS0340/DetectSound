@@ -1,0 +1,108 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "NSHealthShareUsageDescription" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The app uses a workout session to keep the link to the iPhone while your wrist is down. It reads no health data."
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "손목을 내린 동안에도 iPhone과의 연결을 유지하기 위해 운동 세션을 사용합니다. 건강 데이터는 읽지 않습니다."
+          }
+        }
+      }
+    },
+    "NSHealthUpdateUsageDescription" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The app uses a workout session to keep the link to the iPhone while your wrist is down. It saves no workout record."
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "손목을 내린 동안에도 iPhone과의 연결을 유지하기 위해 운동 세션을 사용합니다. 운동 기록은 저장하지 않습니다."
+          }
+        }
+      }
+    },
+    "NSLocationWhenInUseUsageDescription" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The app uses your location to show on the map where an alert happened."
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "경고가 발생한 위치를 지도에 표시하기 위해 위치를 사용합니다."
+          }
+        }
+      }
+    },
+    "NSMicrophoneUsageDescription" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The app uses the microphone to detect dangerous sounds near you and to alert you."
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "주변의 위험한 소리를 감지하여 알려 드리기 위해 마이크를 사용합니다."
+          }
+        }
+      }
+    },
+    "NSMotionUsageDescription" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The app uses the pressure sensor to measure the height difference between the watch and the iPhone."
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "워치와 iPhone의 높이 차이를 재기 위해 기압 센서를 사용합니다."
+          }
+        }
+      }
+    },
+    "NSNearbyInteractionUsageDescription" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The app measures the distance between the iPhone and the watch to find the direction of a sound more exactly."
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "iPhone과 워치 사이의 거리를 재서 소리의 방위를 더 정확하게 구합니다."
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.0"
+}

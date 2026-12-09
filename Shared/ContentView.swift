@@ -60,8 +60,10 @@ private struct RootView: View {
             MonitorView(monitor: monitor)
             RadarView(monitor: monitor, pair: pair)
             HistoryView(monitor: monitor)
-            AlertMapView(monitor: monitor)
+            // Before the map: a swipe on the map moves the map, so a page
+            // after it is hard to reach.
             SoundChoiceView()
+            AlertMapView(monitor: monitor)
         }
         .tabViewStyle(.verticalPage)
     }
@@ -90,43 +92,54 @@ private struct WatchPlaceSection: View {
     let place: WatchPlace.State?
     var sources: (all: Int, decided: Int)? = nil
 
+    /// The place of the watch in words. Each side has its own text, so a
+    /// translation can put the words in its own order.
+    private static func spot(reach: Double, fromTop: Double, isLeft: Bool?) -> String {
+        let meters = String(format: "%.2f", reach)
+        let degrees = Int(fromTop.rounded())
+        switch isLeft {
+        case true?: return String(localized: "\(meters) m, 위쪽 끝에서 \(degrees)도 왼쪽")
+        case false?: return String(localized: "\(meters) m, 위쪽 끝에서 \(degrees)도 오른쪽")
+        case nil: return String(localized: "\(meters) m, 위쪽 끝에서 \(degrees)도")
+        }
+    }
+
     private var verdict: String {
-        guard let place else { return "두 기기가 함께 들은 소리를 기다리는 중" }
-        if place.hasOldClock, place.reach == nil { return "움직인 뒤 새 자리 계산 중 (시계 차이와 음원 방향은 유지)" }
-        if place.sounds < WatchPlace.minSounds { return "소리 모으는 중" }
-        if place.reach == nil { return "계산 중" }
-        if place.isLikely { return "확실하지 않음 (소리 방향은 한쪽을 진하게 표시)" }
-        return place.isSure ? "확실" : "확실하지 않음"
+        guard let place else { return String(localized: "두 기기가 함께 들은 소리를 기다리는 중") }
+        if place.hasOldClock, place.reach == nil { return String(localized: "움직인 뒤 새 자리 계산 중 (시계 차이와 음원 방향은 유지)") }
+        if place.sounds < WatchPlace.minSounds { return String(localized: "소리 모으는 중") }
+        if place.reach == nil { return String(localized: "계산 중") }
+        if place.isLikely { return String(localized: "확실하지 않음 (소리 방향은 한쪽을 진하게 표시)") }
+        return place.isSure ? String(localized: "확실") : String(localized: "확실하지 않음")
     }
 
     var body: some View {
         Section {
             LabeledContent("상태", value: verdict)
             if let place {
-                LabeledContent("모은 소리", value: "\(place.sounds)개 (\(place.hasOldClock ? WatchPlace.minSoundsWithClock : WatchPlace.minSounds)개부터 계산, 약한 소리 \(place.weak)개와 조용한 소리 \(place.quiet)개 제외)")
-                LabeledContent("소리 방향 묶음", value: "\(place.groups)개 (\(WatchPlace.minGroups)개 필요)")
-                LabeledContent("믿음", value: String(format: "%.2f (%.1f 필요)", place.belief, WatchPlace.minBelief))
+                LabeledContent("모은 소리", value: String(localized: "\(place.sounds)개 (\(place.hasOldClock ? WatchPlace.minSoundsWithClock : WatchPlace.minSounds)개부터 계산, 약한 소리 \(place.weak)개와 조용한 소리 \(place.quiet)개 제외)"))
+                LabeledContent("소리 방향 묶음", value: String(localized: "\(place.groups)개 (\(WatchPlace.minGroups)개 필요)"))
+                LabeledContent("믿음", value: String(localized: "\(String(format: "%.2f", place.belief)) (\(String(format: "%.1f", WatchPlace.minBelief)) 필요)"))
                 if let reach = place.reach, let fromTop = place.fromTop {
-                    LabeledContent("워치 자리", value: String(format: "%.2f m, 위쪽 끝에서 %.0f도", reach, fromTop)
-                                   + (place.isLeft.map { $0 ? " 왼쪽" : " 오른쪽" } ?? ""))
-                    LabeledContent("좌우", value: place.isSideAssumed ? "워치를 찬 손목 쪽으로 가정" : place.isSideFromSources ? "방향을 아는 음원으로 측정" : "소리와 움직임으로 측정")
+                    LabeledContent("워치 자리", value: Self.spot(reach: reach, fromTop: fromTop, isLeft: place.isLeft))
+                    LabeledContent(String(localized: "좌우"), value: place.isSideAssumed ? String(localized: "워치를 찬 손목 쪽으로 가정") : place.isSideFromSources ? String(localized: "방향을 아는 음원으로 측정") : String(localized: "소리와 움직임으로 측정"))
                 }
-                LabeledContent("거리", value: place.knownReach.map { String(format: "UWB %.2f m 사용", $0) } ?? "소리만 사용")
+                LabeledContent("거리", value: place.knownReach.map { String(localized: "UWB \(String(format: "%.2f", $0)) m 사용") } ?? String(localized: "소리만 사용"))
                 if let drift = place.drift {
                     LabeledContent("시계 차이의 변화", value: String(format: "%.1f ppm", drift))
                 }
                 if place.moves > 0 {
-                    LabeledContent("이어 쓴 움직임", value: "\(place.moves)번")
+                    LabeledContent("이어 쓴 움직임", value: String(localized: "\(place.moves)번"))
                 }
                 if place.usesOldClock {
-                    LabeledContent("시계 차이", value: "움직이기 전에 구한 값 사용")
+                    LabeledContent(String(localized: "시계 차이"), value: String(localized: "움직이기 전에 구한 값 사용"))
                 }
                 if place.restarts > 0 {
-                    LabeledContent("새 자리를 찾은 움직임", value: "\(place.restarts)번" + (place.hasOldClock ? " (시계 차이 유지)" : ""))
+                    LabeledContent("새 자리를 찾은 움직임", value: place.hasOldClock ? String(localized: "\(place.restarts)번 (시계 차이 유지)") : String(localized: "\(place.restarts)번"))
                 }
             }
             if let sources, sources.all > 0 {
-                LabeledContent("추적 중인 음원", value: "\(sources.all)개 (좌우를 아는 음원 \(sources.decided)개)")
+                LabeledContent("추적 중인 음원", value: String(localized: "\(sources.all)개 (좌우를 아는 음원 \(sources.decided)개)"))
             }
         } header: {
             Text("워치 자리 (소리로 계산)")
@@ -151,10 +164,17 @@ private struct PairSettingsView: View {
     @AppStorage("keepAlive") private var isKeepAliveEnabled = true
     @AppStorage("frontBackCheck") private var isSideCheckEnabled = false
 
+    /// A sentence that tells which wrist wears the watch. No text before
+    /// the watch told it.
+    private var wristNote: String {
+        if wristAngle == 0 { return "" }
+        return wristAngle < 0 ? String(localized: " 지금 워치를 찬 손목: 왼쪽.") : String(localized: " 지금 워치를 찬 손목: 오른쪽.")
+    }
+
     private static let positions: [(String, Double)] = [
-        ("자동 (워치를 찬 손목 쪽)", PairLink.automaticAngle),
-        ("왼쪽", -90), ("왼쪽 앞", -45), ("앞", 0), ("오른쪽 앞", 45),
-        ("오른쪽", 90), ("오른쪽 뒤", 135), ("뒤", 180), ("왼쪽 뒤", -135),
+        (String(localized: "자동 (워치를 찬 손목 쪽)"), PairLink.automaticAngle),
+        (String(localized: "왼쪽"), -90), (String(localized: "왼쪽 앞"), -45), (String(localized: "앞"), 0), (String(localized: "오른쪽 앞"), 45),
+        (String(localized: "오른쪽"), 90), (String(localized: "오른쪽 뒤"), 135), (String(localized: "뒤"), 180), (String(localized: "왼쪽 뒤"), -135),
     ]
 
     var body: some View {
@@ -163,7 +183,7 @@ private struct PairSettingsView: View {
                 LabeledContent("연결", value: pair.status)
                 // The devices play no sync signal in the mode without beacons.
                 if !SoundMonitor.isBeaconless {
-                    LabeledContent("시계 동기화", value: pair.isSynced ? "됨" : "안 됨")
+                    LabeledContent(String(localized: "시계 동기화"), value: pair.isSynced ? String(localized: "됨") : String(localized: "안 됨"))
                 }
                 if pair.isMuted, !SoundMonitor.isBeaconless {
                     Label("iPhone 음량이 0입니다. 음량을 올려야 동기화 신호가 나갑니다. 신호는 귀에 들리지 않는 높은 소리입니다.", systemImage: "speaker.slash.fill")
@@ -182,7 +202,7 @@ private struct PairSettingsView: View {
                     "워치까지의 거리",
                     value: ranger.distance.map { String(format: "%.2f m (UWB)", $0) }
                         // Without beacons nothing uses the distance from the settings.
-                        ?? (SoundMonitor.isBeaconless ? "측정값 없음" : String(format: "%.1f m (기본값)", distance))
+                        ?? (SoundMonitor.isBeaconless ? String(localized: "측정값 없음") : String(localized: "\(String(format: "%.1f", distance)) m (기본값)"))
                 )
                 .monospacedDigit()
                 LabeledContent("UWB 거리 측정", value: ranger.status)
@@ -200,11 +220,11 @@ private struct PairSettingsView: View {
                     }
                 }
             } header: {
-                Text(SoundMonitor.isBeaconless ? "두 기기 사이의 거리" : "두 기기의 상대 위치")
+                Text(SoundMonitor.isBeaconless ? String(localized: "두 기기 사이의 거리") : String(localized: "두 기기의 상대 위치"))
             } footer: {
                 Text(SoundMonitor.isBeaconless
-                     ? "UWB가 거리를 재면 워치 자리 계산이 그 값을 쓰고, 못 재면 소리만으로 계산합니다. 소리의 방위는 iPhone의 마이크 두 개와 나침반으로 정하므로, 워치를 제자리에서 돌려도 바뀌지 않습니다." + (wristAngle == 0 ? "" : " 지금 워치를 찬 손목: \(wristAngle < 0 ? "왼쪽" : "오른쪽").")
-                     : "iPhone에서 본 워치의 위치입니다. iPhone의 위쪽 끝이 가리키는 방향이 앞입니다. 방향은 iPhone 나침반으로 정하므로, 워치를 제자리에서 돌려도 소리의 방위는 바뀌지 않습니다. 자동은 두 기기의 움직임과 거리로 워치의 위치를 추적합니다. 추적이 잡히면 레이더에 상대 기기가 표시되고, 그 전에는 워치 설정에 있는 손목 방향을 씁니다." + (wristAngle == 0 ? "" : " 지금 워치를 찬 손목: \(wristAngle < 0 ? "왼쪽" : "오른쪽").") + " iPhone이 워치와 같은 쪽에 있으면 직접 고르세요.")
+                     ? String(localized: "UWB가 거리를 재면 워치 자리 계산이 그 값을 쓰고, 못 재면 소리만으로 계산합니다. 소리의 방위는 iPhone의 마이크 두 개와 나침반으로 정하므로, 워치를 제자리에서 돌려도 바뀌지 않습니다.") + wristNote
+                     : String(localized: "iPhone에서 본 워치의 위치입니다. iPhone의 위쪽 끝이 가리키는 방향이 앞입니다. 방향은 iPhone 나침반으로 정하므로, 워치를 제자리에서 돌려도 소리의 방위는 바뀌지 않습니다. 자동은 두 기기의 움직임과 거리로 워치의 위치를 추적합니다. 추적이 잡히면 레이더에 상대 기기가 표시되고, 그 전에는 워치 설정에 있는 손목 방향을 씁니다.") + wristNote + String(localized: " iPhone이 워치와 같은 쪽에 있으면 직접 고르세요."))
             }
             Section {
                 Toggle("손목을 내려도 연결 유지", isOn: $isKeepAliveEnabled)
@@ -229,7 +249,7 @@ private struct PairSettingsView: View {
             } header: {
                 Text("나침반")
             } footer: {
-                Text("워치를 찬 팔을 iPhone 옆에 나란히 두고, 손끝이 iPhone의 위쪽 끝과 같은 방향을 가리키게 한 뒤 누르세요. 워치 화면은 위를 보게 두세요. 워치 앱이 화면에 켜져 있어야 합니다. 이 버튼은 워치의 방향 표시를 iPhone에 맞춥니다." + (SoundMonitor.isBeaconless ? "" : " 워치 위치 추적에도 북쪽을 알려 줍니다.") + " 워치 앱을 다시 시작하면 다시 눌러야 합니다.")
+                Text(String(localized: "워치를 찬 팔을 iPhone 옆에 나란히 두고, 손끝이 iPhone의 위쪽 끝과 같은 방향을 가리키게 한 뒤 누르세요. 워치 화면은 위를 보게 두세요. 워치 앱이 화면에 켜져 있어야 합니다. 이 버튼은 워치의 방향 표시를 iPhone에 맞춥니다.") + (SoundMonitor.isBeaconless ? "" : String(localized: " 워치 위치 추적에도 북쪽을 알려 줍니다.")) + String(localized: " 워치 앱을 다시 시작하면 다시 눌러야 합니다."))
             }
             Section("진단 기록") {
                 if pair.events.isEmpty {
@@ -303,7 +323,7 @@ private struct MonitorView: View {
     /// The button text tells how many sounds are off.
     private var choiceTitle: String {
         let off = DangerSound.muted(in: mutedText).count
-        return off == 0 ? "알림 받을 소리" : "알림 받을 소리 (\(off)개 끔)"
+        return off == 0 ? String(localized: "알림 받을 소리") : String(localized: "알림 받을 소리 (\(off)개 끔)")
     }
     #endif
 
@@ -314,9 +334,9 @@ private struct MonitorView: View {
 
     private var status: String {
         if let message = monitor.errorMessage { return message }
-        guard monitor.isRunning else { return "시작을 누르면 듣기 시작합니다" }
-        guard let baseline = monitor.baseline else { return "주변 소리를 학습하는 중" }
-        return "평소 \(Int(baseline.rounded())) dB"
+        guard monitor.isRunning else { return String(localized: "시작을 누르면 듣기 시작합니다") }
+        guard let baseline = monitor.baseline else { return String(localized: "주변 소리를 학습하는 중") }
+        return String(localized: "평소 \(Int(baseline.rounded())) dB")
     }
 
     var body: some View {
@@ -343,7 +363,7 @@ private struct MonitorView: View {
                 .lineLimit(2)
                 .minimumScaleFactor(0.8)
 
-            Button(monitor.isRunning ? "중지" : "시작") {
+            Button(monitor.isRunning ? String(localized: "중지") : String(localized: "시작")) {
                 if monitor.isRunning {
                     monitor.stop()
                 } else {
@@ -353,7 +373,7 @@ private struct MonitorView: View {
             .tint(monitor.isRunning ? .gray : .green)
 
             #if os(iOS)
-            // The watch has this list as its last page.
+            // The watch has this list as a page of its own.
             Button {
                 showsChoice = true
             } label: {

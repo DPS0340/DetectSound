@@ -22,6 +22,9 @@ struct SoundAlert: Identifiable, Equatable {
     /// Where the sound came from, as this device saw it at that time.
     /// `nil` when no direction was measured.
     var direction: AlertDirection?
+    /// The key of the sound (`DangerSound.key`). `nil` in a history file
+    /// from before the keys.
+    var key: String? = nil
 
     /// The direction comes after the alert, so it is a part of the
     /// comparison. Without it the history list does not draw the row again.
@@ -30,13 +33,17 @@ struct SoundAlert: Identifiable, Equatable {
 
 /// The direction of the sound of an alert, kept with the alert.
 struct AlertDirection: Equatable {
-    /// The words of `RadarView.direction`, for example "오른쪽 앞".
-    let words: String
     /// Degrees clockwise from the way that the wearer faced: one place,
     /// or two mirror places.
     let turns: [Double]
     /// The less likely place of a direction that is not sure.
     let mirror: Double?
+
+    /// The words in the language of the user, for example "오른쪽 앞". They
+    /// are not saved, so a saved alert follows the language.
+    var words: String {
+        RadarView.phrase(turns.map(RadarView.relativeDirection), isLikely: mirror != nil)
+    }
 }
 
 /// Estimated place of the sound source, relative to the wearer.
@@ -276,7 +283,7 @@ final class SoundMonitor: NSObject, ObservableObject {
                 if granted {
                     self.startEngine()
                 } else {
-                    self.errorMessage = "마이크 권한이 필요합니다. 설정에서 허용해 주세요."
+                    self.errorMessage = String(localized: "마이크 권한이 필요합니다. 설정에서 허용해 주세요.")
                 }
             }
         }
@@ -342,7 +349,7 @@ final class SoundMonitor: NSObject, ObservableObject {
             let input = engine.inputNode
             let format = input.outputFormat(forBus: 0)
             guard format.sampleRate > 0, format.channelCount > 0 else {
-                errorMessage = "마이크를 사용할 수 없습니다."
+                errorMessage = String(localized: "마이크를 사용할 수 없습니다.")
                 return
             }
 
@@ -414,7 +421,7 @@ final class SoundMonitor: NSObject, ObservableObject {
                 return
             }
             #endif
-            errorMessage = "마이크를 시작하지 못했습니다: \(error.localizedDescription)"
+            errorMessage = String(localized: "마이크를 시작하지 못했습니다: \(error.localizedDescription)")
         }
     }
 
@@ -917,7 +924,7 @@ final class SoundMonitor: NSObject, ObservableObject {
         let rank = direction.bearings.count == 2 ? 0 : direction.mirror != nil ? 1 : 2
         if rank > keptRank, let index = history.firstIndex(where: { $0.id == alert.id }) {
             keptRank = rank
-            history[index].direction = AlertDirection(words: direction.words, turns: direction.bearings.map { $0 - heading },
+            history[index].direction = AlertDirection(turns: direction.bearings.map { $0 - heading },
                                                       mirror: direction.mirror.map { $0 - heading })
             saveHistory()
         }
@@ -981,7 +988,7 @@ final class SoundMonitor: NSObject, ObservableObject {
             let isDanger = level >= detector.config.dangerLevel
             raise(
                 key: "spike",
-                title: isDanger ? "매우 큰 소리" : "갑작스러운 큰 소리",
+                title: isDanger ? DangerSound.loudTitle : DangerSound.spike.title,
                 symbol: "waveform.badge.exclamationmark",
                 isUrgent: isDanger
             )
@@ -1018,7 +1025,7 @@ final class SoundMonitor: NSObject, ObservableObject {
         }
         let reference = lastSound?.referenceLevel ?? Self.defaultReferenceLevel
         let distance = min(max(pow(10, (reference - estimate.peakLevel) / 20), 1), 500)
-        source = SourceEstimate(title: lastSound?.title ?? "큰 소리", bearing: estimate.bearing, distance: distance)
+        source = SourceEstimate(title: lastSound?.title ?? String(localized: "큰 소리"), bearing: estimate.bearing, distance: distance)
     }
 
     private func handleClassification(_ sound: DangerSound, confidence: Double) {
@@ -1047,7 +1054,7 @@ final class SoundMonitor: NSObject, ObservableObject {
         }
         let alert = SoundAlert(
             date: now, title: title, symbol: symbol, level: level, isUrgent: isUrgent,
-            coordinate: currentCoordinate()
+            coordinate: currentCoordinate(), key: key
         )
         history.insert(alert, at: 0)
         if history.count > Self.historyLimit { history.removeLast() }
@@ -1086,7 +1093,8 @@ final class SoundMonitor: NSObject, ObservableObject {
         let isUrgent: Bool
         let latitude: Double?
         let longitude: Double?
-        let words: String?
+        /// `DangerSound.key`. The name of the alert comes from it.
+        let key: String?
         let turns: [Double]?
         let mirror: Double?
     }
@@ -1110,11 +1118,14 @@ final class SoundMonitor: NSObject, ObservableObject {
                 coordinate = CLLocationCoordinate2D(latitude: latitude, longitude: longitude)
             }
             var direction: AlertDirection?
-            if let words = item.words, let turns = item.turns {
-                direction = AlertDirection(words: words, turns: turns, mirror: item.mirror)
+            if let turns = item.turns {
+                direction = AlertDirection(turns: turns, mirror: item.mirror)
             }
-            return SoundAlert(id: item.id, date: item.date, title: item.title, symbol: item.symbol, level: item.level,
-                              isUrgent: item.isUrgent, coordinate: coordinate, direction: direction)
+            // The name in the language of now. The saved name is for a key
+            // that this version does not know.
+            let title = item.key.flatMap { DangerSound.title(forKey: $0, isUrgent: item.isUrgent) } ?? item.title
+            return SoundAlert(id: item.id, date: item.date, title: title, symbol: item.symbol, level: item.level,
+                              isUrgent: item.isUrgent, coordinate: coordinate, direction: direction, key: item.key)
         }
     }
 
@@ -1125,7 +1136,7 @@ final class SoundMonitor: NSObject, ObservableObject {
         let saved = history.map {
             SavedAlert(id: $0.id, date: $0.date, title: $0.title, symbol: $0.symbol, level: $0.level, isUrgent: $0.isUrgent,
                        latitude: $0.coordinate?.latitude, longitude: $0.coordinate?.longitude,
-                       words: $0.direction?.words, turns: $0.direction?.turns, mirror: $0.direction?.mirror)
+                       key: $0.key, turns: $0.direction?.turns, mirror: $0.direction?.mirror)
         }
         do {
             try FileManager.default.createDirectory(at: file.deletingLastPathComponent(), withIntermediateDirectories: true)
@@ -1186,8 +1197,8 @@ final class SoundMonitor: NSObject, ObservableObject {
         guard UIApplication.shared.applicationState != .active else { return }
         let content = UNMutableNotificationContent()
         content.title = alert.title
-        content.body = "\(Int(alert.level.rounded())) dB의 소리를 감지했습니다."
-            + (direction.map { " 방향: \($0) (iPhone 위쪽 끝 기준)" } ?? "")
+        content.body = String(localized: "\(Int(alert.level.rounded())) dB의 소리를 감지했습니다.")
+            + (direction.map { String(localized: " 방향: \($0) (iPhone 위쪽 끝 기준)") } ?? "")
         if !isUpdate { content.sound = .default }
         let request = UNNotificationRequest(identifier: alert.id.uuidString, content: content, trigger: nil)
         UNUserNotificationCenter.current().add(request)

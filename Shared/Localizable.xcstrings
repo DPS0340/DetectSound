@@ -1,0 +1,2850 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    " iPhone이 워치와 같은 쪽에 있으면 직접 고르세요." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : " If the iPhone is on the same side as the watch, select the place yourself."
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : " iPhone이 워치와 같은 쪽에 있으면 직접 고르세요."
+          }
+        }
+      }
+    },
+    " 방향: %@ (iPhone 위쪽 끝 기준)" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : " Direction: %@ (from the top end of the iPhone)"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : " 방향: %@ (iPhone 위쪽 끝 기준)"
+          }
+        }
+      }
+    },
+    " 워치 앱을 다시 시작하면 다시 눌러야 합니다." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : " After a restart of the watch app, press it again."
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : " 워치 앱을 다시 시작하면 다시 눌러야 합니다."
+          }
+        }
+      }
+    },
+    " 워치 위치 추적에도 북쪽을 알려 줍니다." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : " It also gives north to the tracking of the watch place."
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : " 워치 위치 추적에도 북쪽을 알려 줍니다."
+          }
+        }
+      }
+    },
+    " 워치 화면이 세워져 있어 위치 추적에는 쓰지 못했습니다." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : " The watch screen was upright, so the tracking of the place did not use it."
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : " 워치 화면이 세워져 있어 위치 추적에는 쓰지 못했습니다."
+          }
+        }
+      }
+    },
+    " 위치 추적에도 북쪽을 알려 주었습니다." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : " It also gave north to the tracking of the place."
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : " 위치 추적에도 북쪽을 알려 주었습니다."
+          }
+        }
+      }
+    },
+    " 지금 워치를 찬 손목: 오른쪽." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : " Wrist with the watch now: right."
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : " 지금 워치를 찬 손목: 오른쪽."
+          }
+        }
+      }
+    },
+    " 지금 워치를 찬 손목: 왼쪽." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : " Wrist with the watch now: left."
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : " 지금 워치를 찬 손목: 왼쪽."
+          }
+        }
+      }
+    },
+    "%@ (%@ 필요)" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ (%@ needed)"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ (%@ 필요)"
+          }
+        }
+      }
+    },
+    "%@ m (기본값)" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ m (default)"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ m (기본값)"
+          }
+        }
+      }
+    },
+    "%@ m, 위쪽 끝에서 %lld도" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ m, %lld° from the top end"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ m, 위쪽 끝에서 %lld도"
+          }
+        }
+      }
+    },
+    "%@ m, 위쪽 끝에서 %lld도 오른쪽" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ m, %lld° right of the top end"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ m, 위쪽 끝에서 %lld도 오른쪽"
+          }
+        }
+      }
+    },
+    "%@ m, 위쪽 끝에서 %lld도 왼쪽" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ m, %lld° left of the top end"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ m, 위쪽 끝에서 %lld도 왼쪽"
+          }
+        }
+      }
+    },
+    "%@ 또는 %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ or %@"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ 또는 %@"
+          }
+        }
+      }
+    },
+    "%@, %lld dB" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@, %lld dB"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@, %lld dB"
+          }
+        }
+      }
+    },
+    "%@: %@, 약 %lld m" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@: %@, about %lld m"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@: %@, 약 %lld m"
+          }
+        }
+      }
+    },
+    "%lld" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld"
+          }
+        }
+      }
+    },
+    "%lld dB" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld dB"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld dB"
+          }
+        }
+      }
+    },
+    "%lld dB의 소리를 감지했습니다." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Detected a sound of %lld dB."
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld dB의 소리를 감지했습니다."
+          }
+        }
+      }
+    },
+    "%lld개 (%lld개 필요)" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld (%lld needed)"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld개 (%lld개 필요)"
+          }
+        }
+      }
+    },
+    "%lld개 (%lld개부터 계산, 약한 소리 %lld개와 조용한 소리 %lld개 제외)" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld (calculation starts at %lld; %lld weak and %lld quiet sounds left out)"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld개 (%lld개부터 계산, 약한 소리 %lld개와 조용한 소리 %lld개 제외)"
+          }
+        }
+      }
+    },
+    "%lld개 (좌우를 아는 음원 %lld개)" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld (%lld with a known side)"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld개 (좌우를 아는 음원 %lld개)"
+          }
+        }
+      }
+    },
+    "%lld번" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld번"
+          }
+        }
+      }
+    },
+    "%lld번 (시계 차이 유지)" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld (clock difference kept)"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld번 (시계 차이 유지)"
+          }
+        }
+      }
+    },
+    ", 약 %@ m" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : ", about %@ m"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : ", 약 %@ m"
+          }
+        }
+      }
+    },
+    "--" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "--"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "--"
+          }
+        }
+      }
+    },
+    "UWB %@ m 사용" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "UWB, %@ m"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "UWB %@ m 사용"
+          }
+        }
+      }
+    },
+    "UWB 거리 측정" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "UWB distance"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "UWB 거리 측정"
+          }
+        }
+      }
+    },
+    "UWB가 거리를 재면 워치 자리 계산이 그 값을 쓰고, 못 재면 소리만으로 계산합니다. 소리의 방위는 iPhone의 마이크 두 개와 나침반으로 정하므로, 워치를 제자리에서 돌려도 바뀌지 않습니다." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "When UWB measures the distance, the calculation of the watch place uses it. Without it, the calculation uses sounds only. The direction of a sound comes from the two microphones and the compass of the iPhone, so a turn of the watch in its place does not change it."
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "UWB가 거리를 재면 워치 자리 계산이 그 값을 쓰고, 못 재면 소리만으로 계산합니다. 소리의 방위는 iPhone의 마이크 두 개와 나침반으로 정하므로, 워치를 제자리에서 돌려도 바뀌지 않습니다."
+          }
+        }
+      }
+    },
+    "UWB가 안 될 때의 거리" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Distance without UWB"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "UWB가 안 될 때의 거리"
+          }
+        }
+      }
+    },
+    "UWB를 쓸 수 없음, 기본값 사용" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "UWB not available, default in use"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "UWB를 쓸 수 없음, 기본값 사용"
+          }
+        }
+      }
+    },
+    "dB" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "dB"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "dB"
+          }
+        }
+      }
+    },
+    "iPhone 가까이: " : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Near iPhone: "
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "iPhone 가까이: "
+          }
+        }
+      }
+    },
+    "iPhone 나침반 값이 아직 없습니다." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The iPhone has no compass value yet."
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "iPhone 나침반 값이 아직 없습니다."
+          }
+        }
+      }
+    },
+    "iPhone 연결됨" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "iPhone linked"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "iPhone 연결됨"
+          }
+        }
+      }
+    },
+    "iPhone 연결됨, 동기화 대기" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "iPhone linked, waiting for sync"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "iPhone 연결됨, 동기화 대기"
+          }
+        }
+      }
+    },
+    "iPhone 음량이 0임" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "iPhone volume is 0"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "iPhone 음량이 0임"
+          }
+        }
+      }
+    },
+    "iPhone 음량이 0입니다. 음량을 올려야 동기화 신호가 나갑니다. 신호는 귀에 들리지 않는 높은 소리입니다." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The iPhone volume is 0. Turn the volume up to send the sync signal. The signal is a high tone that people cannot hear."
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "iPhone 음량이 0입니다. 음량을 올려야 동기화 신호가 나갑니다. 신호는 귀에 들리지 않는 높은 소리입니다."
+          }
+        }
+      }
+    },
+    "iPhone 응답 없음" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No answer from the iPhone"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "iPhone 응답 없음"
+          }
+        }
+      }
+    },
+    "iPhone과 시계 동기화됨" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Clock synced with the iPhone"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "iPhone과 시계 동기화됨"
+          }
+        }
+      }
+    },
+    "iPhone만: " : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "iPhone only: "
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "iPhone만: "
+          }
+        }
+      }
+    },
+    "iPhone에 연결되지 않음" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Not linked to the iPhone"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "iPhone에 연결되지 않음"
+          }
+        }
+      }
+    },
+    "iPhone에서 본 워치의 위치입니다. iPhone의 위쪽 끝이 가리키는 방향이 앞입니다. 방향은 iPhone 나침반으로 정하므로, 워치를 제자리에서 돌려도 소리의 방위는 바뀌지 않습니다. 자동은 두 기기의 움직임과 거리로 워치의 위치를 추적합니다. 추적이 잡히면 레이더에 상대 기기가 표시되고, 그 전에는 워치 설정에 있는 손목 방향을 씁니다." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The place of the watch as seen from the iPhone. The direction of the top end of the iPhone is the front. The direction comes from the iPhone compass, so a turn of the watch in its place does not change the direction of a sound. Automatic tracks the place of the watch from the motion and the distance of the two devices. When the tracking is ready, the radar shows the other device. Before that, the app uses the wrist from the watch settings."
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "iPhone에서 본 워치의 위치입니다. iPhone의 위쪽 끝이 가리키는 방향이 앞입니다. 방향은 iPhone 나침반으로 정하므로, 워치를 제자리에서 돌려도 소리의 방위는 바뀌지 않습니다. 자동은 두 기기의 움직임과 거리로 워치의 위치를 추적합니다. 추적이 잡히면 레이더에 상대 기기가 표시되고, 그 전에는 워치 설정에 있는 손목 방향을 씁니다."
+          }
+        }
+      }
+    },
+    "iPhone을 눕힌 채 다른 방향으로 돌리면 더 확실해집니다" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Turn the flat iPhone to another direction to be more sure"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "iPhone을 눕힌 채 다른 방향으로 돌리면 더 확실해집니다"
+          }
+        }
+      }
+    },
+    "감지된 소리가 없습니다" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No sounds detected"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "감지된 소리가 없습니다"
+          }
+        }
+      }
+    },
+    "갑작스러운 큰 소리" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sudden loud sound"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "갑작스러운 큰 소리"
+          }
+        }
+      }
+    },
+    "개 짖는 소리" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dog bark"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "개 짖는 소리"
+          }
+        }
+      }
+    },
+    "거리" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Distance"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "거리"
+          }
+        }
+      }
+    },
+    "경고가 발생한 위치가 여기에 표시됩니다" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The places of alerts show here"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "경고가 발생한 위치가 여기에 표시됩니다"
+          }
+        }
+      }
+    },
+    "경고의 방향을 알면 워치가 한 번 더 진동합니다. 왼쪽이면 한 번, 오른쪽이면 두 번입니다. 정면이나 뒤, 또는 좌우를 모를 때는 더 진동하지 않습니다. iPhone 화면이 꺼져 있을 때 오는 알림에는 방향이 글로 나옵니다." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "When the direction of an alert is known, the watch taps again: one tap for the left, two taps for the right. It does not tap again for a sound ahead or behind, or when the side is not known. A notification that comes while the iPhone screen is off tells the direction in words."
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "경고의 방향을 알면 워치가 한 번 더 진동합니다. 왼쪽이면 한 번, 오른쪽이면 두 번입니다. 정면이나 뒤, 또는 좌우를 모를 때는 더 진동하지 않습니다. iPhone 화면이 꺼져 있을 때 오는 알림에는 방향이 글로 나옵니다."
+          }
+        }
+      }
+    },
+    "경적" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Horn"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "경적"
+          }
+        }
+      }
+    },
+    "계산 중" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Calculating"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "계산 중"
+          }
+        }
+      }
+    },
+    "권한이 꺼져 있음 (설정에서 허용)" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Permission is off (allow it in Settings)"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "권한이 꺼져 있음 (설정에서 허용)"
+          }
+        }
+      }
+    },
+    "급제동 소리" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Skidding tires"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "급제동 소리"
+          }
+        }
+      }
+    },
+    "기록" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "History"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "기록"
+          }
+        }
+      }
+    },
+    "기록 %lld개를 지울까요?" : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Delete %lld alert?"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Delete %lld alerts?"
+                }
+              }
+            }
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "기록 %lld개를 지울까요?"
+          }
+        }
+      }
+    },
+    "기록 없음" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No records"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "기록 없음"
+          }
+        }
+      }
+    },
+    "기록 지우기" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Delete history"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "기록 지우기"
+          }
+        }
+      }
+    },
+    "긴급한 소리" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Urgent sounds"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "긴급한 소리"
+          }
+        }
+      }
+    },
+    "끈 소리는 경보도 기록도 남기지 않습니다. %lld dB가 넘는 매우 큰 소리는 항상 알립니다. 끈 소리도 갑자기 크게 나면 \"갑작스러운 큰 소리\"로 알릴 수 있습니다." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A sound that is off gives no alert and no record. A very loud sound above %lld dB always gives an alert. A sound that is off can still give a \"Sudden loud sound\" alert when it starts suddenly and loudly."
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "끈 소리는 경보도 기록도 남기지 않습니다. %lld dB가 넘는 매우 큰 소리는 항상 알립니다. 끈 소리도 갑자기 크게 나면 \"갑작스러운 큰 소리\"로 알릴 수 있습니다."
+          }
+        }
+      }
+    },
+    "나침반" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Compass"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "나침반"
+          }
+        }
+      }
+    },
+    "대기" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Idle"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "대기"
+          }
+        }
+      }
+    },
+    "데모: 두 기기 연동됨" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Demo: two devices linked"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "데모: 두 기기 연동됨"
+          }
+        }
+      }
+    },
+    "됨" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Yes"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "됨"
+          }
+        }
+      }
+    },
+    "두 곳으로 나오는 소리 자동 확인 (실험)" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Automatic check of a sound with two places (experimental)"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "두 곳으로 나오는 소리 자동 확인 (실험)"
+          }
+        }
+      }
+    },
+    "두 기기 사이의 거리" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Distance between the devices"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "두 기기 사이의 거리"
+          }
+        }
+      }
+    },
+    "두 기기 연동됨. 소리를 기다리는 중" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Two devices linked. Waiting for a sound"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "두 기기 연동됨. 소리를 기다리는 중"
+          }
+        }
+      }
+    },
+    "두 기기 측정: " : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Both devices: "
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "두 기기 측정: "
+          }
+        }
+      }
+    },
+    "두 기기가 함께 들은 소리를 기다리는 중" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Waiting for sounds that both devices hear"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "두 기기가 함께 들은 소리를 기다리는 중"
+          }
+        }
+      }
+    },
+    "두 기기의 상대 위치" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Relative place of the devices"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "두 기기의 상대 위치"
+          }
+        }
+      }
+    },
+    "뒤" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "behind"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "뒤"
+          }
+        }
+      }
+    },
+    "마이크 권한이 필요합니다. 설정에서 허용해 주세요." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The app needs the microphone. Allow it in Settings."
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "마이크 권한이 필요합니다. 설정에서 허용해 주세요."
+          }
+        }
+      }
+    },
+    "마이크를 사용할 수 없습니다." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The microphone is not available."
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "마이크를 사용할 수 없습니다."
+          }
+        }
+      }
+    },
+    "마이크를 시작하지 못했습니다: %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The microphone did not start: %@"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "마이크를 시작하지 못했습니다: %@"
+          }
+        }
+      }
+    },
+    "맞추는 중" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aligning"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "맞추는 중"
+          }
+        }
+      }
+    },
+    "맞춤 완료: 워치 나침반을 %lld도 보정했습니다." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Done: the watch compass was corrected by %lld degrees."
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "맞춤 완료: 워치 나침반을 %lld도 보정했습니다."
+          }
+        }
+      }
+    },
+    "매우 큰 소리" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Very loud sound"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "매우 큰 소리"
+          }
+        }
+      }
+    },
+    "모은 소리" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sounds collected"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "모은 소리"
+          }
+        }
+      }
+    },
+    "몸을 천천히 반 바퀴 돌려 주세요" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Turn your body slowly by a half turn"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "몸을 천천히 반 바퀴 돌려 주세요"
+          }
+        }
+      }
+    },
+    "믿음" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Belief"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "믿음"
+          }
+        }
+      }
+    },
+    "방위" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Direction"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "방위"
+          }
+        }
+      }
+    },
+    "방향: %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Direction: %@"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "방향: %@"
+          }
+        }
+      }
+    },
+    "방향을 아는 음원으로 측정" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Measured from sources with a known direction"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "방향을 아는 음원으로 측정"
+          }
+        }
+      }
+    },
+    "비명 또는 고함" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Scream or shout"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "비명 또는 고함"
+          }
+        }
+      }
+    },
+    "사이렌" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Siren"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "사이렌"
+          }
+        }
+      }
+    },
+    "상대 기기를 기다리는 중" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Waiting for the other device"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "상대 기기를 기다리는 중"
+          }
+        }
+      }
+    },
+    "상태" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Status"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "상태"
+          }
+        }
+      }
+    },
+    "새 자리를 찾은 움직임" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Moves with a new search"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "새 자리를 찾은 움직임"
+          }
+        }
+      }
+    },
+    "생활 소리" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Everyday sounds"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "생활 소리"
+          }
+        }
+      }
+    },
+    "소리" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sound"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "소리"
+          }
+        }
+      }
+    },
+    "소리 모으는 중" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Collecting sounds"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "소리 모으는 중"
+          }
+        }
+      }
+    },
+    "소리 방향 묶음" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Direction groups"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "소리 방향 묶음"
+          }
+        }
+      }
+    },
+    "소리가 나는 동안 iPhone을 눕힌 채 30도 넘게 돌리면 한쪽을 알 수 있습니다" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "While the sound continues, turn the flat iPhone by more than 30 degrees to find the side"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "소리가 나는 동안 iPhone을 눕힌 채 30도 넘게 돌리면 한쪽을 알 수 있습니다"
+          }
+        }
+      }
+    },
+    "소리만 사용" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sounds only"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "소리만 사용"
+          }
+        }
+      }
+    },
+    "소리와 움직임으로 측정" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Measured from sounds and motion"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "소리와 움직임으로 측정"
+          }
+        }
+      }
+    },
+    "소리의 위치가 두 곳으로 나오면 iPhone이 약 3초 동안 스테레오로 녹음해서 한 곳을 고릅니다. 그동안 시계 동기화와 소리 분류가 멈춥니다. iPhone이 세워져 있으면 확인하지 못할 수 있습니다." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "When a sound has two possible places, the iPhone records in stereo for about 3 seconds and selects one. During that time the clock sync and the sound classification stop. The check can fail when the iPhone stands upright."
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "소리의 위치가 두 곳으로 나오면 iPhone이 약 3초 동안 스테레오로 녹음해서 한 곳을 고릅니다. 그동안 시계 동기화와 소리 분류가 멈춥니다. iPhone이 세워져 있으면 확인하지 못할 수 있습니다."
+          }
+        }
+      }
+    },
+    "손목을 내려도 연결 유지" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keep the link with the wrist down"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "손목을 내려도 연결 유지"
+          }
+        }
+      }
+    },
+    "시계 동기화" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Clock sync"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "시계 동기화"
+          }
+        }
+      }
+    },
+    "시계 차이" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Clock difference"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "시계 차이"
+          }
+        }
+      }
+    },
+    "시계 차이의 변화" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Clock drift"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "시계 차이의 변화"
+          }
+        }
+      }
+    },
+    "시작" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Start"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "시작"
+          }
+        }
+      }
+    },
+    "시작을 누르면 듣기 시작합니다" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Press Start to listen"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "시작을 누르면 듣기 시작합니다"
+          }
+        }
+      }
+    },
+    "시작하면 소리 방위를 표시합니다" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Start to show the direction of sounds"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "시작하면 소리 방위를 표시합니다"
+          }
+        }
+      }
+    },
+    "시험 중인 계산이라 자리가 틀릴 수 있습니다. 좌우를 측정하기 전에는 워치가, 워치를 찬 손목 쪽에 있다고 가정합니다. 이 가정은 iPhone의 위쪽 끝이 몸에서 먼 쪽을 향할 때 맞습니다. 워치가 없어도, 소리가 나는 동안 iPhone을 눕힌 채 30도 넘게 돌리면 그 음원의 좌우를 알 수 있습니다. 레이더의 흐린 고리는 덜 맞을 것 같은 쪽입니다." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "This calculation is experimental, so the place can be wrong. Before the side is measured, the app assumes that the watch is on the side of the wrist that wears it. That is correct when the top end of the iPhone points away from your body. Without the watch you can also find the side of a source: while the sound continues, turn the flat iPhone by more than 30 degrees. The faint ring on the radar is the less likely side."
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "시험 중인 계산이라 자리가 틀릴 수 있습니다. 좌우를 측정하기 전에는 워치가, 워치를 찬 손목 쪽에 있다고 가정합니다. 이 가정은 iPhone의 위쪽 끝이 몸에서 먼 쪽을 향할 때 맞습니다. 워치가 없어도, 소리가 나는 동안 iPhone을 눕힌 채 30도 넘게 돌리면 그 음원의 좌우를 알 수 있습니다. 레이더의 흐린 고리는 덜 맞을 것 같은 쪽입니다."
+          }
+        }
+      }
+    },
+    "아기 울음" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Baby crying"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "아기 울음"
+          }
+        }
+      }
+    },
+    "아마 %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "probably %@"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "아마 %@"
+          }
+        }
+      }
+    },
+    "아마 %@ (또는 %@)" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "probably %@ (or %@)"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "아마 %@ (또는 %@)"
+          }
+        }
+      }
+    },
+    "안 됨" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "안 됨"
+          }
+        }
+      }
+    },
+    "알람 소리" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Alarm clock"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "알람 소리"
+          }
+        }
+      }
+    },
+    "알림 받을 소리" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Alert sounds"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "알림 받을 소리"
+          }
+        }
+      }
+    },
+    "알림 받을 소리 (%lld개 끔)" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Alert sounds (%lld off)"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "알림 받을 소리 (%lld개 끔)"
+          }
+        }
+      }
+    },
+    "앞" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "front"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "앞"
+          }
+        }
+      }
+    },
+    "앱이 화면에 없어서 측정이 멈춤" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stopped: the app is not on the screen"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "앱이 화면에 없어서 측정이 멈춤"
+          }
+        }
+      }
+    },
+    "연결" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Link"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "연결"
+          }
+        }
+      }
+    },
+    "연결 안 됨" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Not linked"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "연결 안 됨"
+          }
+        }
+      }
+    },
+    "연결 준비됨" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ready to link"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "연결 준비됨"
+          }
+        }
+      }
+    },
+    "오른쪽" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "right"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "오른쪽"
+          }
+        }
+      }
+    },
+    "오른쪽 뒤" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "back right"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "오른쪽 뒤"
+          }
+        }
+      }
+    },
+    "오른쪽 앞" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "front right"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "오른쪽 앞"
+          }
+        }
+      }
+    },
+    "완료" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Done"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "완료"
+          }
+        }
+      }
+    },
+    "왼쪽" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "left"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "왼쪽"
+          }
+        }
+      }
+    },
+    "왼쪽 뒤" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "back left"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "왼쪽 뒤"
+          }
+        }
+      }
+    },
+    "왼쪽 앞" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "front left"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "왼쪽 앞"
+          }
+        }
+      }
+    },
+    "움직이기 전에 구한 값 사용" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Value from before the move"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "움직이기 전에 구한 값 사용"
+          }
+        }
+      }
+    },
+    "움직인 뒤 새 자리 계산 중 (시계 차이와 음원 방향은 유지)" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Calculating the new place after a move (clock difference and source directions kept)"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "움직인 뒤 새 자리 계산 중 (시계 차이와 음원 방향은 유지)"
+          }
+        }
+      }
+    },
+    "워치 가까이: " : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Near watch: "
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "워치 가까이: "
+          }
+        }
+      }
+    },
+    "워치 나침반을 iPhone에 맞추기" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Align the watch compass with the iPhone"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "워치 나침반을 iPhone에 맞추기"
+          }
+        }
+      }
+    },
+    "워치 앱을 화면에 켠 뒤 다시 눌러 주세요." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bring the watch app to the screen, then press again."
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "워치 앱을 화면에 켠 뒤 다시 눌러 주세요."
+          }
+        }
+      }
+    },
+    "워치 연결됨, 동기화 대기" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Watch linked, waiting for sync"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "워치 연결됨, 동기화 대기"
+          }
+        }
+      }
+    },
+    "워치 연결됨, 소리로 시계 맞춤" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Watch linked, clock set from sounds"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "워치 연결됨, 소리로 시계 맞춤"
+          }
+        }
+      }
+    },
+    "워치 연결됨, 시계 찾는 중" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Watch linked, finding the clock"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "워치 연결됨, 시계 찾는 중"
+          }
+        }
+      }
+    },
+    "워치 연동" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Watch link"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "워치 연동"
+          }
+        }
+      }
+    },
+    "워치 자리" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Watch place"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "워치 자리"
+          }
+        }
+      }
+    },
+    "워치 자리 (소리로 계산)" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Watch place (from sounds)"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "워치 자리 (소리로 계산)"
+          }
+        }
+      }
+    },
+    "워치가 운동 세션을 켜서, 화면이 꺼져도 iPhone과 계속 연결합니다. 워치에 운동 중 표시가 나오고 배터리를 더 씁니다. 운동 기록은 저장하지 않습니다. 처음 켤 때 워치가 건강 권한을 묻습니다." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The watch starts a workout session, so it stays linked to the iPhone when its screen is off. The watch shows the workout mark and uses more battery. The app saves no workout record. The first time, the watch asks for the Health permission."
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "워치가 운동 세션을 켜서, 화면이 꺼져도 iPhone과 계속 연결합니다. 워치에 운동 중 표시가 나오고 배터리를 더 씁니다. 운동 기록은 저장하지 않습니다. 처음 켤 때 워치가 건강 권한을 묻습니다."
+          }
+        }
+      }
+    },
+    "워치가 응답하지 않습니다. 워치 앱을 화면에 켠 뒤 다시 눌러 주세요." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The watch does not answer. Bring the watch app to the screen, then press again."
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "워치가 응답하지 않습니다. 워치 앱을 화면에 켠 뒤 다시 눌러 주세요."
+          }
+        }
+      }
+    },
+    "워치까지의 거리" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Distance to the watch"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "워치까지의 거리"
+          }
+        }
+      }
+    },
+    "워치를 찬 손목 쪽으로 가정" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Assumed: the side of the wrist with the watch"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "워치를 찬 손목 쪽으로 가정"
+          }
+        }
+      }
+    },
+    "워치를 찬 팔을 iPhone 옆에 나란히 두고, 손끝이 iPhone의 위쪽 끝과 같은 방향을 가리키게 한 뒤 누르세요. 워치 화면은 위를 보게 두세요. 워치 앱이 화면에 켜져 있어야 합니다. 이 버튼은 워치의 방향 표시를 iPhone에 맞춥니다." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Put the arm with the watch next to the iPhone, with your fingertips in the same direction as the top end of the iPhone, then press the button. Keep the watch screen up. The watch app must be on the screen. This button aligns the directions on the watch with the iPhone."
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "워치를 찬 팔을 iPhone 옆에 나란히 두고, 손끝이 iPhone의 위쪽 끝과 같은 방향을 가리키게 한 뒤 누르세요. 워치 화면은 위를 보게 두세요. 워치 앱이 화면에 켜져 있어야 합니다. 이 버튼은 워치의 방향 표시를 iPhone에 맞춥니다."
+          }
+        }
+      }
+    },
+    "워치에 나침반 값이 없습니다. 워치에서 시작을 누른 뒤 다시 해 주세요." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The watch has no compass value. Press Start on the watch, then try again."
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "워치에 나침반 값이 없습니다. 워치에서 시작을 누른 뒤 다시 해 주세요."
+          }
+        }
+      }
+    },
+    "워치와 시계 동기화됨" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Clock synced with the watch"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "워치와 시계 동기화됨"
+          }
+        }
+      }
+    },
+    "워치의 위치" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Place of the watch"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "워치의 위치"
+          }
+        }
+      }
+    },
+    "유리 깨짐" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Breaking glass"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "유리 깨짐"
+          }
+        }
+      }
+    },
+    "이 기기는 UWB 거리 측정을 지원하지 않음" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "This device has no UWB distance measurement"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "이 기기는 UWB 거리 측정을 지원하지 않음"
+          }
+        }
+      }
+    },
+    "이 기기에서는 방위를 측정할 수 없습니다" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "This device cannot measure the direction"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "이 기기에서는 방위를 측정할 수 없습니다"
+          }
+        }
+      }
+    },
+    "이 앱을 한 번 열면 화면을 꺼도 계속 듣습니다. 앱을 강제로 종료하거나 iPhone을 재시동하면 다시 열어야 합니다." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "After you open this app one time, it continues to listen when the screen is off. If you force the app to quit or restart the iPhone, open it again."
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "이 앱을 한 번 열면 화면을 꺼도 계속 듣습니다. 앱을 강제로 종료하거나 iPhone을 재시동하면 다시 열어야 합니다."
+          }
+        }
+      }
+    },
+    "이름 없는 소리" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sounds without a name"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "이름 없는 소리"
+          }
+        }
+      }
+    },
+    "이어 쓴 움직임" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Moves carried over"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "이어 쓴 움직임"
+          }
+        }
+      }
+    },
+    "자동 (워치를 찬 손목 쪽)" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Automatic (side of the wrist with the watch)"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "자동 (워치를 찬 손목 쪽)"
+          }
+        }
+      }
+    },
+    "자석 근처: 방위가 틀릴 수 있습니다" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Near a magnet: the direction can be wrong"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "자석 근처: 방위가 틀릴 수 있습니다"
+          }
+        }
+      }
+    },
+    "작은 소리: " : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Quiet sound: "
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "작은 소리: "
+          }
+        }
+      }
+    },
+    "정면" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ahead"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "정면"
+          }
+        }
+      }
+    },
+    "좌우" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Side"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "좌우"
+          }
+        }
+      }
+    },
+    "주변 소리를 학습하는 중" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Learning the usual sound level"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "주변 소리를 학습하는 중"
+          }
+        }
+      }
+    },
+    "중지" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stop"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "중지"
+          }
+        }
+      }
+    },
+    "지도" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Map"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "지도"
+          }
+        }
+      }
+    },
+    "지도의 표시도 함께 지워집니다. 되돌릴 수 없습니다." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The marks on the map are deleted too. You cannot undo this."
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "지도의 표시도 함께 지워집니다. 되돌릴 수 없습니다."
+          }
+        }
+      }
+    },
+    "지우기" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Delete"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "지우기"
+          }
+        }
+      }
+    },
+    "진단 기록" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Diagnostic log"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "진단 기록"
+          }
+        }
+      }
+    },
+    "초인종 또는 노크" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Doorbell or knock"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "초인종 또는 노크"
+          }
+        }
+      }
+    },
+    "추적 중인 음원" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tracked sources"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "추적 중인 음원"
+          }
+        }
+      }
+    },
+    "축소" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zoom out"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "축소"
+          }
+        }
+      }
+    },
+    "취소" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cancel"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "취소"
+          }
+        }
+      }
+    },
+    "측정 중" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Measuring"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "측정 중"
+          }
+        }
+      }
+    },
+    "측정값 없음" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No measurement"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "측정값 없음"
+          }
+        }
+      }
+    },
+    "측정이 멈춤, 기본값 사용" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stopped, default in use"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "측정이 멈춤, 기본값 사용"
+          }
+        }
+      }
+    },
+    "큰 소리" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Loud sound"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "큰 소리"
+          }
+        }
+      }
+    },
+    "큰 소리가 나면 방위를 찾습니다" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A loud sound starts the search for its direction"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "큰 소리가 나면 방위를 찾습니다"
+          }
+        }
+      }
+    },
+    "탭하여 닫기" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tap to close"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "탭하여 닫기"
+          }
+        }
+      }
+    },
+    "평소 %lld dB" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Usual: %lld dB"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "평소 %lld dB"
+          }
+        }
+      }
+    },
+    "폭발음" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Explosion"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "폭발음"
+          }
+        }
+      }
+    },
+    "화재 경보" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fire alarm"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "화재 경보"
+          }
+        }
+      }
+    },
+    "확대" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zoom in"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "확대"
+          }
+        }
+      }
+    },
+    "확실" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sure"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "확실"
+          }
+        }
+      }
+    },
+    "확실하지 않음" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Not sure"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "확실하지 않음"
+          }
+        }
+      }
+    },
+    "확실하지 않음 (소리 방향은 한쪽을 진하게 표시)" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Not sure (a sound shows its more likely side in a strong color)"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "확실하지 않음 (소리 방향은 한쪽을 진하게 표시)"
+          }
+        }
+      }
+    },
+    "후진 경고음" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Reverse beeps"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "후진 경고음"
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.0"
+}

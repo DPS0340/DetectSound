@@ -45,7 +45,7 @@ struct PairEstimate {
 /// - `event`: a short piece of sound with its start time. Abnormal sounds
 ///   and quiet everyday sounds both travel this way.
 final class PairLink: NSObject, ObservableObject, WCSessionDelegate {
-    @Published private(set) var status = "연결 안 됨"
+    @Published private(set) var status = String(localized: "연결 안 됨")
     @Published private(set) var isSynced = false
     /// The time of the newest sign that the two devices work together in
     /// the mode without beacons: a sound that both heard, or a reply.
@@ -206,7 +206,7 @@ final class PairLink: NSObject, ObservableObject, WCSessionDelegate {
 
     func session(_ session: WCSession, activationDidCompleteWith activationState: WCSessionActivationState, error: Error?) {
         DispatchQueue.main.async {
-            self.status = activationState == .activated ? "연결 준비됨" : "연결 안 됨"
+            self.status = activationState == .activated ? String(localized: "연결 준비됨") : String(localized: "연결 안 됨")
         }
         logSessionState(session, reason: "activation \(activationState.rawValue) \(error?.localizedDescription ?? "")")
     }
@@ -263,7 +263,7 @@ final class PairLink: NSObject, ObservableObject, WCSessionDelegate {
     /// Shows the linked state without a second device, for the demo scenario.
     func setDemoSynced() {
         isSynced = true
-        status = "데모: 두 기기 연동됨"
+        status = String(localized: "데모: 두 기기 연동됨")
     }
 
     /// Searches a recording for the chirp of each band. Returns the bands
@@ -377,7 +377,7 @@ final class PairLink: NSObject, ObservableObject, WCSessionDelegate {
             // state. The clocks do not change in that time.
             let silence = SoundMonitor.now() - lastReplyTime
             if silence > Self.syncHold {
-                status = "iPhone에 연결되지 않음"
+                status = String(localized: "iPhone에 연결되지 않음")
                 isSynced = false
             }
             if silence > Self.keepAliveHold { keepAlive.stop() }
@@ -433,7 +433,7 @@ final class PairLink: NSObject, ObservableObject, WCSessionDelegate {
         }, errorHandler: { [weak self] error in
             self?.log("ping failed: \(error.localizedDescription)")
             DispatchQueue.main.async {
-                self?.status = "iPhone 응답 없음"
+                self?.status = String(localized: "iPhone 응답 없음")
                 self?.isSynced = false
             }
         })
@@ -558,12 +558,12 @@ final class PairLink: NSObject, ObservableObject, WCSessionDelegate {
         }
         if SoundMonitor.isBeaconless {
             // No sync signal: the clock comes from the sounds of the room.
-            status = "iPhone 연결됨"
+            status = String(localized: "iPhone 연결됨")
             linkDate = Date()
         } else if isSynced {
-            status = "iPhone과 시계 동기화됨"
+            status = String(localized: "iPhone과 시계 동기화됨")
         } else {
-            status = isMuted ? "iPhone 음량이 0임" : "iPhone 연결됨, 동기화 대기"
+            status = isMuted ? String(localized: "iPhone 음량이 0임") : String(localized: "iPhone 연결됨, 동기화 대기")
         }
     }
 
@@ -795,14 +795,14 @@ final class PairLink: NSObject, ObservableObject, WCSessionDelegate {
     func calibrateCompass() {
         let session = WCSession.default
         guard let heading = monitor.heading else {
-            compassNote = "iPhone 나침반 값이 아직 없습니다."
+            compassNote = String(localized: "iPhone 나침반 값이 아직 없습니다.")
             return
         }
         guard session.activationState == .activated, session.isReachable else {
-            compassNote = "워치 앱을 화면에 켠 뒤 다시 눌러 주세요."
+            compassNote = String(localized: "워치 앱을 화면에 켠 뒤 다시 눌러 주세요.")
             return
         }
-        compassNote = "맞추는 중"
+        compassNote = String(localized: "맞추는 중")
         session.sendMessage(["type": "compass", "heading": heading], replyHandler: { [weak self] reply in
             // The turn of the own frame of the watch against true north.
             var turn: Double?
@@ -818,15 +818,15 @@ final class PairLink: NSObject, ObservableObject, WCSessionDelegate {
             }
             DispatchQueue.main.async {
                 if let correction = reply["correction"] as? Double {
-                    self?.compassNote = String(format: "맞춤 완료: 워치 나침반을 %.0f도 보정했습니다.", correction)
+                    self?.compassNote = String(localized: "맞춤 완료: 워치 나침반을 \(Int(correction.rounded()))도 보정했습니다.")
                         // Without beacons the tracker that uses this north is not on the screen.
-                        + (SoundMonitor.isBeaconless ? "" : turn == nil ? " 워치 화면이 세워져 있어 위치 추적에는 쓰지 못했습니다." : " 위치 추적에도 북쪽을 알려 주었습니다.")
+                        + (SoundMonitor.isBeaconless ? "" : turn == nil ? String(localized: " 워치 화면이 세워져 있어 위치 추적에는 쓰지 못했습니다.") : String(localized: " 위치 추적에도 북쪽을 알려 주었습니다."))
                 } else {
-                    self?.compassNote = "워치에 나침반 값이 없습니다. 워치에서 시작을 누른 뒤 다시 해 주세요."
+                    self?.compassNote = String(localized: "워치에 나침반 값이 없습니다. 워치에서 시작을 누른 뒤 다시 해 주세요.")
                 }
             }
         }, errorHandler: { [weak self] _ in
-            DispatchQueue.main.async { self?.compassNote = "워치가 응답하지 않습니다. 워치 앱을 화면에 켠 뒤 다시 눌러 주세요." }
+            DispatchQueue.main.async { self?.compassNote = String(localized: "워치가 응답하지 않습니다. 워치 앱을 화면에 켠 뒤 다시 눌러 주세요.") }
         })
     }
 
@@ -1241,7 +1241,7 @@ final class PairLink: NSObject, ObservableObject, WCSessionDelegate {
         DispatchQueue.main.async {
             self.isSynced = state["synced"] as? Bool ?? false
             self.driftPPM = state["drift"] as? Double
-            self.status = self.isSynced ? "워치와 시계 동기화됨" : "워치 연결됨, 동기화 대기"
+            self.status = self.isSynced ? String(localized: "워치와 시계 동기화됨") : String(localized: "워치 연결됨, 동기화 대기")
         }
         return state
     }
@@ -1483,7 +1483,7 @@ final class PairLink: NSObject, ObservableObject, WCSessionDelegate {
         // The iPhone clock minus the watch clock, with the travel time of
         // the sound between the devices in it.
         ambient.add(offset: found.arrival - watchStart, at: watchStart)
-        let text = mode == "known" ? "워치 연결됨, 소리로 시계 맞춤" : "워치 연결됨, 시계 찾는 중"
+        let text = mode == "known" ? String(localized: "워치 연결됨, 소리로 시계 맞춤") : String(localized: "워치 연결됨, 시계 찾는 중")
         if text != ambientStatus {
             ambientStatus = text
             DispatchQueue.main.async { self.status = text }
