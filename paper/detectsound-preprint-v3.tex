@@ -376,19 +376,24 @@ and on a phone it gives the distance and the direction
 the distance to the other device, and the direction was empty on both.
 Both devices reported that they do not support the measurement of a
 direction. The phone reported that it supports help from the camera. We
-tested this option one time, with the watch on the wrist at 0.2 to
-0.3~m and the phone in the hand with its camera toward the watch. The
+tested this option in four runs, with the watch on the wrist at less
+than 1~m and the phone in the hand with its camera toward the watch. The
 session ran with the watch as the other device. It gave no direction
-vector at any time. It gave a horizontal angle while the user moved the
-phone, in 116 of 277 lines of the record, and the first angle came 13
-to 44~s after the start. When the user put the phone down, the camera
-saw too little, the angle stopped, and the distance went on. With the
-camera on, the phone used 54 to 76\% of one core and 217 to 263~MB,
-against 11 to 14\% and 45 to 48~MB with no camera. We did not measure
-the accuracy of the angle: our reference was the compass of a phone in
-the hand, and of eight steady parts five agreed with it within about 15
-degrees and three did not. So this option gives an angle only while the
-user holds the phone up and moves it, and at a high cost. We did not
+vector at any time. In three runs it gave a horizontal angle while the
+user moved the phone. The first angle came 13 to 92~s after the start of
+the session, and the session reported that it converged 39 to 101~s
+after the start. In
+the fourth run the session gave no angle in 116~s, in the same room with
+the same user. When the user put the phone down, the camera saw too
+little, the angle stopped, and the distance went on. In one run the app
+gave its own camera tracking to the session, and the session then gave a
+place of the watch in the frame of the room. This place stayed within
+7.8, 5.7, and 2.2~cm on the three axes. We did not compare it with a
+ruler, and we did not measure the accuracy of the angle. With the camera
+on, the phone used 54 to 76\% of one core and 217 to 263~MB, against 11
+to 14\% and 45 to 48~MB with no camera. So this option gives an angle
+only after the user holds the phone up and moves it for some tens of
+seconds, it does not always converge, and its cost is high. We did not
 test a watch with the second-generation chip. A direction from the radio would
 give the place of the watch with no sound. Our system uses the distance
 only, with the first-generation chip in the watch, and the method works
