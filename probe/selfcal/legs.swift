@@ -43,6 +43,10 @@ struct LegOutcome {
     /// The tracks, in parts: with a sure side, with a likely side, and for
     /// a source that has another source near its mirror place.
     var trackSure = Counts(), trackLikely = Counts(), trackTwin = Counts(), trackAlone = Counts()
+    /// For the file of the runs.
+    var truePlace = (x: Double.nan, y: Double.nan), bestPlace = (x: Double.nan, y: Double.nan)
+    var mass = Double.nan
+    var groups = 0, sounds = 0
 }
 
 func runLegs(_ test: LegCase, seed: Int, isChained: Bool) -> [LegOutcome] {
@@ -126,6 +130,8 @@ func runLegs(_ test: LegCase, seed: Int, isChained: Bool) -> [LegOutcome] {
             solution = withClock.solve(events: events, moves: [])
             outcome.usesOldClock = true
         }
+        outcome.truePlace = (watch.x, watch.y)
+        outcome.sounds = events.count
         defer { outcomes.append(outcome) }
         guard let solution else {
             for item in heard {
@@ -135,6 +141,9 @@ func runLegs(_ test: LegCase, seed: Int, isChained: Bool) -> [LegOutcome] {
             continue
         }
         outcome.hasAnswer = true
+        outcome.bestPlace = (solution.x, solution.y)
+        outcome.mass = solution.massOfPair
+        outcome.groups = solution.groups
         outcome.isSure = solution.massOfPair >= 0.9 && (outcome.usesOldClock || solution.groups >= 4)
         outcome.isLikely = !outcome.isSure && solution.massOfPair >= 0.7 && (outcome.usesOldClock || solution.groups >= 2)
         let image = estimator.mirror(solution, axis: axis)
@@ -228,6 +237,19 @@ func reportLegs() {
             lock.lock()
             all[index] = outcome
             lock.unlock()
+        }
+        if let runsPath {
+            // One line for each place of the watch in each run.
+            var lines: [String] = []
+            for (index, run) in all.enumerated() {
+                for (leg, row) in run.enumerated() {
+                    lines.append([name, variant, "\(index)", "\(5000 + index)", "\(leg + 1)", cell(row.truePlace.x), cell(row.truePlace.y),
+                                  cell(row.bestPlace.x), cell(row.bestPlace.y), row.hasAnswer ? cell(100 * row.error, 2) : "na", cell(row.mass, 3),
+                                  "\(row.groups)", row.isSure ? "1" : "0", row.isLikely ? "1" : "0", row.usesOldClock ? "1" : "0",
+                                  row.wasWrongSide ? "1" : "0", row.isFlipped ? "1" : "0", "\(row.sounds)", row.hasAnswer ? "1" : "0"].joined(separator: ","))
+                }
+            }
+            append(lines, to: runsPath, header: "case,variant,run,seed,place,true_x_m,true_y_m,est_x_m,est_y_m,error_cm,belief,groups,sure,likely,old_clock,wrong_assumed_side,side_turned,sounds_used,has_answer")
         }
         print(test.name + (isChained ? "" : " (the clock difference is not renewed along the chain)"))
         for leg in 0..<test.legs {

@@ -1,0 +1,44 @@
+Values of each run of the simulation, made on 2026-12-09 for the graphs of the paper.
+Baseline 0.126 m, the same seeds and the same number of runs as the outputs of 2026-12-08
+(result-2026-12-08-baseline-0.126.txt and sensitivity-result-2026-12-08-baseline-0.126.txt).
+
+Check against the outputs of 2026-12-08: each summary line of the old outputs is the same, character for character,
+in the new run (cases A to X: 153 lines, the six sensitivity rows of case C: 6 lines each, cases L1 to L5 and the six
+sensitivity rows of L1: all lines). The new program prints three more lines for each of the cases A to X
+(distance of the best place, spread of the sounds, spread of the groups). The old outputs do not have these lines.
+
+Build: the app has the baseline 0.1492 m since 2026-12-09, and Shared/SourceTracks.swift reads that value directly.
+So the program was built with a copy of Shared/StereoBearing.swift in which the one line is "static let baseline = 0.126".
+The files in Shared were not changed.
+  swiftc -O Shared/SelfCalibration.swift Shared/SourceTracks.swift <copy of StereoBearing.swift> Shared/PairMath.swift Shared/FrontBack.swift Shared/LowPass.swift Shared/StereoBackground.swift probe/selfcal/main.swift probe/selfcal/legs.swift probe/selfcal/usual.swift -o selfcal
+Run: BASELINE=0.126 RUNS=<file> [TESTS=<file>] [LABEL=<text>] [STEREO=<us>] [OFFSETS=<us>,<us>] selfcal <cases>, and "selfcal legs <cases>" for L1 to L5.
+
+runs-2026-12-09-baseline-0.126.csv: one line for each run. 5842 lines.
+  Cases A to X with the variant "base" (200 runs each, case I 42 runs, seeds from 1000), and case C with six more variants:
+  stereo-15, stereo-50, stereo-100, stereo-150 (noise of the stereo time in microseconds; stereo-15 is the same as base)
+  and offsets-38,118 and offsets118,-38 (fixed error of the stereo time for each half of the axis, in microseconds).
+  true_x_m, true_y_m: the first place of the watch, meters from the iPhone, in the frame of the iPhone.
+  est_x_m, est_y_m: the best place as the estimator gave it. It can be the mirror image of the true place.
+  error_cm: centimeters from the true place to the best place or to its mirror image, the smaller of the two.
+    This is the "error of the place" of the summary, and "wrong by more than 10 cm" uses it.
+  error_side_cm: centimeters from the true place to the best place itself.
+  belief: the share of the belief near the best place or its mirror image. belief_side: near the best place alone.
+  groups: the groups of angles of the sounds.
+  sure: 1 when belief is 0.9 or more and groups is 4 or more ("place sure up to the mirror image").
+  mirror_resolved: for a sure run, 1 when belief_side is 0.9 or more and the best place is more than 10 cm from the line
+    of the axis ("place sure with the side"), else 0. "na" for a run that is not sure.
+  sounds_used: the sounds of the record. has_answer: 0 when the estimator gave no place (the other values are then "na").
+
+tests-2026-12-09-baseline-0.126.csv: one line for each test sound, 24 new sounds after each run. Case C, all seven variants. 33600 lines.
+  true_deg: the true bearing of the sound from the iPhone, degrees in the frame of the iPhone (counterclockwise from the x axis).
+  est_deg: the bearing from the iPhone with the watch. The two can differ by 360.
+  error_deg: the angle between the two. error_phone_alone_deg: the error of the nearer of the two mirror bearings of the iPhone alone.
+  one_direction: 1 when the share of the belief near the best bearing is 0.9 or more. near_end: 1 when the sound is near an end of the axis (cosine above 0.85).
+  run_in_summary: 1 when the summary counts the test sounds of this run (the place is sure and within 10 cm).
+  When nothing moved, the test uses the right one of the two mirror places, as the summary does.
+
+runs-legs-2026-12-09-baseline-0.126.csv: one line for each place of the watch in each run. 9600 lines.
+  Cases L1 to L5 with the variant "base" (200 runs, seeds from 5000; four places, L4 eight places), and L1 with the six variants of above.
+  place: 1 for the first place, then the later places. error_cm: as above, the smaller of the place and its mirror image.
+  sure, likely: as the app counts them. old_clock: 1 when the answer used the clock difference of an earlier place.
+  wrong_assumed_side: 1 when the assumed side of the watch was wrong at this place. side_turned: 1 when the tracks turned the side.

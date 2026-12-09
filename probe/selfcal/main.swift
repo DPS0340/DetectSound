@@ -75,6 +75,38 @@ struct Outcome {
     /// The new place after a motion without a measure, for some counts of
     /// new sounds: with the clock line of the first answer, and without.
     var restarts: [(sounds: Int, withLine: (mass: Double, groups: Int, error: Double)?, fresh: (mass: Double, groups: Int, error: Double)?)] = []
+    /// For the file of the runs: the true first place of the watch, the
+    /// best place as the estimator gave it, and the number of sounds.
+    var truePlace = (x: Double.nan, y: Double.nan), bestPlace = (x: Double.nan, y: Double.nan)
+    var sounds = 0
+    /// For each test sound: the true bearing and the bearing with the watch, in degrees.
+    var bearings: [(truth: Double, answer: Double)] = []
+}
+
+/// "RUNS=file.csv selfcal C" adds one line for each run to the file, and
+/// "TESTS=file.csv" one line for each test sound of each run. The summary
+/// on the screen stays the same. "LABEL=text" goes to the column `variant`.
+let runsPath = ProcessInfo.processInfo.environment["RUNS"]
+let testsPath = ProcessInfo.processInfo.environment["TESTS"]
+let variant = ProcessInfo.processInfo.environment["LABEL"] ?? "base"
+
+/// Adds lines to a file. A new file gets the header first.
+func append(_ lines: [String], to path: String, header: String) {
+    if !FileManager.default.fileExists(atPath: path) {
+        FileManager.default.createFile(atPath: path, contents: (header + "\n").data(using: .utf8))
+    }
+    guard let file = FileHandle(forWritingAtPath: path) else {
+        print("can not write \(path)")
+        return
+    }
+    file.seekToEndOfFile()
+    file.write((lines.joined(separator: "\n") + "\n").data(using: .utf8)!)
+    file.closeFile()
+}
+
+/// A number for a file. A value that is not a number gives "na".
+func cell(_ value: Double, _ digits: Int = 4) -> String {
+    value.isFinite ? String(format: "%.\(digits)f", value) : "na"
 }
 
 let c = SelfCalibration.speedOfSound
@@ -245,8 +277,11 @@ func run(_ test: Case, seed: Int) -> Outcome {
         estimator.knownReach = (firstWatch.x * firstWatch.x + firstWatch.y * firstWatch.y + firstWatch.z * firstWatch.z).squareRoot() + random.bell(0.015)
     }
     var outcome = Outcome()
+    outcome.truePlace = (firstWatch.x, firstWatch.y)
+    outcome.sounds = events.count
     guard var solution = estimator.solve(events: events, moves: moves) else { return outcome }
     outcome.hasAnswer = true
+    outcome.bestPlace = (solution.x, solution.y)
     outcome.massOfPlace = solution.massOfPlace
     outcome.massOfPair = solution.massOfPair
     outcome.groups = solution.groups
@@ -280,6 +315,7 @@ func run(_ test: Case, seed: Int) -> Outcome {
         outcome.tests.append((direction.massNear >= 0.9, error <= 30, error,
                               alone, abs(event.cosine) > 0.85))
         outcome.masses.append(direction.massNear)
+        outcome.bearings.append((truth * 180 / .pi, direction.bearing * 180 / .pi))
     }
     if test.restartSounds > 0 {
         // The watch goes to a new place. Nothing tells where.
@@ -390,6 +426,32 @@ for name in names {
     let ends = decided.filter { $0.isNearEnd && $0.isRight }
     let sides = decided.filter { !$0.isNearEnd && $0.isRight }
     func percent(_ a: Int, _ b: Int) -> String { b == 0 ? "-" : String(format: "%.0f%%", 100 * Double(a) / Double(b)) }
+    if let runsPath {
+        let lines = outcomes.enumerated().map { index, run -> String in
+            let isSure = run.hasAnswer && run.massOfPair >= sure && run.groups >= 4
+            // The side counts only away from the axis, as in the summary.
+            let side = !isSure ? "na" : (run.massOfPlace >= sideSure && run.across > 0.10 ? "1" : "0")
+            return [name, variant, "\(index)", "\(1000 + index)", cell(run.truePlace.x), cell(run.truePlace.y), cell(run.bestPlace.x), cell(run.bestPlace.y),
+                    run.hasAnswer ? cell(100 * run.errorOfPair, 2) : "na", run.hasAnswer ? cell(100 * run.errorOfPlace, 2) : "na",
+                    run.hasAnswer ? cell(run.massOfPair, 3) : "na", run.hasAnswer ? cell(run.massOfPlace, 3) : "na",
+                    "\(run.groups)", isSure ? "1" : "0", side, "\(run.sounds)", run.hasAnswer ? "1" : "0"].joined(separator: ",")
+        }
+        append(lines, to: runsPath, header: "case,variant,run,seed,true_x_m,true_y_m,est_x_m,est_y_m,error_cm,error_side_cm,belief,belief_side,groups,sure,mirror_resolved,sounds_used,has_answer")
+    }
+    if let testsPath {
+        var lines: [String] = []
+        for (index, run) in outcomes.enumerated() where run.hasAnswer {
+            // The summary counts the test sounds of these runs only.
+            let isCounted = run.massOfPair >= sure && run.groups >= 4 && run.errorOfPair <= 0.10
+                && (run.isStill || (run.massOfPlace >= sideSure && run.across > 0.10))
+            for (sound, item) in run.tests.enumerated() {
+                lines.append([name, variant, "\(index)", "\(sound)", cell(run.bearings[sound].truth, 1), cell(run.bearings[sound].answer, 1),
+                              cell(item.fused, 1), cell(item.alone, 1), item.isDecided ? "1" : "0", item.isNearEnd ? "1" : "0",
+                              isCounted ? "1" : "0"].joined(separator: ","))
+            }
+        }
+        append(lines, to: testsPath, header: "case,variant,run,sound,true_deg,est_deg,error_deg,error_phone_alone_deg,one_direction,near_end,run_in_summary")
+    }
     print(test.name)
     print(String(format: "  %d runs, %d sounds each, %.0f s for the case", test.runs, Int(test.duration * test.rate / 60), Date().timeIntervalSince(start)))
     print(String(format: "  place sure up to the mirror image: %d of %d (wrong by more than 10 cm: %d, by more than 20 cm: %d). place sure with the side: %d (wrong: %d)",
