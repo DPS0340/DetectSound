@@ -376,24 +376,31 @@ and on a phone it gives the distance and the direction
 the distance to the other device, and the direction was empty on both.
 Both devices reported that they do not support the measurement of a
 direction. The phone reported that it supports help from the camera. We
-tested this option in four runs, with the watch on the wrist at less
+tested this option in five runs, with the watch on the wrist at less
 than 1~m and the phone in the hand with its camera toward the watch. The
 session ran with the watch as the other device. It gave no direction
-vector at any time. In three runs it gave a horizontal angle while the
-user moved the phone. The first angle came 13 to 92~s after the start of
-the session, and the session reported that it converged 39 to 101~s
-after the start. In
-the fourth run the session gave no angle in 116~s, in the same room with
-the same user. When the user put the phone down, the camera saw too
-little, the angle stopped, and the distance went on. In one run the app
-gave its own camera tracking to the session, and the session then gave a
-place of the watch in the frame of the room. This place stayed within
-7.8, 5.7, and 2.2~cm on the three axes. We did not compare it with a
-ruler, and we did not measure the accuracy of the angle. With the camera
-on, the phone used 54 to 76\% of one core and 217 to 263~MB, against 11
-to 14\% and 45 to 48~MB with no camera. So this option gives an angle
-only after the user holds the phone up and moves it for some tens of
-seconds, it does not always converge, and its cost is high. We did not
+vector at any time. In four runs it gave a horizontal angle after the
+user moved the phone from place to place, and the session reported that
+it converged 39 to 101~s after the start. In one run, where the user
+mostly turned the phone at one place, the session gave no angle in
+116~s. When the user put the phone down, the camera saw too little, the
+angle stopped, and the distance went on. In the last three runs the app gave
+its own camera tracking to the session, and in two of them the session
+gave a place of the watch in the frame of the room. The horizontal angle is not a
+separate measurement. We computed the angle from this place and the
+horizontal line of the long axis of the phone, and the result agreed
+with the angle of the session within 0.1 degrees (median of 264 lines).
+So the error of the angle is the error of this place. With the watch at
+rest, the place stayed within 0.6~cm for 30~s. After the user moved the
+watch by a length that we did not measure, the place followed slowly (4,
+15, 21, 24, and 27~cm at steps of 5~s) and was not at rest about 20~s
+later, when the run ended. We have no comparison of this place with a
+ruler, so we give no value for the accuracy. With the camera on, the phone used 54 to 76\% of one core and
+191 to 263~MB, against 11 to 14\% and 45 to 48~MB with no camera. So
+this option needs a user who holds the phone up and moves it for about
+one minute, it needs the camera, and it needs some tens of seconds again
+after the watch moves. It does not fit a phone that lies on a table. It
+can give the place of the watch one time, as a calibration step. We did not
 test a watch with the second-generation chip. A direction from the radio would
 give the place of the watch with no sound. Our system uses the distance
 only, with the first-generation chip in the watch, and the method works
