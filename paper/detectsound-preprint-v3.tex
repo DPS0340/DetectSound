@@ -1296,8 +1296,45 @@ one (baseline 10.3~cm, offset $+54$\us). With the first calibration the
 same program gave 0.26~m at 105 degrees and 0.46~m at 120 degrees for the
 voice, and 0.19~m at 101 degrees and 0.48~m at 135 degrees for the claps,
 and it was sure only in the second of these four.
-\authornote{Make a recording with the place of the watch measured by a
-ruler.}
+\emph{A recording with the place measured by a ruler.} In one more
+recording the phone lay in its case on a table with a ceramic top. The
+watch lay on the same table, 0.50~m from the center of the phone by a
+ruler, at 90 degrees to the left. The user clapped at places around the
+table in two parts of about 40 and 60~s. The watch did not move between
+the parts. The app used the baseline of 14.9~cm.
+Table~\ref{tab:ruler} gives the answers. The first part gave a place
+3~cm from the true one, from 11 sounds in two groups of angles, and the
+estimator was not sure. The second part gave a place near 45 to 50
+degrees. With both parts as one record the estimator was sure of a
+place at 0.39~m and 48 degrees, which is 34~cm from the true place. The
+ruler distance did not correct the angle. The app on the device moved in
+the same way: it gave 0.47~m at 87 degrees after the first part, then
+0.41~m at 48 degrees, and it was sure of this place. With the baseline of
+12.6~cm the same record gave 0.35~m at 52 degrees and the estimator was
+not sure. So the answer went between two places, and more sounds fixed
+it at the wrong one. The larger baseline did not correct this. The UWB
+gave no distance when the watch lay on the table. Between the two parts
+it gave four values of 0.76 to 0.89~m, where the ruler gave 0.50~m. In
+an earlier test the UWB agreed with a ruler within 1~cm. We did not find the cause of this difference.
+
+\begin{table}[t]
+\caption{Place of the Watch in the Recording With a Ruler (True: 0.50~m,
+90 Degrees; Baseline 14.9~cm)}
+\label{tab:ruler}
+\centering
+\begin{tabularx}{\columnwidth}{Xll}
+\toprule
+Part and method & Answer & Sure \\
+\midrule
+Part 1 (11 sounds), sounds only & 0.47~m, 93 deg & No \\
+Part 1, with the ruler distance & 0.47~m, 93 deg & No \\
+Part 2 (21 sounds), sounds only & 0.38~m, 50 deg & No \\
+Part 2, with the ruler distance & 0.47~m, 44 deg & No \\
+Both parts (32 sounds), sounds only & 0.39~m, 48 deg & Yes \\
+Both parts, with the ruler distance & 0.47~m, 46 deg & Yes \\
+\bottomrule
+\end{tabularx}
+\end{table}
 
 \begin{table}[t]
 \caption{Place of the Watch on the Devices With the Present Stereo
