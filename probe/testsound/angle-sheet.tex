@@ -1,0 +1,22 @@
+\documentclass{article}
+\usepackage[a4paper,margin=8mm]{geometry}
+\usepackage{tikz}
+\pagestyle{empty}
+\begin{document}
+\noindent\centering
+\begin{tikzpicture}
+% Angle sheet for the turn test. Print at 100 percent (no scaling). The bar at the bottom must be 100 mm.
+\foreach \a in {0,15,...,345} {\draw[gray!60, thin] (0,0) -- ({90-\a}:9.2);}
+\foreach \a in {0,45,...,315} {\draw[thick] (0,0) -- ({90-\a}:9.2); \node[font=\Large\bfseries] at ({90-\a}:9.7) {\a};}
+\foreach \a in {15,30,60,75,105,120,150,165,195,210,240,255,285,300,330,345} {\node[font=\small] at ({90-\a}:9.6) {\a};}
+\draw (0,0) circle (9.2);
+\draw[thick] (0,0) circle (0.15);
+\fill (0,0) circle (0.04);
+% outline of a phone, 71.5 mm by 149.6 mm, top end at 0 degrees
+\draw[dashed] (-3.575,-7.48) rectangle (3.575,7.48);
+\node[font=\small, anchor=south] at (0,7.5) {top end of the phone at 0};
+\node[font=\small, anchor=north, align=center] at (0,-10.3) {Speaker stays on the line of 0 degrees. Turn the phone so that its top end points at the angle. Keep the center of the phone on the dot.};
+\draw[thick] (-5,-11.6) -- (5,-11.6); \draw (-5,-11.4)--(-5,-11.8); \draw (5,-11.4)--(5,-11.8);
+\node[font=\small, anchor=north] at (0,-11.7) {this bar is 100 mm if the print has no scaling};
+\end{tikzpicture}
+\end{document}
