@@ -1532,8 +1532,9 @@ moving watch in this paper is a watch that goes from one place to the
 next and stays at each place. When the user walks, the wrist moves at
 each step and the phone turns in a pocket or a hand, so each sound has a
 different place of the watch and a different axis of the phone. The app
-drops the collected sounds after each move, so it finds no place while
-the user walks. A pocket also covers the microphones of the phone. We
+starts a new place after each move of the watch, and it does not use a
+sound that came during a move. So it finds no place while the user
+walks. A pocket also covers the microphones of the phone. We
 did not test this state. The alert on the watch does not need the place
 and still works.
 \item \emph{Chosen values.} The limits of the tracker and of the
