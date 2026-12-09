@@ -1,0 +1,19 @@
+Delay test 2 of 2026-12-09: Mac volume 25 percent, five rounds of 2 s of white noise and 8 s of a made siren tone, each after 14 s without a sound (marks-delay-2.txt).
+Times in ms from the start of the sound (first loud sample at the microphone of the device) to the alert, and to the alert view.
+
+=== phone
+spike: 7 alerts for 10 sounds: 309, 332, 311, 235, 311, 319, 324. median 311, least 235, most 332
+siren: 5 alerts for 5 sounds: 9530, 1340, 668, 4929, 4251. median 4251, least 668, most 9530
+alert view after the alert: 23, 9, 7, 7, 8, 8, 4, 7, 7 ms
+delivery of the first loud buffer after its last sample: 23, 23, 16, 21, 21, 4, 4, 11, 11, 4, 9, 9 ms
+app active: 4 minutes, processor load 12.3 to 14.1 percent of one core (mean 13.5), memory 45 to 48 MB
+battery level in the minute lines: 35 40 40 40 45 (charging)
+
+=== watch
+spike: 2 alerts for 10 sounds: 315, 347. median 331, least 315, most 347
+siren: no alert for 5 sounds
+alert view after the alert: 120, 18 ms
+delivery of the first loud buffer after its last sample: 10, 3 ms
+app active: 1 minutes, processor load 22.6 to 22.6 percent of one core (mean 22.6), memory 16 to 16 MB
+app inactive: 3 minutes, processor load 26.7 to 27.0 percent of one core (mean 26.8), memory 17 to 18 MB
+battery level in the minute lines: 55 55 55 55 55 (unplugged)

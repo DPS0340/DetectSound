@@ -38,6 +38,7 @@ private struct RootView: View {
                     AlertView(alert: alert, monitor: monitor) { monitor.dismissAlert() }
                         // A new alert starts without the direction of the old one.
                         .id(alert.id)
+                        .onAppear { if CostTest.isOn { CostTest.shared.alertShown() } }
                         .transition(.opacity)
                 }
             }

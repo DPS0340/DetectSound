@@ -244,6 +244,7 @@ final class SoundMonitor: NSObject, ObservableObject {
         // microphone two times, and the audio system then ends the app.
         guard !isRunning, !isStarting else { return }
         isStarting = true
+        if CostTest.isOn { CostTest.shared.start() }
         // The wrist in the settings of the watch can change between two starts.
         headingOffset = Self.storedHeadingOffset()
         errorMessage = nil
@@ -438,6 +439,7 @@ final class SoundMonitor: NSObject, ObservableObject {
             guard let self, let channel = buffer.floatChannelData?[0], buffer.frameLength > 0 else { return }
             let raw = UnsafeBufferPointer(start: channel, count: Int(buffer.frameLength))
             let hostSeconds = time.isHostTimeValid ? AVAudioTime.seconds(forHostTime: time.hostTime) : Self.now()
+            if CostTest.isOn { CostTest.shared.heard(raw, hostSeconds: hostSeconds, rate: rate) }
             if let probe = self.stereoProbe, buffer.format.channelCount >= 2, let channels = buffer.floatChannelData {
                 probe.append(left: channels[0], right: channels[1], count: Int(buffer.frameLength), rate: rate)
             }
@@ -1060,6 +1062,7 @@ final class SoundMonitor: NSObject, ObservableObject {
         if history.count > Self.historyLimit { history.removeLast() }
         saveHistory()
         activeAlert = alert
+        if CostTest.isOn { CostTest.shared.alertRaised(key: key) }
         playHaptics(isUrgent: isUrgent)
         #if os(iOS)
         notifyInBackground(alert, direction: nil, isUpdate: false)

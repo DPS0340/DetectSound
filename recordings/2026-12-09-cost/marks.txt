@@ -1,0 +1,5 @@
+watch app started on try 1 at 1796824300
+volume lowered from 75 to 25 percent at 1796824371 (the user asked for a quieter sound)
+battery hour asked at 1796824719: the user was told to take the iPhone off the charger, lock its screen and wear the watch
+battery hour called off at 1796824736: the user moved it to the next day
+delay test 2 at 1796824779: Mac volume 25 percent, the user was asked to put the iPhone and the watch within 30 cm of the Mac speaker and to keep the app of the iPhone on the screen

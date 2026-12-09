@@ -1,0 +1,19 @@
+Cost test of 2026-12-09 (test 3 of the list of the paper session). Not complete.
+
+The app ran with the launch argument -costTest YES (Shared/CostTest.swift). iPhone 16 Pro and the Apple Watch of the user.
+
+iPhone, first check (phone-console-check.log, the cost lines alone in phone-cost-delay.txt):
+- Minutes 1 to 3: the app was on the screen. Minute 4 and later: the app was in the background.
+- The iPhone was not on a charger until 1796824331. After that the battery state is "charging", so this record gives no battery use.
+- In the background the classifier of named sounds failed again and again ("com.apple.SoundAnalysis 2 Error during analysis", 17 times, about each 33 s). So this record has no alert for a named sound. All alerts are of the kind "spike" (a loud sound without a name).
+
+Delay test 1 (marks-delay-1.txt): the Mac played five rounds of 2 s of white noise and 8 s of a made siren tone, each after 14 s without a sound. Mac volume 75 percent until 1796824371, then 25 percent (the user asked for a quieter sound). The place of the iPhone against the Mac was not fixed.
+- The watch did not measure in this test. Its first start gave no cost file. The cause is not known. A second start at 1796824606 measures (watch-console.log).
+
+Columns of a "minute" line: time, processor seconds since the start, processor load of the minute in percent of one core, battery level, battery state, heat state, low power mode, seconds of sound from the microphone, memory in MB, state of the app.
+Columns of an "alert" line: time, key of the sound, ms from the start of the sound to the alert, ms from the end of the first loud buffer to its delivery.
+Columns of a "shown" line: time, ms from the start of the sound to the alert view.
+
+Delay test 2 (marks-delay-2.txt, result-delay-2.txt): the same sounds at 25 percent volume from the start. The user was asked to put the iPhone and the watch within 30 cm of the Mac speaker and to keep the app of the iPhone on the screen. The app of the iPhone was active in all minutes of this test, and its classifier did not fail. Both devices measured (phone-cost-2.csv, watch-cost-2.csv, and the two console logs with "delay-2" in the name). The iPhone was on a charger.
+phone-cost-1.csv and watch-cost-1.csv are the cost files from before this test (the check and delay test 1).
+The battery level changes in steps of 5 on both devices, so one hour gives a coarse value for the battery use. The battery test was moved to another day by the user.

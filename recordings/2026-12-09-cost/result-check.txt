@@ -1,0 +1,7 @@
+iPhone, app active: 3 minutes, processor load 11.3 to 11.4 percent of one core (mean 11.3), memory 45 to 46 MB
+iPhone, app background: 8 minutes, processor load 8.1 to 13.8 percent of one core (mean 10.6), memory 24 to 29 MB
+iPhone, seconds of sound per minute: 59.2 to 60.8
+alerts (all 'spike'): ms from the start of the sound to the alert: 259, 271, 4217, 214, 321, 285, 216, 295, 1518
+ms from the start of the sound to the alert view: 277, 279, 4227, 220, 330, 294, 227, 304, 1527
+ms from the end of the first loud buffer to its delivery: 5, 22, 18, 18, 10, 23, 17, 11, 8
+without the one value above 2 s (the start of an earlier sound was taken): 8 values, 214 to 1518 ms, median 285 ms
