@@ -1584,9 +1584,14 @@ against 35 of 96 for the band of the app. We also calculated the place
 of the watch in the recording with the ruler (Table~\ref{tab:ruler})
 again with the stereo time of three bands, each with its own size. The
 place did not change: 0.39 to 0.42~m at 45 to 48 degrees for the two
-parts together. A possible cause of the factor of 1.5 is that the sound
-bends around the body of the phone and the table, which is larger at
-low frequencies. We did not test this cause. One size and one offset do
+parts together. We see two possible causes of the factor of 1.5. The first is that the
+sound bends around the body of the phone and the table, which is larger
+at low frequencies. The second is the processing of the system. The
+two channels are not the signals of two microphones. They are the output
+of the stereo mode of the system, which makes a left and a right channel
+from several microphones, and this processing can change with the
+frequency. The fixed peak can have the same cause. Our measurements do
+not separate the two causes. One size and one offset do
 not describe the stereo time of this phone.
 
 \begin{table}[t]
@@ -1882,6 +1887,14 @@ on a dining table with a ceramic top. For the test with quiet speech
 and the first fit from a voice we have no record of the surface. The
 recording with the ruler is our only test of the place on a hard
 surface.
+\item \emph{No raw microphone signals.} The interface that our app uses
+gives the stereo channels of the system and not the signal of each
+microphone. So this paper measures the time between two channels that
+the system makes, and a part of the departures from the model can come
+from that processing. The app can choose the front or the back stereo
+source and the orientation of the stereo channels. We did not compare
+these settings. A change of the size or of the fixed peak with the
+setting would point to the processing.
 \item \emph{The stereo channels of the phone.} The method rests on the
 stereo angle. On our phone the offset of the stereo time difference
 changed with the half of the axis and from test to test, and some
