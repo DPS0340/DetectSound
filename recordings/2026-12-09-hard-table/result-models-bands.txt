@@ -1,0 +1,86 @@
+Stereo time by band on the raw sound of the hard table runs, summary (2026-12-09, made on 2026-12-10)
+
+Question: does a high band alone give a cleaner stereo time (size near 367 us, less difference between the two ends, less scatter at the sides, no fixed peak at 1 m)?
+Short answer: no. No band moves the size to 367 us. The band from 4000 to 6000 Hz is the worst one, and the fixed peak of the 1 m run is in that band.
+
+Tool: probe/testsound/hard_table_bands2.swift. Details per direction and per run: result-bands2-spin.txt (the bands that were asked for), result-bands2-more-spin.txt (other bands), result-bands2-spin-1m-1.txt and result-bands2-more-spin-1m-1.txt (1 m run).
+Measure: cross spectrum of each 0.5 s block, each frequency at the same weight, 12 blocks per direction, the middle value over the blocks.
+Two searches: the whole range (-1000 to +1000 us) and the inner range (-520 to +520 us; the microphones can give about 435 us at most).
+Runs: case-spin-1, case-spin-2, nocase-spin-1, nocase-spin-2 (25 cm, 32 directions, 384 blocks). The turn of each direction is from the compass heading in the log.
+
+1. Models on the 32 middle values, search in the inner range
+   A: offset + size * cos(angle - speaker). B: size 367 us. C: size 367 us and one offset for each half.
+
+   band Hz      size A   rms A   rms B   rms C   top end   bottom end   difference of the ends
+   300-1000     (the values at the ends are outside the inner range, see 2)
+   1000-2000     362     231     227     230     +509      -405 (two runs give +260)
+   2000-4000     445      55      77      62     +456      -415         41
+   4000-6000     311     207     207     201     +432      -379         53
+   2000-6000     442      73      89      69     +440      -389         51
+   300-7000      436      22      54      23     +448      -389         59    (the band of the app)
+   other bands:
+   300-2000      511      25                     above +516 (edge)   -459
+   300-3000      458      17                     +476      -437         39
+   300-4000      448      20                     +468      -419         49
+   1000-3000     443      18                     +467      -421         46
+   1000-4000     441      19                     +464      -412         52
+   1000-7000     434      22                     +447      -387         60
+
+   The sizes 362 and 311 come from fits that fail (rms above 200 us, wrong peaks in several directions). They are not a move toward 367 us.
+   In each band where the fit works, the size is 434 to 458 us and model A is better than model B.
+   Per run, 2000-6000 Hz: size 435, 436, 427, 480 (the last run has two directions on a wrong peak). 2000-4000 Hz: 435, 443, 432, 469.
+
+2. The size falls with the frequency, but it does not reach 367 us
+   Middle of the values at the two ends, whole range:
+   300-1000 Hz: +678 and -648 (size about 660 us). 2000-4000 Hz: +456 and -415 (435). 4000-6000 Hz: +432 and -379 (405).
+   So the low band has a stereo time 1.5 times that of the high band. The wide band value of 435 us is a mix.
+   The difference between the two ends is 30 to 60 us in each band. A high band does not make it smaller.
+
+3. Wrong peaks (jumps)
+   A band with a high middle frequency repeats its match each 1 / (middle frequency). Count over the 384 blocks:
+
+   band Hz      jumps, whole range   blocks outside the inner range   jumps, inner range
+   300-1000            2                   197 (real values, see 2)          0
+   1000-2000          19                    34                              11
+   2000-4000          15                    55                               6
+   4000-6000          72                    38                              60
+   2000-6000          14                    31                               9
+   300-7000            8                    20                               2
+   300-3000           11                    33                               0
+   1000-4000           6                    27                               1
+
+   "jumps": blocks more than 100 us from the middle value of their direction. This count misses a direction in which most blocks are on the wrong peak.
+   Such directions exist: at 4000 to 6000 Hz the directions 45 and 315 give +62 to +85 us in three of four runs (the wide band gives +276 to +316), and direction 90 gives -303 or +629.
+   With the whole range the bottom end jumps to about -740 or -860 us in the bands with 2000 to 4000 Hz in them (2000-4000: three of four runs, each block). This is one repeat of the match (333 us) below the real value. The search of the app does not reach that far.
+
+4. Scatter at the sides (directions 90 and 270)
+   Inside one direction the blocks agree within a few us in each band, when no jump happens. The scatter is between the runs:
+   direction 90, middle values of the four runs: 300-7000 Hz: -101, -88, -38, 0. 2000-4000 Hz: -64, -45, +5, +24. 2000-6000 Hz: -98, -84, -20, -327. 4000-6000 Hz: -303, -300, +432, +415.
+   direction 270: 300-7000 Hz: +39, +33, +58, +44. 2000-4000 Hz: +9, -24, +52, +19. 2000-6000 Hz: +42, +30, +50, +42.
+   The two runs with the case and the two without it differ by about 70 us at direction 90 in each band. A high band does not make this smaller.
+
+5. The 1 m run (spin-1m-1): blocks within 60 us of the values picked by hand (+453, +328, +39, -367, +47, +422, +406, +422), of 96
+
+   band Hz      equal weight   plain match
+   300-1000        26              21      (the low band reads larger values, so few are within 60 us)
+   1000-2000       68              54
+   2000-4000       37              38
+   4000-6000        6               8
+   2000-6000       16              32
+   300-7000        35              78      (the band of the app)
+   300-2000        78              75
+   300-3000        81              81
+   300-4000        69              78
+   1000-3000       66              66
+   1000-4000       62              65
+   1000-7000        3              59
+
+   The fixed peak near -133 us is in the band from 4000 to 6000 Hz: there it is the highest peak in each of the eight parts (-130 to -161 us), with repeats each 200 us (-340, +60).
+   A high band alone makes the 1 m run worse. A band that stops at 3000 Hz, or the plain match (no equal weight) over the whole band, gives the peak of the direction in about 80 of 96 blocks without a pick by hand.
+   The picks of parts 3 and 5 (+39 and +47 us, the sides) are the least sure ones: the bands below 3000 Hz give -52 to +2 us there.
+
+6. Not sure
+   The reference of the 1 m run is the pick by hand of 2026-12-09, not a measured truth.
+   The turn of each direction is from the compass (some degrees of error).
+   One room, one table, one sound (white noise), one iPhone.
+   The cause of the fixed peak at 4000 to 6000 Hz is not known.

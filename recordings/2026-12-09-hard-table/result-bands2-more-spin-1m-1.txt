@@ -1,0 +1,206 @@
+Time between the two channels by band, block by block. More than 0: the left channel first.
+Search range: -1000 to +1000 us. Blocks of 0.5 s, each frequency at the same weight.
+"jumps": blocks more than 100 us from the middle value of their direction.
+"out": blocks whose value is outside -520 to +520 us (the microphones can give about 435 us at most).
+"inner": the middle value and the jumps when the search stays inside that range.
+"turn": the turn of the iPhone from the first direction, from the compass heading in the log.
+
+== spin-1m-1
+
+band 300 to 2000 Hz (the match repeats each 870 us)
+direction turn blocks    app | middle  low q. high q. jumps out | inner jumps | plain | sum of blocks | peaks of the sum (us, height against the highest) | pick  within 60 us, inner, plain
+0            0     12   +455 |   +469   +459   +472     0   0 |  +469     0 |  +448 |          +462 |  +462 (1.00) |  +453  12 of 12, 12, 12
+45          45     12   -136 |   +366   +338   +370     0   0 |  +366     0 |  +337 |          +355 |  +355 (1.00)  +975 (0.25)  -257 (0.11) |  +328  11 of 12, 11, 12
+90          92     12   -132 |    -78    -98    -74     0   0 |   -78     0 |   -89 |           -87 |   -87 (1.00)  -578 (0.31)  +614 (0.25) |   +39   0 of 12,  0,  0
+135        191     12   -368 |   -368   -375   -352     0   0 |  -368     0 |  -329 |          -373 |  -373 (1.00)  +965 (0.12) |  -367  12 of 12, 12, 12
+180        271     12   -134 |    +22    -14    +26     0   0 |   +22     0 |   +22 |            +4 |    +4 (1.00)  +578 (0.27) |   +47   8 of 12,  8,  8
+225        332     12   -138 |   +426   +422   +437     0   0 |  +426     0 |  +422 |          +426 |  +426 (1.00)  -254 (0.19)  +929 (0.17) |  +422  12 of 12, 12, 12
+270         23     12   +389 |   +433   +416   +456     0   0 |  +433     0 |  +425 |          +435 |  +435 (1.00)  -870 (0.17)  -227 (0.14) |  +406  11 of 12, 11, 11
+315         22     12   -133 |   +403   +397   +444     0   0 |  +403     0 |  +380 |          +423 |  +423 (1.00)  -820 (0.18)  -227 (0.04) |  +422  12 of 12, 12,  8
+blocks within 60 us of the pick: 78 of 96 (whole range), 78 (inner range), 75 (plain match)
+
+band 300 to 3000 Hz (the match repeats each 606 us)
+direction turn blocks    app | middle  low q. high q. jumps out | inner jumps | plain | sum of blocks | peaks of the sum (us, height against the highest) | pick  within 60 us, inner, plain
+0            0     12   +455 |   +461   +456   +464     0   0 |  +461     0 |  +449 |          +465 |  +465 (1.00)  +869 (0.13)  -300 (0.08)  -819 (0.00) |  +453  12 of 12, 12, 12
+45          45     12   -136 |   +308   +302   +330     0   0 |  +308     0 |  +313 |          +320 |  +320 (1.00)  -165 (0.38)  +877 (0.25)  -895 (0.18) |  +328  12 of 12, 12, 10
+90          92     12   -132 |    -61    -63    -43     0   0 |   -61     0 |   -46 |           -47 |   -47 (1.00)  -672 (0.32)  -362 (0.28)  +731 (0.12) |   +39   0 of 12,  0,  1
+135        191     12   -368 |   -367   -370   -360     0   0 |  -367     0 |  -340 |          -371 |  -371 (1.00)  -753 (0.13)  +892 (0.05)  +410 (0.00) |  -367  12 of 12, 12, 12
+180        271     12   -134 |    +28     +1    +33     0   0 |   +28     0 |   +51 |            +4 |    +4 (1.00)  +574 (0.62)  +988 (0.06) |   +47   9 of 12,  9, 12
+225        332     12   -138 |   +423   +415   +437     0   0 |  +423     0 |  +432 |          +421 |  +421 (1.00)  +892 (0.21)  -212 (0.10) |  +422  12 of 12, 12, 12
+270         23     12   +389 |   +425   +416   +434     0   0 |  +425     0 |  +420 |          +419 |  +419 (1.00)  -289 (0.18)  -754 (0.17)  +791 (0.06) |  +406  12 of 12, 12, 12
+315         22     12   -133 |   +402   +379   +417     0   0 |  +402     0 |  +396 |          +399 |  +399 (1.00)  +779 (0.13)  -726 (0.09)  -266 (0.04) |  +422  12 of 12, 12, 10
+blocks within 60 us of the pick: 81 of 96 (whole range), 81 (inner range), 81 (plain match)
+
+band 300 to 4000 Hz (the match repeats each 465 us)
+direction turn blocks    app | middle  low q. high q. jumps out | inner jumps | plain | sum of blocks | peaks of the sum (us, height against the highest) | pick  within 60 us, inner, plain
+0            0     12   +455 |   +455   +448   +458     0   0 |  +455     0 |  +452 |          +450 |  +450 (1.00)  -387 (0.19)  -131 (0.13)  +164 (0.11) |  +453  12 of 12, 12, 12
+45          45     12   -136 |   +369   +330   +384     1   0 |  +369     1 |  +352 |          +395 |  +395 (1.00)  -144 (0.52)  -917 (0.37)  +962 (0.26) |  +328   9 of 12,  9, 10
+90          92     12   -132 |    -92   -104    -83     0   0 |   -92     0 |   -70 |          -101 |  -101 (1.00)  -397 (0.60)  -681 (0.54)  +667 (0.20) |   +39   0 of 12,  0,  0
+135        191     12   -368 |   -390   -396   -386     0   0 |  -390     0 |  -378 |          -394 |  -394 (1.00)  -134 (0.31)  -681 (0.28)  +440 (0.18) |  -367  12 of 12, 12, 12
+180        271     12   -134 |    -67    -86   +115     3   0 |   -67     3 |   +57 |           -92 |   -92 (1.00)  +130 (0.80)  +602 (0.56)  -674 (0.29) |   +47   0 of 12,  0,  8
+225        332     12   -138 |   +409   +406   +416     0   0 |  +409     0 |  +422 |          +405 |  +405 (1.00)  -166 (0.27)  +910 (0.25)  +633 (0.23) |  +422  12 of 12, 12, 12
+270         23     12   +389 |   +416   +412   +433     0   0 |  +416     0 |  +423 |          +415 |  +415 (1.00)  +684 (0.13)  -165 (0.10)  -855 (0.10) |  +406  12 of 12, 12, 12
+315         22     12   -133 |   +406   +401   +421     0   0 |  +406     0 |  +415 |          +405 |  +405 (1.00)  -171 (0.23)  +762 (0.20)  -894 (0.12) |  +422  12 of 12, 12, 12
+blocks within 60 us of the pick: 69 of 96 (whole range), 69 (inner range), 78 (plain match)
+
+band 1000 to 3000 Hz (the match repeats each 500 us)
+direction turn blocks    app | middle  low q. high q. jumps out | inner jumps | plain | sum of blocks | peaks of the sum (us, height against the highest) | pick  within 60 us, inner, plain
+0            0     12   +455 |   +454   +450   +456     0   0 |  +454     0 |  +441 |          +459 |  +459 (1.00)  -288 (0.47)  -818 (0.03) |  +453  12 of 12, 12, 12
+45          45     12   -136 |   +305   +280   +332     3   0 |  +305     3 |  +308 |          +316 |  +316 (1.00)  -175 (0.85)  +889 (0.45)  -516 (0.42) |  +328   9 of 12,  9,  9
+90          92     12   -132 |    -33    -53    -25     2   2 |   -46     0 |   -37 |           -35 |   -35 (1.00)  -697 (0.40)  +711 (0.34)  +488 (0.25) |   +39   0 of 12,  1,  2
+135        191     12   -368 |   -352   -362   -345     0   0 |  -352     0 |  -320 |          -361 |  -361 (1.00)  +388 (0.65) |  -367  12 of 12, 12, 11
+180        271     12   -134 |   +563    +22   +606     7   6 |   +14     1 |   +73 |          +586 |  +586 (1.00)   -18 (0.84)  +984 (0.46)  -774 (0.40) |   +47   3 of 12,  7,  6
+225        332     12   -138 |   +408   +399   +424     1   0 |  +408     1 |  +411 |          +405 |  +405 (1.00)  -204 (0.61)  +948 (0.18) |  +422  11 of 12, 11, 11
+270         23     12   +389 |   +421   +408   +428     0   0 |  +421     0 |  +415 |          +414 |  +414 (1.00)  -289 (0.76)  -743 (0.31) |  +406  12 of 12, 12, 11
+315         22     12   -133 |   +384   +360   +410     2   1 |  +384     1 |  -264 |          +394 |  +394 (1.00)  -267 (0.50)  -717 (0.27)  -975 (0.02) |  +422   7 of 12,  8,  4
+blocks within 60 us of the pick: 66 of 96 (whole range), 72 (inner range), 66 (plain match)
+
+band 1000 to 4000 Hz (the match repeats each 400 us)
+direction turn blocks    app | middle  low q. high q. jumps out | inner jumps | plain | sum of blocks | peaks of the sum (us, height against the highest) | pick  within 60 us, inner, plain
+0            0     12   +455 |   +452   +445   +455     0   0 |  +452     0 |  +446 |          +448 |  +448 (1.00)  -383 (0.43)  -132 (0.41)  +158 (0.14) |  +453  12 of 12, 12, 12
+45          45     12   -136 |   -139   -151   +378     5   0 |  -139     5 |  +331 |          -149 |  -149 (1.00)  +397 (0.97)  -915 (0.68)  +967 (0.50) |  +328   4 of 12,  4,  8
+90          92     12   -132 |    -88    -99    -78     0   0 |   -88     0 |   -72 |           -97 |   -97 (1.00)  -687 (0.70)  +664 (0.44)  -400 (0.36) |   +39   0 of 12,  0,  0
+135        191     12   -368 |   -387   -393   -384     0   0 |  -387     0 |  -373 |          -392 |  -392 (1.00)  +435 (0.57)  -127 (0.35)  +173 (0.31) |  -367  12 of 12, 12, 11
+180        271     12   -134 |    -82   -106   +599     7   7 |   -89     1 |  +573 |           -97 |   -97 (1.00)  +610 (0.88)  -674 (0.85)  +131 (0.53) |   +47   0 of 12,  0,  3
+225        332     12   -138 |   +404   +398   +410     0   0 |  +404     0 |  +416 |          +400 |  +400 (1.00)  -166 (0.67)  -408 (0.25)  +924 (0.25) |  +422  12 of 12, 12, 12
+270         23     12   +389 |   +414   +409   +430     0   0 |  +414     0 |  +421 |          +413 |  +413 (1.00)  -173 (0.43)  -344 (0.41)  -709 (0.12) |  +406  12 of 12, 12, 12
+315         22     12   -133 |   +401   +383   +415     2   0 |  +401     2 |  +410 |          +404 |  +404 (1.00)  -173 (0.58)  -894 (0.21)  -682 (0.17) |  +422  10 of 12, 10,  7
+blocks within 60 us of the pick: 62 of 96 (whole range), 62 (inner range), 65 (plain match)
+
+band 1000 to 7000 Hz (the match repeats each 250 us)
+direction turn blocks    app | middle  low q. high q. jumps out | inner jumps | plain | sum of blocks | peaks of the sum (us, height against the highest) | pick  within 60 us, inner, plain
+0            0     12   +455 |   -132   -133   -130     1   0 |  -132     1 |  +453 |          -131 |  -131 (1.00)  +453 (0.77)  -315 (0.52)   +47 (0.18) |  +453   1 of 12,  1, 12
+45          45     12   -136 |   -138   -140   -137     0   0 |  -138     0 |  -141 |          -138 |  -138 (1.00)  +328 (0.37)   +39 (0.32)  -316 (0.29) |  +328   0 of 12,  0,  4
+90          92     12   -132 |   -134   -135   -131     0   0 |  -134     0 |  -123 |          -133 |  -133 (1.00)   +40 (0.60)  +613 (0.29)  -338 (0.28) |   +39   0 of 12,  0,  1
+135        191     12   -368 |   -146   -150   -145     2   0 |  -146     2 |  -368 |          -146 |  -146 (1.00)  -373 (0.87)  +466 (0.51)  +313 (0.22) |  -367   2 of 12,  2, 12
+180        271     12   -134 |   -134   -136   -133     0   0 |  -134     0 |   +46 |          -133 |  -133 (1.00)   +44 (0.59)  +606 (0.34)  -724 (0.25) |   +47   0 of 12,  0,  8
+225        332     12   -138 |   -138   -139   -137     0   0 |  -138     0 |  +402 |          -137 |  -137 (1.00)  -316 (0.48)  +413 (0.43)  +909 (0.20) |  +422   0 of 12,  0,  8
+270         23     12   +389 |   -133   -135   -131     0   0 |  -133     0 |  +402 |          -133 |  -133 (1.00)  -298 (0.57)  +397 (0.56)  -586 (0.35) |  +406   0 of 12,  0, 11
+315         22     12   -133 |   -136   -137   -132     0   0 |  -136     0 |  -142 |          -133 |  -133 (1.00)   +47 (0.50)  +424 (0.38)  -304 (0.37) |  +422   0 of 12,  0,  3
+blocks within 60 us of the pick: 3 of 96 (whole range), 3 (inner range), 59 (plain match)
+
+== models (the middle value of each direction, each frequency at the same weight), search over the whole range
+A: offset + size * cos(angle - speaker). B: the size is 367 us (baseline 0.126 m). C: 367 us with one offset for each half.
+
+band 300 to 2000 Hz
+   spin-1m-1 (8 values)
+      A, size free                 offset +21 us, size 443 us, speaker at +3.3 degrees, rms 43 us
+      B, size 367                  offset +52 us, speaker at +1.4 degrees, rms 69 us
+      C, size 367 and two offsets  top half +92 us, bottom half -19 us, speaker at -1.0 degrees, rms 35 us
+   top end to the speaker (turn 0)   : middle values +469; all blocks: middle +469, quarters +459 and +472, jumps 0 of 12
+   bottom end to the speaker (180)   : middle values -368; all blocks: middle -368, quarters -375 and -352, jumps 0 of 12
+   side (turn 90)                    : middle values -78; all blocks: middle -78, quarters -98 and -74, jumps 0 of 12
+   side (turn 270)                   : middle values +22; all blocks: middle +22, quarters -14 and +26, jumps 0 of 12
+
+band 300 to 3000 Hz
+   spin-1m-1 (8 values)
+      A, size free                 offset +20 us, size 433 us, speaker at +4.3 degrees, rms 27 us
+      B, size 367                  offset +46 us, speaker at +2.6 degrees, rms 55 us
+      C, size 367 and two offsets  top half +68 us, bottom half -27 us, speaker at +0.1 degrees, rms 33 us
+   top end to the speaker (turn 0)   : middle values +461; all blocks: middle +461, quarters +456 and +464, jumps 0 of 12
+   bottom end to the speaker (180)   : middle values -367; all blocks: middle -367, quarters -370 and -360, jumps 0 of 12
+   side (turn 90)                    : middle values -61; all blocks: middle -61, quarters -63 and -43, jumps 0 of 12
+   side (turn 270)                   : middle values +28; all blocks: middle +28, quarters +1 and +33, jumps 0 of 12
+
+band 300 to 4000 Hz
+   spin-1m-1 (8 values)
+      A, size free                 offset -7 us, size 452 us, speaker at -0.8 degrees, rms 58 us
+      B, size 367                  offset +29 us, speaker at -2.8 degrees, rms 83 us
+      C, size 367 and two offsets  top half +84 us, bottom half -60 us, speaker at -1.0 degrees, rms 23 us
+   top end to the speaker (turn 0)   : middle values +455; all blocks: middle +455, quarters +448 and +458, jumps 0 of 12
+   bottom end to the speaker (180)   : middle values -390; all blocks: middle -390, quarters -396 and -386, jumps 0 of 12
+   side (turn 90)                    : middle values -92; all blocks: middle -92, quarters -104 and -83, jumps 0 of 12
+   side (turn 270)                   : middle values -67; all blocks: middle -67, quarters -86 and +115, jumps 3 of 12
+
+band 1000 to 3000 Hz
+   spin-1m-1 (8 values)
+      A, size free                 offset +126 us, size 439 us, speaker at +29.2 degrees, rms 144 us
+      B, size 367                  offset +146 us, speaker at +27.8 degrees, rms 140 us
+      C, size 367 and two offsets  top half +186 us, bottom half +43 us, speaker at +30.0 degrees, rms 133 us
+   top end to the speaker (turn 0)   : middle values +454; all blocks: middle +454, quarters +450 and +456, jumps 0 of 12
+   bottom end to the speaker (180)   : middle values -352; all blocks: middle -352, quarters -362 and -345, jumps 0 of 12
+   side (turn 90)                    : middle values -33; all blocks: middle -33, quarters -53 and -25, jumps 2 of 12
+   side (turn 270)                   : middle values +563; all blocks: middle +563, quarters +22 and +606, jumps 7 of 12
+
+band 1000 to 4000 Hz
+   spin-1m-1 (8 values)
+      A, size free                 offset -52 us, size 433 us, speaker at +11.3 degrees, rms 178 us
+      B, size 367                  offset -27 us, speaker at +9.6 degrees, rms 169 us
+      C, size 367 and two offsets  top half -27 us, bottom half -29 us, speaker at +9.6 degrees, rms 185 us
+   top end to the speaker (turn 0)   : middle values +452; all blocks: middle +452, quarters +445 and +455, jumps 0 of 12
+   bottom end to the speaker (180)   : middle values -387; all blocks: middle -387, quarters -393 and -384, jumps 0 of 12
+   side (turn 90)                    : middle values -88; all blocks: middle -88, quarters -99 and -78, jumps 0 of 12
+   side (turn 270)                   : middle values -82; all blocks: middle -82, quarters -106 and +599, jumps 7 of 12
+
+band 1000 to 7000 Hz
+   spin-1m-1 (8 values)
+      A, size free                 offset -138 us, size 4 us, speaker at -7.2 degrees, rms 4 us
+      B, size 367                  offset -255 us, speaker at +30.0 degrees, rms 250 us
+      C, size 367 and two offsets  top half -374 us, bottom half +95 us, speaker at +29.1 degrees, rms 98 us
+   top end to the speaker (turn 0)   : middle values -132; all blocks: middle -132, quarters -133 and -130, jumps 1 of 12
+   bottom end to the speaker (180)   : middle values -146; all blocks: middle -146, quarters -150 and -145, jumps 2 of 12
+   side (turn 90)                    : middle values -134; all blocks: middle -134, quarters -135 and -131, jumps 0 of 12
+   side (turn 270)                   : middle values -134; all blocks: middle -134, quarters -136 and -133, jumps 0 of 12
+
+== models (the middle value of each direction, each frequency at the same weight), search inside the inner range
+A: offset + size * cos(angle - speaker). B: the size is 367 us (baseline 0.126 m). C: 367 us with one offset for each half.
+
+band 300 to 2000 Hz
+   spin-1m-1 (8 values)
+      A, size free                 offset +21 us, size 443 us, speaker at +3.3 degrees, rms 43 us
+      B, size 367                  offset +52 us, speaker at +1.4 degrees, rms 69 us
+      C, size 367 and two offsets  top half +92 us, bottom half -19 us, speaker at -1.0 degrees, rms 35 us
+   top end to the speaker (turn 0)   : middle values +469; all blocks: middle +469, quarters +459 and +472, jumps 0 of 12
+   bottom end to the speaker (180)   : middle values -368; all blocks: middle -368, quarters -375 and -352, jumps 0 of 12
+   side (turn 90)                    : middle values -78; all blocks: middle -78, quarters -98 and -74, jumps 0 of 12
+   side (turn 270)                   : middle values +22; all blocks: middle +22, quarters -14 and +26, jumps 0 of 12
+
+band 300 to 3000 Hz
+   spin-1m-1 (8 values)
+      A, size free                 offset +20 us, size 433 us, speaker at +4.3 degrees, rms 27 us
+      B, size 367                  offset +46 us, speaker at +2.6 degrees, rms 55 us
+      C, size 367 and two offsets  top half +68 us, bottom half -27 us, speaker at +0.1 degrees, rms 33 us
+   top end to the speaker (turn 0)   : middle values +461; all blocks: middle +461, quarters +456 and +464, jumps 0 of 12
+   bottom end to the speaker (180)   : middle values -367; all blocks: middle -367, quarters -370 and -360, jumps 0 of 12
+   side (turn 90)                    : middle values -61; all blocks: middle -61, quarters -63 and -43, jumps 0 of 12
+   side (turn 270)                   : middle values +28; all blocks: middle +28, quarters +1 and +33, jumps 0 of 12
+
+band 300 to 4000 Hz
+   spin-1m-1 (8 values)
+      A, size free                 offset -7 us, size 452 us, speaker at -0.8 degrees, rms 58 us
+      B, size 367                  offset +29 us, speaker at -2.8 degrees, rms 83 us
+      C, size 367 and two offsets  top half +84 us, bottom half -60 us, speaker at -1.0 degrees, rms 23 us
+   top end to the speaker (turn 0)   : middle values +455; all blocks: middle +455, quarters +448 and +458, jumps 0 of 12
+   bottom end to the speaker (180)   : middle values -390; all blocks: middle -390, quarters -396 and -386, jumps 0 of 12
+   side (turn 90)                    : middle values -92; all blocks: middle -92, quarters -104 and -83, jumps 0 of 12
+   side (turn 270)                   : middle values -67; all blocks: middle -67, quarters -86 and +115, jumps 3 of 12
+
+band 1000 to 3000 Hz
+   spin-1m-1 (8 values)
+      A, size free                 offset +21 us, size 418 us, speaker at +2.9 degrees, rms 30 us
+      B, size 367                  offset +42 us, speaker at +1.6 degrees, rms 47 us
+      C, size 367 and two offsets  top half +67 us, bottom half -5 us, speaker at -1.0 degrees, rms 29 us
+   top end to the speaker (turn 0)   : middle values +454; all blocks: middle +454, quarters +450 and +456, jumps 0 of 12
+   bottom end to the speaker (180)   : middle values -352; all blocks: middle -352, quarters -362 and -345, jumps 0 of 12
+   side (turn 90)                    : middle values -46; all blocks: middle -46, quarters -53 and -33, jumps 0 of 12
+   side (turn 270)                   : middle values +14; all blocks: middle +14, quarters -19 and +25, jumps 1 of 12
+
+band 1000 to 4000 Hz
+   spin-1m-1 (8 values)
+      A, size free                 offset -53 us, size 433 us, speaker at +11.0 degrees, rms 179 us
+      B, size 367                  offset -29 us, speaker at +9.2 degrees, rms 170 us
+      C, size 367 and two offsets  top half -29 us, bottom half -29 us, speaker at +9.2 degrees, rms 186 us
+   top end to the speaker (turn 0)   : middle values +452; all blocks: middle +452, quarters +445 and +455, jumps 0 of 12
+   bottom end to the speaker (180)   : middle values -387; all blocks: middle -387, quarters -393 and -384, jumps 0 of 12
+   side (turn 90)                    : middle values -88; all blocks: middle -88, quarters -99 and -78, jumps 0 of 12
+   side (turn 270)                   : middle values -89; all blocks: middle -89, quarters -101 and -73, jumps 1 of 12
+
+band 1000 to 7000 Hz
+   spin-1m-1 (8 values)
+      A, size free                 offset -138 us, size 4 us, speaker at -7.2 degrees, rms 4 us
+      B, size 367                  offset -255 us, speaker at +30.0 degrees, rms 250 us
+      C, size 367 and two offsets  top half -374 us, bottom half +95 us, speaker at +29.1 degrees, rms 98 us
+   top end to the speaker (turn 0)   : middle values -132; all blocks: middle -132, quarters -133 and -130, jumps 1 of 12
+   bottom end to the speaker (180)   : middle values -146; all blocks: middle -146, quarters -150 and -145, jumps 2 of 12
+   side (turn 90)                    : middle values -134; all blocks: middle -134, quarters -135 and -131, jumps 0 of 12
+   side (turn 270)                   : middle values -134; all blocks: middle -134, quarters -136 and -133, jumps 0 of 12

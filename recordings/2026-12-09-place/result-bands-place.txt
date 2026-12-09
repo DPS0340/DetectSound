@@ -1,0 +1,97 @@
+Place of the watch with the stereo time measured again in bands, on the saved sound of the claps of 2026-12-09.
+True place: 0.50 m by a ruler, 90 degrees left of the top end. The tools give the side as 'left or right' (mirror), so the wanted answer is 0.50 m at 90 degrees.
+Tool: probe/testsound/place_band.py writes copies of the logs with a new 'stereo=' value. Then probe/replay (estimator of probe/selfcal) and probe/place (the calculation of the app) run on the copies.
+Each band uses its own size of the stereo time from the hard table runs (model A, inner range): 300-7000 Hz 435 us, 300-3000 Hz 458 us, 2000-6000 Hz 442 us, 1000-4000 Hz 441 us.
+replay gets the size as BASELINE = size * 343 m/s. place has 435 us built in, so its copy of the log holds the time times 435 / size.
+The channel offset stays -3 us for each band (the fits gave +11, +7, -12 and +6 us).
+'app' is the record as it is. '300-7000' is a control: the same band as the app, measured by this tool.
+
+=== claps-1
+phone-claps-1.log: 48 sounds with a stereo time and saved sound
+band 300 to 7000 Hz: within 60 us of the value of the app 46 of 48, middle size of the difference 1 us; the search over -1000 to +1000 us gives another value (more than 60 us away) in 1 sounds, outside the inner range in 1
+band 300 to 3000 Hz: within 60 us of the value of the app 39 of 48, middle size of the difference 22 us; the search over -1000 to +1000 us gives another value (more than 60 us away) in 1 sounds, outside the inner range in 2
+band 2000 to 6000 Hz: within 60 us of the value of the app 39 of 48, middle size of the difference 17 us; the search over -1000 to +1000 us gives another value (more than 60 us away) in 6 sounds, outside the inner range in 7
+band 1000 to 4000 Hz: within 60 us of the value of the app 41 of 48, middle size of the difference 19 us; the search over -1000 to +1000 us gives another value (more than 60 us away) in 1 sounds, outside the inner range in 2
+--- app
+  replay, sounds alone: 0.47 m, 93 degrees right of the top end or 93 degrees left of the top end. belief 0.52, groups of angles 2, drift -3.8 ppm: not sure
+  replay, with the ruler distance 0.50 m: 0.47 m, 93 degrees right of the top end or 93 degrees left of the top end. belief 0.78, groups of angles 2, drift -3.8 ppm: not sure
+  place (app calculation), last: 35 s: sounds 10, weak 17, moves 0, groups 2, belief 0.39, spread 1.00, of groups 0.00, place 0.53 m at 113 degrees from the top end (side not known), UWB none, drift -29.9 ppm, not sure, 0.04 s
+--- 300-7000
+  replay, sounds alone: 0.50 m, 105 degrees right of the top end or 105 degrees left of the top end. belief 0.66, groups of angles 2, drift -18.3 ppm: not sure
+  replay, with the ruler distance 0.50 m: 0.50 m, 105 degrees right of the top end or 105 degrees left of the top end. belief 0.87, groups of angles 2, drift -18.3 ppm: not sure
+  place (app calculation), last: 35 s: sounds 10, weak 17, moves 0, groups 2, belief 0.39, spread 1.00, of groups 0.00, place 0.53 m at 114 degrees from the top end (side not known), UWB none, drift -31.7 ppm, not sure, 0.03 s
+--- 300-3000
+  replay, sounds alone: 0.51 m, 106 degrees left of the top end or 106 degrees right of the top end. belief 0.72, groups of angles 2, drift -20.2 ppm: not sure
+  replay, with the ruler distance 0.50 m: 0.51 m, 106 degrees left of the top end or 106 degrees right of the top end. belief 0.89, groups of angles 2, drift -20.2 ppm: not sure
+  place (app calculation), last: 35 s: sounds 10, weak 17, moves 0, groups 2, belief 0.42, spread 1.00, of groups 0.00, place 0.52 m at 111 degrees from the top end (side not known), UWB none, drift -25.5 ppm, not sure, 0.04 s
+--- 2000-6000
+  replay, sounds alone: 0.50 m, 108 degrees right of the top end or 108 degrees left of the top end. belief 0.70, groups of angles 2, drift -18.6 ppm: not sure
+  replay, with the ruler distance 0.50 m: 0.50 m, 108 degrees right of the top end or 108 degrees left of the top end. belief 0.91, groups of angles 2, drift -18.6 ppm: not sure
+  place (app calculation), last: 35 s: sounds 10, weak 17, moves 0, groups 2, belief 0.40, spread 1.00, of groups 0.00, place 0.53 m at 116 degrees from the top end (side not known), UWB none, drift -28.3 ppm, not sure, 0.04 s
+--- 1000-4000
+  replay, sounds alone: 0.50 m, 105 degrees right of the top end or 105 degrees left of the top end. belief 0.68, groups of angles 2, drift -18.7 ppm: not sure
+  replay, with the ruler distance 0.50 m: 0.50 m, 105 degrees right of the top end or 105 degrees left of the top end. belief 0.86, groups of angles 2, drift -18.7 ppm: not sure
+  place (app calculation), last: 35 s: sounds 10, weak 17, moves 0, groups 2, belief 0.39, spread 1.00, of groups 0.00, place 0.51 m at 108 degrees from the top end (side not known), UWB none, drift -23.3 ppm, not sure, 0.04 s
+
+=== claps-2
+phone-claps-2.log: 59 sounds with a stereo time and saved sound
+band 300 to 7000 Hz: within 60 us of the value of the app 58 of 59, middle size of the difference 1 us; the search over -1000 to +1000 us gives another value (more than 60 us away) in 0 sounds, outside the inner range in 0
+band 300 to 3000 Hz: within 60 us of the value of the app 54 of 59, middle size of the difference 34 us; the search over -1000 to +1000 us gives another value (more than 60 us away) in 0 sounds, outside the inner range in 0
+band 2000 to 6000 Hz: within 60 us of the value of the app 50 of 59, middle size of the difference 18 us; the search over -1000 to +1000 us gives another value (more than 60 us away) in 2 sounds, outside the inner range in 2
+band 1000 to 4000 Hz: within 60 us of the value of the app 54 of 59, middle size of the difference 34 us; the search over -1000 to +1000 us gives another value (more than 60 us away) in 2 sounds, outside the inner range in 2
+--- app
+  replay, sounds alone: 0.38 m, 50 degrees left of the top end or 50 degrees right of the top end. belief 0.50, groups of angles 3, drift -6.5 ppm: not sure
+  replay, with the ruler distance 0.50 m: 0.47 m, 44 degrees left of the top end or 44 degrees right of the top end. belief 0.94, groups of angles 3, drift -4.0 ppm: not sure
+  place (app calculation), last: 87 s: sounds 16, weak 29, moves 0, groups 3, belief 0.40, spread 0.78, of groups 0.12, place 0.38 m at 50 degrees from the top end (side not known), UWB none, drift -6.1 ppm, not sure, 0.06 s
+--- 300-7000
+  replay, sounds alone: 0.35 m, 52 degrees left of the top end or 52 degrees right of the top end. belief 0.44, groups of angles 3, drift -6.6 ppm: not sure
+  replay, with the ruler distance 0.50 m: 0.47 m, 44 degrees left of the top end or 44 degrees right of the top end. belief 0.80, groups of angles 3, drift -3.2 ppm: not sure
+  place (app calculation), last: 87 s: sounds 16, weak 29, moves 0, groups 3, belief 0.37, spread 0.70, of groups 0.12, place 0.38 m at 50 degrees from the top end (side not known), UWB none, drift -5.7 ppm, not sure, 0.06 s
+--- 300-3000
+  replay, sounds alone: 0.35 m, 52 degrees left of the top end or 52 degrees right of the top end. belief 0.43, groups of angles 3, drift -8.1 ppm: not sure
+  replay, with the ruler distance 0.50 m: 0.47 m, 44 degrees left of the top end or 44 degrees right of the top end. belief 0.91, groups of angles 3, drift -5.6 ppm: not sure
+  place (app calculation), last: 87 s: sounds 16, weak 29, moves 0, groups 3, belief 0.32, spread 0.59, of groups 0.13, place 0.35 m at 52 degrees from the top end (side not known), UWB none, drift -7.5 ppm, not sure, 0.06 s
+--- 2000-6000
+  replay, sounds alone: 0.38 m, 50 degrees left of the top end or 50 degrees right of the top end. belief 0.42, groups of angles 3, drift -6.5 ppm: not sure
+  replay, with the ruler distance 0.50 m: 0.47 m, 44 degrees left of the top end or 44 degrees right of the top end. belief 0.87, groups of angles 3, drift -4.3 ppm: not sure
+  place (app calculation), last: 87 s: sounds 16, weak 29, moves 0, groups 3, belief 0.35, spread 0.67, of groups 0.31, place 0.38 m at 50 degrees from the top end (side not known), UWB none, drift -6.5 ppm, not sure, 0.06 s
+--- 1000-4000
+  replay, sounds alone: 0.38 m, 50 degrees left of the top end or 50 degrees right of the top end. belief 0.36, groups of angles 3, drift -7.5 ppm: not sure
+  replay, with the ruler distance 0.50 m: 0.47 m, 44 degrees left of the top end or 44 degrees right of the top end. belief 0.92, groups of angles 3, drift -5.7 ppm: not sure
+  place (app calculation), last: 87 s: sounds 16, weak 29, moves 0, groups 3, belief 0.28, spread 0.57, of groups 0.32, place 0.38 m at 50 degrees from the top end (side not known), UWB none, drift -7.0 ppm, not sure, 0.06 s
+
+=== claps-both
+phone-claps-both.log: 108 sounds with a stereo time and saved sound
+band 300 to 7000 Hz: within 60 us of the value of the app 105 of 108, middle size of the difference 1 us; the search over -1000 to +1000 us gives another value (more than 60 us away) in 1 sounds, outside the inner range in 1
+band 300 to 3000 Hz: within 60 us of the value of the app 94 of 108, middle size of the difference 30 us; the search over -1000 to +1000 us gives another value (more than 60 us away) in 1 sounds, outside the inner range in 2
+band 2000 to 6000 Hz: within 60 us of the value of the app 90 of 108, middle size of the difference 17 us; the search over -1000 to +1000 us gives another value (more than 60 us away) in 8 sounds, outside the inner range in 9
+band 1000 to 4000 Hz: within 60 us of the value of the app 96 of 108, middle size of the difference 27 us; the search over -1000 to +1000 us gives another value (more than 60 us away) in 3 sounds, outside the inner range in 4
+--- app
+  replay, sounds alone: 0.39 m, 48 degrees left of the top end or 48 degrees right of the top end. belief 0.91, groups of angles 4, drift -5.6 ppm: SURE
+  replay, with the ruler distance 0.50 m: 0.47 m, 46 degrees left of the top end or 46 degrees right of the top end. belief 0.96, groups of angles 4, drift -4.4 ppm: SURE
+  place (app calculation), last: 184 s: sounds 25, weak 50, moves 0, groups 4, belief 0.91, spread 0.75, of groups 0.57, place 0.41 m at 48 degrees from the top end (side not known), UWB none, drift -5.3 ppm, SURE, 0.07 s
+--- 300-7000
+  replay, sounds alone: 0.40 m, 47 degrees left of the top end or 47 degrees right of the top end. belief 0.91, groups of angles 4, drift -5.6 ppm: SURE
+  replay, with the ruler distance 0.50 m: 0.47 m, 46 degrees left of the top end or 46 degrees right of the top end. belief 0.98, groups of angles 4, drift -4.5 ppm: SURE
+  place (app calculation), last: 184 s: sounds 25, weak 50, moves 0, groups 4, belief 0.90, spread 0.77, of groups 0.63, place 0.41 m at 48 degrees from the top end (side not known), UWB none, drift -5.2 ppm, SURE, 0.09 s
+--- 300-3000
+  replay, sounds alone: 0.41 m, 45 degrees right of the top end or 45 degrees left of the top end. belief 0.74, groups of angles 3, drift -5.9 ppm: not sure
+  replay, with the ruler distance 0.50 m: 0.47 m, 44 degrees right of the top end or 44 degrees left of the top end. belief 0.98, groups of angles 3, drift -5.2 ppm: not sure
+  place (app calculation), last: 185 s: sounds 25, weak 50, moves 0, groups 3, belief 0.76, spread 0.47, of groups 0.18, place 0.40 m at 47 degrees from the top end (side not known), UWB none, drift -5.5 ppm, likely, 0.10 s
+--- 2000-6000
+  replay, sounds alone: 0.41 m, 45 degrees left of the top end or 45 degrees right of the top end. belief 0.87, groups of angles 3, drift -5.6 ppm: not sure
+  replay, with the ruler distance 0.50 m: 0.47 m, 44 degrees left of the top end or 44 degrees right of the top end. belief 0.98, groups of angles 3, drift -4.9 ppm: not sure
+  place (app calculation), last: 184 s: sounds 25, weak 50, moves 0, groups 3, belief 0.88, spread 0.56, of groups 0.42, place 0.42 m at 46 degrees from the top end (side not known), UWB none, drift -5.1 ppm, likely, 0.08 s
+--- 1000-4000
+  replay, sounds alone: 0.41 m, 45 degrees right of the top end or 45 degrees left of the top end. belief 0.80, groups of angles 4, drift -6.1 ppm: not sure
+  replay, with the ruler distance 0.50 m: 0.47 m, 44 degrees right of the top end or 44 degrees left of the top end. belief 0.98, groups of angles 4, drift -5.5 ppm: SURE
+  place (app calculation), last: 184 s: sounds 25, weak 50, moves 0, groups 4, belief 0.75, spread 0.48, of groups 0.44, place 0.40 m at 47 degrees from the top end (side not known), UWB none, drift -5.9 ppm, likely, 0.09 s
+
+=== summary
+The band of the stereo time does not change the place much.
+claps-1: 0.50 to 0.53 m at 105 to 116 degrees in each band (the record as it is: 0.47 m at 93 degrees by replay, 0.53 m at 113 by the calculation of the app). Not sure in each band.
+claps-2: 0.35 to 0.38 m at 50 to 52 degrees in each band; with the ruler distance 0.47 m at 44 degrees. Not sure in each band.
+both parts as one record: 0.39 to 0.42 m at 45 to 48 degrees in each band. The answer stays about 43 degrees from the true direction.
+"SURE" for both parts: the record as it is and the control give SURE. The bands 300-3000, 2000-6000 and 1000-4000 give "not sure" or "likely" for the sounds alone, because the count of angle groups falls from 4 to 3 or the belief falls under 0.9. The place is the same wrong one, so this is not a repair.
+The control (300-7000 Hz, this tool) gives the value of the app within 60 us in 105 of 108 sounds. In claps-1 the few sounds that differ move the answer of replay from 93 to 105 degrees, because only 11 sounds pass the score limit.
+So the wrong direction of claps-2 does not come from the band of the stereo measure.
