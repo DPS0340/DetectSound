@@ -11,8 +11,7 @@
 %
 % - "simulation" = test on a Mac with a virtual room.
 % - "one session" = one recording with one user in one room.
-% - No controlled accuracy experiment is done. Each \tbd{} needs a
-%   measurement.
+% - No controlled accuracy experiment is done.
 % - The reference list was compared with Crossref and arXiv records.
 %   All 20 papers were read in full.
 % - The 11 works added later were all read in full.
@@ -170,17 +169,13 @@ moving wrist widens the array (Section~\ref{sec:tracks}).
 network time (Section~\ref{sec:measures}).
 \item An implementation on an unmodified phone and watch, with a
 simulation study and first device recordings (Sections~\ref{sec:impl} and
-\ref{sec:eval}). \authornote{The controlled experiment is not done.}
+\ref{sec:eval}). A controlled experiment of the accuracy is future
+work.
 \end{enumerate}
 
 % ---------------------------------------------------------------------
 \section{Related Work}
 \label{sec:related}
-
-\authornote{The statements about \cite{soundwatch} to \cite{cappella} were
-compared with the full text of each paper. The works added later (\cite{plinge2016} to \cite{earcase}) were also
-read in full, and so were the six works of the paragraph on work since
-2023.}
 
 \subsection{Sound Awareness for Deaf and Hard-of-Hearing Users}
 
@@ -381,8 +376,20 @@ and on a phone it gives the distance and the direction
 the distance to the other device, and the direction was empty on both.
 Both devices reported that they do not support the measurement of a
 direction. The phone reported that it supports help from the camera. We
-did not test this option, and we did not test a watch with the
-second-generation chip. A direction from the radio would
+tested this option one time, with the watch on the wrist at 0.2 to
+0.3~m and the phone in the hand with its camera toward the watch. The
+session ran with the watch as the other device. It gave no direction
+vector at any time. It gave a horizontal angle while the user moved the
+phone, in 116 of 277 lines of the record, and the first angle came 13
+to 44~s after the start. When the user put the phone down, the camera
+saw too little, the angle stopped, and the distance went on. With the
+camera on, the phone used 54 to 76\% of one core and 217 to 263~MB,
+against 11 to 14\% and 45 to 48~MB with no camera. We did not measure
+the accuracy of the angle: our reference was the compass of a phone in
+the hand, and of eight steady parts five agreed with it within about 15
+degrees and three did not. So this option gives an angle only while the
+user holds the phone up and moves it, and at a high cost. We did not
+test a watch with the second-generation chip. A direction from the radio would
 give the place of the watch with no sound. Our system uses the distance
 only, with the first-generation chip in the watch, and the method works
 with no UWB distance too.
@@ -864,8 +871,8 @@ Alert with a name (siren), median & 4.3~s & none \\
 \section{Evaluation}
 \label{sec:eval}
 
-\authornote{Parts A and B hold results that exist. Part C is a plan, and
-each TBD cell needs a measurement.}
+This section has a simulation and first recordings on the devices. It
+has no controlled experiment of the accuracy.
 
 \subsection{Simulation}
 
@@ -917,7 +924,7 @@ median error was 3.0~cm. With one place, or with a quiet room, the
 estimator was never sure, which is the right answer. With three places, or
 with all sounds in a quarter of the circle, it was seldom sure, and too
 many of these answers were wrong (10 of 35 and 7 of 16).
-\authornote{The rule that rejects these cases is not complete.} The number
+The rule that rejects these cases is not complete. The number
 of sounds matters more than the time: 57 sounds in one minute gave the
 same result as 57 sounds in three minutes. A known distance halves the
 number of sounds that the estimator needs. The drift error was 0.4~ppm in
@@ -1685,93 +1692,6 @@ place 2 is doubtful. The stereo time of the same speaker changed by 30 to
 60\us{} when only the arm of the user moved, so a near body changes the
 value.
 
-\subsection{Planned Experiments}
-
-\emph{Setup.} A quiet room and a room with normal noise (level in dBA and
-reverberation time). The phone lies at the center of a paper grid with
-marks at each 10~cm and lines at each 30 degrees. A small speaker at 1.5~m
-and 3~m plays test sounds (a door knock, a name call, an alarm, speech,
-music) from 12 directions. A camera above the table records a marker on
-the watch.
-
-\emph{Experiment 1: stereo angle of the phone alone.} A turntable turns
-the phone in steps of 15 degrees, on a hard table and on a soft surface,
-with and with no case. Table~\ref{tab:exp1} gives the angle
-error for each kind of sound.
-
-\begin{table}[t]
-\caption{Stereo Angle of the Phone Alone}
-\label{tab:exp1}
-\centering
-\begin{tabularx}{\columnwidth}{Xccc}
-\toprule
- & \multicolumn{2}{c}{Median error (deg)} & Sounds with \\
-Sound & Side of axis & Ends of axis & a result (\%) \\
-\midrule
-Speech & \tbd{} & \tbd{} & \tbd{} \\
-Alarm & \tbd{} & \tbd{} & \tbd{} \\
-Door knock & \tbd{} & \tbd{} & \tbd{} \\
-Music & \tbd{} & \tbd{} & \tbd{} \\
-\bottomrule
-\end{tabularx}
-\end{table}
-
-\emph{Experiment 2: place of the watch.} The watch is at known places (8
-directions, 0.2 to 0.8~m) on a stand and then on the wrist of a
-participant who types, reads, and drinks. Table~\ref{tab:exp2} gives the
-results. The column ``sure but wrong'' is the most important one: it
-measures how often the system misleads the user.
-
-\begin{table*}[t]
-\caption{Place of the Watch}
-\label{tab:exp2}
-\centering
-\begin{tabularx}{\textwidth}{lYYYYY}
-\toprule
-Condition & Time to a sure place (s) & Median place error (cm) & Sure but
-wrong by more than 10~cm (\%) & Side found (\%) & Time with a sure place
-(\%) \\
-\midrule
-Watch on a stand, sounds only & \tbd{} & \tbd{} & \tbd{} & n/a & \tbd{} \\
-Watch on a stand, with UWB & \tbd{} & \tbd{} & \tbd{} & n/a & \tbd{} \\
-On the wrist, sounds only & \tbd{} & \tbd{} & \tbd{} & \tbd{} & \tbd{} \\
-On the wrist, with UWB & \tbd{} & \tbd{} & \tbd{} & \tbd{} & \tbd{} \\
-Earlier design with beacons & \tbd{} & \tbd{} & \tbd{} & \tbd{} & \tbd{} \\
-\bottomrule
-\end{tabularx}
-\end{table*}
-
-\emph{Experiment 3: direction of sounds.} The speaker plays from the 12
-directions while the participant works. Table~\ref{tab:exp3} gives the
-results.
-
-\begin{table*}[t]
-\caption{Sound Direction}
-\label{tab:exp3}
-\centering
-\begin{tabularx}{\textwidth}{lYYYY}
-\toprule
-Condition & Median direction error (deg) & Sounds with one direction (\%)
-& Correct side of the axis (\%) & Wrong by more than 30 deg (\%) \\
-\midrule
-Phone stereo alone & \tbd{} & 0 (two directions) & 50 (by chance) &
-\tbd{} \\
-Phone and watch, side assumed from the wrist & \tbd{} & \tbd{} & \tbd{} &
-\tbd{} \\
-Phone and watch, side measured & \tbd{} & \tbd{} & \tbd{} & \tbd{} \\
-\bottomrule
-\end{tabularx}
-\end{table*}
-
-\emph{Experiment 4: user study.} \tbd[N] participants who are deaf or hard
-of hearing sit at a desk and work. \authornote{A first study can use
-hearing participants with noise-masking headphones.} Sounds come from
-random directions. The participant points to the direction of each sound.
-The measures are the pointing error, the time to respond, the rate of
-missed sounds, and a questionnaire on trust and workload. We compare an
-alert with no direction, an alert with two directions, and an alert with
-one direction. \authornote{This experiment needs ethics approval.}
-
 % ---------------------------------------------------------------------
 \section{Discussion and Limitations}
 \label{sec:discussion}
@@ -1798,7 +1718,7 @@ the side is an assumption from the wrist that wears the watch. The assumption is
 lies the other way round.
 \item \emph{Short sounds.} Claps and knocks give a poor time difference
 between the devices. These are sounds that matter to the user. An onset
-detector and a short window can help. \authornote{Not tested.}
+detector and a short window can help. We did not test this.
 \item \emph{Motions of the watch.} Each motion of the watch needs a new
 place. The clock line and the sides of the sources stay, but a first sure
 place is necessary before there is a clock line to keep.
@@ -1880,8 +1800,9 @@ A third microphone off the axis removes the mirror ambiguity. The calibration of
 head uses the same fact. The value of this work is in the conditions:
 the third microphone has an unknown and changing position, an unknown
 clock, and a different recording path, and the system adds no signal and
-no hardware. The same method can apply to earphones, glasses, or a second
-phone. \authornote{This is a claim only until an experiment shows it.}
+no hardware. In principle the same model fits other devices that a user wears, for
+example earphones, glasses, or a second phone. We did not test this,
+and each of these devices has conditions of its own.
 
 % ---------------------------------------------------------------------
 \section{The Earlier Design With Beacons}
@@ -1981,7 +1902,7 @@ one direction for most sounds. On the devices, the clock estimate works,
 and in one recording the sources kept the right side across a motion of
 the wrist. The place of the watch and the stereo angle are not yet exact
 on the devices, and the same array cannot give the distance of a source.
-\authornote{Add the main results of the experiments.} The method needs no
+The method needs no
 added hardware and plays no signal, so a user who is deaf or hard of
 hearing can get the direction of a sound from two devices that many people
 already own.
@@ -1993,6 +1914,11 @@ the motion of the wrist between two sounds, so that sounds from
 different moments fit one model. A first step is to measure how the time
 differences change with the steps of the user, and to see if sounds from
 the same phase of a step give the same place. We did not test this.
+A controlled experiment is also future work. It needs a turntable for
+the phone, a small loudspeaker at 12 directions, known places of the
+watch on a stand and on a wrist, and a count of the places that the
+estimator is sure of and that are wrong. A study with users who are deaf
+or hard of hearing follows after that, with ethics approval.
 
 \section*{Code and Data}
 
