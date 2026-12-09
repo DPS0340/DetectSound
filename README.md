@@ -10,12 +10,12 @@ This is research software. The method works in simulation. On the devices it is 
 
 ## Paper
 
-The preprint is in [`paper/detectsound-preprint-v3.pdf`](paper/detectsound-preprint-v3.pdf). The LaTeX source is next to it. The references of the paper are in [`paper/references.bib`](paper/references.bib), a BibTeX file with 40 entries. Tectonic reads this file when it builds the PDF. The paper is not peer reviewed. Blue notes and cells with "TBD" mark the work that is not done.
+The preprint is in [`paper/detectsound-preprint-v4.pdf`](paper/detectsound-preprint-v4.pdf). Version 3, with the earlier title and structure, is in [`paper/detectsound-preprint-v3.pdf`](paper/detectsound-preprint-v3.pdf). The LaTeX source is next to it. The references of the paper are in [`paper/references.bib`](paper/references.bib), a BibTeX file with 40 entries. Tectonic reads this file when it builds the PDF. The paper is not peer reviewed. Blue notes and cells with "TBD" mark the work that is not done.
 
 To build the PDF, install [Tectonic](https://tectonic-typesetting.github.io) and run this command in the `paper` folder:
 
 ```bash
-tectonic detectsound-preprint-v3.tex
+tectonic detectsound-preprint-v4.tex
 ```
 
 ## Folders
@@ -88,7 +88,7 @@ If you use this code or the paper, cite the preprint. The same data is in [`CITA
 ```bibtex
 @misc{lee2026detectsound,
   author       = {Lee, Jiho and Jeon, Gwangil},
-  title        = {A Self-Calibrating Phone and Watch Microphone Array From Ambient Sound for Sound Direction Awareness},
+  title        = {A Phone and Watch Microphone Array Calibrated by Ambient Sound: What the Method Needs and What the Stereo Microphones of a Phone Give},
   year         = {2026},
   month        = dec,
   note         = {Preprint, not peer reviewed},

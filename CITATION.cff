@@ -14,7 +14,7 @@ url: "https://github.com/DPS0340/DetectSound"
 license: MIT
 preferred-citation:
   type: unpublished
-  title: "A Self-Calibrating Phone and Watch Microphone Array From Ambient Sound for Sound Direction Awareness"
+  title: "A Phone and Watch Microphone Array Calibrated by Ambient Sound: What the Method Needs and What the Stereo Microphones of a Phone Give"
   authors:
     - family-names: Lee
       given-names: Jiho

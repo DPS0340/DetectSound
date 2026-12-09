@@ -10,12 +10,12 @@ iPhone의 마이크 두 개는 소리와 폰의 긴 축 사이의 각도를 알�
 
 ## 논문
 
-프리프린트는 [`paper/detectsound-preprint-v3.pdf`](paper/detectsound-preprint-v3.pdf)에 있습니다. LaTeX 소스는 같은 폴더에 있습니다. 논문의 참고문헌은 [`paper/references.bib`](paper/references.bib)에 있습니다. 40개 항목이 들어 있는 BibTeX 파일입니다. Tectonic은 PDF를 만들 때 이 파일을 읽습니다. 이 논문은 동료 심사를 받지 않았습니다. 파란 메모와 "TBD" 칸은 아직 하지 않은 작업을 표시합니다.
+프리프린트는 [`paper/detectsound-preprint-v4.pdf`](paper/detectsound-preprint-v4.pdf)에 있습니다. 이전 제목과 구성의 3판은 [`paper/detectsound-preprint-v3.pdf`](paper/detectsound-preprint-v3.pdf)에 있습니다. LaTeX 소스는 같은 폴더에 있습니다. 논문의 참고문헌은 [`paper/references.bib`](paper/references.bib)에 있습니다. 40개 항목이 들어 있는 BibTeX 파일입니다. Tectonic은 PDF를 만들 때 이 파일을 읽습니다. 이 논문은 동료 심사를 받지 않았습니다. 파란 메모와 "TBD" 칸은 아직 하지 않은 작업을 표시합니다.
 
 PDF를 만들려면 [Tectonic](https://tectonic-typesetting.github.io)을 설치하고, `paper` 폴더에서 다음 명령을 실행합니다.
 
 ```bash
-tectonic detectsound-preprint-v3.tex
+tectonic detectsound-preprint-v4.tex
 ```
 
 ## 폴더
@@ -88,7 +88,7 @@ Anthropic의 AI 모델 Claude가 소프트웨어의 일부, 모의실험 프로�
 ```bibtex
 @misc{lee2026detectsound,
   author       = {Lee, Jiho and Jeon, Gwangil},
-  title        = {A Self-Calibrating Phone and Watch Microphone Array From Ambient Sound for Sound Direction Awareness},
+  title        = {A Phone and Watch Microphone Array Calibrated by Ambient Sound: What the Method Needs and What the Stereo Microphones of a Phone Give},
   year         = {2026},
   month        = dec,
   note         = {Preprint, not peer reviewed},
