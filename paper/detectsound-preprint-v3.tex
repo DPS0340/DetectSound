@@ -487,8 +487,9 @@ We model the time difference as
 with a baseline $b$ and a channel offset $\tau_0$. We calibrated the
 model with loud noise from a loudspeaker. The phone was turned by hand
 between the noise parts, and its gyroscope gave the angles. Three fits
-gave $b/c = 368$, 358, and 354\us. The app uses $b = 12.6$~cm and
-$\tau_0 = -3$\us. A first fit from a voice at five turns gave 300\us{}
+gave $b/c = 368$, 358, and 354\us. The results of this paper use $b = 12.6$~cm and
+$\tau_0 = -3$\us. After the test on a hard table
+(Section~\ref{sec:evalstereo}) the app uses $b = 14.9$~cm. A first fit from a voice at five turns gave 300\us{}
 and $+54$\us. That value was too small, and it cut all sounds near the
 ends of the axis to the end direction.
 
@@ -758,7 +759,7 @@ Phone recording & Stereo mode of the system, 48~kHz, channels along the
 long axis \\
 Stereo measure & Blocks of 0.25~s, sound under 6~kHz, 10~dB above the
 room noise \\
-Stereo model & $b = 12.6$~cm, $\tau_0 = -3$\us \\
+Stereo model & $b = 14.9$~cm, $\tau_0 = -3$\us{} (12.6~cm in the results of this paper) \\
 Background & Quietest tenth of 10~minutes, frequencies 2 times above it,
 sounds 6~dB above it \\
 Watch pieces & 0.4~s of mono sound at 16~kHz, two each second \\
@@ -814,7 +815,8 @@ errors that the model of the estimator does not have: sources that are near, sou
 the level of the desk, and 12\% of sounds with a wrong match between the
 devices. The watch is at a random place 0.25 to 0.60~m from the phone. The
 default case has 57 sounds in 3~minutes. Each case has 200 runs. The
-simulation uses the baseline of the app, 12.6~cm.
+simulation uses a baseline of 12.6~cm, which was that of the app at the
+time of these runs.
 Table~\ref{tab:sim} gives the results. ``Sure'' means sure of the place up
 to its mirror image across the axis.
 
@@ -1158,6 +1160,17 @@ was 438\us{} with the case and 432\us{} with no case, and the offset was
 $+5$ and $+16$\us. When the user put the phone down again, the offset
 changed by 2 to 11\us{} and the size by 4 to 12\us. In the band of 300
 to 1000~Hz the values at the two ends were larger, about 620 to 720\us.
+
+After this test we changed the baseline of the app from 12.6 to 14.9~cm
+(435\us). All simulations and tables of this paper use 12.6~cm, and we
+did not run them again. One size does not fit both ends, because the
+value at the top end ($+441$ to $+458$\us) is larger than that at the
+bottom end ($-384$ to $-393$\us). On the 32 values of this test, with
+the speaker at 7 degrees from the top end, the mean error of the angle
+from the axis fell from 8.6 to 5.8 degrees and the median from 7.0 to 4.1
+degrees. The largest error grew from 18.3 to 26.9 degrees: the new size
+reads a sound from the bottom end as about 151 degrees. The new value
+comes from one table, one distance, and one day.
 
 This test has limits. The source was near, and one side of this laptop
 has more than one speaker unit, so the source is not one point. The
