@@ -307,7 +307,28 @@ angle. With a tone of 800~Hz at 0.5~m the error was about 10 degrees.
 The paper has no test with users. This solution needs added directional
 microphones.
 
-\emph{What is different here.} We found no work with this combination:
+\begin{table*}[t]
+\caption{Self-Calibration Work That Is Nearest to This Paper}
+\label{tab:related}
+\centering
+\begin{tabularx}{\textwidth}{lXlXX}
+\toprule
+Work & Receivers & Direction at a receiver & Source & Clocks \\
+\midrule
+Wendeberg \emph{et al.} \cite{wendeberg} & Laptop computers and phones & None & Claps and other sounds of the room & Synchronized by Wi-Fi \\
+Wang \emph{et al.} \cite{wang2016} & 15 microphones & None & Speech at 18 loudspeaker places & Start times estimated \\
+Schmalenstroeer \emph{et al.} \cite{schmal2011} & Microphone arrays that stay in place & Full & A speaker who walks & Approximately synchronized \\
+Su \emph{et al.} \cite{su} and \cite{async1,async2} & Microphones with separate clocks & None & An emitter or a robot that the method controls & Offsets and rates estimated \\
+Wang \emph{et al.} \cite{wang2024slam} & Four arrays of six microphones & Full & A robot that plays a chirp & Offsets and rates estimated \\
+Wo\'zniak and Kowalczyk \cite{wozniak2023} & Five arrays of eight microphones & Full & A person who walks and speaks & Start times estimated, no rate \\
+Dia \cite{dia} & Eight phones & None & A speaker & Wi-Fi beacons and a server \\
+\midrule
+This paper & One phone with two channels and one watch with one microphone that moves & At the phone only, with a mirror ambiguity & Sounds of the room & Offset and rate estimated from the same sounds \\
+\bottomrule
+\end{tabularx}
+\end{table*}
+
+\emph{What is different here.} Table~\ref{tab:related} compares the nearest works. We found no work with this combination:
 two devices only, one with two channels and a mirror ambiguity, one with
 a single microphone on a wrist that moves many times each minute,
 uncontrolled sources, and no synchronization signal. The parts of our
@@ -1022,12 +1043,45 @@ Wrong direction, wrist assumption wrong in 30\% of runs & 26 to 36\% &
 
 \emph{Sensitivity to the stereo error.} The cases above use a stereo
 noise of 15\us. The devices showed larger errors
-(Section~\ref{sec:evalstereo}). Table~\ref{tab:sens} repeats the default
+(Section~\ref{sec:evalstereo}). Table~\ref{tab:sens} and Fig.~\ref{fig:cdf} repeat the default
 case and the case with four places of the watch with more noise. It also
 has a case with an error that depends on the half of the axis, as on our
 phone: $-38$\us{} on one half and $+118$\us{} on the other. We give both
 orders of the two values, because we did not match the axis of the
 simulation to the ends of the phone.
+
+\begin{figure}[t]
+\centering
+\begin{tikzpicture}
+\begin{axis}[width=\columnwidth,height=6.2cm,font=\footnotesize,
+xmin=0,xmax=40,ymin=0,ymax=100,
+xlabel={Error of the place (cm)},
+ylabel={Share of the sure runs (\%)},
+grid=major,grid style={black!12},
+legend style={font=\scriptsize,at={(0.98,0.03)},anchor=south east,draw=none,fill=white,fill opacity=0.85,text opacity=1},
+legend cell align=left]
+\addplot[const plot,thick] coordinates {(0.00,0.0)(0.04,0.6)(0.57,2.3)(0.78,4.1)(0.89,5.8)(0.96,7.6)(1.01,9.4)(1.04,11.1)(1.08,12.9)(1.15,14.6)(1.26,16.4)(1.33,18.1)(1.39,19.9)(1.49,21.6)(1.52,23.4)(1.61,25.1)(1.72,26.9)(1.78,28.7)(1.81,30.4)(1.89,32.2)(1.91,33.9)(2.00,35.7)(2.03,37.4)(2.17,39.2)(2.39,40.9)(2.49,42.7)(2.54,44.4)(2.66,46.2)(2.81,48.0)(2.87,49.7)(2.95,51.5)(3.05,53.2)(3.09,55.0)(3.22,56.7)(3.36,58.5)(3.57,60.2)(3.74,62.0)(3.84,63.7)(3.93,65.5)(3.94,67.3)(4.10,69.0)(4.38,70.8)(4.59,72.5)(4.65,74.3)(4.75,76.0)(4.78,77.8)(5.20,79.5)(5.39,81.3)(5.61,83.0)(5.83,84.8)(6.12,86.5)(6.36,88.3)(6.54,90.1)(6.86,91.8)(7.72,93.6)(7.93,95.3)(8.45,97.1)(9.00,98.8)(10.56,100.0)(60.00,100.0)};
+\addlegendentry{noise 15\us}
+\addplot[const plot] coordinates {(0.00,0.0)(0.45,0.6)(0.90,2.2)(1.11,3.9)(1.33,5.6)(1.44,7.3)(1.48,8.9)(1.59,10.6)(1.73,12.3)(1.88,14.0)(2.23,15.6)(2.33,17.3)(2.43,19.0)(2.60,20.7)(2.66,22.3)(2.79,24.0)(2.90,25.7)(3.05,27.4)(3.17,29.1)(3.27,30.7)(3.45,32.4)(3.59,34.1)(3.73,35.8)(3.84,37.4)(3.89,39.1)(3.94,40.8)(4.02,42.5)(4.19,44.1)(4.33,45.8)(4.42,47.5)(4.73,49.2)(4.83,50.8)(4.92,52.5)(5.16,54.2)(5.17,55.9)(5.35,57.5)(5.39,59.2)(5.63,60.9)(5.79,62.6)(5.95,64.2)(6.19,65.9)(6.47,67.6)(6.66,69.3)(6.86,70.9)(7.17,72.6)(7.27,74.3)(7.53,76.0)(7.87,77.7)(8.00,79.3)(8.42,81.0)(8.75,82.7)(9.11,84.4)(9.45,86.0)(9.93,87.7)(10.27,89.4)(10.67,91.1)(10.76,92.7)(11.08,94.4)(11.82,96.1)(13.53,97.8)(19.35,99.4)(31.47,100.0)(60.00,100.0)};
+\addlegendentry{noise 50\us}
+\addplot[const plot,dashed] coordinates {(0.00,0.0)(1.73,0.6)(2.13,2.3)(2.35,4.0)(2.59,5.8)(2.87,7.5)(3.06,9.2)(3.32,11.0)(3.45,12.7)(3.68,14.5)(3.94,16.2)(4.16,17.9)(4.42,19.7)(4.69,21.4)(4.92,23.1)(5.24,24.9)(5.42,26.6)(5.79,28.3)(5.89,30.1)(6.05,31.8)(6.15,33.5)(6.31,35.3)(6.56,37.0)(6.81,38.7)(7.09,40.5)(7.29,42.2)(7.41,43.9)(7.70,45.7)(7.75,47.4)(7.91,49.1)(8.25,50.9)(8.31,52.6)(8.38,54.3)(8.75,56.1)(8.96,57.8)(9.22,59.5)(9.37,61.3)(9.46,63.0)(9.76,64.7)(10.12,66.5)(10.45,68.2)(10.81,69.9)(11.00,71.7)(11.15,73.4)(11.43,75.1)(11.63,76.9)(11.88,78.6)(12.22,80.3)(12.66,82.1)(13.53,83.8)(15.74,85.5)(16.15,87.3)(16.85,89.0)(18.73,90.8)(20.39,92.5)(21.98,94.2)(26.07,96.0)(30.32,97.7)(33.51,99.4)(42.25,100.0)(60.00,100.0)};
+\addlegendentry{noise 100\us}
+\addplot[const plot,dotted,thick] coordinates {(0.00,0.0)(1.23,0.6)(1.94,2.3)(2.27,4.0)(2.98,5.6)(3.29,7.3)(4.08,9.0)(4.33,10.7)(4.87,12.4)(5.16,14.1)(5.46,15.8)(5.62,17.5)(5.99,19.2)(6.09,20.9)(6.46,22.6)(6.53,24.3)(6.67,26.0)(6.96,27.7)(7.12,29.4)(7.24,31.1)(7.56,32.8)(7.91,34.5)(8.36,36.2)(8.67,37.9)(9.02,39.5)(9.24,41.2)(9.53,42.9)(9.87,44.6)(10.49,46.3)(10.83,48.0)(10.97,49.7)(11.05,51.4)(11.53,53.1)(12.17,54.8)(12.44,56.5)(12.61,58.2)(12.88,59.9)(13.16,61.6)(13.84,63.3)(13.91,65.0)(14.00,66.7)(14.46,68.4)(15.12,70.1)(16.24,71.8)(16.53,73.4)(17.00,75.1)(17.65,76.8)(18.29,78.5)(18.74,80.2)(19.04,81.9)(19.63,83.6)(21.00,85.3)(21.80,87.0)(22.72,88.7)(24.95,90.4)(26.07,92.1)(27.41,93.8)(31.87,95.5)(35.04,97.2)(37.97,98.9)(45.17,100.0)(60.00,100.0)};
+\addlegendentry{noise 150\us}
+\addplot[const plot,black!50,thick] coordinates {(0.00,0.0)(0.73,0.7)(1.79,2.7)(2.39,4.8)(3.09,6.8)(3.32,8.9)(3.50,11.0)(3.84,13.0)(4.09,15.1)(4.91,17.1)(5.13,19.2)(5.74,21.2)(5.94,23.3)(6.18,25.3)(6.37,27.4)(6.67,29.5)(6.73,31.5)(7.13,33.6)(7.22,35.6)(7.39,37.7)(7.67,39.7)(7.88,41.8)(8.06,43.8)(8.38,45.9)(8.58,47.9)(9.08,50.0)(9.55,52.1)(9.66,54.1)(9.82,56.2)(10.03,58.2)(10.49,60.3)(10.90,62.3)(11.13,64.4)(11.46,66.4)(11.89,68.5)(12.10,70.5)(12.35,72.6)(12.48,74.7)(13.01,76.7)(13.29,78.8)(13.83,80.8)(14.30,82.9)(14.75,84.9)(14.82,87.0)(15.92,89.0)(17.44,91.1)(18.73,93.2)(20.20,95.2)(21.39,97.3)(41.59,99.3)(57.46,100.0)(60.00,100.0)};
+\addlegendentry{halves $-38$, $+118$\us}
+\addplot[const plot,black!50,dashed,thick] coordinates {(0.00,0.0)(3.54,1.0)(5.95,4.0)(6.39,7.0)(8.06,10.0)(8.48,13.0)(9.00,16.0)(9.28,19.0)(9.87,22.0)(10.71,25.0)(10.96,28.0)(11.23,31.0)(11.55,34.0)(12.28,37.0)(12.84,40.0)(13.65,43.0)(14.47,46.0)(14.86,49.0)(14.98,52.0)(15.22,55.0)(16.66,58.0)(17.36,61.0)(18.79,64.0)(19.31,67.0)(20.48,70.0)(21.11,73.0)(22.07,76.0)(23.65,79.0)(26.00,82.0)(27.51,85.0)(29.45,88.0)(32.08,91.0)(35.68,94.0)(41.63,97.0)(50.00,100.0)(60.00,100.0)};
+\addlegendentry{halves $+118$, $-38$\us}
+\draw[black!60] (axis cs:10,0) -- (axis cs:10,100);
+\end{axis}
+\end{tikzpicture}
+\caption{Error of the place in the runs with a sure place, for the six
+stereo errors of Table~\ref{tab:sens} (100 to 179 sure runs of 200). The
+vertical line is the limit of 10~cm for a wrong place. With a noise of
+15\us{} nearly all sure places are within 10~cm. With the larger errors
+the estimator stays sure and the places move away.}
+\label{fig:cdf}
+\end{figure}
 
 \begin{table}[t]
 \caption{Sensitivity to the Stereo Error in Simulation (200 Runs)}
@@ -1070,6 +1124,58 @@ and one offset fitted that test equally, so the error by halves is one
 of two readings. The estimator needs a stereo error
 under about 50\us, or a model of the larger error, before the numbers of
 Table~\ref{tab:sim} hold on a device.
+
+\emph{A lower limit of the error.} We compared the simulation with the
+Cram\'er-Rao bound of the model, which is the smallest error that an
+estimator with no bias can reach. The unknowns of the bound are the
+place, the clock line, and the direction of each of the five sources.
+Each sound adds one stereo time with the stereo noise and one time
+difference with a noise of 150\us. The bound takes the side of each
+source as known, the sources as far and in the plane, and no wrong
+matches, so we gave it the 50 sounds that remain of 57 after the wrong
+matches. We drew 3000 scenes as the simulation draws them and took the
+median of the error. Table~\ref{tab:bound} gives the result. The
+simulation has about two times the error of the bound. The factor is
+1.9 at 15\us{} and 2.2 to 2.4 at the larger stereo noises. The simulation has near
+sources, sources above the desk, wrong matches, and a grid of 1.5~cm,
+and the bound has none of these. The bound has no bias, and the shift of
+the place toward the phone (below) is a bias, so the growth of the
+factor agrees with that shift.
+
+The bound also shows when the stereo error counts. An error
+$\sigma_s$ of the stereo time is an error of the angle of
+$\sigma_s c / (b\,|\sin\theta|)$. For a watch at the distance $r$ this
+changes the predicted time difference by as much as
+$\sigma_s\, r / (b\,|\sin\theta|)$. This equals the noise $\sigma_p$ of
+the time difference between the devices at about
+\begin{equation}
+\sigma_s \approx \sigma_p\, b / r .
+\label{eq:equal}
+\end{equation}
+With $\sigma_p = 150$\us, $b = 12.6$~cm, and $r = 0.4$~m this is 47\us.
+Under this value the timing between the devices sets the error, and
+above it the stereo time does. With known directions the bound is
+1.4~cm, and at 15\us{} it is 1.6~cm. This agrees with the limit of
+about 50\us{} that the sensitivity test gave. A larger distance of the
+watch makes the limit smaller.
+
+\begin{table}[t]
+\caption{Median Error of the Place: Cram\'er-Rao Bound and Simulation
+(Five Sources, 3 Minutes)}
+\label{tab:bound}
+\centering
+\begin{tabularx}{\columnwidth}{Xccc}
+\toprule
+Stereo noise & Bound (cm) & Simulation (cm) & Factor \\
+\midrule
+Directions known & 1.4 & & \\
+15\us & 1.6 & 3.0 & 1.9 \\
+50\us & 2.3 & 5.0 & 2.2 \\
+100\us & 3.5 & 8.4 & 2.4 \\
+150\us & 4.9 & 11.4 & 2.3 \\
+\bottomrule
+\end{tabularx}
+\end{table}
 
 \emph{Cause of the wrong sure places.} A stereo error moves the best
 place toward the phone. The median of the estimated distance minus the
